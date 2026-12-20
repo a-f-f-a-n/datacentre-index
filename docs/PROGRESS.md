@@ -82,3 +82,6 @@ Run migrations and seed before starting the app. Analytics now compares disclose
 
 ## Public location review
 Public addresses for 38 projects are sourced in backend/app/addresses.json. Coordinates are reviewed Natural Resources Canada Geolocator estimates, including street midpoints where building numbers were unavailable. Run python geocode.py from backend to collect candidates for manual review. Locations are current reference data across all dates. Remaining projects retain their original geographic precision.
+
+## Map workspace
+Use the two header buttons to toggle navigation and results independently. Escape closes a profile. Choose Streets, Light or Dark in the map. Click counts to zoom, or Shift-click to list individual projects in a local group. Shared addresses offer a project chooser. The Alberta registry locates CAL-3 in Rocky View County. See docs/DATA_SOURCES.md for precision limits.

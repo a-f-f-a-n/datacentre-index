@@ -14,3 +14,11 @@ Fleet release covers 14 included operator records. Ottawa excluded due to footno
 - Cologix market listings for [Montréal](https://www.cologix.com/data-centers/montreal/), [Vancouver](https://cologix.com/data-centers/vancouver/) and [Toronto](https://cologix.com/data-centers/toronto/) add 21 distinct operator IDs. TOR4 already has dated evidence. Count IDs as facility records, never as independently verified buildings.
 - [Equinix MT2](https://investor.equinix.com/news-events/press-releases/detail/998/equinix-expands-in-montreal-to-support-growing-financial) gives a half-year opening estimate. Actual completion remains unknown in this catalogue.
 - Undated records use the observation cutoff of 2026-12-20. Migration 0002 stores this cutoff as known_by and distinguishes whether publication is known.
+
+## Map locations
+
+The map uses [OpenFreeMap](https://openfreemap.org/quick_start/) styles and OpenStreetMap data. Map tiles, glyphs and styles load from the external provider. If the style request fails, the built-in Natural Earth outline is available. Profile locations and search use locally reviewed data.
+
+Each entry in [addresses.json](../backend/app/addresses.json) includes a public source link. The [Canadian Geolocator](https://geolocator.api.geo.ca/) supplied candidate coordinates. Check the municipality, province, street, direction and number before accepting a candidate. The first hit can be in another province. The API serves the reviewed values from [coordinates.json](../backend/app/coordinates.json) without a live geocoding request. An address estimate interpolates a building number along a road. A street midpoint has lower precision. Neither identifies a surveyed building footprint. Multiple projects may have the same address.
+
+[Alberta Major Projects](https://majorprojects.alberta.ca/details/eStruxture-CAL-3-Data-Centre/11416) supplies the approximate CAL-3 project geometry in Rocky View County. Six projects retain city or metro precision. These reference locations apply across the historical slider. Dates govern the availability of projects and evidence.

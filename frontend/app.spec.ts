@@ -1,79 +1,130 @@
-import {test,expect} from '@playwright/test'
-test('map search, evidence and theme',async({page})=>{
- page.on('pageerror',e=>console.error(e))
- await page.goto('/')
- await expect(page.locator('.pin').first()).toBeVisible({timeout:20000})
- await page.waitForTimeout(1200)
- await page.screenshot({path:'test-results/atlas.png'})
- await page.getByLabel('Global search').fill('TOR4')
- await expect(page.locator('.pin')).toHaveCount(1)
- await page.locator('.pin').first().click()
- await expect(page.locator('.profile')).toContainText('15 MW')
- await page.getByTitle('Close',{exact:true}).click()
- await page.getByTitle('Switch theme').click()
- await expect(page.locator('main')).toHaveClass('light')
-})
+import { test, expect } from "@playwright/test";
+test("map search, evidence and theme", async ({ page }) => {
+  page.on("pageerror", (e) => console.error(e));
+  await page.goto("/");
+  await expect(page.locator(".pin").first()).toBeVisible({ timeout: 20000 });
+  await page.waitForTimeout(1200);
+  await page.screenshot({ path: "test-results/atlas.png" });
+  await page.getByLabel("Global search").fill("TOR4");
+  await expect(page.locator(".pin")).toHaveCount(1);
+  await page.locator(".pin").first().click();
+  await expect(page.locator(".profile")).toContainText("15 MW");
+  await page.getByTitle("Close", { exact: true }).click();
+  await page.getByTitle("Switch theme").click();
+  await expect(page.locator("main")).toHaveClass("light");
+});
 
-test('historical graph, chart, follows and review gate',async({page})=>{
- test.setTimeout(60000)
- await page.goto('/?date=2026-12-20')
- await page.getByText('Equinix KA1',{exact:true}).first().click()
- await page.getByText('Follow development',{exact:true}).click()
- await page.getByTitle('Close',{exact:true}).click()
- await page.getByRole('button',{name:'Watchlist'}).click()
- await expect(page.locator('article')).toContainText('EllisDon')
- await page.getByRole('button',{name:'Relationships'}).click()
- await expect(page.locator('article canvas:visible').first()).toBeVisible({timeout:20000})
- await page.getByRole('button',{name:'Analytics'}).click()
- await expect(page.locator('article canvas:visible').first()).toBeVisible({timeout:20000})
- await page.locator('input[type=date]').fill('2015-12-31')
- await expect(page.locator('article')).toContainText('3 distinct')
- await page.getByRole('button',{name:'Management'}).click()
- await page.getByText('Load queue').click()
- await expect(page.locator('article')).toContainText('Check the management token')
-})
+test("historical graph, chart, follows and review gate", async ({ page }) => {
+  test.setTimeout(60000);
+  await page.goto("/?date=2026-12-20");
+  await page.getByText("Equinix KA1", { exact: true }).first().click();
+  await page.getByText("Follow development", { exact: true }).click();
+  await page.getByTitle("Close", { exact: true }).click();
+  await page.getByRole("button", { name: "Watchlist" }).click();
+  await expect(page.locator("article")).toContainText("EllisDon");
+  await page.getByRole("button", { name: "Relationships" }).click();
+  await expect(page.locator("article canvas:visible").first()).toBeVisible({
+    timeout: 20000,
+  });
+  await page.getByRole("button", { name: "Analytics" }).click();
+  await expect(page.locator("article canvas:visible").first()).toBeVisible({
+    timeout: 20000,
+  });
+  await page.locator("input[type=date]").fill("2015-12-31");
+  await expect(page.locator("article")).toContainText("3 distinct");
+  await page.getByRole("button", { name: "Management" }).click();
+  await page.getByText("Load queue").click();
+  await expect(page.locator("article")).toContainText(
+    "Check the management token",
+  );
+});
 
-test('mobile list and profile',async({page})=>{
- await page.setViewportSize({width:390,height:844})
- await page.goto('/?view=Developments')
- await page.locator('.row').first().click()
- await expect(page.locator('.profile h1')).toBeVisible()
- await page.screenshot({path:'test-results/mobile.png'})
-})
+test("mobile list and profile", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/?view=Developments");
+  await page.locator(".row").first().click();
+  await expect(page.locator(".profile h1")).toBeVisible();
+  await page.screenshot({ path: "test-results/mobile.png" });
+});
 
-test('research tabs and date-scoped investment',async({page})=>{
- await page.goto('/?view=Overview&date=2026-12-20')
- await expect(page.locator('article')).toContainText('45')
- await page.getByRole('button',{name:'Investment',exact:true}).click()
- await expect(page.locator('article')).toContainText('500,000,000')
- await page.locator('article').getByText('Vantage QC24').click()
- await expect(page.locator('.profile')).toContainText('32 MW')
- await page.locator('.profile').getByText('Timeline',{exact:true}).click()
- await expect(page.locator('.track').first()).toBeVisible()
- await page.getByTitle('Close',{exact:true}).click()
- await page.locator('nav').getByRole('button',{name:'Companies',exact:true}).click()
- await page.getByLabel('First company').selectOption('EllisDon')
- await page.getByLabel('Second company').selectOption('Equinix')
- await expect(page.locator('article')).toContainText('Shared developments · 4')
-})
+test("research tabs and date-scoped investment", async ({ page }) => {
+  await page.goto("/?view=Overview&date=2026-12-20");
+  await expect(page.locator("article")).toContainText("45");
+  await page.getByRole("button", { name: "Investment", exact: true }).click();
+  await expect(page.locator("article")).toContainText("500,000,000");
+  await page.locator("article").getByText("Vantage QC24").click();
+  await expect(page.locator(".profile")).toContainText("32 MW");
+  await page.locator(".profile").getByText("Timeline", { exact: true }).click();
+  await expect(page.locator(".track").first()).toBeVisible();
+  await page.getByTitle("Close", { exact: true }).click();
+  await page
+    .locator("nav")
+    .getByRole("button", { name: "Companies", exact: true })
+    .click();
+  await page.getByLabel("First company").selectOption("EllisDon");
+  await page.getByLabel("Second company").selectOption("Equinix");
+  await expect(page.locator("article")).toContainText(
+    "Shared developments · 4",
+  );
+});
 
-test('commitments exclude undisclosed values and honour dates',async({page})=>{
- await page.goto('/?view=Analytics&date=2026-12-20')
- await expect(page.locator('.finance')).toContainText('645,000,000',{timeout:15000})
- await expect(page.locator('.finance')).toContainText('322,500,000')
- await page.locator('input[type=date]').fill('2024-12-31')
- await expect(page.locator('.finance')).toContainText('145,000,000')
- await expect(page.locator('.finance')).not.toContainText('645,000,000')
-})
+test("commitments exclude undisclosed values and honour dates", async ({
+  page,
+}) => {
+  await page.goto("/?view=Analytics&date=2026-12-20");
+  await expect(page.locator(".finance")).toContainText("645,000,000", {
+    timeout: 15000,
+  });
+  await expect(page.locator(".finance")).toContainText("322,500,000");
+  await page.locator("input[type=date]").fill("2024-12-31");
+  await expect(page.locator(".finance")).toContainText("145,000,000");
+  await expect(page.locator(".finance")).not.toContainText("645,000,000");
+});
 
-test('contractor coverage and unknowns are distinct',async({page})=>{
- await page.goto('/?view=Management&date=2026-12-20')
- const management=page.locator('article')
- await expect(management).toContainText('Contractor evidence · 9 of 45')
- await expect(management).toContainText('2 with engineering only · 34 without either')
- await management.getByText('Review documented scopes').click()
- await expect(management).toContainText('TR5 · PCL Constructors Canada Inc. · General contractor')
- const received=page.waitForEvent('download')
- await management.getByText('Export visible coverage').click()
- expect((await received).suggestedFilename()).toBe('contractor-coverage.csv')
-})
+test("contractor coverage and unknowns are distinct", async ({ page }) => {
+  await page.goto("/?view=Management&date=2026-12-20");
+  const management = page.locator("article");
+  await expect(management).toContainText("Contractor evidence · 9 of 45");
+  await expect(management).toContainText(
+    "2 with engineering only · 34 without either",
+  );
+  await management.getByText("Review documented scopes").click();
+  await expect(management).toContainText(
+    "TR5 · PCL Constructors Canada Inc. · General contractor",
+  );
+  const received = page.waitForEvent("download");
+  await management.getByText("Export visible coverage").click();
+  expect((await received).suggestedFilename()).toBe("contractor-coverage.csv");
+});
+
+test("tray persistence, Toronto drill-down and shared addresses", async ({
+  page,
+}) => {
+  test.setTimeout(60000);
+  await page.goto("/?date=2026-12-20");
+  await page.getByTitle("Hide navigation").click();
+  await page.getByTitle("Hide results").click();
+  await page.reload();
+  await expect(page.locator("nav,aside")).toHaveCount(0);
+  await page.getByTitle("Show navigation").click();
+  await page.getByTitle("Show results").click();
+  const toronto = page.locator('.pin[title*="151 Front"]');
+  await expect(toronto).toBeVisible();
+  await page.waitForTimeout(8500);
+  await page.screenshot({ path: "test-results/national.png" });
+  await toronto.click();
+  await expect(toronto).not.toHaveAttribute("title", /Clegg/);
+  await toronto.click();
+  await expect(page.locator('.pin[title*="905 King"]')).not.toHaveAttribute(
+    "title",
+    /151 Front/,
+  );
+  await page.waitForTimeout(6000);
+  await page.screenshot({ path: "test-results/toronto.png" });
+  if ((await toronto.textContent()) !== "2") await toronto.click();
+  await expect(toronto).toHaveText("2");
+  await toronto.click();
+  await expect(page.locator(".choices button")).toHaveCount(2);
+  await page.locator(".choices button").first().click();
+  await expect(page.locator(".profile")).toContainText("151 Front Street West");
+});

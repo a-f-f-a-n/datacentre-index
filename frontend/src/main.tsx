@@ -1,136 +1,642 @@
-import Watch from './Watch'
-import {Profile} from './Profile'
-import {Navigation} from './Navigation'
-import {Management} from './Management'
-import {useRef,useMemo,useState,useEffect,useCallback,lazy,Suspense} from 'react'
-import {createRoot} from 'react-dom/client'
-import {Layers,Search,Sun,Moon,X,PanelLeft,MapPin,ExternalLink,ArrowUpRight} from 'lucide-react'
-import {scope,place,type Edge,type Detail,type Project} from './data'
-import './style.css'
-const Research=lazy(()=>import('./Research'))
-const Analytics=lazy(()=>import('./Analytics'))
-const Graph=lazy(()=>import('./Graph'))
-const Atlas=lazy(()=>import('./Atlas').then(m=>({default:m.Atlas})))
-type Snapshot={finance:import("./Finance").Totals,total:number,items:Project[],markers:Project[],regions:string[],statuses:string[]}
+import Watch from "./Watch";
+import { Profile } from "./Profile";
+import { Navigation } from "./Navigation";
+import { Management } from "./Management";
+import {
+  useRef,
+  useMemo,
+  useState,
+  useEffect,
+  useCallback,
+  lazy,
+  Suspense,
+} from "react";
+import { createRoot } from "react-dom/client";
+import {
+  Menu,
+  Server,
+  Play,
+  Pause,
+  Search,
+  Sun,
+  Moon,
+  X,
+  PanelLeft,
+  MapPin,
+  ExternalLink,
+  ArrowUpRight,
+} from "lucide-react";
+import { scope, place, type Edge, type Detail, type Project } from "./data";
+import "@fontsource-variable/inter";
+import "@fontsource/ibm-plex-mono/500.css";
+import "./style.css";
+import "./workspace.css";
+const Research = lazy(() => import("./Research"));
+const Analytics = lazy(() => import("./Analytics"));
+const Graph = lazy(() => import("./Graph"));
+const Atlas = lazy(() => import("./Atlas").then((m) => ({ default: m.Atlas })));
+type Snapshot = {
+  finance: import("./Finance").Totals;
+  total: number;
+  items: Project[];
+  markers: Project[];
+  regions: string[];
+  statuses: string[];
+};
 
-const params=new URLSearchParams(location.search)
-const today=new Date().toISOString().slice(0,10)
-function App(){
- const [rows,setRows]=useState<Project[]>([]),[error,fail]=useState(''),[loading,busy]=useState(true)
- const [watch,follow]=useState<string[]>(JSON.parse(localStorage.watch||'[]'))
- function changeWatch(id:string){
-  const next=watch.includes(id)?watch.filter(v=>v!==id):[...watch,id]
-  localStorage.watch=JSON.stringify(next);follow(next)
- }
- useEffect(()=>{
-  if(!watch.length)return
-  fetch('/api/redirects').then(r=>r.json()).then(({project,company})=>{
-   const old=JSON.parse(localStorage.watch||'[]') as string[]
-   const next=[...new Set(old.map(w=>w.startsWith('Company · ')?'Company · '+(company[w.slice(10)]??w.slice(10)):project[w]??w))]
-   localStorage.watch=JSON.stringify(next);follow(next)
-  }).catch(()=>{})
- },[])
- const [edges,setEdges]=useState<Edge[]>([])
- const [date,setDate]=useState(params.get('date')||today)
- const [bounds,setBounds]=useState(''),[viewport,restrict]=useState(false)
- const [actual,reconstruct]=useState(params.get('mode')==='actual')
- const [speed,pace]=useState(1200),[saved,save]=useState<string[]>(JSON.parse(localStorage.views||'[]'))
- const [company,pick]=useState(params.get('company')||''),[exclude,omit]=useState(params.get('exclude')==='true')
- const [sort,order]=useState<'name'|'region'|'last_reported_status'>('name')
- const [playing,play]=useState(false)
- const year=Number(date.slice(0,4)),end=Number(today.slice(0,4))
- const jump=(y:number)=>setDate(y>=end?today:y+'-12-31')
- useEffect(()=>{
-  if(!playing||loading)return
-  if(year>=end){play(false);return}
-  const timer=setTimeout(()=>jump(year+1),speed)
-  return ()=>clearTimeout(timer)
- },[playing,loading,date,speed])
- const [q,search]=useState(params.get('q')||''),[region,filter]=useState(params.get('region')||''),[status,setStatus]=useState(params.get('status')||'')
- const [light,toggle]=useState(localStorage.theme==='light'),[side,show]=useState(innerWidth>700)
- const [view,open]=useState(params.get('view')||'Map')
- const [code,choose]=useState(location.hash.slice(1)),[detail,setDetail]=useState<Detail>()
- const mapReady=useRef(false)
- const onZoom=useCallback((value:number)=>{if(mapReady.current)zoomTo(value)},[])
- const [snapshot,setSnapshot]=useState<Snapshot>(),[page,turn]=useState(0),[zoom,zoomTo]=useState(4)
- const financial=view==='Analytics'||view==='Investment'
- const box=viewport&&view==='Map'?bounds:''
- useEffect(()=>turn(0),[date,q,company,region,status,sort,exclude,actual,box])
- const select=useCallback((p:Project)=>{location.hash=p.id},[])
- useEffect(()=>{
-  const change=()=>choose(location.hash.slice(1))
-  window.addEventListener('hashchange',change)
-  return ()=>window.removeEventListener('hashchange',change)
- },[])
- useEffect(()=>{
-  history.replaceState(null,'','?'+new URLSearchParams({date,q,region,status,view,company,exclude:String(exclude),mode:actual?"actual":"known"})+location.hash)
-  localStorage.theme=light?'light':'dark'
- },[date,q,region,status,view,light,company,exclude,actual])
- useEffect(()=>{
-  const controller=new AbortController()
-  const query=new URLSearchParams({financial:String(financial),as_of:date,q:q.trim(),company,region,status,sort,
-   exclude:String(exclude),actual:String(actual),bbox:box,zoom:String(zoom),page:String(page)})
-  busy(true);fail('')
-  const {signal}=controller
-  const timer=setTimeout(async()=>{
-   try{
-    const response=await fetch('/api/explore?'+query,{signal})
-    if(!response.ok)throw Error()
-    const hit:Snapshot=await response.json()
-    if(signal.aborted)return
-    mapReady.current=true
-    setSnapshot(hit);setRows(hit.items);setEdges([])
-    if(hit.items.length){
-     const links=await fetch('/api/relationships?as_of='+date+scope(hit.items),{signal})
-     if(!links.ok)throw Error()
-     const data=await links.json()
-     if(!signal.aborted)setEdges(data)
+const params = new URLSearchParams(location.search);
+const today = new Date().toISOString().slice(0, 10);
+function App() {
+  const [rows, setRows] = useState<Project[]>([]),
+    [error, fail] = useState(""),
+    [loading, busy] = useState(true);
+  const [watch, follow] = useState<string[]>(
+    JSON.parse(localStorage.watch || "[]"),
+  );
+  function changeWatch(id: string) {
+    const next = watch.includes(id)
+      ? watch.filter((v) => v !== id)
+      : [...watch, id];
+    localStorage.watch = JSON.stringify(next);
+    follow(next);
+  }
+  useEffect(() => {
+    if (!watch.length) return;
+    fetch("/api/redirects")
+      .then((r) => r.json())
+      .then(({ project, company }) => {
+        const old = JSON.parse(localStorage.watch || "[]") as string[];
+        const next = [
+          ...new Set(
+            old.map((w) =>
+              w.startsWith("Company · ")
+                ? "Company · " + (company[w.slice(10)] ?? w.slice(10))
+                : (project[w] ?? w),
+            ),
+          ),
+        ];
+        localStorage.watch = JSON.stringify(next);
+        follow(next);
+      })
+      .catch(() => {});
+  }, []);
+  const [edges, setEdges] = useState<Edge[]>([]);
+  const [date, setDate] = useState(params.get("date") || today);
+  const [bounds, setBounds] = useState(""),
+    [viewport, restrict] = useState(false);
+  const [actual, reconstruct] = useState(params.get("mode") === "actual");
+  const [speed, pace] = useState(1200),
+    [saved, save] = useState<string[]>(JSON.parse(localStorage.views || "[]"));
+  const [company, pick] = useState(params.get("company") || ""),
+    [exclude, omit] = useState(params.get("exclude") === "true");
+  const [sort, order] = useState<"name" | "region" | "last_reported_status">(
+    "name",
+  );
+  const [playing, play] = useState(false);
+  const year = Number(date.slice(0, 4)),
+    end = Number(today.slice(0, 4));
+  const jump = (y: number) => setDate(y >= end ? today : y + "-12-31");
+  useEffect(() => {
+    if (!playing || loading) return;
+    if (year >= end) {
+      play(false);
+      return;
     }
-   }catch{if(!signal.aborted){fail('Could not load catalogue. Check the API connection.');setRows([]);setSnapshot(undefined)}}
-   finally{if(!signal.aborted)busy(false)}
-  },130)
-  return ()=>{clearTimeout(timer);controller.abort()}
- },[date,q,company,region,status,sort,exclude,actual,box,zoom,page,financial])
- useEffect(()=>{
-  setDetail(undefined)
-  if(!code)return
-  const controller=new AbortController()
-  fetch('/api/projects/'+encodeURIComponent(code)+'?as_of='+date,{signal:controller.signal}).then(r=>r.ok?r.json():null).then(setDetail).catch(()=>{})
-  return ()=>controller.abort()
- },[code,date])
- const [recent,remember]=useState<string[]>(JSON.parse(localStorage.recent||'[]'))
- const suggestions=useMemo(()=>[...new Set([...recent,...rows.flatMap(r=>[r.name,r.metro,r.region]),...edges.map(e=>e.company)])],[recent,rows,edges])
- const results=rows
- const total=snapshot?.total??0
- const pager=total>100?<div className="pager"><button disabled={!page} onClick={()=>turn(page-1)}>Previous</button><small>Page {page+1} / {Math.ceil(total/100)}</small><button disabled={(page+1)*100>=total} onClick={()=>turn(page+1)}>Next</button></div>:null
- const list=<>{loading?'Loading catalogue…':error||(!results.length?'No matching developments':null)}
- {results.map(p=><button key={p.id} className={'row '+(code===p.id?'chosen':'')} onClick={()=>select(p)}>
- <i className={p.last_reported_status}/><div><b>{p.name}</b><small>{place(p)} · {p.region}</small></div><small>{p.last_reported_status}</small><ArrowUpRight/></button>)}</>
- return <main className={light?'light':''}>
- <header><strong><Layers/>Datacentre<span>Index</span></strong>
- <label><Search/><input type="search" aria-label="Global search" list="suggestions" onKeyDown={e=>{if(e.key==='Enter'&&q.trim()){const next=[...new Set([q,...recent])].slice(0,8);remember(next);localStorage.recent=JSON.stringify(next);if(results.length===1)select(results[0])}}} placeholder="Search projects, companies, cities…" value={q} onChange={e=>search(e.target.value)}/><datalist id="suggestions">{suggestions.slice(0,500).map(v=><option key={v} value={v}/>)}</datalist></label>
- <button title="Switch theme" onClick={()=>toggle(!light)}>{light?<Moon/>:<Sun/>}</button></header>
- <section><Navigation view={view} open={v=>{open(v);if(innerWidth<801)show(false)}} filters={()=>show(!side)}/>{side&&<aside><h2>Filters<button onClick={()=>{filter('');setStatus('');search('');pick('');omit(false)}}>Reset</button></h2>
- <select aria-label="Province" value={region} onChange={e=>filter(e.target.value)}><option value="">All provinces</option>{(snapshot?.regions||[]).map(r=><option key={r}>{r}</option>)}</select>
- <select aria-label="Status" value={status} onChange={e=>setStatus(e.target.value)}><option value="">All reported statuses</option>{(snapshot?.statuses||[]).map(s=><option key={s}>{s}</option>)}</select>
- {view==='Map'&&<label><input type="checkbox" checked={viewport} onChange={e=>restrict(e.target.checked)}/>Search visible map</label>}
- <details><summary>Company and saved views</summary>
- <select aria-label="Company filter" value={company} onChange={e=>pick(e.target.value)}><option value="">All companies</option>{[...new Set(edges.map(e=>e.company))].sort().map(c=><option key={c}>{c}</option>)}</select>
- <label><input type="checkbox" checked={exclude} onChange={e=>omit(e.target.checked)}/>Exclude company</label>
- <select aria-label="Order by" value={sort} onChange={e=>order(e.target.value as typeof sort)}><option value="name">Project name</option><option value="region">Province</option><option value="last_reported_status">Status</option></select>
- <button onClick={()=>{const next=[...new Set([...saved,location.search])];save(next);localStorage.views=JSON.stringify(next)}}>Save view</button>
- {saved.map((url,i)=><div key={url}><a href={url}>View {i+1} · {new URLSearchParams(url).get('date')}</a><button onClick={()=>{const next=saved.filter(s=>s!==url);save(next);localStorage.views=JSON.stringify(next)}}>Remove</button></div>)}</details>
- <h2>Developments <span>{total}</span></h2>{pager}{list}</aside>}
- <article>{total>100&&view!=='Map'&&<div className="scope">Page-scoped results · {rows.length} of {total}{pager}</div>}<Suspense fallback="Loading…">{['Companies','Contractors','Sources','News','Timeline','Construction','Investment','Overview'].includes(view)?<Research key={view} view={view} date={date} rows={results} edges={edges} select={select}/>:view==='Management'?<Management rows={results} edges={edges}/>:view==='Watchlist'?<Watch rows={results} edges={edges} date={date} watch={watch} toggle={changeWatch}/>: view==='Analytics'?<Analytics totals={snapshot?.finance||{}} date={date} edges={edges} rows={results}/>:view==='Relationships'?<Graph rows={results} edges={edges} select={select}/>:view==='Map'?<Atlas bounds={setBounds} zoomTo={onZoom} drill={()=>restrict(true)} rows={snapshot?.markers||[]} light={light} select={select}/>:<div className="sheet"><h1>Developments</h1>{list}</div>}</Suspense></article>
- {code&&<aside className="profile"><h2>Development · {code}<button title="Close" onClick={()=>location.hash=''}><X/></button></h2>
- {detail?<><h1>{detail.name}</h1><button onClick={()=>changeWatch(code)}>{watch.includes(code)?'Unfollow':'Follow development'}</button><small><MapPin/> {place(detail)} · {detail.region} · {detail.accuracy} precision</small>
- <h2>Last reported <span>{detail.last_reported_status}</span></h2>
- <Profile key={detail.id} p={detail} rows={rows}/></>:'No evidence loaded for this date.'}</aside>}</section>
- <footer><button onClick={()=>{if(year>=end)jump(2014);play(!playing)}}>{playing?"Pause":"Play"}</button><input aria-label="Knowledge year" type="range" min="2014" max={end} value={year} onChange={e=>{play(false);jump(+e.target.value)}}/> <select aria-label="Playback speed" value={speed} onChange={e=>pace(+e.target.value)}><option value="2400">0.5×</option><option value="1200">1×</option><option value="600">2×</option></select>
- <select aria-label="Status clock" value={String(actual)} onChange={e=>reconstruct(e.target.value==='true')}><option value="false">Known by</option><option value="true">Event date first</option></select><input type="date" max={today} value={date} onChange={e=>setDate(e.target.value||today)}/><small>City and metro reference points only</small></footer>
- </main>
+    const timer = setTimeout(() => jump(year + 1), speed);
+    return () => clearTimeout(timer);
+  }, [playing, loading, date, speed]);
+  const [q, search] = useState(params.get("q") || ""),
+    [region, filter] = useState(params.get("region") || ""),
+    [status, setStatus] = useState(params.get("status") || "");
+  const [light, toggle] = useState(localStorage.theme === "light"),
+    [side, show] = useState(
+      innerWidth > 800 && localStorage.results !== "false",
+    );
+  const [navigation, nav] = useState(localStorage.navigation !== "false");
+  useEffect(() => {
+    localStorage.navigation = String(navigation);
+    if (innerWidth > 800) localStorage.results = String(side);
+  }, [navigation, side]);
+  useEffect(() => {
+    function keys(e: KeyboardEvent) {
+      if (e.key === "Escape") {
+        if (location.hash) location.hash = "";
+        else show(false);
+      }
+      if (e.key === "/" && !(e.target instanceof HTMLInputElement)) {
+        e.preventDefault();
+        document.querySelector<HTMLInputElement>("header input")?.focus();
+      }
+    }
+    window.addEventListener("keydown", keys);
+    return () => window.removeEventListener("keydown", keys);
+  }, []);
+  const [view, open] = useState(params.get("view") || "Map");
+  const [code, choose] = useState(location.hash.slice(1)),
+    [detail, setDetail] = useState<Detail>();
+  const mapReady = useRef(false);
+  const onZoom = useCallback((value: number) => {
+    if (mapReady.current) zoomTo(value);
+  }, []);
+  const [snapshot, setSnapshot] = useState<Snapshot>(),
+    [page, turn] = useState(0),
+    [zoom, zoomTo] = useState(4);
+  const financial = view === "Analytics" || view === "Investment";
+  const box = viewport && view === "Map" ? bounds : "";
+  useEffect(
+    () => turn(0),
+    [date, q, company, region, status, sort, exclude, actual, box],
+  );
+  const select = useCallback((p: Project) => {
+    location.hash = p.id;
+  }, []);
+  useEffect(() => {
+    const change = () => choose(location.hash.slice(1));
+    window.addEventListener("hashchange", change);
+    return () => window.removeEventListener("hashchange", change);
+  }, []);
+  useEffect(() => {
+    history.replaceState(
+      null,
+      "",
+      "?" +
+        new URLSearchParams({
+          date,
+          q,
+          region,
+          status,
+          view,
+          company,
+          exclude: String(exclude),
+          mode: actual ? "actual" : "known",
+        }) +
+        location.hash,
+    );
+    localStorage.theme = light ? "light" : "dark";
+  }, [date, q, region, status, view, light, company, exclude, actual]);
+  useEffect(() => {
+    const controller = new AbortController();
+    const query = new URLSearchParams({
+      financial: String(financial),
+      as_of: date,
+      q: q.trim(),
+      company,
+      region,
+      status,
+      sort,
+      exclude: String(exclude),
+      actual: String(actual),
+      bbox: box,
+      zoom: String(zoom),
+      page: String(page),
+    });
+    busy(true);
+    fail("");
+    const { signal } = controller;
+    const timer = setTimeout(async () => {
+      try {
+        const response = await fetch("/api/explore?" + query, { signal });
+        if (!response.ok) throw Error();
+        const hit: Snapshot = await response.json();
+        if (signal.aborted) return;
+        mapReady.current = true;
+        setSnapshot(hit);
+        setRows(hit.items);
+        setEdges([]);
+        if (hit.items.length) {
+          const links = await fetch(
+            "/api/relationships?as_of=" + date + scope(hit.items),
+            { signal },
+          );
+          if (!links.ok) throw Error();
+          const data = await links.json();
+          if (!signal.aborted) setEdges(data);
+        }
+      } catch {
+        if (!signal.aborted) {
+          fail("Could not load catalogue. Check the API connection.");
+          setRows([]);
+          setSnapshot(undefined);
+        }
+      } finally {
+        if (!signal.aborted) busy(false);
+      }
+    }, 130);
+    return () => {
+      clearTimeout(timer);
+      controller.abort();
+    };
+  }, [
+    date,
+    q,
+    company,
+    region,
+    status,
+    sort,
+    exclude,
+    actual,
+    box,
+    zoom,
+    page,
+    financial,
+  ]);
+  useEffect(() => {
+    setDetail(undefined);
+    if (!code) return;
+    const controller = new AbortController();
+    fetch("/api/projects/" + encodeURIComponent(code) + "?as_of=" + date, {
+      signal: controller.signal,
+    })
+      .then((r) => (r.ok ? r.json() : null))
+      .then(setDetail)
+      .catch(() => {});
+    return () => controller.abort();
+  }, [code, date]);
+  const [recent, remember] = useState<string[]>(
+    JSON.parse(localStorage.recent || "[]"),
+  );
+  const suggestions = useMemo(
+    () => [
+      ...new Set([
+        ...recent,
+        ...rows.flatMap((r) => [r.name, r.metro, r.region]),
+        ...edges.map((e) => e.company),
+      ]),
+    ],
+    [recent, rows, edges],
+  );
+  const results = rows;
+  const total = snapshot?.total ?? 0;
+  const pager =
+    total > 100 ? (
+      <div className="pager">
+        <button disabled={!page} onClick={() => turn(page - 1)}>
+          Previous
+        </button>
+        <small>
+          Page {page + 1} / {Math.ceil(total / 100)}
+        </small>
+        <button
+          disabled={(page + 1) * 100 >= total}
+          onClick={() => turn(page + 1)}
+        >
+          Next
+        </button>
+      </div>
+    ) : null;
+  const list = (
+    <>
+      {loading
+        ? "Loading catalogue…"
+        : error || (!results.length ? "No matching developments" : null)}
+      {results.map((p) => (
+        <button
+          key={p.id}
+          className={"row " + (code === p.id ? "chosen" : "")}
+          onClick={() => select(p)}
+        >
+          <i className={p.last_reported_status} />
+          <div>
+            <b>{p.name}</b>
+            <small>
+              {place(p)} · {p.region}
+            </small>
+          </div>
+          <small>{p.last_reported_status}</small>
+          <ArrowUpRight />
+        </button>
+      ))}
+    </>
+  );
+  return (
+    <main className={light ? "light" : ""}>
+      <header>
+        <button
+          title={navigation ? "Hide navigation" : "Show navigation"}
+          aria-expanded={navigation}
+          onClick={() => nav(!navigation)}
+        >
+          <Menu />
+        </button>
+        <strong>
+          <Server />
+          Datacentre Index
+        </strong>
+        <button
+          title={side ? "Hide results" : "Show results"}
+          aria-expanded={side}
+          onClick={() => show(!side)}
+        >
+          <PanelLeft />
+        </button>
+        <label>
+          <Search />
+          <input
+            type="search"
+            aria-label="Global search"
+            list="suggestions"
+            onKeyDown={(e) => {
+              if (e.key === "Enter" && q.trim()) {
+                const next = [...new Set([q, ...recent])].slice(0, 8);
+                remember(next);
+                localStorage.recent = JSON.stringify(next);
+                if (results.length === 1) select(results[0]);
+              }
+            }}
+            placeholder="Search projects, companies, cities…"
+            value={q}
+            onChange={(e) => search(e.target.value)}
+          />
+          <datalist id="suggestions">
+            {suggestions.slice(0, 500).map((v) => (
+              <option key={v} value={v} />
+            ))}
+          </datalist>
+          <kbd>/</kbd>
+        </label>
+        <button title="Switch theme" onClick={() => toggle(!light)}>
+          {light ? <Moon /> : <Sun />}
+        </button>
+      </header>
+      <section>
+        {navigation && (
+          <Navigation
+            view={view}
+            open={(v) => {
+              open(v);
+              if (innerWidth < 801) show(false);
+            }}
+          />
+        )}
+        {side && (
+          <aside className="directory">
+            <h2>
+              Developments <span>{total}</span>
+              <button title="Close results" onClick={() => show(false)}>
+                <X />
+              </button>
+            </h2>
+            <div className="filters">
+              <button
+                onClick={() => {
+                  filter("");
+                  setStatus("");
+                  search("");
+                  pick("");
+                  omit(false);
+                }}
+              >
+                Reset
+              </button>
+              <select
+                aria-label="Province"
+                value={region}
+                onChange={(e) => filter(e.target.value)}
+              >
+                <option value="">All provinces</option>
+                {(snapshot?.regions || []).map((r) => (
+                  <option key={r}>{r}</option>
+                ))}
+              </select>
+              <select
+                aria-label="Status"
+                value={status}
+                onChange={(e) => setStatus(e.target.value)}
+              >
+                <option value="">All statuses</option>
+                {(snapshot?.statuses || []).map((s) => (
+                  <option key={s}>{s}</option>
+                ))}
+              </select>
+              {view === "Map" && (
+                <label>
+                  <input
+                    type="checkbox"
+                    checked={viewport}
+                    onChange={(e) => restrict(e.target.checked)}
+                  />
+                  Search visible map
+                </label>
+              )}
+              <details>
+                <summary>More filters & saved views</summary>
+                <select
+                  aria-label="Company filter"
+                  value={company}
+                  onChange={(e) => pick(e.target.value)}
+                >
+                  <option value="">All companies</option>
+                  {[...new Set(edges.map((e) => e.company))].sort().map((c) => (
+                    <option key={c}>{c}</option>
+                  ))}
+                </select>
+                <label>
+                  <input
+                    type="checkbox"
+                    checked={exclude}
+                    onChange={(e) => omit(e.target.checked)}
+                  />
+                  Exclude company
+                </label>
+                <select
+                  aria-label="Order by"
+                  value={sort}
+                  onChange={(e) => order(e.target.value as typeof sort)}
+                >
+                  <option value="name">Project name</option>
+                  <option value="region">Province</option>
+                  <option value="last_reported_status">Status</option>
+                </select>
+                <button
+                  onClick={() => {
+                    const next = [...new Set([...saved, location.search])];
+                    save(next);
+                    localStorage.views = JSON.stringify(next);
+                  }}
+                >
+                  Save view
+                </button>
+                {saved.map((url, i) => (
+                  <div key={url}>
+                    <a href={url}>
+                      View {i + 1} · {new URLSearchParams(url).get("date")}
+                    </a>
+                    <button
+                      onClick={() => {
+                        const next = saved.filter((s) => s !== url);
+                        save(next);
+                        localStorage.views = JSON.stringify(next);
+                      }}
+                    >
+                      Remove
+                    </button>
+                  </div>
+                ))}
+              </details>
+            </div>
+            {pager}
+            <div className="entries">{list}</div>
+          </aside>
+        )}
+        <article>
+          {total > 100 && view !== "Map" && (
+            <div className="scope">
+              Page-scoped results · {rows.length} of {total}
+              {pager}
+            </div>
+          )}
+          <Suspense fallback="Loading…">
+            {[
+              "Companies",
+              "Contractors",
+              "Sources",
+              "News",
+              "Timeline",
+              "Construction",
+              "Investment",
+              "Overview",
+            ].includes(view) ? (
+              <Research
+                key={view}
+                view={view}
+                date={date}
+                rows={results}
+                edges={edges}
+                select={select}
+              />
+            ) : view === "Management" ? (
+              <Management rows={results} edges={edges} />
+            ) : view === "Watchlist" ? (
+              <Watch
+                rows={results}
+                edges={edges}
+                date={date}
+                watch={watch}
+                toggle={changeWatch}
+              />
+            ) : view === "Analytics" ? (
+              <Analytics
+                totals={snapshot?.finance || {}}
+                date={date}
+                edges={edges}
+                rows={results}
+              />
+            ) : view === "Relationships" ? (
+              <Graph rows={results} edges={edges} select={select} />
+            ) : view === "Map" ? (
+              <Atlas
+                bounds={setBounds}
+                zoomTo={onZoom}
+                drill={() => restrict(true)}
+                rows={snapshot?.markers || []}
+                selected={detail || undefined}
+                select={select}
+              />
+            ) : (
+              <div className="sheet">
+                <h1>Developments</h1>
+                {list}
+              </div>
+            )}
+          </Suspense>
+        </article>
+        {code && (
+          <aside className="profile">
+            <h2>
+              Development · {code}
+              <button title="Close" onClick={() => (location.hash = "")}>
+                <X />
+              </button>
+            </h2>
+            {detail ? (
+              <>
+                <h1>{detail.name}</h1>
+                <button onClick={() => changeWatch(code)}>
+                  {watch.includes(code) ? "Unfollow" : "Follow development"}
+                </button>
+                <div className="location">
+                  <MapPin />
+                  <div>
+                    {detail.location_source && (
+                      <a
+                        href={detail.location_source}
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        {detail.street || "Project registry"}
+                        <ExternalLink />
+                      </a>
+                    )}
+                    {place(detail)} · {detail.region}
+                    <small>{detail.accuracy}</small>
+                  </div>
+                </div>
+                <h2>
+                  Last reported <span>{detail.last_reported_status}</span>
+                </h2>
+                <Profile key={detail.id} p={detail} rows={rows} />
+              </>
+            ) : (
+              "No evidence loaded for this date."
+            )}
+          </aside>
+        )}
+      </section>
+      <footer>
+        <button
+          aria-label={playing ? "Pause" : "Play"}
+          onClick={() => {
+            if (year >= end) jump(2014);
+            play(!playing);
+          }}
+        >
+          {playing ? <Pause /> : <Play />}
+        </button>
+        <div className="years">
+          <input
+            aria-label="Knowledge year"
+            type="range"
+            min="2014"
+            max={end}
+            value={year}
+            onChange={(e) => {
+              play(false);
+              jump(+e.target.value);
+            }}
+          />
+          <div>
+            {[2014, 2017, 2020, 2023, end].map((y) => (
+              <button key={y} onClick={() => jump(y)}>
+                {y}
+              </button>
+            ))}
+          </div>
+        </div>{" "}
+        <select
+          aria-label="Playback speed"
+          value={speed}
+          onChange={(e) => pace(+e.target.value)}
+        >
+          <option value="2400">0.5×</option>
+          <option value="1200">1×</option>
+          <option value="600">2×</option>
+        </select>
+        <select
+          aria-label="Status clock"
+          value={String(actual)}
+          onChange={(e) => reconstruct(e.target.value === "true")}
+        >
+          <option value="false">Known by</option>
+          <option value="true">Event date first</option>
+        </select>
+        <input
+          type="date"
+          max={today}
+          value={date}
+          onChange={(e) => setDate(e.target.value || today)}
+        />
+      </footer>
+    </main>
+  );
 }
-createRoot(document.getElementById('root')!).render(<App/>)
-
-
-
+createRoot(document.getElementById("root")!).render(<App />);

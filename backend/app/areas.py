@@ -4,7 +4,14 @@ from pathlib import Path
 
 folder = Path(__file__).parent
 coordinates = json.loads((folder / "coordinates.json").read_text(encoding="utf8"))
-areas = {}
+# Provincial project geometry is approximate and is not an address geocode.
+areas = {
+    "CAL-3": dict(
+        city="Rocky View County", longitude=-113.91468, latitude=51.21042,
+        accuracy="Project area",
+        location_source="https://majorprojects.alberta.ca/details/eStruxture-CAL-3-Data-Centre/11416",
+    )
+}
 for code, (street, city, region, source) in json.loads(
     (folder / "addresses.json").read_text(encoding="utf8")
 ).items():

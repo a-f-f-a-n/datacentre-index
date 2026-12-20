@@ -186,6 +186,7 @@ def test_financials_not_page_bound(api):
 def test_reviewed_locations(api):
     front = api.get("/projects/TOR1").json()
     king = api.get("/projects/TOR2").json()
+    assert api.get("/projects/CAL-3").json()["city"] == "Rocky View County"
     assert front["longitude"] != king["longitude"]
     assert front["street"] == "151 Front Street West"
     assert king["city"] == "Toronto" and -79.42 < king["longitude"] < -79.40

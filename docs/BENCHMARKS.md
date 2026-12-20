@@ -43,3 +43,6 @@ The server caches two date/mode snapshots per process for up to 60 seconds. Sess
 
 ### Reproduction
 Create an empty disposable PostgreSQL database named browser_fixture_v1 on 127.0.0.1 with PostGIS available. Set BENCHMARK_DATABASE_URL and DATABASE_URL to that SQLAlchemy URL, keeping credentials in PostgreSQL environment variables. In backend run python browser_fixture.py once. In frontend run npx playwright test -c scale.config.ts --output=playwright-report/scale. This Windows configuration expects the project virtual environment and dedicated ports 8124 and 5199. Keep the benchmark database separate from all real records.
+
+### Street map and smaller markers
+The same Chromium scenario passed with 132 initial markers after reducing the grouping distance. First marker took 3,658 ms, second page 557 ms, search 635 ms and profile 671 ms. Initial API transfer sizes were unchanged. First marker measures catalogue availability, not completion of external basemap tile loading.
