@@ -49,3 +49,6 @@ Timeline ranges distinguish known construction start and finish from opening est
 
 ## Phase 14
 Company comparison counts shared projects. Select a company in Relationships and expand project partners to inspect shared work. The Contractors view includes only documented contractor or engineering roles.
+
+## Phase 15
+From backend run python -m app.discovery path.pdf or python -m app.schedule tr2 --terms-reviewed --dry-run --hours 24 after checking publisher terms. PDF and HTML fixture tests passed. New links remain candidates. No unattended job or live scrape was started.

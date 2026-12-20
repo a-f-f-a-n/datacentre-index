@@ -16,8 +16,13 @@ import sqlalchemy as sa
 from app import current as s
 
 
+from app.discovery import candidates
+
 AGENT = "DatacentreIndex"
 FEEDS = json.loads(Path(__file__).with_name("sources.json").read_text(encoding="utf8"))
+
+
+FEEDS.update(json.loads(Path(__file__).with_name("expansion.json").read_text(encoding="utf8")))
 
 
 class Paragraphs(HTMLParser):
@@ -85,6 +90,8 @@ def run(key, dry=False, transport=None):
             with engine.connect() as db:
                 codes = list(db.scalars(sa.select(s.projects.c.id)))
             digest, matches = extract(response.text, codes)
+            leads, measures = candidates(response.text, url)
+            digest = sha256((digest + json.dumps(leads)).encode()).hexdigest()
             result = {"digest": digest, "headers": {
                 header: response.headers[name] for header, name in
                 [("If-None-Match", "etag"), ("If-Modified-Since", "last-modified")]
@@ -105,7 +112,7 @@ def run(key, dry=False, transport=None):
             claim = key + "-" + digest
             if not db.scalar(sa.select(s.claims.c.id).where(s.claims.c.id == claim)):
                 db.execute(s.claims.insert().values(id=claim, verification="Unverified",
-                    summary="New document snapshot. Check references to " + (", ".join(matches) or "unknown projects")))
+                    summary="New document snapshot. Check references to " + (", ".join(matches) or "unknown projects") + "\nPossible values: " + ", ".join(measures) + "\nRelated URLs: " + " ".join(leads)))
                 db.execute(s.links.insert().values(id=claim, claim=claim, source=key))
                 db.execute(s.review_queue.insert().values(id=claim, claim=claim, run=run_id, state="pending"))
     if result:
