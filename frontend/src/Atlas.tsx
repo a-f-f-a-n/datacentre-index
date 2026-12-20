@@ -37,7 +37,7 @@ export function Atlas({rows,light,select,bounds}:{bounds:(v:string)=>void,rows:P
    for(const p of rows){
     const pos:[number,number]=p.longitude!=null&&p.latitude!=null?[p.longitude,p.latitude]:points[place(p)]
     if(!pos)continue
-    const group=clusters.find(g=>m.project(g.pos).dist(m.project(pos))<42)
+    const group=clusters.find(g=>m.project(g.pos).dist(m.project(pos))<57)
     if(group)group.items.push(p)
     else clusters.push({pos,items:[p]})
    }
@@ -45,9 +45,11 @@ export function Atlas({rows,light,select,bounds}:{bounds:(v:string)=>void,rows:P
     const el=document.createElement('button')
     el.className='pin'
     el.textContent=String(items.length)
-    el.title=items.map(p=>p.name).join(', ')
+    el.title=items.map(p=>place(p)+' · '+p.name).join(', ')
     const label=document.createElement('span')
-    label.textContent=[...new Set(items.map(place))].join(' / ')
+    const names=[...new Set(items.map(place))]
+    label.textContent=names[0]+(names.length>1?' +'+(names.length-1):'')
+    if(names.includes('Montreal')||names.includes('Rimouski'))label.style.cssText='top:auto;bottom:36px'
     el.append(label)
     el.onclick=()=>{
      if(items.length===1)return select(items[0])

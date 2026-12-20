@@ -64,3 +64,6 @@ Use Management with ADMIN_TOKEN to submit source metadata and project facts. Con
 
 ## Phase 19
 Press Enter to remember a search. Follow projects, companies, provinces and markets from Watchlist. Read state and follows are local to this browser. Evidence reloads on visit or date change.
+
+## Phase 20
+Compose now includes the frontend on localhost:8080. Docker runtime unavailable locally. Production build, 17 PostGIS tests, four Chromium tests, synthetic benchmark and backup restoration passed. CI remains a template because the GitHub authorization lacks workflow scope.
