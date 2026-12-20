@@ -1,0 +1,6 @@
+# Architecture decision and market review
+[Data Center Map](https://www.datacentermap.com/) emphasizes geographic discovery, [Baxtel](https://baxtel.com/) inventory and [Cloudscene](https://cloudscene.com/) provider comparisons. [DC Byte](https://www.dcbyte.com/) and [datacenterHawk](https://investor.spglobal.com/news-releases/news-details/2026/SP-Global-Completes-Acquisition-of-datacenterHawk/default.aspx) address market intelligence. [DCD](https://www.datacenterdynamics.com/en/) covers industry events and [Groundtrace](https://groundtrace.io/) highlights early contractor leads. This review covers public positioning only. No directory imports.
+
+Design the primary interaction around selecting a development, moving the public knowledge date and inspecting the evidence for each change. Keep metro markers visually distinct from precise sites.
+
+FastAPI reads SQLAlchemy tables in PostGIS. A project belongs to a location and optionally a campus. Phases belong to projects. Each dated assertion references evidence via claims. Company involvement joins projects to companies by role. Separate publication time from event time and ingestion time. Future collection workers submit candidates for review before transactional publication. React with Vite, MapLibre, ECharts and Cytoscape will consume this API. Use viewport queries and summarized projections before scaling.

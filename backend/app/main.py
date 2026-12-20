@@ -1,0 +1,61 @@
+from datetime import date
+import sqlalchemy as sa
+from fastapi import FastAPI, Depends, HTTPException, Query
+from sqlalchemy.orm import Session
+from app.db import session
+from app.schema_v1 import projects as p, locations as loc, claims as c, links, sources, partners, events, statuses, capacity
+
+app = FastAPI(title="Datacentre Index", version="0.1")
+evidence = c.join(links).join(sources).outerjoin(partners).outerjoin(events).outerjoin(statuses).outerjoin(capacity)
+
+
+def visible(as_of: date):
+    return sa.and_(sources.c.published <= as_of, c.c.verification.in_(["Confirmed", "Corroborated"]))
+
+
+def catalogue(as_of: date):
+    latest = sa.select(statuses.c.status).select_from(evidence).where(
+        visible(as_of), c.c.project == p.c.id, statuses.c.status.is_not(None)
+    ).order_by(sources.c.published.desc(), c.c.id.desc()).limit(1).correlate(p)
+    return sa.select(p.c.id, p.c.name, loc.c.region, loc.c.metro, loc.c.city, loc.c.accuracy,
+                     latest.scalar_subquery().label("last_reported_status")).select_from(p.join(loc)).where(
+        p.c.id.in_(sa.select(c.c.project).select_from(evidence).where(visible(as_of))))
+
+
+@app.get("/projects")
+def listing(q: str = "", region: str | None = None, as_of: date = date.max,
+            limit: int = Query(25, ge=1, le=100), offset: int = Query(0, ge=0),
+            db: Session = Depends(session)):
+    stmt = catalogue(as_of)
+    if region:
+        stmt = stmt.where(loc.c.region == region)
+    if q.strip():
+        term = q.strip()
+        matches = sa.select(c.c.project).select_from(evidence).where(
+            visible(as_of), partners.c.company.icontains(term, autoescape=True))
+        stmt = stmt.where(sa.or_(p.c.id.in_(matches), *[
+            col.icontains(term, autoescape=True) for col in (p.c.name, loc.c.region, loc.c.city, loc.c.metro)]))
+    total = db.scalar(sa.select(sa.func.count()).select_from(stmt.subquery()))
+    rows = db.execute(stmt.order_by(p.c.id).offset(offset).limit(limit)).mappings()
+    return {"total": total, "items": [dict(row) for row in rows]}
+
+
+@app.get("/projects/{code}")
+def detail(code: str, as_of: date = date.max, db: Session = Depends(session)):
+    project = db.execute(catalogue(as_of).where(p.c.id == code)).mappings().first()
+    if not project:
+        raise HTTPException(404, "No published evidence at this date")
+    stmt = sa.select(c.c.id, c.c.summary, c.c.verification, c.c.event_date, c.c.recorded,
+                     sources.c.title, sources.c.publisher, sources.c.url, sources.c.published,
+                     sources.c.retrieved, events.c.kind, statuses.c.status, capacity.c.mw,
+                     capacity.c.basis, capacity.c.scope, partners.c.company, partners.c.role
+                     ).select_from(evidence).where(visible(as_of), c.c.project == code).order_by(
+                         sources.c.published, c.c.id, partners.c.company)
+    history = {}
+    for row in db.execute(stmt).mappings():
+        entry = dict(row)
+        company, role = entry.pop("company"), entry.pop("role")
+        item = history.setdefault((entry["id"], entry["url"]), {**entry, "companies": []})
+        if company:
+            item["companies"].append({"name": company, "role": role})
+    return {**project, "history": list(history.values())}
