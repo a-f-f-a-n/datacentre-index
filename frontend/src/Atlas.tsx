@@ -29,7 +29,7 @@ export function Atlas({rows,light,select}:{rows:Project[],light:boolean,select:(
    markers.forEach(marker=>marker.remove())
    const clusters:{pos:[number,number],items:Project[]}[]=[]
    for(const p of rows){
-    const pos=points[place(p)]
+    const pos:[number,number]=p.longitude!=null&&p.latitude!=null?[p.longitude,p.latitude]:points[place(p)]
     if(!pos)continue
     const group=clusters.find(g=>m.project(g.pos).dist(m.project(pos))<42)
     if(group)group.items.push(p)
@@ -45,7 +45,7 @@ export function Atlas({rows,light,select}:{rows:Project[],light:boolean,select:(
     el.append(label)
     el.onclick=()=>{
      if(items.length===1)return select(items[0])
-     if(items.some(p=>points[place(p)]!==pos))return m.easeTo({center:pos,zoom:m.getZoom()+2})
+     if(items.some(p=>place(p)!==place(items[0])))return m.easeTo({center:pos,zoom:m.getZoom()+2})
      const menu=document.createElement('div')
      menu.className='choices'
      items.forEach(p=>{

@@ -16,3 +16,5 @@ events = milestones
 statuses = status_history
 capacity = capacity_history
 roles = company_roles
+locations.append_column(sa.Column("longitude", sa.Float))
+locations.append_column(sa.Column("latitude", sa.Float))

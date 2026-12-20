@@ -21,16 +21,27 @@ def catalogue(as_of: date):
     latest = sa.select(statuses.c.status).select_from(verified.join(statuses)).where(
         visible(as_of), c.c.project == p.c.id, statuses.c.status.is_not(None)
     ).order_by(sources.c.published.desc(), c.c.id.desc()).limit(1).correlate(p)
-    return sa.select(p.c.id, p.c.name, loc.c.region, loc.c.metro, loc.c.city, loc.c.accuracy,
+    return sa.select(p.c.id, p.c.name, loc.c.region, loc.c.metro, loc.c.city, loc.c.accuracy, loc.c.latitude, loc.c.longitude,
                      latest.scalar_subquery().label("last_reported_status")).select_from(p.join(loc)).where(
         sa.exists(sa.select(1).select_from(verified).where(c.c.project == p.c.id, visible(as_of))))
 
 
 @app.get("/projects")
 def listing(q: str = "", region: str | None = None, as_of: date = date.max,
-            limit: int = Query(25, ge=1, le=100), offset: int = Query(0, ge=0),
+            bbox: str | None = None, limit: int = Query(25, ge=1, le=100), offset: int = Query(0, ge=0),
             db: Session = Depends(session)):
     stmt = catalogue(as_of)
+    if bbox:
+        try:
+            west, south, east, north = map(float, bbox.split(","))
+            if not (-180 <= west <= east <= 180 and -90 <= south <= north <= 90):
+                raise ValueError()
+        except ValueError:
+            raise HTTPException(422, "Use west,south,east,north")
+        if db.bind.dialect.name == "postgresql":
+            stmt = stmt.where(sa.text("locations.point && ST_MakeEnvelope(:w,:s,:e,:n,4326)").bindparams(w=west,s=south,e=east,n=north))
+        else:
+            stmt = stmt.where(loc.c.longitude.between(west,east), loc.c.latitude.between(south,north))
     if region:
         stmt = stmt.where(loc.c.region == region)
     if q.strip():

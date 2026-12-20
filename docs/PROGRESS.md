@@ -34,3 +34,6 @@ Run python -m app.seed again to load 37 facilities, 4 companies and 10 sources. 
 
 ## Phase 9
 Use the collapsible navigation for overview, construction, company comparison, timeline, investment, news and source research. Counts are limited to the selected catalogue. News currently groups dated primary evidence.
+
+## Phase 10
+Migration 0003 adds geographic coordinates and query indexes. Use /projects?bbox=-124,49,-123,50. All 12 tests passed on an isolated PostgreSQL 15 server with PostGIS 3.6.2. No changes to the installed database service.

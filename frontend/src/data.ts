@@ -1,5 +1,5 @@
 export type Edge={project:string,company:string,role:string,url:string,known_by:string}
-export type Project={id:string,name:string,region:string,city:string|null,metro:string,accuracy:string,last_reported_status:string}
+export type Project={id:string,name:string,latitude:number|null,longitude:number|null,region:string,city:string|null,metro:string,accuracy:string,last_reported_status:string}
 export type Evidence={id:string,summary:string,url:string,published:string|null,known_by:string,event_date:string|null,kind:string|null,status:string|null,mw:string|null,basis:string|null,publisher:string,companies:{name:string,role:string}[]}
 export type Detail=Project & {history:Evidence[],estimates:{estimate:string,url:string,known_by:string}[],investments:{amount:string,currency:string,url:string,known_by:string}[],revision_count:number,shift:{value:number,unit:string}|null}
 // GeoNames via cities.json 1.1.67, CC BY 4.0. Representative city points only.

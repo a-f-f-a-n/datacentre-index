@@ -101,6 +101,14 @@ def seed(db):
              "Owner", ["Cologix"], "Ownership announcement")
 
 
+    # GeoNames representative city points via cities.json 1.1.67, CC BY 4.0.
+    for name, (lon, lat) in json.loads(Path(__file__).with_name("points.json").read_text()).items():
+        db.execute(s.locations.update().where(s.locations.c.id == name).values(longitude=lon, latitude=lat))
+    if db.dialect.name == "postgresql":
+        from sqlalchemy import text
+        db.execute(text("UPDATE locations SET point=ST_SetSRID(ST_MakePoint(longitude,latitude),4326) WHERE longitude IS NOT NULL"))
+
+
 if __name__ == "__main__":
     with engine.begin() as connection:
         seed(connection)

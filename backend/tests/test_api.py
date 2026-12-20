@@ -79,3 +79,8 @@ def test_partial_estimate_and_market_listings(api):
     assert api.get("/projects/MT2?as_of=2023-04-04").status_code == 404
     assert api.get("/projects/MT2").json()["estimates"][0]["estimate"] == "2023-H2"
     assert api.get("/projects/VAN5").json()["last_reported_status"] == "Unknown"
+
+
+def test_viewport(api):
+    assert api.get("/projects?bbox=-124,49,-123,50").json()["total"] == 6
+    assert api.get("/projects?bbox=1,2").status_code == 422
