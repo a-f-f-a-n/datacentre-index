@@ -1,0 +1,44 @@
+@import 'tailwindcss';
+main{--bg:#101923;--panel:#15212e;--line:#293947;--muted:#9bafc0;--fg:#eef5fc;--accent:#54dfc1;color-scheme:dark;background:var(--bg);color:var(--fg);font:14px/1.5 'Segoe UI',sans-serif;display:flex;flex-direction:column;height:100dvh}
+main.light{--bg:#edf2f6;--panel:white;--line:#d6dfe7;--muted:#52657a;--fg:#142538;--accent:#00775f;color-scheme:light}
+header,nav,footer,label,strong,button,h2,a,small{display:flex;align-items:center;gap:10px}
+header,footer,nav{background:var(--panel);padding:0 20px;border-bottom:1px solid var(--line);gap:24px;min-height:48px;overflow:auto}
+header{min-height:66px}
+strong{font-size:20px;letter-spacing:-.7px;gap:0}
+strong svg{margin-right:10px;width:26px;height:26px;color:var(--accent)}
+svg{width:17px;height:17px;flex:none}
+label,select,input[type=date]{padding:8px 12px;background:var(--bg);border:1px solid var(--line);border-radius:7px}
+label{width:min(45vw,510px);margin:auto}
+input[type=search]{width:100%;outline:none}
+select{width:100%;margin-bottom:8px}
+button{cursor:pointer;font-weight:500;white-space:nowrap}
+button:hover,a,span,.active{color:var(--accent)}
+nav button{height:48px;border-bottom:2px solid transparent}
+.active{border-color:var(--accent)}
+small{color:var(--muted);font-size:12px}
+nav small,footer small,.row>small{margin-left:auto}
+section{display:flex;position:relative;flex:1;min-height:0}
+aside{background:var(--panel);width:350px;padding:0 18px 20px;overflow:auto;z-index:2;border-right:1px solid var(--line)}
+article{flex:1;min-width:0;position:relative;overflow:auto}
+.atlas{position:absolute;inset:0}
+.sheet{max-width:980px;padding:25px;margin:auto}
+h2{justify-content:space-between;font-weight:600;margin:19px 0 13px}
+h2 button{font-size:12px;color:var(--muted)}
+h1{font-size:24px;font-weight:600;margin-bottom:14px}
+.row,.event{width:100%;padding:13px 0;border-top:1px solid var(--line);text-align:left}
+.row b{font-weight:550}
+.row>svg{width:13px;color:var(--muted)}
+.row i{width:7px;height:7px;border-radius:100%;background:#8281ef}
+i.Operational{background:#40cd94}i.Completed{background:#4ec7f4}
+.chosen{color:var(--accent)}
+.profile{position:absolute;right:0;top:0;bottom:0;width:min(390px,100%);box-shadow:-10px 0 32px #0002}
+.event p,a{margin:9px 0}
+.pin{display:grid;place-items:center;background:#60e2c7;color:#0e2730;border:2px solid #d5fff6;border-radius:100%;width:30px;height:30px;font:bold 13px system-ui;box-shadow:0 0 0 6px #49dabe35}
+.pin:hover{background:white;color:black;z-index:5}
+.pin span{position:absolute;top:36px;background:#102335df;border-radius:4px;padding:3px 6px;color:white;font:500 12px system-ui}
+.choices{position:absolute;left:12px;top:12px;background:var(--panel);padding:12px;border-radius:8px;z-index:6}
+.choices button{padding:6px}
+footer{border-top:1px solid var(--line);min-height:56px}
+@media(max-width:800px){aside{position:absolute;inset:0;width:min(350px,100%)}header,footer,nav{gap:12px;padding:0 10px}strong{font-size:15px}footer small,nav small{display:none}label{min-width:0}header svg{width:16px}}
+article .atlas.maplibregl-map{position:absolute;width:100%;height:100%}
+.atlas a{display:inline;margin:0}.pin[title*="KA1"] span{top:auto;bottom:36px}

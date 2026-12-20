@@ -1,0 +1,64 @@
+import {useState,useEffect,useCallback,lazy,Suspense} from 'react'
+import {createRoot} from 'react-dom/client'
+import {Layers,Search,Sun,Moon,X,PanelLeft,MapPin,ExternalLink,ArrowUpRight} from 'lucide-react'
+import {catalogue,place,type Detail,type Project} from './data'
+import './style.css'
+const Atlas=lazy(()=>import('./Atlas').then(m=>({default:m.Atlas})))
+const params=new URLSearchParams(location.search)
+const today=new Date().toISOString().slice(0,10)
+function App(){
+ const [rows,setRows]=useState<Project[]>([]),[error,fail]=useState(''),[loading,busy]=useState(true)
+ const [date,setDate]=useState(params.get('date')||today)
+ const [q,search]=useState(params.get('q')||''),[region,filter]=useState(params.get('region')||''),[status,setStatus]=useState(params.get('status')||'')
+ const [light,toggle]=useState(localStorage.theme==='light'),[side,show]=useState(innerWidth>700)
+ const [view,open]=useState(params.get('view')||'Map')
+ const [code,choose]=useState(location.hash.slice(1)),[detail,setDetail]=useState<Detail>()
+ const select=useCallback((p:Project)=>{location.hash=p.id},[])
+ useEffect(()=>{
+  const change=()=>choose(location.hash.slice(1))
+  window.addEventListener('hashchange',change)
+  return ()=>window.removeEventListener('hashchange',change)
+ },[])
+ useEffect(()=>{
+  history.replaceState(null,'','?'+new URLSearchParams({date,q,region,status,view})+location.hash)
+  localStorage.theme=light?'light':'dark'
+ },[date,q,region,status,view,light])
+ useEffect(()=>{
+  const controller=new AbortController()
+  busy(true);fail('');setRows([])
+  catalogue(date,controller.signal).then(setRows).catch(()=>{if(!controller.signal.aborted)fail('Could not load projects. Check the API connection.')}).finally(()=>{if(!controller.signal.aborted)busy(false)})
+  return ()=>controller.abort()
+ },[date])
+ useEffect(()=>{
+  setDetail(undefined)
+  if(!code)return
+  const controller=new AbortController()
+  fetch('/api/projects/'+encodeURIComponent(code)+'?as_of='+date,{signal:controller.signal}).then(r=>r.ok?r.json():null).then(setDetail).catch(()=>{})
+  return ()=>controller.abort()
+ },[code,date])
+ const results=rows.filter(p=>(!region||region===p.region)&&(!status||status===p.last_reported_status)&&[p.name,p.region,place(p),p.metro,'Canada'].join(' ').toLowerCase().includes(q.trim().toLowerCase()))
+ const list=<>{loading?'Loading catalogue…':error||(!results.length?'No matching developments':null)}
+ {results.map(p=><button key={p.id} className={'row '+(code===p.id?'chosen':'')} onClick={()=>select(p)}>
+ <i className={p.last_reported_status}/><div><b>{p.name}</b><small>{place(p)} · {p.region}</small></div><small>{p.last_reported_status}</small><ArrowUpRight/></button>)}</>
+ return <main className={light?'light':''}>
+ <header><strong><Layers/>Datacentre<span>Index</span></strong>
+ <label><Search/><input type="search" placeholder="Search projects, cities, provinces…" value={q} onChange={e=>search(e.target.value)}/></label>
+ <button title="Switch theme" onClick={()=>toggle(!light)}>{light?<Moon/>:<Sun/>}</button></header>
+ <nav><button title="Toggle filters" onClick={()=>show(!side)}><PanelLeft/></button>
+ {['Map','Developments'].map(v=><button key={v} className={v===view?'active':''} onClick={()=>open(v)}>{v}</button>)}
+ <small>CANADA</small></nav>
+ <section>{side&&<aside><h2>Filters<button onClick={()=>{filter('');setStatus('');search('')}}>Reset</button></h2>
+ <select aria-label="Province" value={region} onChange={e=>filter(e.target.value)}><option value="">All provinces</option>{[...new Set(rows.map(p=>p.region))].sort().map(r=><option key={r}>{r}</option>)}</select>
+ <select aria-label="Status" value={status} onChange={e=>setStatus(e.target.value)}><option value="">All reported statuses</option>{[...new Set(rows.map(p=>p.last_reported_status))].map(s=><option key={s}>{s}</option>)}</select>
+ <h2>Developments <span>{results.length}</span></h2>{list}</aside>}
+ <article><Suspense fallback="Loading…">{view==='Map'?<Atlas rows={results} light={light} select={select}/>:<div className="sheet"><h1>Developments</h1>{list}</div>}</Suspense></article>
+ {code&&<aside className="profile"><h2>Development · {code}<button title="Close" onClick={()=>location.hash=''}><X/></button></h2>
+ {detail?<><h1>{detail.name}</h1><small><MapPin/> {place(detail)} · {detail.region} · {detail.accuracy} precision</small>
+ <h2>Last reported <span>{detail.last_reported_status}</span></h2>
+ <h2>Evidence history</h2>{detail.history.map(h=><div className="event" key={h.id+h.url}><small>{h.published} · {h.kind||'Portfolio report'}</small><p>{h.summary}</p>
+ {h.companies.map(c=><small key={c.name}>{c.name} · {c.role}</small>)}
+ <a href={h.url} target="_blank" rel="noreferrer">{h.publisher} <ExternalLink/></a></div>)}</>:'No evidence loaded for this date.'}</aside>}</section>
+ <footer>Published by <input type="date" max={today} value={date} onChange={e=>setDate(e.target.value||today)}/><small>City and metro reference points only</small></footer>
+ </main>
+}
+createRoot(document.getElementById('root')!).render(<App/>)
