@@ -16,3 +16,6 @@ Use Relationships to filter by role, inspect historical links, open sources and 
 
 ## Phase 5
 Run migrations and seed again. Play steps through annual knowledge snapshots. Analytics counts distinct developments and exports CSV or PNG. EllisDon identifies CL3, KA1 and TR2 in its undated public portfolio. The first observation date limits visibility. Actual-state reconstruction and financial charts remain open.
+
+## Phase 6
+From backend use python -m app.collect tr2 --terms-reviewed --dry-run only after reviewing site terms. Omit dry-run to queue new snapshots. Fixed source list, robots checks, bounded retries, cache and run logs. No live collection attempted. Discovery, scheduling and PDF support pending.
