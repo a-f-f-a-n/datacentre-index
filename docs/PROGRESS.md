@@ -94,3 +94,6 @@ Overview captions use measured widths and eight possible positions around each m
 
 ## Regional and street labels
 City labels persist through regional drill-down. Individual sites show project names at closer zooms and short identifiers where space is limited. Playwright checks visible site and group labels in Montreal, Toronto, Vancouver and Calgary.
+
+## Visible site names
+At regional zoom, individual pins show project names without hovering. City names accompany them when useful and space permits. Numbered groups keep city labels.

@@ -225,6 +225,8 @@ test("regional drill-down labels every visible site and cluster across markets",
             visible.every(
               (el) =>
                 el.dataset.caption &&
+                (!el.dataset.site ||
+                  el.dataset.caption.includes(el.dataset.site)) &&
                 getComputedStyle(el, "::before").content !== "none",
             )
           );
@@ -234,11 +236,11 @@ test("regional drill-down labels every visible site and cluster across markets",
     if (id === "MTL1") {
       await expect(page.locator('.pin[data-projects~="MT2"]')).toHaveAttribute(
         "data-caption",
-        "Vaudreuil-Dorion",
+        /Equinix MT2/,
       );
       await expect(
         page.locator('.pin[data-projects~="GOOG-BEA"]'),
-      ).toHaveAttribute("data-caption", "Beauharnois");
+      ).toHaveAttribute("data-caption", /Google Beauharnois proposal/);
     }
     await page.getByTitle("Fit Canada").click();
     await expect(page.locator(".pin.local-label")).toHaveCount(0);

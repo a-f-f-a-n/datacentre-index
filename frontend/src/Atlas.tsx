@@ -116,9 +116,21 @@ function labelMarkers(m: Map, markers: Marker[]) {
     if (!multiple && base.has(normalize(city))) return [];
     const site = el.dataset.site;
     const id = el.dataset.projects?.split(" ")[0];
-    const name =
-      site && zoom >= 11 ? site : site && multiple ? city + " · " + id : city;
-    const options = [...new Set([name, site ? id : city])].flatMap((text) => {
+    const names = new Set<string>();
+    if (site && !overview) {
+      if (
+        zoom < 11 &&
+        !multiple &&
+        !normalize(site).includes(normalize(city))
+      ) {
+        names.add(city + " · " + site);
+      }
+      names.add(site);
+    } else {
+      names.add(site && multiple ? city + " · " + id : city);
+    }
+    if (site && id) names.add(id);
+    const options = [...names].flatMap((text) => {
       if (!text) return [];
       const w =
         Math.ceil((measure?.measureText(text).width ?? text.length * 7) / 2) +
