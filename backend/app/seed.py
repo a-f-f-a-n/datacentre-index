@@ -26,6 +26,7 @@ def seed(db):
             raise ValueError(f"Append a new revision for {table.name}/{key}")
 
     docs = json.loads(Path(__file__).with_name("sources.json").read_text(encoding="utf8"))
+    docs.update(json.loads(Path(__file__).with_name("expansion.json").read_text(encoding="utf8")))
     for key, doc in docs.items():
         doc["published"] = date.fromisoformat(doc.pop("published"))
         add(s.sources, key, **doc, retrieved=date(2026, 12, 20), kind="Press release")
@@ -101,6 +102,28 @@ def seed(db):
              "Owner", ["Cologix"], "Ownership announcement")
 
 
+    for city, province in [("Cambridge","Ontario"),("Quebec City","Quebec"),("Rimouski","Quebec")]:
+        add(s.locations, city, region=province, metro=city, city=city, accuracy="City")
+    for code, name, city in [
+        ("QC24","Vantage QC24","Quebec City"),("OVH-CAM","OVHcloud Cambridge","Cambridge"),
+        ("RIM-AI","TELUS Sovereign AI Factory","Rimouski"),("CAL-3","eStruxture CAL-3","Calgary")]:
+        add(s.projects, code, name=name, location=city)
+    evidence("QC24","qc24","Vantage announced CAD 500 million for QC24 with 32 MW of additional planned IT load.",
+             "Developer",["Vantage Data Centers"],"Investment announcement","Announced")
+    evidence("OVH-CAM","cam","OVHcloud reported opening its Cambridge site with a long-term CAD 145 million commitment.",
+             "Operator",["OVHcloud"],"Opening announcement","Operational")
+    evidence("RIM-AI","rim","TELUS reported its Rimouski AI factory was operating.",
+             "Operator",["TELUS"],"Opening announcement","Operational")
+    evidence("CAL-3","cal","eStruxture announced 90 MW for CAL-3 and projected power-up in the second half of 2026.",
+             "Developer",["eStruxture"],"Project announcement","Announced")
+    evidence("CAL-3","caltenant","CoreWeave signed as anchor tenant for phase one. The stated opening target was H2 2026.",
+             "Anchor tenant",["CoreWeave"],"Tenant announcement")
+    add(s.project_phases,"CAL-3-1",project="CAL-3",name="Phase 1")
+    add(s.completion_estimates,"CAL-3-target",claim="CAL-3-caltenant",estimate="2026-H2",precision="half-year")
+    for key, amount in [("QC24-qc24",500000000),("OVH-CAM-cam",145000000)]:
+        add(s.investments,key,claim=key,amount=amount,currency="CAD",scope="Project")
+    for key, power, basis in [("QC24-qc24",32,"IT load"),("CAL-3-cal",90,"Unspecified")]:
+        add(s.capacity,key,claim=key,mw=power,basis=basis,scope="Planned")
     # GeoNames representative city points via cities.json 1.1.67, CC BY 4.0.
     for name, (lon, lat) in json.loads(Path(__file__).with_name("points.json").read_text()).items():
         db.execute(s.locations.update().where(s.locations.c.id == name).values(longitude=lon, latitude=lat))

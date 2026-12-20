@@ -37,3 +37,6 @@ Use the collapsible navigation for overview, construction, company comparison, t
 
 ## Phase 10
 Migration 0003 adds geographic coordinates and query indexes. Use /projects?bbox=-124,49,-123,50. All 12 tests passed on an isolated PostgreSQL 15 server with PostGIS 3.6.2. No changes to the installed database service.
+
+## Phase 11
+41 records, 15 primary sources and 9 companies. See backend/app/expansion.json. CAD 500 million for QC24 and CAD 145 million for Cambridge are project commitments. Do not mix planned MW with operational MW. Thirteen SQLite tests passed.

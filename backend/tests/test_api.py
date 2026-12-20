@@ -24,7 +24,7 @@ def api(tmp_path_factory):
 
 
 def test_search_and_reseed(api):
-    assert api.get("/projects").json()["total"] == 37
+    assert api.get("/projects").json()["total"] == 41
     result = api.get("/projects?region=Ontario&q=Equinix&limit=2").json()
     assert result["total"] == 6 and len(result["items"]) == 2
     assert api.get("/projects?limit=101").status_code == 422
@@ -84,3 +84,10 @@ def test_partial_estimate_and_market_listings(api):
 def test_viewport(api):
     assert api.get("/projects?bbox=-124,49,-123,50").json()["total"] == 6
     assert api.get("/projects?bbox=1,2").status_code == 422
+
+
+def test_reports(api):
+    reports = api.get("/reports?as_of=2025-02-27").json()
+    assert {r["project"] for r in reports if r["amount"]} == {"QC24", "OVH-CAM"}
+    assert not any(r["id"] == "CAL-3-caltenant" for r in reports)
+    assert api.get("/projects/QC24").json()["history"][0]["basis"] == "IT load"
