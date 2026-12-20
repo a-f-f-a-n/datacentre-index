@@ -21,3 +21,6 @@ locations.append_column(sa.Column("latitude", sa.Float))
 for constraint in sources.constraints:
     if isinstance(constraint, sa.CheckConstraint) and "published" in str(constraint.sqltext):
         constraint.sqltext = sa.text("retrieved >= known_by")
+
+from app.merge_schema import register
+register(metadata)

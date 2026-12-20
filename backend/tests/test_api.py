@@ -122,3 +122,35 @@ def test_historical_roles(api):
     assert not any(c["name"]=="EllisDon" for h in early for c in h["companies"])
     rows = api.get("/projects/TR5").json()["history"]
     assert any({"name":"PCL Constructors Canada Inc.","role":"General contractor"} in h["companies"] for h in rows)
+
+
+def test_reviewed_merge(api, monkeypatch):
+    from app import current as s
+    from app.db import engine
+    from app.seed import seed
+    monkeypatch.setenv("ADMIN_TOKEN","fixture-test")
+    auth={"Authorization":"Bearer fixture-test"}
+    with engine.begin() as db:
+        db.execute(s.projects.insert().values(id="mirror",name="Equinix TR-2",location="Toronto"))
+        db.execute(s.companies.insert().values(id="Mirror Inc", name="Symtech Inc."))
+        db.execute(s.claims.insert().values(id="mirror-fact",project="mirror",summary="Fixture evidence",verification="Confirmed"))
+        db.execute(s.links.insert().values(id="mirror-fact",claim="mirror-fact",source="fleet"))
+        db.execute(s.partners.insert().values(id="mirror-role",claim="mirror-fact",company="Mirror Inc",role="Electrical contractor"))
+    body={"kind":"project","duplicate":"mirror","canonical":"TR2","reason":"Test identity verified"}
+    assert api.post("/admin/merge",json=body).status_code==403
+    groups=api.get("/admin/duplicates",headers=auth).json()["groups"]
+    assert any("mirror" in g["ids"] for g in groups)
+    assert api.post("/admin/merge",headers=auth,json=body).json()["impact"]["claims.project"]==1
+    assert api.get("/projects/mirror").json()["id"]=="mirror"
+    assert api.post("/admin/merge",headers=auth,json={**body,"confirm":True,"canonical":"KA1"}).status_code==409
+    body["confirm"]=True
+    assert api.post("/admin/merge",headers=auth,json=body).status_code==200
+    assert api.post("/admin/merge",headers=auth,json=body).status_code==409
+    body.update(kind="company",duplicate="Mirror Inc",canonical="Symtech")
+    assert api.post("/admin/merge",headers=auth,json=body).status_code==200
+    with engine.begin() as db:
+        seed(db)
+    profile=api.get("/projects/mirror").json()
+    assert profile["id"]=="TR2"
+    assert next(h for h in profile["history"] if h["id"]=="mirror-fact")["companies"][0]["name"]=="Symtech"
+    assert api.get("/projects").json()["total"]==45

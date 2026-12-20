@@ -1,4 +1,5 @@
 from app.admin import router
+from app.merging import aliases
 from app.revisions import revisions
 from datetime import date
 import sqlalchemy as sa
@@ -66,6 +67,7 @@ def listing(q: str = "", region: str | None = None, as_of: date = date.max,
 
 @app.get("/projects/{code}")
 def detail(code: str, as_of: date = date.max, db: Session = Depends(session)):
+    code = aliases(db,"project").get(code,code)
     project = db.execute(catalogue(as_of).where(p.c.id == code)).mappings().first()
     if not project:
         raise HTTPException(404, "No published evidence at this date")
@@ -84,6 +86,11 @@ def detail(code: str, as_of: date = date.max, db: Session = Depends(session)):
         if company:
             item["companies"].append({"name": company, "role": role})
     return {**project, **revisions(db, code, visible(as_of)), "history": list(history.values())}
+
+
+@app.get("/redirects")
+def redirects(db: Session = Depends(session)):
+    return {kind:aliases(db,kind) for kind in ("company","project")}
 
 
 @app.get("/relationships")

@@ -20,6 +20,14 @@ function App(){
   const next=watch.includes(id)?watch.filter(v=>v!==id):[...watch,id]
   localStorage.watch=JSON.stringify(next);follow(next)
  }
+ useEffect(()=>{
+  if(!watch.length)return
+  fetch('/api/redirects').then(r=>r.json()).then(({project,company})=>{
+   const old=JSON.parse(localStorage.watch||'[]') as string[]
+   const next=[...new Set(old.map(w=>w.startsWith('Company · ')?'Company · '+(company[w.slice(10)]??w.slice(10)):project[w]??w))]
+   localStorage.watch=JSON.stringify(next);follow(next)
+  }).catch(()=>{})
+ },[])
  const [edges,setEdges]=useState<Edge[]>([])
  const [date,setDate]=useState(params.get('date')||today)
  const [bounds,setBounds]=useState(''),[viewport,restrict]=useState(false)

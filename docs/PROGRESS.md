@@ -73,3 +73,6 @@ The 45-record catalogue contains 24 companies, 10 operator or developer names, 2
 
 ## Phase coverage
 Ten additional documents support sixteen historical role entries. Contractor or construction manager evidence covers nine projects. Two more have engineering evidence only. See docs/COVERAGE.md for the complete review.
+
+## Duplicate review
+Run migration 0004. Management includes normalized name candidates, reference counts and explicit confirmation. Back up before merging. Old IDs redirect, seeds resolve retained IDs and conflicting merges roll back. No production records merged. Nineteen tests passed on SQLite and PostGIS.

@@ -69,6 +69,9 @@ def submit(body: Submission, db=Depends(session)):
             body.published > date.today() or (body.event and body.event > body.published)
             or bool(body.company) != bool(body.role)):
         raise HTTPException(422, "Check source, dates and company role")
+    from app.merging import aliases
+    body.project = aliases(db,"project").get(body.project,body.project)
+    body.company = aliases(db,"company").get(body.company,body.company)
     key = "manual-" + sha256(body.model_dump_json().encode()).hexdigest()
     if db.scalar(sa.select(s.claims.c.id).where(s.claims.c.id == key)):
         raise HTTPException(409, "Already recorded")

@@ -18,7 +18,13 @@ MARKETS = [
 
 
 def seed(db):
+    remap = {kind:dict(db.execute(select(s.metadata.tables[kind+"_merges"].c.duplicate,
+                                            s.metadata.tables[kind+"_merges"].c.canonical)).all())
+             for kind in ("project","company")}
     def add(table, key, **values):
+        for column in ("project","company"):
+            if column in values:
+                values[column] = remap[column].get(values[column],values[column])
         row = db.execute(select(table).where(table.c.id == key)).mappings().first()
         if not row:
             db.execute(table.insert().values(id=key, **values))

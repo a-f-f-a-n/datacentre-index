@@ -1,3 +1,4 @@
+import Merge from './Merge'
 import {useState} from 'react'
 import type {Project,Edge} from './data'
 type Queue={pending:{id:string,summary:string,url:string}[],errors:{started:string,message:string}[]}
@@ -31,7 +32,7 @@ export function Management({rows,edges}:{rows:Project[],edges:Edge[]}){
  <h2>Collection review</h2>
  <label><input type="password" placeholder="Management token" value={token} onChange={e=>{key(e.target.value);load(undefined)}}/><button onClick={()=>refresh()}>Load queue</button></label>
  {error}
- {queue&&<><details><summary>Submit evidence for review</summary>
+ {queue&&<><Merge token={token}/><details><summary>Submit evidence for review</summary>
  <form onSubmit={e=>{e.preventDefault();submit(e.currentTarget)}}>
  {['project','name','location','title','publisher','url','published','event','kind','summary','company','role','estimate','status'].map(field=><label key={field}>{field}<input name={field} type={['published','event'].includes(field)?'date':field==='url'?'url':'text'} required={['project','title','publisher','url','published','kind','summary'].includes(field)}/></label>)}
  <small>New IDs require name and existing location ID. Use YYYY, YYYY-Q1, YYYY-H1 or YYYY-MM for estimates. Check the source before publishing.</small>
