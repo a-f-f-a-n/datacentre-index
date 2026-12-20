@@ -61,7 +61,7 @@ function App(){
  <i className={p.last_reported_status}/><div><b>{p.name}</b><small>{place(p)} · {p.region}</small></div><small>{p.last_reported_status}</small><ArrowUpRight/></button>)}</>
  return <main className={light?'light':''}>
  <header><strong><Layers/>Datacentre<span>Index</span></strong>
- <label><Search/><input type="search" placeholder="Search projects, cities, provinces…" value={q} onChange={e=>search(e.target.value)}/></label>
+ <label><Search/><input type="search" placeholder="Search projects, companies, cities…" value={q} onChange={e=>search(e.target.value)}/></label>
  <button title="Switch theme" onClick={()=>toggle(!light)}>{light?<Moon/>:<Sun/>}</button></header>
  <nav><button title="Toggle filters" onClick={()=>show(!side)}><PanelLeft/></button>
  {['Map','Developments','Relationships','Analytics','Watchlist','Management'].map(v=><button key={v} className={v===view?'active':''} onClick={()=>open(v)}>{v}</button>)}

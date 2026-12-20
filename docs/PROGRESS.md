@@ -22,3 +22,6 @@ From backend use python -m app.collect tr2 --terms-reviewed --dry-run only after
 
 ## Phase 7
 Watchlists are stored in the browser. Set ADMIN_TOKEN in the API environment to enable local snapshot review. Full entity editing, user accounts and push notifications remain open.
+
+## Phase 8
+Ten backend tests and three Playwright tests passed. Use npm test with Chromium installed from frontend on Windows. See docs/BENCHMARKS.md for local timings. Large-scale performance, PostGIS deployment and broader coverage remain unverified.
