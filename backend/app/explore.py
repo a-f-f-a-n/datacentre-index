@@ -7,6 +7,7 @@ from typing import Literal
 from fastapi import APIRouter, Depends, HTTPException, Query
 import sqlalchemy as sa
 from sqlalchemy.orm import Session
+from app.areas import locate
 from app.db import session
 from app.finance import financials
 from app.current import projects as p, locations as loc, claims as c, links, sources, partners, statuses, companies
@@ -36,8 +37,13 @@ def build(db, day, actual):
         loc.c.longitude,loc.c.latitude,sa.func.coalesce(latest.c.status,"Unknown").label("last_reported_status")
     ).select_from(p.join(loc).outerjoin(latest,sa.and_(latest.c.project==p.c.id,latest.c.rank==1))
     ).where(sa.or_(latest.c.project.is_not(None),has_evidence)).order_by(p.c.name,p.c.id)
-    return [(dict(r), " ".join([r.id,r.name,r.region,r.metro,r.city or "","Canada"]).casefold())
-            for r in db.execute(query).mappings()]
+    result = []
+    for row in db.execute(query).mappings():
+        item = locate(row)
+        terms = [row.id, row.name, row.region, row.metro, row.city or "",
+                 item["city"] or "", item.get("street", ""), "Canada"]
+        result.append((item, " ".join(terms).casefold()))
+    return result
 
 
 def snapshot(db, day, actual):

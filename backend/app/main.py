@@ -1,3 +1,4 @@
+from app.areas import locate, areas
 from app.admin import router
 from app.merging import aliases
 from app.revisions import revisions
@@ -49,24 +50,29 @@ def listing(q: str = "", region: str | None = None, as_of: date = date.max,
         except ValueError:
             raise HTTPException(422, "Use west,south,east,north")
         if db.bind.dialect.name == "postgresql":
-            stmt = stmt.where(sa.text("locations.point && ST_MakeEnvelope(:w,:s,:e,:n,4326)").bindparams(w=west,s=south,e=east,n=north))
+            base = (sa.text("locations.point && ST_MakeEnvelope(:w,:s,:e,:n,4326)").bindparams(w=west,s=south,e=east,n=north))
         else:
-            stmt = stmt.where(loc.c.longitude.between(west,east), loc.c.latitude.between(south,north))
+            base = sa.and_(loc.c.longitude.between(west,east), loc.c.latitude.between(south,north))
+        inside = [key for key, area in areas.items()
+                  if west <= area["longitude"] <= east and south <= area["latitude"] <= north]
+        stmt = stmt.where(sa.or_(sa.and_(p.c.id.not_in(list(areas)), base), p.c.id.in_(inside)))
     if region:
         stmt = stmt.where(loc.c.region == region)
     if q.strip():
         term = q.strip()
         matches = sa.select(c.c.project).select_from(verified.join(partners)).where(
             visible(as_of), partners.c.company.icontains(term, autoescape=True))
-        stmt = stmt.where(sa.or_(p.c.id.in_(matches), *[
+        near = [key for key, area in areas.items()
+                if term.casefold() in (area["street"] + " " + area["city"]).casefold()]
+        stmt = stmt.where(sa.or_(p.c.id.in_(near), p.c.id.in_(matches), *[
             col.icontains(term, autoescape=True) for col in (p.c.name, loc.c.region, loc.c.city, loc.c.metro)]))
     if after is not None:
         page = db.execute(stmt.where(p.c.id > after).order_by(p.c.id).limit(limit+1)).mappings().all()
-        return {"items": [dict(row) for row in page[:limit]],
+        return {"items": [locate(row) for row in page[:limit]],
                 "next": page[limit-1]["id"] if len(page)>limit else None}
     total = db.scalar(stmt.with_only_columns(sa.func.count(), maintain_column_froms=True))
     rows = db.execute(stmt.order_by(p.c.id).offset(offset).limit(limit)).mappings()
-    return {"total": total, "items": [dict(row) for row in rows]}
+    return {"total": total, "items": [locate(row) for row in rows]}
 
 
 @app.get("/projects/{code}")
@@ -89,7 +95,7 @@ def detail(code: str, as_of: date = date.max, db: Session = Depends(session)):
         item = history.setdefault((entry["id"], entry["url"]), {**entry, "companies": []})
         if company:
             item["companies"].append({"name": company, "role": role})
-    return {**project, **revisions(db, code, visible(as_of)), "history": list(history.values())}
+    return {**locate(project), **revisions(db, code, visible(as_of)), "history": list(history.values())}
 
 
 @app.get("/redirects")

@@ -1,0 +1,158 @@
+{
+  "625 Boulevard René-Lévesque Ouest Montréal QC": [-73.56684,45.50257,"Address estimate"],
+  "151 Front Street West Toronto ON": [
+    -79.38402,
+    43.64499,
+    "Address estimate"
+  ],
+  "905 King Street West Toronto ON": [
+    -79.41233,
+    43.64197,
+    "Address estimate"
+  ],
+  "105 Clegg Road Markham ON": [
+    -79.341,
+    43.85166,
+    "Address estimate"
+  ],
+  "530 Rue Bériault Longueuil QC": [
+    -73.47581,
+    45.5665,
+    "Address estimate"
+  ],
+  "875 Rue Saint-Antoine Ouest Montréal QC": [
+    -73.56433,
+    45.4989,
+    "Address estimate"
+  ],
+  "3000 Boulevard René-Lévesque Verdun QC": [
+    -73.54253,
+    45.46607,
+    "Address estimate"
+  ],
+  "1250 Boulevard René-Lévesque Ouest Montréal QC": [
+    -73.57122,
+    45.49767,
+    "Address estimate"
+  ],
+  "7171 Rue Jean-Talon Est Montréal QC": [
+    -73.56916,
+    45.59889,
+    "Address estimate"
+  ],
+  "2351 Boulevard Alfred-Nobel Montréal QC": [
+    -73.76209,
+    45.485,
+    "Address estimate"
+  ],
+  "2341 Boulevard Alfred-Nobel Montréal QC": [
+    -73.76138,
+    45.48275,
+    "Address estimate"
+  ],
+  "1155 Boulevard Robert-Bourassa Montréal QC": [
+    -73.56736,
+    45.50198,
+    "Address estimate"
+  ],
+  "7350 Rue Frederick-Banting Montréal QC": [
+    -73.76689,
+    45.48194,
+    "Address estimate"
+  ],
+  "2525 Rue Canadien Drummondville QC": [
+    -72.54719,
+    45.87909,
+    "Address estimate"
+  ],
+  "555 West Hastings Street Vancouver BC": [
+    -123.11667,
+    49.28706,
+    "Street midpoint"
+  ],
+  "1050 West Pender Street Vancouver BC": [
+    -123.11716,
+    49.2861,
+    "Street midpoint"
+  ],
+  "2828 Natal Street Vancouver BC": [
+    -123.03029,
+    49.25937,
+    "Street midpoint"
+  ],
+  "175 West Cordova Street Vancouver BC": [
+    -123.11106,
+    49.2848,
+    "Street midpoint"
+  ],
+  "45 Parliament Street Toronto ON": [
+    -79.36272,
+    43.65156,
+    "Address estimate"
+  ],
+  "100 Wellington Street West Toronto ON": [
+    -79.38302,
+    43.6466,
+    "Address estimate"
+  ],
+  "8100 Warden Avenue Markham ON": [
+    -79.33201,
+    43.84892,
+    "Address estimate"
+  ],
+  "30 Bramtree Court Brampton ON": [
+    -79.71429,
+    43.74462,
+    "Street midpoint"
+  ],
+  "1895 Williams Parkway Brampton ON": [
+    -79.71867,
+    43.7454,
+    "Address estimate"
+  ],
+  "315 8 Avenue SW Calgary AB": [
+    -114.06873,
+    51.04569,
+    "Address estimate"
+  ],
+  "1930 Maynard Road SE Calgary AB": [
+    -114.00989,
+    51.04721,
+    "Address estimate"
+  ],
+  "5300 86 Avenue SE Calgary AB": [
+    -113.95758,
+    50.97543,
+    "Address estimate"
+  ],
+  "6205 Rue Vanden Abeele Montréal QC": [
+    -73.74663,
+    45.48879,
+    "Address estimate"
+  ],
+  "3500 Rue F.-X.-Tessier Vaudreuil-Dorion QC": [
+    -74.05143,
+    45.4129,
+    "Address estimate"
+  ],
+  "7 McIntosh Street Saint John NB": [
+    -66.0994,
+    45.29161,
+    "Address estimate"
+  ],
+  "4185 Still Creek Drive Burnaby BC": [
+    -123.00496,
+    49.26172,
+    "Street midpoint"
+  ],
+  "1450 Waverley Street Winnipeg MB": [
+    -97.17964,
+    49.82618,
+    "Address estimate"
+  ],
+  "1460 Bunker Road Kamloops BC": [
+    -120.37986,
+    50.67466,
+    "Street midpoint"
+  ]
+}

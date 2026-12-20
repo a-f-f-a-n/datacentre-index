@@ -79,3 +79,6 @@ Run migration 0004. Management includes normalized name candidates, reference co
 
 ## Phase financial and browser audit
 Run migrations and seed before starting the app. Analytics now compares disclosed project totals across all pages and excludes strict bounds. Management exports contractor coverage. Browser workloads use spatial bins and scoped reports. See docs/BENCHMARKS.md and docs/DATA_METHODOLOGY.md. All 23 SQLite and PostGIS tests, six catalogue browser tests, a separate 50,000-project Chromium scenario and the production build passed.
+
+## Public location review
+Public addresses for 38 projects are sourced in backend/app/addresses.json. Coordinates are reviewed Natural Resources Canada Geolocator estimates, including street midpoints where building numbers were unavailable. Run python geocode.py from backend to collect candidates for manual review. Locations are current reference data across all dates. Remaining projects retain their original geographic precision.

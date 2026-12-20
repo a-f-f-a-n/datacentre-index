@@ -181,3 +181,16 @@ def test_financials_not_page_bound(api):
     assert stats["other_scope"]==1
     assert float(api.get("/explore?region=Quebec&financial=true").json()["finance"]["CAD"]["latest"])==500000000
     assert api.get("/explore?as_of=2024-01-01&financial=true").json()["finance"]=={}
+
+
+def test_reviewed_locations(api):
+    front = api.get("/projects/TOR1").json()
+    king = api.get("/projects/TOR2").json()
+    assert front["longitude"] != king["longitude"]
+    assert front["street"] == "151 Front Street West"
+    assert king["city"] == "Toronto" and -79.42 < king["longitude"] < -79.40
+    assert api.get("/projects/TR6").json()["city"] == "Brampton"
+    for route in ("/projects", "/explore"):
+        matches = api.get(route, params={"bbox": "-79.385,43.644,-79.383,43.646"}).json()
+        assert {r["id"] for r in matches["items"]} == {"TOR1", "TR1"}
+        assert api.get(route, params={"q": "905 King"}).json()["total"] == 2

@@ -1,0 +1,230 @@
+{
+  "TOR1": [
+    "151 Front Street West",
+    "Toronto",
+    "ON",
+    "https://cologix.com/data-centers/toronto/"
+  ],
+  "TOR2": [
+    "905 King Street West",
+    "Toronto",
+    "ON",
+    "https://cologix.com/data-centers/toronto/"
+  ],
+  "TOR3": [
+    "905 King Street West",
+    "Toronto",
+    "ON",
+    "https://cologix.com/data-centers/toronto/"
+  ],
+  "TOR4": [
+    "105 Clegg Road",
+    "Markham",
+    "ON",
+    "https://cologix.com/data-centers/toronto/"
+  ],
+  "TOR5": [
+    "105 Clegg Road",
+    "Markham",
+    "ON",
+    "https://cologix.com/data-centers/toronto/"
+  ],
+  "MTL1": [
+    "625 Boulevard René-Lévesque Ouest",
+    "Montréal",
+    "QC",
+    "https://www.cologix.com/data-centers/montreal/"
+  ],
+  "MTL10": [
+    "530 Rue Bériault",
+    "Longueuil",
+    "QC",
+    "https://www.cologix.com/data-centers/montreal/"
+  ],
+  "MTL11": [
+    "875 Rue Saint-Antoine Ouest",
+    "Montréal",
+    "QC",
+    "https://www.cologix.com/data-centers/montreal/"
+  ],
+  "MTL12": [
+    "3000 Boulevard René-Lévesque",
+    "Verdun",
+    "QC",
+    "https://www.cologix.com/data-centers/montreal/"
+  ],
+  "MTL2": [
+    "3000 Boulevard René-Lévesque",
+    "Verdun",
+    "QC",
+    "https://www.cologix.com/data-centers/montreal/"
+  ],
+  "MTL3": [
+    "1250 Boulevard René-Lévesque Ouest",
+    "Montréal",
+    "QC",
+    "https://www.cologix.com/data-centers/montreal/"
+  ],
+  "MTL4": [
+    "7171 Rue Jean-Talon Est",
+    "Montréal",
+    "QC",
+    "https://www.cologix.com/data-centers/montreal/"
+  ],
+  "MTL5": [
+    "2351 Boulevard Alfred-Nobel",
+    "Montréal",
+    "QC",
+    "https://www.cologix.com/data-centers/montreal/"
+  ],
+  "MTL6": [
+    "2341 Boulevard Alfred-Nobel",
+    "Montréal",
+    "QC",
+    "https://www.cologix.com/data-centers/montreal/"
+  ],
+  "MTL7": [
+    "1155 Boulevard Robert-Bourassa",
+    "Montréal",
+    "QC",
+    "https://www.cologix.com/data-centers/montreal/"
+  ],
+  "MTL8": [
+    "7350 Rue Frederick-Banting",
+    "Montréal",
+    "QC",
+    "https://www.cologix.com/data-centers/montreal/"
+  ],
+  "MTL9": [
+    "2525 Rue Canadien",
+    "Drummondville",
+    "QC",
+    "https://www.cologix.com/data-centers/montreal/"
+  ],
+  "VAN1": [
+    "555 West Hastings Street",
+    "Vancouver",
+    "BC",
+    "https://cologix.com/data-centers/vancouver/"
+  ],
+  "VAN2": [
+    "1050 West Pender Street",
+    "Vancouver",
+    "BC",
+    "https://cologix.com/data-centers/vancouver/"
+  ],
+  "VAN3": [
+    "2828 Natal Street",
+    "Vancouver",
+    "BC",
+    "https://cologix.com/data-centers/vancouver/"
+  ],
+  "VAN4": [
+    "175 West Cordova Street",
+    "Vancouver",
+    "BC",
+    "https://cologix.com/data-centers/vancouver/"
+  ],
+  "VAN5": [
+    "555 West Hastings Street",
+    "Vancouver",
+    "BC",
+    "https://cologix.com/data-centers/vancouver/"
+  ],
+  "TR1": [
+    "151 Front Street West",
+    "Toronto",
+    "ON",
+    "https://www.equinix.com/data-centers/americas-colocation/canada-colocation/toronto-data-centers/tr1"
+  ],
+  "TR2": [
+    "45 Parliament Street",
+    "Toronto",
+    "ON",
+    "https://www.equinix.com/data-centers/americas-colocation/canada-colocation/toronto-data-centers/tr2"
+  ],
+  "TR4": [
+    "100 Wellington Street West",
+    "Toronto",
+    "ON",
+    "https://www.equinix.com/data-centers/americas-colocation/canada-colocation/toronto-data-centers/tr4"
+  ],
+  "TR5": [
+    "8100 Warden Avenue",
+    "Markham",
+    "ON",
+    "https://www.equinix.com/data-centers/americas-colocation/canada-colocation/toronto-data-centers/tr5"
+  ],
+  "TR6": [
+    "30 Bramtree Court",
+    "Brampton",
+    "ON",
+    "https://www.equinix.com/data-centers/americas-colocation/canada-colocation/toronto-data-centers/tr6"
+  ],
+  "TR7": [
+    "1895 Williams Parkway",
+    "Brampton",
+    "ON",
+    "https://www.equinix.com/data-centers/americas-colocation/canada-colocation/toronto-data-centers/tr7"
+  ],
+  "CL1": [
+    "315 8 Avenue SW",
+    "Calgary",
+    "AB",
+    "https://www.equinix.com/data-centers/americas-colocation/canada-colocation/calgary-data-centers/cl1"
+  ],
+  "CL2": [
+    "1930 Maynard Road SE",
+    "Calgary",
+    "AB",
+    "https://www.equinix.com/data-centers/americas-colocation/canada-colocation/calgary-data-centers/cl2"
+  ],
+  "CL3": [
+    "5300 86 Avenue SE",
+    "Calgary",
+    "AB",
+    "https://www.equinix.com/data-centers/americas-colocation/canada-colocation/calgary-data-centers/cl3"
+  ],
+  "MT1": [
+    "6205 Rue Vanden Abeele",
+    "Montréal",
+    "QC",
+    "https://www.equinix.com/data-centers/americas-colocation/canada-colocation/montreal-data-centers/mt1"
+  ],
+  "MT2": [
+    "3500 Rue F.-X.-Tessier",
+    "Vaudreuil-Dorion",
+    "QC",
+    "https://www.equinix.com/data-centers/americas-colocation/canada-colocation/montreal-data-centers/mt2"
+  ],
+  "SJ1": [
+    "7 McIntosh Street",
+    "Saint John",
+    "NB",
+    "https://www.equinix.com/data-centers/americas-colocation/canada-colocation/saint-john-data-centers/sj1"
+  ],
+  "VA1": [
+    "4185 Still Creek Drive",
+    "Burnaby",
+    "BC",
+    "https://www.equinix.com/data-centers/americas-colocation/canada-colocation/vancouver-data-centers/va1"
+  ],
+  "WI1": [
+    "1450 Waverley Street",
+    "Winnipeg",
+    "MB",
+    "https://www.equinix.com/data-centers/americas-colocation/canada-colocation/winnipeg-data-centers/wi1"
+  ],
+  "KA1": [
+    "1460 Bunker Road",
+    "Kamloops",
+    "BC",
+    "https://www.equinix.com/data-centers/americas-colocation/canada-colocation/kamloops-data-centers/ka1"
+  ],
+  "EPIC-WPG": [
+    "1450 Waverley Street",
+    "Winnipeg",
+    "MB",
+    "https://www.newswire.ca/news-releases/mts-breaks-ground-for-new-epic-data-centre-514251271.html"
+  ]
+}
