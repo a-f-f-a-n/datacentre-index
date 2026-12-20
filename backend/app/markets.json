@@ -1,0 +1,44 @@
+{
+  "bell": {
+    "title": "Bell AI Fabric expands national network with 300 MW data centre in Saskatchewan",
+    "url": "https://explore.business.bell.ca/news-and-events/bell-ai-fabric-expands-national-network-300-mw-data-centre-saskatchewan?INT=BBM_homepage_BTN___30926_EV_recent-news",
+    "publisher": "Bell Canada",
+    "published": "2026-03-16"
+  },
+  "early": {
+    "title": "Bell Engages Saskatchewan Contractors for Early Phases of 300MW AI Data Centre Build",
+    "url": "https://www.bce.ca/news-and-media/newsroom?article=bell-engages-saskatchewan-contractors-for-early-phases-of-300mw-ai-data-centre-build",
+    "publisher": "Bell Canada",
+    "published": "2026-05-04"
+  },
+  "bird": {
+    "title": "Bell names construction partners for 300 MW Saskatchewan AI Fabric facility and announces long-term partnership with Bird Construction",
+    "url": "https://www.bce.ca/news-and-media/newsroom?article=Bell-names-construction-partners-for-300-MW-Saskatchewan-AI-Fabric-facility-and-announces-long-term-partnership-with-Bird-Construction",
+    "publisher": "Bell Canada",
+    "published": "2026-05-14"
+  },
+  "sk": {
+    "title": "Bell AI Fabric Provides Construction Update in Saskatchewan, Announces $1 Million Mental Health Commitment | News and Media | Government of Saskatchewan",
+    "url": "https://www.saskatchewan.ca/government/news-and-media/2026/october/01/bell-ai-fabric",
+    "publisher": "Government of Saskatchewan",
+    "published": "2026-10-01"
+  },
+  "rogers": {
+    "title": "Rogers Opens Flagship Data Centre in Calgary - About Rogers",
+    "url": "https://about.rogers.com/news-ideas/rogers-opens-flagship-data-centre-in-calgary/",
+    "publisher": "Rogers",
+    "published": "2014-02-26"
+  },
+  "google": {
+    "title": "Google’s ongoing commitment to Québec",
+    "url": "https://blog.google/intl/en-ca/company-news/inside-google/googles-ongoing-commitment-to-quebec/",
+    "publisher": "Google",
+    "published": "2021-05-10"
+  },
+  "epic": {
+    "title": "MTS breaks ground for new EPIC Data Centre",
+    "url": "https://www.newswire.ca/news-releases/mts-breaks-ground-for-new-epic-data-centre-514251271.html",
+    "publisher": "MTS Allstream",
+    "published": "2014-05-06"
+  }
+}

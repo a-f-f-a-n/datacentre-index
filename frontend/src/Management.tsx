@@ -24,7 +24,7 @@ export function Management({rows,edges}:{rows:Project[],edges:Edge[]}){
   if(res.ok){form.reset();await refresh()}
   else fail('Check duplicate submissions, dates, project, URL and company role.')
  }
- const missing=rows.filter(p=>!edges.some(e=>e.project===p.id&&/contractor/i.test(e.role)))
+ const missing=rows.filter(p=>!edges.some(e=>e.project===p.id&&/contractor|construction manager/i.test(e.role)))
  return <div className="sheet"><h1>Data management</h1>
  <h2>Missing contractor evidence · {missing.length} of {rows.length}</h2>
  <p>{missing.map(p=>p.id).join(', ')}</p>

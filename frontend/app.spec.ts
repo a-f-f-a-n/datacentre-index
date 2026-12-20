@@ -26,7 +26,7 @@ test('historical graph, chart, follows and review gate',async({page})=>{
  await page.getByRole('button',{name:'Analytics'}).click()
  await expect(page.locator('article canvas:visible').first()).toBeVisible({timeout:20000})
  await page.locator('input[type=date]').fill('2015-12-31')
- await expect(page.locator('article')).toContainText('1 distinct')
+ await expect(page.locator('article')).toContainText('3 distinct')
  await page.getByRole('button',{name:'Management'}).click()
  await page.getByText('Load queue').click()
  await expect(page.locator('article')).toContainText('Check the management token')
@@ -42,7 +42,7 @@ test('mobile list and profile',async({page})=>{
 
 test('research tabs and date-scoped investment',async({page})=>{
  await page.goto('/?view=Overview&date=2026-12-20')
- await expect(page.locator('article')).toContainText('41')
+ await expect(page.locator('article')).toContainText('45')
  await page.getByRole('button',{name:'Investment',exact:true}).click()
  await expect(page.locator('article')).toContainText('500,000,000')
  await page.locator('article').getByText('Vantage QC24').click()

@@ -24,7 +24,7 @@ def api(tmp_path_factory):
 
 
 def test_search_and_reseed(api):
-    assert api.get("/projects").json()["total"] == 41
+    assert api.get("/projects").json()["total"] == 45
     result = api.get("/projects?region=Ontario&q=Equinix&limit=2").json()
     assert result["total"] == 6 and len(result["items"]) == 2
     assert api.get("/projects?limit=101").status_code == 422

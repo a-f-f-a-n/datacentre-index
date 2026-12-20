@@ -67,3 +67,6 @@ Press Enter to remember a search. Follow projects, companies, provinces and mark
 
 ## Phase 20
 Compose now includes the frontend on localhost:8080. Docker runtime unavailable locally. Production build, 17 PostGIS tests, four Chromium tests, synthetic benchmark and backup restoration passed. CI remains a template because the GitHub authorization lacks workflow scope.
+
+## Phase 20 coverage
+The 45-record catalogue contains 24 companies, 10 operator or developer names, 22 primary sources and 66 role entries. See backend/app/markets.json for commercial evidence. Supplier and consulting roles are distinct from construction contractors. Final expansion checked on SQLite and Chromium.

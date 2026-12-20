@@ -27,6 +27,7 @@ def seed(db):
 
     docs = json.loads(Path(__file__).with_name("sources.json").read_text(encoding="utf8"))
     docs.update(json.loads(Path(__file__).with_name("expansion.json").read_text(encoding="utf8")))
+    docs.update(json.loads(Path(__file__).with_name("markets.json").read_text(encoding="utf8")))
     for key, doc in docs.items():
         doc["published"] = date.fromisoformat(doc.pop("published"))
         add(s.sources, key, **doc, retrieved=date(2026, 12, 20), kind="Press release")
@@ -124,6 +125,8 @@ def seed(db):
         add(s.investments,key,claim=key,amount=amount,currency="CAD",scope="Project")
     for key, power, basis in [("QC24-qc24",32,"IT load"),("CAL-3-cal",90,"Unspecified")]:
         add(s.capacity,key,claim=key,mw=power,basis=basis,scope="Planned")
+    from app.markets import expand
+    expand(add, evidence)
     # GeoNames representative city points via cities.json 1.1.67, CC BY 4.0.
     for name, (lon, lat) in json.loads(Path(__file__).with_name("points.json").read_text()).items():
         db.execute(s.locations.update().where(s.locations.c.id == name).values(longitude=lon, latitude=lat))

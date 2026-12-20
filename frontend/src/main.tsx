@@ -98,7 +98,7 @@ function App(){
  {detail?<><h1>{detail.name}</h1><button onClick={()=>changeWatch(code)}>{watch.includes(code)?'Unfollow':'Follow development'}</button><small><MapPin/> {place(detail)} · {detail.region} · {detail.accuracy} precision</small>
  <h2>Last reported <span>{detail.last_reported_status}</span></h2>
  <Profile key={detail.id} p={detail} rows={rows}/></>:'No evidence loaded for this date.'}</aside>}</section>
- <footer><button onClick={()=>{if(year>=end)jump(2015);play(!playing)}}>{playing?"Pause":"Play"}</button><input aria-label="Knowledge year" type="range" min="2015" max={end} value={year} onChange={e=>{play(false);jump(+e.target.value)}}/> <select aria-label="Playback speed" value={speed} onChange={e=>pace(+e.target.value)}><option value="2400">0.5×</option><option value="1200">1×</option><option value="600">2×</option></select>
+ <footer><button onClick={()=>{if(year>=end)jump(2014);play(!playing)}}>{playing?"Pause":"Play"}</button><input aria-label="Knowledge year" type="range" min="2014" max={end} value={year} onChange={e=>{play(false);jump(+e.target.value)}}/> <select aria-label="Playback speed" value={speed} onChange={e=>pace(+e.target.value)}><option value="2400">0.5×</option><option value="1200">1×</option><option value="600">2×</option></select>
  <select aria-label="Status clock" value={String(actual)} onChange={e=>reconstruct(e.target.value==='true')}><option value="false">Known by</option><option value="true">Event date first</option></select><input type="date" max={today} value={date} onChange={e=>setDate(e.target.value||today)}/><small>City and metro reference points only</small></footer>
  </main>
 }
