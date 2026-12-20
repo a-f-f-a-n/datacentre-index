@@ -1,5 +1,5 @@
 import {Management} from './Management'
-import {useState,useEffect,useCallback,lazy,Suspense} from 'react'
+import {useMemo,useState,useEffect,useCallback,lazy,Suspense} from 'react'
 import {createRoot} from 'react-dom/client'
 import {Layers,Search,Sun,Moon,X,PanelLeft,MapPin,ExternalLink,ArrowUpRight} from 'lucide-react'
 import {catalogue,place,type Edge,type Detail,type Project} from './data'
@@ -55,7 +55,15 @@ function App(){
   fetch('/api/projects/'+encodeURIComponent(code)+'?as_of='+date,{signal:controller.signal}).then(r=>r.ok?r.json():null).then(setDetail).catch(()=>{})
   return ()=>controller.abort()
  },[code,date])
- const results=rows.filter(p=>(!region||region===p.region)&&(!status||status===p.last_reported_status)&&[p.name,p.region,place(p),p.metro,'Canada',...edges.filter(e=>e.project===p.id).map(e=>e.company)].join(' ').toLowerCase().includes(q.trim().toLowerCase()))
+ const companies=useMemo(()=>{
+  const index=new Map<string,string[]>()
+  for(const e of edges){
+   if(!index.has(e.project))index.set(e.project,[])
+   index.get(e.project)!.push(e.company)
+  }
+  return index
+ },[edges])
+ const results=useMemo(()=>rows.filter(p=>(!region||region===p.region)&&(!status||status===p.last_reported_status)&&[p.name,p.region,place(p),p.metro,'Canada',...(companies.get(p.id)||[])].join(' ').toLowerCase().includes(q.trim().toLowerCase())),[rows,companies,q,status,region])
  const list=<>{loading?'Loading catalogue…':error||(!results.length?'No matching developments':null)}
  {results.map(p=><button key={p.id} className={'row '+(code===p.id?'chosen':'')} onClick={()=>select(p)}>
  <i className={p.last_reported_status}/><div><b>{p.name}</b><small>{place(p)} · {p.region}</small></div><small>{p.last_reported_status}</small><ArrowUpRight/></button>)}</>

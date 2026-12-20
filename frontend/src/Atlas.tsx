@@ -2,14 +2,14 @@ import {useEffect,useRef} from 'react'
 import {Map,Marker,NavigationControl,FullscreenControl} from 'maplibre-gl'
 import 'maplibre-gl/dist/maplibre-gl.css'
 import {feature} from 'topojson-client'
-import world from 'world-atlas/countries-50m.json'
+import world from './north.json'
 import {place,points,type Project} from './data'
 
 const countries=feature(world as any,world.objects.countries as any)
 export function Atlas({rows,light,select}:{rows:Project[],light:boolean,select:(p:Project)=>void}){
  const container=useRef<HTMLDivElement>(null), map=useRef<Map|null>(null)
  useEffect(()=>{
-  const m=new Map({container:container.current!,renderWorldCopies:false,maxZoom:10,
+  const m=new Map({container:container.current!,maxBounds:[[-165,18],[-38,81]],renderWorldCopies:false,maxZoom:10,
    bounds:[[-128,40],[-61,56]],fitBoundsOptions:{padding:40},
    style:{version:8,sources:{land:{type:'geojson',data:countries,attribution:'Natural Earth · <a href="https://www.geonames.org/">GeoNames</a> CC BY 4.0'}},layers:[
     {id:'sea',type:'background',paint:{'background-color':light?'#cbdfe9':'#101d2c'}},

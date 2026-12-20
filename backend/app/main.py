@@ -9,7 +9,8 @@ from app.current import projects as p, locations as loc, claims as c, links, sou
 
 app = FastAPI(title="Datacentre Index", version="0.1")
 app.include_router(router)
-evidence = c.join(links).join(sources).outerjoin(partners).outerjoin(events).outerjoin(statuses).outerjoin(capacity)
+verified = c.join(links).join(sources)
+evidence = verified.outerjoin(partners).outerjoin(events).outerjoin(statuses).outerjoin(capacity)
 
 
 def visible(as_of: date):
@@ -17,12 +18,12 @@ def visible(as_of: date):
 
 
 def catalogue(as_of: date):
-    latest = sa.select(statuses.c.status).select_from(evidence).where(
+    latest = sa.select(statuses.c.status).select_from(verified.join(statuses)).where(
         visible(as_of), c.c.project == p.c.id, statuses.c.status.is_not(None)
     ).order_by(sources.c.published.desc(), c.c.id.desc()).limit(1).correlate(p)
     return sa.select(p.c.id, p.c.name, loc.c.region, loc.c.metro, loc.c.city, loc.c.accuracy,
                      latest.scalar_subquery().label("last_reported_status")).select_from(p.join(loc)).where(
-        p.c.id.in_(sa.select(c.c.project).select_from(evidence).where(visible(as_of))))
+        sa.exists(sa.select(1).select_from(verified).where(c.c.project == p.c.id, visible(as_of))))
 
 
 @app.get("/projects")
@@ -34,11 +35,11 @@ def listing(q: str = "", region: str | None = None, as_of: date = date.max,
         stmt = stmt.where(loc.c.region == region)
     if q.strip():
         term = q.strip()
-        matches = sa.select(c.c.project).select_from(evidence).where(
+        matches = sa.select(c.c.project).select_from(verified.join(partners)).where(
             visible(as_of), partners.c.company.icontains(term, autoescape=True))
         stmt = stmt.where(sa.or_(p.c.id.in_(matches), *[
             col.icontains(term, autoescape=True) for col in (p.c.name, loc.c.region, loc.c.city, loc.c.metro)]))
-    total = db.scalar(sa.select(sa.func.count()).select_from(stmt.subquery()))
+    total = db.scalar(stmt.with_only_columns(sa.func.count(), maintain_column_froms=True))
     rows = db.execute(stmt.order_by(p.c.id).offset(offset).limit(limit)).mappings()
     return {"total": total, "items": [dict(row) for row in rows]}
 
