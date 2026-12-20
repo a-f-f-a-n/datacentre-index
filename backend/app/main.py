@@ -17,20 +17,22 @@ def visible(as_of: date):
     return sa.and_(sources.c.published <= as_of, c.c.verification.in_(["Confirmed", "Corroborated"]))
 
 
-def catalogue(as_of: date):
+def catalogue(as_of: date, actual: bool = False):
+    clock = sa.func.coalesce(c.c.event_date, sources.c.published) if actual else sources.c.published
+    cutoff = sa.and_(clock <= as_of, c.c.verification.in_(["Confirmed","Corroborated"]))
     latest = sa.select(statuses.c.status).select_from(verified.join(statuses)).where(
-        visible(as_of), c.c.project == p.c.id, statuses.c.status.is_not(None)
-    ).order_by(sources.c.published.desc(), c.c.id.desc()).limit(1).correlate(p)
+        cutoff, c.c.project == p.c.id, statuses.c.status.is_not(None)
+    ).order_by(clock.desc(), sources.c.published.desc(), c.c.id.desc()).limit(1).correlate(p)
     return sa.select(p.c.id, p.c.name, loc.c.region, loc.c.metro, loc.c.city, loc.c.accuracy, loc.c.latitude, loc.c.longitude,
                      latest.scalar_subquery().label("last_reported_status")).select_from(p.join(loc)).where(
-        sa.exists(sa.select(1).select_from(verified).where(c.c.project == p.c.id, visible(as_of))))
+        sa.exists(sa.select(1).select_from(verified).where(c.c.project == p.c.id, cutoff)))
 
 
 @app.get("/projects")
 def listing(q: str = "", region: str | None = None, as_of: date = date.max,
-            bbox: str | None = None, limit: int = Query(25, ge=1, le=100), offset: int = Query(0, ge=0),
+            actual: bool = False, bbox: str | None = None, limit: int = Query(25, ge=1, le=100), offset: int = Query(0, ge=0),
             db: Session = Depends(session)):
-    stmt = catalogue(as_of)
+    stmt = catalogue(as_of, actual)
     if bbox:
         try:
             west, south, east, north = map(float, bbox.split(","))

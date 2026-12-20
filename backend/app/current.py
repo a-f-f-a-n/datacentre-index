@@ -18,3 +18,6 @@ capacity = capacity_history
 roles = company_roles
 locations.append_column(sa.Column("longitude", sa.Float))
 locations.append_column(sa.Column("latitude", sa.Float))
+for constraint in sources.constraints:
+    if isinstance(constraint, sa.CheckConstraint) and "published" in str(constraint.sqltext):
+        constraint.sqltext = sa.text("retrieved >= known_by")

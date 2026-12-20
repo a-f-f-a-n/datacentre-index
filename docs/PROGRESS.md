@@ -52,3 +52,6 @@ Company comparison counts shared projects. Select a company in Relationships and
 
 ## Phase 15
 From backend run python -m app.discovery path.pdf or python -m app.schedule tr2 --terms-reviewed --dry-run --hours 24 after checking publisher terms. PDF and HTML fixture tests passed. New links remain candidates. No unattended job or live scrape was started.
+
+## Phase 16
+Enable Search visible map to restrict list requests to the viewport. Saved views use local storage. Event-first status uses event date with evidence date fallback. Profile evidence and relationships remain restricted to the knowledge date. The isolated benchmark runner is included for validation.

@@ -9,10 +9,10 @@ export const points:Record<string,[number,number]>={
  Vancouver:[-123.11934,49.24966],Winnipeg:[-97.14704,49.8844]
 }
 export const place=(p:Project)=>p.city||p.metro
-export async function catalogue(date:string,signal:AbortSignal){
+export async function catalogue(date:string,signal:AbortSignal,actual=false,bbox=""){
  const rows:Project[]=[]
  for(;;){
-  const response=await fetch('/api/projects?limit=100&offset='+rows.length+'&as_of='+date,{signal})
+  const response=await fetch('/api/projects?limit=100&offset='+rows.length+'&actual='+actual+'&as_of='+date+(bbox?'&bbox='+bbox:''),{signal})
   if(!response.ok) throw Error('Catalogue unavailable')
   const page=await response.json()
   rows.push(...page.items)

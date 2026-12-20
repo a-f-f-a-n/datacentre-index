@@ -6,7 +6,7 @@ import world from './north.json'
 import {place,points,type Project} from './data'
 
 const countries=feature(world as any,world.objects.countries as any)
-export function Atlas({rows,light,select}:{rows:Project[],light:boolean,select:(p:Project)=>void}){
+export function Atlas({rows,light,select,bounds}:{bounds:(v:string)=>void,rows:Project[],light:boolean,select:(p:Project)=>void}){
  const container=useRef<HTMLDivElement>(null), map=useRef<Map|null>(null)
  useEffect(()=>{
   const m=new Map({container:container.current!,maxBounds:[[-165,18],[-38,81]],renderWorldCopies:false,maxZoom:10,
@@ -17,6 +17,12 @@ export function Atlas({rows,light,select}:{rows:Project[],light:boolean,select:(
     {id:'border',source:'land',type:'line',paint:{'line-color':light?'#abc2ca':'#496173','line-width':1}}
    ]}})
   map.current=m
+  function report(){
+   const b=m.getBounds()
+   bounds([b.getWest(),b.getSouth(),b.getEast(),b.getNorth()].map(n=>n.toFixed(5)).join(','))
+  }
+  m.on('moveend',report)
+  report()
   m.addControl(new NavigationControl({showCompass:false})).addControl(new FullscreenControl())
   const observer=new ResizeObserver(()=>m.resize())
   observer.observe(container.current!)
