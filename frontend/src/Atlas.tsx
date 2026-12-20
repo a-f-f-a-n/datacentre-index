@@ -67,67 +67,135 @@ function normalize(name: string) {
     .replace(/ city$/, "");
 }
 
-// Fill gaps in the basemap's place labels without printing the same city twice.
-function labelOverview(m: Map, markers: Marker[]) {
-  if (m.getZoom() >= 6) return;
-  const visible = new Set<string>();
-  if (m.isStyleLoaded()) {
-    for (const f of m.queryRenderedFeatures()) {
-      if (f.sourceLayer !== "place" || f.layer.type !== "symbol") continue;
-      for (const key of ["name", "name:en", "name_en"]) {
-        if (f.properties[key]) visible.add(normalize(f.properties[key]));
-      }
-    }
-  }
-  const points = markers.map((marker) => m.project(marker.getLngLat()));
+// Use actual pin locations at every zoom. A basemap city label can stand in
+// for a national group, but cannot identify multiple sites within that city.
+function labelMarkers(m: Map, markers: Marker[]) {
+  const zoom = m.getZoom();
+  const overview = zoom < 6;
+  const container = m.getContainer();
+  const { clientWidth: width, clientHeight: height } = container;
   const measure = document.createElement("canvas").getContext("2d");
   if (measure) measure.font = '600 11px "Inter Variable", sans-serif';
-  const used: { x: number; y: number; w: number }[] = [];
-  const { clientWidth, clientHeight } = m.getContainer();
-  markers.forEach((marker, i) => {
+  const pins = markers.flatMap((marker) => {
     const el = marker.getElement();
     delete el.dataset.caption;
-    const name = el.dataset.city;
-    if (!name || visible.has(normalize(name))) return;
-    const { x, y } = points[i];
-    if (x < 0 || x > clientWidth || y < 0 || y > clientHeight) return;
-    const w =
-      Math.ceil((measure?.measureText(name).width ?? name.length * 7) / 2) + 4;
-    // A neighbouring pin can block both vertical slots along a coastline.
-    const candidates = [
-      [0, 21],
-      [0, -21],
-      [w + 12, 0],
-      [-w - 12, 0],
-      [-w, -21],
-      [w, -21],
-      [-w, 21],
-      [w, 21],
-    ];
-    const slot = candidates.find(([dx, dy]) => {
-      const cx = x + dx,
-        cy = y + dy;
-      return (
-        cx >= w &&
-        cx + w <= clientWidth &&
-        cy >= 12 &&
-        cy <= clientHeight - 30 &&
-        !points.some(
-          (p) => Math.abs(p.x - cx) < w + 10 && Math.abs(p.y - cy) < 19,
-        ) &&
-        !used.some(
-          (p) => Math.abs(p.x - cx) < w + p.w && Math.abs(p.y - cy) < 17,
-        )
-      );
-    });
-    if (!slot) return;
-    const [dx, dy] = slot;
-    el.dataset.caption = name;
-    el.style.setProperty("--label-x", dx + "px");
-    el.style.setProperty("--label-y", dy + "px");
-    used.push({ x: x + dx, y: y + dy, w });
-    visible.add(normalize(name));
+    el.querySelector(".leader")?.remove();
+    const { x, y } = m.project(marker.getLngLat());
+    return x >= 0 && y >= 0 && x <= width && y <= height ? [{ x, y, el }] : [];
   });
+  const base = new Set<string>();
+  if (overview && m.isStyleLoaded()) {
+    for (const f of m.queryRenderedFeatures()) {
+      if (
+        f.sourceLayer !== "place" ||
+        f.layer.type !== "symbol" ||
+        !f.layer.layout?.["text-field"]
+      )
+        continue;
+      for (const key of ["name", "name:en", "name_en"])
+        if (f.properties[key]) base.add(normalize(f.properties[key]));
+    }
+  }
+  const repeated = new Set<string>(),
+    seen = new Set<string>();
+  for (const { el } of pins) {
+    const city = normalize(el.dataset.city || "");
+    if (seen.has(city)) repeated.add(city);
+    seen.add(city);
+  }
+  const used: { x: number; y: number; w: number }[] = [];
+  // Give pins with the fewest free slots first choice. Short identifiers
+  // remain available where the full project name will not fit.
+  const labels = pins.flatMap(({ el, x, y }) => {
+    const city =
+      !overview && el.dataset.city === "Montreal"
+        ? "Montréal"
+        : el.dataset.city;
+    if (!city) return [];
+    const multiple = repeated.has(normalize(city));
+    if (!multiple && base.has(normalize(city))) return [];
+    const site = el.dataset.site;
+    const id = el.dataset.projects?.split(" ")[0];
+    const name =
+      site && zoom >= 11 ? site : site && multiple ? city + " · " + id : city;
+    const options = [...new Set([name, site ? id : city])].flatMap((text) => {
+      if (!text) return [];
+      const w =
+        Math.ceil((measure?.measureText(text).width ?? text.length * 7) / 2) +
+        6;
+      return [
+        [0, 23],
+        [0, -23],
+        [w + 13, 0],
+        [-w - 13, 0],
+        [-w, -23],
+        [w, -23],
+        [-w, 23],
+        [w, 23],
+        [0, 43],
+        [0, -43],
+        [w + 13, 23],
+        [-w - 13, 23],
+        [w + 13, -23],
+        [-w - 13, -23],
+        [-w, 43],
+        [w, 43],
+        [-w, -43],
+        [w, -43],
+        // Work around controls and corners when a pin sits at the viewport edge.
+        ...[-1, 1].flatMap((side) =>
+          [0, 23, -23, 44, -44, 66, -66].flatMap((dy) =>
+            [w + 32, w + 55, w + 78].map((distance) => [side * distance, dy]),
+          ),
+        ),
+        ...[-66, 66, -88, 88].flatMap((dy) => [0, w, -w].map((dx) => [dx, dy])),
+      ].flatMap(([dx, dy]) => {
+        const cx = x + dx,
+          cy = y + dy;
+        if (
+          cx < w ||
+          cx + w > width ||
+          cy < 12 ||
+          cy > height - 28 ||
+          (cx - w < 160 && cy < 53) ||
+          (cx + w > width - 48 && cy < 120) ||
+          pins.some(
+            (p) => Math.abs(p.x - cx) < w + 11 && Math.abs(p.y - cy) < 21,
+          )
+        )
+          return [];
+        return [{ text, x: cx, y: cy, w, dx, dy }];
+      });
+    });
+    return [{ el, options }];
+  });
+  labels.sort((a, b) => a.options.length - b.options.length);
+  for (const { el, options } of labels) {
+    const slot = options.find(
+      (s) =>
+        !used.some(
+          (p) => Math.abs(p.x - s.x) < p.w + s.w && Math.abs(p.y - s.y) < 20,
+        ),
+    );
+    if (!slot) continue;
+    el.dataset.caption = slot.text;
+    // Connect displaced labels to their marker, stopping at the text edge.
+    const dx = Math.sign(slot.dx) * Math.max(0, Math.abs(slot.dx) - slot.w);
+    const dy = Math.sign(slot.dy) * Math.max(0, Math.abs(slot.dy) - 9);
+    const length = Math.hypot(dx, dy);
+    if (length > 20) {
+      const line = document.createElement("i");
+      line.className = "leader";
+      line.style.width = length - 7 + "px";
+      line.style.transform =
+        "rotate(" + Math.atan2(dy, dx) + "rad) translateX(7px)";
+      el.append(line);
+    }
+    el.style.setProperty("--label-x", slot.dx + "px");
+    el.style.setProperty("--label-y", slot.dy + "px");
+    el.classList.toggle("local-label", !overview);
+    used.push(slot);
+  }
 }
 function groups(m: Map, rows: Project[]) {
   const clusters: { pos: Position; items: Project[]; box: LngLatBounds }[] = [];
@@ -301,6 +369,7 @@ export function Atlas({
           summary + (aggregate ? " · Zoom to filter" : ""),
         );
         if (!aggregate) el.dataset.city = city;
+        if (count === 1) el.dataset.site = items[0].name;
         el.dataset.projects = items.map((p) => p.id).join(" ");
         const screen = m.project(pos);
         if (screen.x < 120) tooltip.className = "align-left";
@@ -349,9 +418,9 @@ export function Atlas({
         };
         return new Marker({ element: el }).setLngLat(pos).addTo(m);
       });
-      labelOverview(m, markers);
+      labelMarkers(m, markers);
     }
-    const label = () => labelOverview(m, markers);
+    const label = () => labelMarkers(m, markers);
     const dismiss = () => popup.remove();
     draw();
     m.on("idle", label);

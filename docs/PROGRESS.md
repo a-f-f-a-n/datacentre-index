@@ -91,3 +91,6 @@ Hover or focus a group for its main city and development count. Zoom in for muni
 
 ## Compact map labels
 Overview captions use measured widths and eight possible positions around each marker. The compact browser test covers Saint John, Quebec City, Rimouski and Montreal at 885 by 589 pixels.
+
+## Regional and street labels
+City labels persist through regional drill-down. Individual sites show project names at closer zooms and short identifiers where space is limited. Playwright checks visible site and group labels in Montreal, Toronto, Vancouver and Calgary.

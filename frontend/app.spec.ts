@@ -174,9 +174,9 @@ test("compact overview keeps both eastern city labels clear of adjacent pins", a
   await page.getByTitle("Hide results").click();
   await page.mouse.move(0, 0);
   await expect(page.locator(".warning")).toBeVisible();
-  await page.mouse.move(470,290);
-  await page.mouse.wheel(0,75);
-  await page.mouse.move(0,0);
+  await page.mouse.move(470, 290);
+  await page.mouse.wheel(0, 75);
+  await page.mouse.move(0, 0);
   await page.waitForTimeout(650);
   for (const city of ["Saint John", "Quebec City", "Rimouski", "Montreal"]) {
     const pin = page.locator('.pin[data-city="' + city + '"]');
@@ -185,4 +185,62 @@ test("compact overview keeps both eastern city labels clear of adjacent pins", a
       .toHaveAttribute("data-caption", city, { timeout: 1500 });
   }
   await page.screenshot({ path: "test-results/compact.png" });
+});
+
+test("regional drill-down labels every visible site and cluster across markets", async ({
+  page,
+}) => {
+  test.setTimeout(60000);
+  await page.setViewportSize({ width: 885, height: 589 });
+  await page.goto("/?date=2026-12-20");
+  await page.getByTitle("Hide results").click();
+  for (const [id, style] of [
+    ["MTL1", "positron"],
+    ["TOR1", "dark"],
+    ["VAN1", "liberty"],
+    ["CL1", "liberty"],
+  ]) {
+    await page.getByLabel("Map style").selectOption(style);
+    const pin = page.locator('.pin[data-projects~="' + id + '"]');
+    await expect(pin).toBeInViewport();
+    await pin.click();
+    await page.mouse.move(0, 0);
+    await expect(page.locator(".pin.local-label").first()).toBeAttached();
+    await expect
+      .poll(() =>
+        page.locator(".atlas").evaluate((map) => {
+          const box = map.getBoundingClientRect();
+          const visible = Array.from(
+            map.querySelectorAll<HTMLElement>(".pin"),
+          ).filter((el) => {
+            const r = el.getBoundingClientRect(),
+              x = r.left + r.width / 2,
+              y = r.top + r.height / 2;
+            return (
+              x > box.left && x < box.right && y > box.top && y < box.bottom
+            );
+          });
+          return (
+            visible.length > 1 &&
+            visible.every(
+              (el) =>
+                el.dataset.caption &&
+                getComputedStyle(el, "::before").content !== "none",
+            )
+          );
+        }),
+      )
+      .toBe(true);
+    if (id === "MTL1") {
+      await expect(page.locator('.pin[data-projects~="MT2"]')).toHaveAttribute(
+        "data-caption",
+        "Vaudreuil-Dorion",
+      );
+      await expect(
+        page.locator('.pin[data-projects~="GOOG-BEA"]'),
+      ).toHaveAttribute("data-caption", "Beauharnois");
+    }
+    await page.getByTitle("Fit Canada").click();
+    await expect(page.locator(".pin.local-label")).toHaveCount(0);
+  }
 });
