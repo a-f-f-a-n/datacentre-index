@@ -114,3 +114,11 @@ def test_cursor(api):
     assert page["next"] == page["items"][-1]["id"]
     page2 = api.get("/projects",params={"after":page["next"],"limit":5}).json()
     assert page2["items"][0]["id"] > page["next"]
+
+
+def test_historical_roles(api):
+    early = api.get("/projects/TR7?as_of=2022-01-01").json()["history"]
+    assert early[-1]["event_date"] == "2021-12-06"
+    assert not any(c["name"]=="EllisDon" for h in early for c in h["companies"])
+    rows = api.get("/projects/TR5").json()["history"]
+    assert any({"name":"PCL Constructors Canada Inc.","role":"General contractor"} in h["companies"] for h in rows)

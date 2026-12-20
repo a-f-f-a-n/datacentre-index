@@ -127,6 +127,8 @@ def seed(db):
         add(s.capacity,key,claim=key,mw=power,basis=basis,scope="Planned")
     from app.markets import expand
     expand(add, evidence)
+    from app.coverage import extend
+    extend(add)
     # GeoNames representative city points via cities.json 1.1.67, CC BY 4.0.
     for name, (lon, lat) in json.loads(Path(__file__).with_name("points.json").read_text()).items():
         db.execute(s.locations.update().where(s.locations.c.id == name).values(longitude=lon, latitude=lat))

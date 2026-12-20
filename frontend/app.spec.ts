@@ -53,5 +53,5 @@ test('research tabs and date-scoped investment',async({page})=>{
  await page.locator('nav').getByRole('button',{name:'Companies',exact:true}).click()
  await page.getByLabel('First company').selectOption('EllisDon')
  await page.getByLabel('Second company').selectOption('Equinix')
- await expect(page.locator('article')).toContainText('Shared developments · 3')
+ await expect(page.locator('article')).toContainText('Shared developments · 4')
 })

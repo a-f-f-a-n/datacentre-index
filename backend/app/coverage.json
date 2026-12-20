@@ -1,0 +1,190 @@
+[
+  [
+    "sym2",
+    "Symtech",
+    "Equinix TR2",
+    "https://www.symtech.com/projects/equinix-tr2/",
+    null,
+    [
+      [
+        "TR2",
+        "Symtech",
+        "Electrical contractor",
+        "Phase 2 electrical construction, portfolio year 2015."
+      ]
+    ]
+  ],
+  [
+    "smith",
+    "Smith + Andersen",
+    "Equinix IBX Data Centre TR2",
+    "https://smithandandersen.com/sites/default/files/project_profiles/2022-05/Equinix_IBXDataCentre_12167.pdf#page=2",
+    null,
+    [
+      [
+        "TR2",
+        "Smith + Andersen",
+        "Engineering consultant",
+        "Mechanical and electrical design for TR2."
+      ]
+    ]
+  ],
+  [
+    "sym5",
+    "Symtech",
+    "Equinix TR5",
+    "https://www.symtech.com/projects/equinix-tr5/",
+    null,
+    [
+      [
+        "TR5",
+        "Symtech",
+        "Electrical contractor",
+        "Symtech lists 2018 electrical work at the facility later known as TR5."
+      ],
+      [
+        "TR5",
+        "PCL Constructors Canada Inc.",
+        "General contractor",
+        "Symtech identifies PCL as general contractor on its 2018 project. The appointment predates the Equinix acquisition."
+      ]
+    ]
+  ],
+  [
+    "quasar",
+    "Quasar Consulting Group",
+    "Equinix Canada-wide engineering services",
+    "https://quasarcg.com/mission-critical/equinix",
+    null,
+    [
+      [
+        "CL3",
+        "Quasar Consulting Group",
+        "Engineering consultant",
+        "Quasar lists upgrade engineering at CL3 in 2024."
+      ],
+      [
+        "MT1",
+        "Quasar Consulting Group",
+        "Engineering consultant",
+        "Quasar lists upgrade engineering at MT1 in 2023."
+      ],
+      [
+        "MT2",
+        "Quasar Consulting Group",
+        "Engineering consultant",
+        "Quasar lists upgrade engineering at MT2 in 2024."
+      ],
+      [
+        "TR5",
+        "Quasar Consulting Group",
+        "Engineering consultant",
+        "Quasar lists upgrade engineering at TR5 in 2025."
+      ]
+    ]
+  ],
+  [
+    "phs",
+    "PHS Canada",
+    "Projects – Equinix TR6-2",
+    "https://phscanada.ca/projects/",
+    null,
+    [
+      [
+        "TR6",
+        "PHS Canada",
+        "Controls contractor",
+        "PHS Canada identifies its installation and integration work on the TR6-2 expansion."
+      ]
+    ]
+  ],
+  [
+    "office21",
+    "Daily Commercial News",
+    "Certificate of Substantial Performance F9-30377",
+    "https://canada.constructconnect.com/dcn/certificates-and-notices/46D0C7E9-D52E-44AB-9674-3CD897D3651F",
+    "2021-12-20",
+    [
+      [
+        "TR7",
+        "mform Construction Group",
+        "Renovation contractor",
+        "Office renovation only. The certificate records substantial performance on December 6, 2021.",
+        "2021-12-06"
+      ],
+      [
+        "TR7",
+        "Gensler",
+        "Payment certifier",
+        "Payment certification for the office renovation only."
+      ]
+    ]
+  ],
+  [
+    "office23",
+    "Daily Commercial News",
+    "Certificate of Substantial Performance F9-56865",
+    "https://canada.constructconnect.com/dcn/certificates-and-notices/D2A30018-A757-41A3-B395-F2AD906ED9C9",
+    "2023-04-26",
+    [
+      [
+        "TR7",
+        "EllisDon",
+        "Renovation contractor",
+        "The certificate names EllisDon Corporation for an office fit-out, substantially performed March 8, 2023.",
+        "2023-03-08"
+      ]
+    ]
+  ],
+  [
+    "lewis",
+    "Lewis",
+    "Van4 Data Center",
+    "https://lewisbuilds.com/projects/van-4-data-center/",
+    null,
+    [
+      [
+        "VAN4",
+        "Lewis",
+        "Construction contractor",
+        "Lewis reports completing an adaptive reuse project for Cologix."
+      ]
+    ]
+  ],
+  [
+    "mott",
+    "Vancouver Regional Construction Association",
+    "37th Annual Awards of Excellence winners",
+    "https://vrca.ca/news/meet-the-winners-vrca-celebrates-construction-excellence-at-37th-annual-gala/",
+    "2026-10-19",
+    [
+      [
+        "VAN4",
+        "Mott Electric",
+        "Electrical contractor",
+        "VRCA recognized Mott Electric for the VAN4 master plan. The award category is not an exact contract value."
+      ]
+    ]
+  ],
+  [
+    "affinity",
+    "Affinity Firestop Consultants",
+    "MTS EPIC Data Centre",
+    "https://www.affinityfirestop.com/mts-epic-data-centre",
+    null,
+    [
+      [
+        "EPIC-WPG",
+        "Affinity Firestop Consultants",
+        "Inspection consultant",
+        "The consultant reports inspection services at MTS EPIC."
+      ],
+      [
+        "EPIC-WPG",
+        "Number TEN Architectural Group",
+        "Architectural consultant",
+        "The inspection portfolio lists Number TEN among the consultants."
+      ]
+    ]
+  ]
+]
