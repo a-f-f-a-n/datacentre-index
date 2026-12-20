@@ -1,0 +1,6 @@
+# Phase 1 • 20 December 2026
+- Implemented SQLAlchemy Core schema, Alembic baseline, transactional seed, FastAPI list and evidence detail, filters, pagination and publication cutoff.
+- SQLite migration and four local tests passed. PostGIS and Compose require separate verification. CI template in docs/github-actions.yml.example covers both engines. To activate it, publish as .github/workflows/test.yml with workflow permission.
+- 15 developments, 3 companies, 18 evidence entries, 5 primary releases across six provinces. Concentrated in one operator's historical portfolio. No verified contractors, coordinates or phase-level investment totals yet.
+- Next steps include PostGIS validation, independently sourced geographic points and Phase 2 map. No frontend screenshots yet. See DEVELOPMENT.md for remaining milestones.
+

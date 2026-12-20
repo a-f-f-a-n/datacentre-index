@@ -1,0 +1,10 @@
+# Primary publications
+Reviewed 2026-12-20. Metadata is in [sources.json](../backend/app/sources.json).
+
+- 2020-10-01 [Equinix Completes US$780 Million Acquisition of 13 Bell Data Centers in Canada - Oct 1, 2020](https://newsroom.equinix.com/2020-10-01-Equinix-Completes-US-780-Million-Acquisition-of-13-Bell-Data-Centers-in-Canada)
+- 2015-04-16 [Equinix Expands in Toronto to Serve Growing Demand for Interconnection - Apr 16, 2015](https://newsroom.equinix.com/2015-04-16-Equinix-Expands-in-Toronto-to-Serve-Growing-Demand-for-Interconnection%2C1)
+- 2022-02-23 [Cologix and CIM Group Announce Joint Venture to Develop TOR4 Scalelogix Data Center - Cologix](https://cologix.com/news/cologix-and-cim-group-announce-joint-venture-to-develop-tor4-scalelogix-data-center/)
+- 2023-10-25 [Cologix and CIM Group Complete Scalelogix Data Center in Toronto - Cologix](https://cologix.com/news/cologix-cim-group-complete-scalelogix-data-center-toronto/)
+- 2025-09-18 [Cologix Expands Investment in Toronto with Acquisition of CIM Group’s interest in TOR4 and Strategic Facility Acquisition of CIM Group’s 105 Clegg Data Center - Cologix](https://cologix.com/news/cologix-expands-investment-in-toronto-with-acquisition-of-cim-groups-interest-in-tor4-and-strategic-facility-acquisition-of-cim-groups-105-clegg-data-center/)
+
+Fleet release covers 14 included operator records. Ottawa excluded due to footnotes 1 and 3. TR2 has separate opening evidence. TOR4 has three releases. Future research should cross-check municipal permits, provincial assessments, contractor portfolios and public geographic reference points from [Statistics Canada](https://www150.statcan.gc.ca/n1/pub/92-150-g/92-150-g2016001-eng.htm).

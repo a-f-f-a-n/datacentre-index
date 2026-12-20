@@ -1,0 +1,22 @@
+services:
+  db:
+    image: postgis/postgis:16-3.5
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set a hex password in .env}
+      POSTGRES_DB: datacentre
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres", "-d", "datacentre"]
+      interval: 5s
+      retries: 15
+  api:
+    build: backend
+    environment:
+      DATABASE_URL: postgresql+psycopg://postgres:${POSTGRES_PASSWORD}@db/datacentre
+    ports: ["127.0.0.1:8000:8000"]
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  pgdata:
