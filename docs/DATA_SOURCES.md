@@ -8,3 +8,9 @@ Reviewed 2026-12-20. Metadata is in [sources.json](../backend/app/sources.json).
 - 2025-09-18 [Cologix Expands Investment in Toronto with Acquisition of CIM Group’s interest in TOR4 and Strategic Facility Acquisition of CIM Group’s 105 Clegg Data Center - Cologix](https://cologix.com/news/cologix-expands-investment-in-toronto-with-acquisition-of-cim-groups-interest-in-tor4-and-strategic-facility-acquisition-of-cim-groups-105-clegg-data-center/)
 
 Fleet release covers 14 included operator records. Ottawa excluded due to footnotes 1 and 3. TR2 has separate opening evidence. TOR4 has three releases. Future research should cross-check municipal permits, provincial assessments, contractor portfolios and public geographic reference points from [Statistics Canada](https://www150.statcan.gc.ca/n1/pub/92-150-g/92-150-g2016001-eng.htm).
+
+## Expanded catalogue
+- [EllisDon portfolio](https://www.ellisdon.com/project/equinix-data-center-upgrade) identifies CL3, TR2 and KA1. Only commercial project involvement is retained.
+- Cologix market listings for [Montréal](https://www.cologix.com/data-centers/montreal/), [Vancouver](https://cologix.com/data-centers/vancouver/) and [Toronto](https://cologix.com/data-centers/toronto/) add 21 distinct operator IDs. TOR4 already has dated evidence. Count IDs as facility records, never as independently verified buildings.
+- [Equinix MT2](https://investor.equinix.com/news-events/press-releases/detail/998/equinix-expands-in-montreal-to-support-growing-financial) gives a half-year opening estimate. Actual completion remains unknown in this catalogue.
+- Undated records use the observation cutoff of 2026-12-20. Migration 0002 stores this cutoff as known_by and distinguishes whether publication is known.

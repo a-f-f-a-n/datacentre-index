@@ -62,6 +62,32 @@ def seed(db):
     for site in ["KA1", "CL3", "TR2"]:
         evidence(site, "ellisdon", f"EllisDon identifies upgrade work at Equinix {site}.",
                  "Construction contractor", ["EllisDon"], "Upgrade portfolio")
+    directories = [
+        ("Montreal", "MTL1 MTL2 MTL3 MTL4 MTL5 MTL6 MTL7 MTL8 MTL9 MTL10 MTL11 MTL12",
+         "https://www.cologix.com/data-centers/montreal/", "Colocation Data Center Montréal"),
+        ("Vancouver", "VAN1 VAN2 VAN3 VAN4 VAN5", "https://cologix.com/data-centers/vancouver/",
+         "Vancouver Colocation Data Centers & Carrier Hotel Access"),
+        ("Toronto", "TOR1 TOR2 TOR3 TOR5", "https://cologix.com/data-centers/toronto/",
+         "Toronto Data Centers"),
+    ]
+    for market, listings, url, title in directories:
+        source = "cologix-" + market.lower()
+        add(s.sources, source, title=title, publisher="Cologix", url=url,
+            published=date(2026, 12, 20), publication_known=False,
+            retrieved=date(2026, 12, 20), kind="Operator directory")
+        for code in listings.split():
+            add(s.projects, code, name="Cologix " + code, location=market)
+            evidence(code, source, f"Cologix lists {code} in its {market} market directory.",
+                     "Operator", ["Cologix"], status="Unknown")
+    add(s.sources, "mt2-release", publisher="Equinix",
+        title="Equinix Expands in Montreal to Support Growing Financial Services, Gaming, Aerospace Sectors",
+        url="https://investor.equinix.com/news-events/press-releases/detail/998/equinix-expands-in-montreal-to-support-growing-financial",
+        published=date(2023, 4, 5), retrieved=date(2026, 12, 20), kind="Press release")
+    add(s.projects, "MT2", name="Equinix MT2", location="Montreal")
+    evidence("MT2", "mt2-release", "Equinix announced MT2 with opening expected in the second half of 2023.",
+             "Developer", ["Equinix"], "Project announcement", "Announced")
+    add(s.completion_estimates, "MT2-original", claim="MT2-mt2-release", estimate="2023-H2",
+        precision="half-year")
     add(s.locations, "Markham", region="Ontario", metro="Toronto", city="Markham", accuracy="City")
     add(s.projects, "TOR4", name="Cologix TOR4", location="Markham")
     venture = ["Cologix", "CIM Group"]

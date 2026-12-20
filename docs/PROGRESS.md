@@ -25,3 +25,6 @@ Watchlists are stored in the browser. Set ADMIN_TOKEN in the API environment to 
 
 ## Phase 8
 Ten backend tests and three Playwright tests passed. Use npm test with Chromium installed from frontend on Windows. See docs/BENCHMARKS.md for local timings. Large-scale performance, PostGIS deployment and broader coverage remain unverified.
+
+## Phase 8.1
+Run python -m app.seed again to load 37 facilities, 4 companies and 10 sources. The 21 additional directory listings have unknown lifecycle status. MT2 preserves the original half-year estimate. Eleven backend and three browser tests passed.

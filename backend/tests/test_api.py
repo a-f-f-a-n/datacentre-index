@@ -24,7 +24,7 @@ def api(tmp_path_factory):
 
 
 def test_search_and_reseed(api):
-    assert api.get("/projects").json()["total"] == 15
+    assert api.get("/projects").json()["total"] == 37
     result = api.get("/projects?region=Ontario&q=Equinix&limit=2").json()
     assert result["total"] == 6 and len(result["items"]) == 2
     assert api.get("/projects?limit=101").status_code == 422
@@ -42,7 +42,7 @@ def test_knowledge(api):
 
 
 def test_evidence(api):
-    for project in api.get("/projects").json()["items"]:
+    for project in api.get("/projects?limit=100").json()["items"]:
         rows = api.get("/projects/" + project["id"]).json()["history"]
         assert rows and all(r["url"].startswith("https://") and r["summary"] for r in rows)
 
@@ -73,3 +73,9 @@ def test_undated(api):
     assert rows[-1]["published"] is None
     assert rows[-1]["known_by"] == "2026-12-20"
     assert len(api.get("/projects/KA1?as_of=2026-12-19").json()["history"]) == 1
+
+
+def test_partial_estimate_and_market_listings(api):
+    assert api.get("/projects/MT2?as_of=2023-04-04").status_code == 404
+    assert api.get("/projects/MT2").json()["estimates"][0]["estimate"] == "2023-H2"
+    assert api.get("/projects/VAN5").json()["last_reported_status"] == "Unknown"

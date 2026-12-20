@@ -7,6 +7,7 @@ from app.current import claims, links, sources, metadata
 def shift(first: str, last: str):
     """Compare estimates only at matching precision."""
     for pattern, factor, unit in [(r"(\d{4})", 1, "years"),
+                                  (r"(\d{4})-H([12])", 2, "half-years"),
                                   (r"(\d{4})-Q([1-4])", 4, "quarters"),
                                   (r"(\d{4})-(0[1-9]|1[0-2])", 12, "months")]:
         a, b = re.fullmatch(pattern, first), re.fullmatch(pattern, last)
