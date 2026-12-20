@@ -10,3 +10,6 @@ Run npm ci and npm run dev in frontend alongside the API. Search, select a marke
 
 ## Phase 3
 Profiles separate publication and event dates. Compare matching date precisions only. No sourced estimate revisions in the seed. Gantt and conflict handling pending. Five Python tests passed.
+
+## Phase 4
+Use Relationships to filter by role, inspect historical links, open sources and export PNG. Six API and calculation tests passed. Contractor sourcing and comparison still pending.

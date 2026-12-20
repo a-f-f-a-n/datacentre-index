@@ -1,13 +1,15 @@
 import {useState,useEffect,useCallback,lazy,Suspense} from 'react'
 import {createRoot} from 'react-dom/client'
 import {Layers,Search,Sun,Moon,X,PanelLeft,MapPin,ExternalLink,ArrowUpRight} from 'lucide-react'
-import {catalogue,place,type Detail,type Project} from './data'
+import {catalogue,place,type Edge,type Detail,type Project} from './data'
 import './style.css'
+const Graph=lazy(()=>import('./Graph'))
 const Atlas=lazy(()=>import('./Atlas').then(m=>({default:m.Atlas})))
 const params=new URLSearchParams(location.search)
 const today=new Date().toISOString().slice(0,10)
 function App(){
  const [rows,setRows]=useState<Project[]>([]),[error,fail]=useState(''),[loading,busy]=useState(true)
+ const [edges,setEdges]=useState<Edge[]>([])
  const [date,setDate]=useState(params.get('date')||today)
  const [q,search]=useState(params.get('q')||''),[region,filter]=useState(params.get('region')||''),[status,setStatus]=useState(params.get('status')||'')
  const [light,toggle]=useState(localStorage.theme==='light'),[side,show]=useState(innerWidth>700)
@@ -26,7 +28,8 @@ function App(){
  useEffect(()=>{
   const controller=new AbortController()
   busy(true);fail('');setRows([])
-  catalogue(date,controller.signal).then(setRows).catch(()=>{if(!controller.signal.aborted)fail('Could not load projects. Check the API connection.')}).finally(()=>{if(!controller.signal.aborted)busy(false)})
+  setEdges([])
+  Promise.all([catalogue(date,controller.signal),fetch('/api/relationships?as_of='+date,{signal:controller.signal}).then(r=>r.json())]).then(([projects,links])=>{setRows(projects);setEdges(links)}).catch(()=>{if(!controller.signal.aborted)fail('Could not load projects. Check the API connection.')}).finally(()=>{if(!controller.signal.aborted)busy(false)})
   return ()=>controller.abort()
  },[date])
  useEffect(()=>{
@@ -36,7 +39,7 @@ function App(){
   fetch('/api/projects/'+encodeURIComponent(code)+'?as_of='+date,{signal:controller.signal}).then(r=>r.ok?r.json():null).then(setDetail).catch(()=>{})
   return ()=>controller.abort()
  },[code,date])
- const results=rows.filter(p=>(!region||region===p.region)&&(!status||status===p.last_reported_status)&&[p.name,p.region,place(p),p.metro,'Canada'].join(' ').toLowerCase().includes(q.trim().toLowerCase()))
+ const results=rows.filter(p=>(!region||region===p.region)&&(!status||status===p.last_reported_status)&&[p.name,p.region,place(p),p.metro,'Canada',...edges.filter(e=>e.project===p.id).map(e=>e.company)].join(' ').toLowerCase().includes(q.trim().toLowerCase()))
  const list=<>{loading?'Loading catalogue…':error||(!results.length?'No matching developments':null)}
  {results.map(p=><button key={p.id} className={'row '+(code===p.id?'chosen':'')} onClick={()=>select(p)}>
  <i className={p.last_reported_status}/><div><b>{p.name}</b><small>{place(p)} · {p.region}</small></div><small>{p.last_reported_status}</small><ArrowUpRight/></button>)}</>
@@ -45,13 +48,13 @@ function App(){
  <label><Search/><input type="search" placeholder="Search projects, cities, provinces…" value={q} onChange={e=>search(e.target.value)}/></label>
  <button title="Switch theme" onClick={()=>toggle(!light)}>{light?<Moon/>:<Sun/>}</button></header>
  <nav><button title="Toggle filters" onClick={()=>show(!side)}><PanelLeft/></button>
- {['Map','Developments'].map(v=><button key={v} className={v===view?'active':''} onClick={()=>open(v)}>{v}</button>)}
+ {['Map','Developments','Relationships'].map(v=><button key={v} className={v===view?'active':''} onClick={()=>open(v)}>{v}</button>)}
  <small>CANADA</small></nav>
  <section>{side&&<aside><h2>Filters<button onClick={()=>{filter('');setStatus('');search('')}}>Reset</button></h2>
  <select aria-label="Province" value={region} onChange={e=>filter(e.target.value)}><option value="">All provinces</option>{[...new Set(rows.map(p=>p.region))].sort().map(r=><option key={r}>{r}</option>)}</select>
  <select aria-label="Status" value={status} onChange={e=>setStatus(e.target.value)}><option value="">All reported statuses</option>{[...new Set(rows.map(p=>p.last_reported_status))].map(s=><option key={s}>{s}</option>)}</select>
  <h2>Developments <span>{results.length}</span></h2>{list}</aside>}
- <article><Suspense fallback="Loading…">{view==='Map'?<Atlas rows={results} light={light} select={select}/>:<div className="sheet"><h1>Developments</h1>{list}</div>}</Suspense></article>
+ <article><Suspense fallback="Loading…">{view==='Relationships'?<Graph rows={results} edges={edges} select={select}/>:view==='Map'?<Atlas rows={results} light={light} select={select}/>:<div className="sheet"><h1>Developments</h1>{list}</div>}</Suspense></article>
  {code&&<aside className="profile"><h2>Development · {code}<button title="Close" onClick={()=>location.hash=''}><X/></button></h2>
  {detail?<><h1>{detail.name}</h1><small><MapPin/> {place(detail)} · {detail.region} · {detail.accuracy} precision</small>
  <h2>Last reported <span>{detail.last_reported_status}</span></h2>

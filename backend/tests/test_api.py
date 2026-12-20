@@ -52,3 +52,9 @@ def test_orphan_rejected(api):
     from app.schema_v1 import links
     with pytest.raises(sa.exc.IntegrityError), engine.begin() as conn:
         conn.execute(links.insert().values(id="invalid", claim="missing", source="fleet"))
+
+
+def test_relationships(api):
+    early = api.get("/relationships?as_of=2022-02-23").json()
+    assert {e["company"] for e in early if e["project"] == "TOR4"} == {"CIM Group", "Cologix"}
+    assert not any(e["role"] == "Owner" for e in early)

@@ -60,3 +60,11 @@ def detail(code: str, as_of: date = date.max, db: Session = Depends(session)):
         if company:
             item["companies"].append({"name": company, "role": role})
     return {**project, **revisions(db, code, visible(as_of)), "history": list(history.values())}
+
+
+@app.get("/relationships")
+def relationships(as_of: date = date.max, db: Session = Depends(session)):
+    stmt = sa.select(c.c.project, partners.c.company, partners.c.role, sources.c.url).select_from(
+        partners.join(c).join(links).join(sources)
+    ).where(visible(as_of)).distinct()
+    return [dict(row) for row in db.execute(stmt).mappings()]
