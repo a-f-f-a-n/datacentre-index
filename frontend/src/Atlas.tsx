@@ -80,6 +80,8 @@ function labelOverview(m: Map, markers: Marker[]) {
     }
   }
   const points = markers.map((marker) => m.project(marker.getLngLat()));
+  const measure = document.createElement("canvas").getContext("2d");
+  if (measure) measure.font = '600 11px "Inter Variable", sans-serif';
   const used: { x: number; y: number; w: number }[] = [];
   const { clientWidth, clientHeight } = m.getContainer();
   markers.forEach((marker, i) => {
@@ -87,23 +89,44 @@ function labelOverview(m: Map, markers: Marker[]) {
     delete el.dataset.caption;
     const name = el.dataset.city;
     if (!name || visible.has(normalize(name))) return;
-    const { x, y } = points[i],
-      w = 4 * name.length + 5;
-    if (x < w || x + w > clientWidth || y < 40 || y > clientHeight - 30) return;
-    const offset = [21, -21].find(
-      (d) =>
+    const { x, y } = points[i];
+    if (x < 0 || x > clientWidth || y < 0 || y > clientHeight) return;
+    const w =
+      Math.ceil((measure?.measureText(name).width ?? name.length * 7) / 2) + 4;
+    // A neighbouring pin can block both vertical slots along a coastline.
+    const candidates = [
+      [0, 21],
+      [0, -21],
+      [w + 12, 0],
+      [-w - 12, 0],
+      [-w, -21],
+      [w, -21],
+      [-w, 21],
+      [w, 21],
+    ];
+    const slot = candidates.find(([dx, dy]) => {
+      const cx = x + dx,
+        cy = y + dy;
+      return (
+        cx >= w &&
+        cx + w <= clientWidth &&
+        cy >= 12 &&
+        cy <= clientHeight - 30 &&
         !points.some(
-          (p) => Math.abs(p.x - x) < w + 10 && Math.abs(p.y - y - d) < 19,
+          (p) => Math.abs(p.x - cx) < w + 10 && Math.abs(p.y - cy) < 19,
         ) &&
         !used.some(
-          (p) => Math.abs(p.x - x) < w + p.w && Math.abs(p.y - y - d) < 17,
-        ),
-    );
-    if (!offset) return;
+          (p) => Math.abs(p.x - cx) < w + p.w && Math.abs(p.y - cy) < 17,
+        )
+      );
+    });
+    if (!slot) return;
+    const [dx, dy] = slot;
     el.dataset.caption = name;
-    el.style.setProperty("--shift", offset + "px");
+    el.style.setProperty("--label-x", dx + "px");
+    el.style.setProperty("--label-y", dy + "px");
+    used.push({ x: x + dx, y: y + dy, w });
     visible.add(normalize(name));
-    used.push({ x, y: y + offset, w });
   });
 }
 function groups(m: Map, rows: Project[]) {
@@ -326,11 +349,11 @@ export function Atlas({
         };
         return new Marker({ element: el }).setLngLat(pos).addTo(m);
       });
+      labelOverview(m, markers);
     }
     const label = () => labelOverview(m, markers);
     const dismiss = () => popup.remove();
     draw();
-    label();
     m.on("idle", label);
     m.on("moveend", draw);
     m.on("click", dismiss);

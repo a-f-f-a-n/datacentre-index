@@ -455,7 +455,11 @@ footer input[type="date"] {
   content: attr(data-caption);
   position: absolute;
   top: 50%;
-  transform: translateY(calc(-50% + var(--shift)));
+  left: 50%;
+  transform: translate(
+    calc(-50% + var(--label-x)),
+    calc(-50% + var(--label-y))
+  );
   color: #152436;
   font:
     600 11px "Inter Variable",

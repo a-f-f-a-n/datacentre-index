@@ -88,3 +88,6 @@ Use the two header buttons to toggle navigation and results independently. Escap
 
 ## Regional map labels
 Hover or focus a group for its main city and development count. Zoom in for municipality names and click through to street information. Overview labels fill gaps in the basemap. Map navigation is bounded to the Canada and US region.
+
+## Compact map labels
+Overview captions use measured widths and eight possible positions around each marker. The compact browser test covers Saint John, Quebec City, Rimouski and Montreal at 885 by 589 pixels.

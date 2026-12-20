@@ -162,3 +162,27 @@ test("zooming out stays in the Canada and US region", async ({ page }) => {
   expect(box[2]).toBeLessThanOrEqual(-50.99);
   expect(box[3]).toBeLessThanOrEqual(84.01);
 });
+
+test("compact overview keeps both eastern city labels clear of adjacent pins", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 885, height: 589 });
+  await page.route("https://tiles.openfreemap.org/**", (route) =>
+    route.abort(),
+  );
+  await page.goto("/?date=2026-12-20");
+  await page.getByTitle("Hide results").click();
+  await page.mouse.move(0, 0);
+  await expect(page.locator(".warning")).toBeVisible();
+  await page.mouse.move(470,290);
+  await page.mouse.wheel(0,75);
+  await page.mouse.move(0,0);
+  await page.waitForTimeout(650);
+  for (const city of ["Saint John", "Quebec City", "Rimouski", "Montreal"]) {
+    const pin = page.locator('.pin[data-city="' + city + '"]');
+    await expect
+      .soft(pin)
+      .toHaveAttribute("data-caption", city, { timeout: 1500 });
+  }
+  await page.screenshot({ path: "test-results/compact.png" });
+});
