@@ -46,9 +46,65 @@ function position(p: Project): Position {
     ? [p.longitude, p.latitude]
     : points[place(p)];
 }
-function sharedAddress(items: Project[]) {
-  const first = items[0].street;
-  return first && items.every((p) => p.street === first) ? first : "";
+// Use the most represented metro for a regional group, then the specific city
+// once the group separates into individual municipalities.
+function groupName(items: Project[]) {
+  const cities = new Set(items.map(place));
+  if (cities.size === 1) return place(items[0]);
+  const weights = new globalThis.Map<string, number>();
+  for (const item of items) {
+    const name = item.metro || place(item);
+    weights.set(name, (weights.get(name) || 0) + (item.weight || 1));
+  }
+  return [...weights].sort((a, b) => b[1] - a[1])[0][0];
+}
+
+function normalize(name: string) {
+  return name
+    .normalize("NFD")
+    .replace(/\p{M}/gu, "")
+    .toLowerCase()
+    .replace(/ city$/, "");
+}
+
+// Fill gaps in the basemap's place labels without printing the same city twice.
+function labelOverview(m: Map, markers: Marker[]) {
+  if (m.getZoom() >= 6) return;
+  const visible = new Set<string>();
+  if (m.isStyleLoaded()) {
+    for (const f of m.queryRenderedFeatures()) {
+      if (f.sourceLayer !== "place" || f.layer.type !== "symbol") continue;
+      for (const key of ["name", "name:en", "name_en"]) {
+        if (f.properties[key]) visible.add(normalize(f.properties[key]));
+      }
+    }
+  }
+  const points = markers.map((marker) => m.project(marker.getLngLat()));
+  const used: { x: number; y: number; w: number }[] = [];
+  const { clientWidth, clientHeight } = m.getContainer();
+  markers.forEach((marker, i) => {
+    const el = marker.getElement();
+    delete el.dataset.caption;
+    const name = el.dataset.city;
+    if (!name || visible.has(normalize(name))) return;
+    const { x, y } = points[i],
+      w = 4 * name.length + 5;
+    if (x < w || x + w > clientWidth || y < 40 || y > clientHeight - 30) return;
+    const offset = [21, -21].find(
+      (d) =>
+        !points.some(
+          (p) => Math.abs(p.x - x) < w + 10 && Math.abs(p.y - y - d) < 19,
+        ) &&
+        !used.some(
+          (p) => Math.abs(p.x - x) < w + p.w && Math.abs(p.y - y - d) < 17,
+        ),
+    );
+    if (!offset) return;
+    el.dataset.caption = name;
+    el.style.setProperty("--shift", offset + "px");
+    visible.add(normalize(name));
+    used.push({ x, y: y + offset, w });
+  });
 }
 function groups(m: Map, rows: Project[]) {
   const clusters: { pos: Position; items: Project[]; box: LngLatBounds }[] = [];
@@ -93,7 +149,10 @@ export function Atlas({
       container: container.current!,
       renderWorldCopies: false,
       maxZoom: 18,
-      minZoom: 1,
+      maxBounds: [
+        [-170, 23],
+        [-51, 84],
+      ],
       bounds: canada,
       fitBoundsOptions: { padding: 32 },
       style: offline,
@@ -137,7 +196,29 @@ export function Atlas({
         if (!r.ok) throw Error();
         return r.json();
       })
-      .then((spec) => {
+      .then((spec: StyleSpecification) => {
+        // Reserve space above each city for the label while pins are clustered.
+        for (const layer of spec.layers) {
+          if (layer.type !== "symbol" || !/^(label|place)_city/.test(layer.id))
+            continue;
+          const offset = layer.layout?.["text-offset"];
+          if (
+            !Array.isArray(offset) ||
+            typeof offset[0] !== "number" ||
+            typeof offset[1] !== "number"
+          )
+            continue;
+          layer.layout = {
+            ...layer.layout,
+            "text-offset": [
+              "step",
+              ["zoom"],
+              ["literal", [0, -1.15]],
+              6,
+              ["literal", offset],
+            ],
+          };
+        }
         if (!controller.signal.aborted) m.setStyle(spec, { diff: false });
       })
       .catch(() => {
@@ -184,22 +265,28 @@ export function Atlas({
           (items.some((p) => p.id === selected?.id) ? "selected" : "");
         el.style.minWidth = count > 99 ? "29px" : "";
         el.textContent = count === 1 ? "" : String(count);
-        el.title =
-          count > items.length
-            ? count + " developments · Zoom to filter"
-            : items
-                .map((p) => (p.street || place(p)) + " · " + p.name)
-                .join(", ");
-        el.setAttribute("aria-label", el.title);
-
+        const city = groupName(items);
+        const summary =
+          city +
+          " · " +
+          (count === 1 ? items[0].name : count + " developments");
+        const aggregate = count > items.length;
         const tooltip = document.createElement("span");
-        tooltip.dataset.label =
-          count > items.length
-            ? "Zoom to filter"
-            : count === 1
-              ? items[0].name
-              : sharedAddress(items) ||
-                count + " developments · Shift-click to list";
+        tooltip.dataset.label = summary;
+        el.setAttribute(
+          "aria-label",
+          summary + (aggregate ? " · Zoom to filter" : ""),
+        );
+        if (!aggregate) el.dataset.city = city;
+        el.dataset.projects = items.map((p) => p.id).join(" ");
+        const screen = m.project(pos);
+        if (screen.x < 120) tooltip.className = "align-left";
+        else if (screen.x > m.getContainer().clientWidth - 120)
+          tooltip.className = "align-right";
+        if (screen.y < 60) {
+          tooltip.style.top = "calc(100% + 7px)";
+          tooltip.style.bottom = "auto";
+        }
         el.append(tooltip);
         function choose() {
           const menu = document.createElement("div");
@@ -240,12 +327,16 @@ export function Atlas({
         return new Marker({ element: el }).setLngLat(pos).addTo(m);
       });
     }
+    const label = () => labelOverview(m, markers);
     const dismiss = () => popup.remove();
     draw();
+    label();
+    m.on("idle", label);
     m.on("moveend", draw);
     m.on("click", dismiss);
     m.on("movestart", dismiss);
     return () => {
+      m.off("idle", label);
       m.off("moveend", draw);
       m.off("click", dismiss);
       m.off("movestart", dismiss);

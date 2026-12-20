@@ -31,7 +31,7 @@ test('large map, second page, filter, detail and return',async({page})=>{
  await page.getByTitle('Close',{exact:true}).click()
  await page.getByLabel('Global search').fill('')
  await expect(page.locator('.row')).toHaveCount(100,{timeout:20000})
- const group=page.locator('.pin[title*="Zoom to filter"]').first()
+ const group=page.locator('.pin[aria-label*="Zoom to filter"]').first()
  await expect(group).toBeVisible()
  await group.click()
  await expect(page.getByLabel('Search visible map')).toBeChecked()

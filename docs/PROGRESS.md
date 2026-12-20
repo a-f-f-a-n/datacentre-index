@@ -85,3 +85,6 @@ Public addresses for 38 projects are sourced in backend/app/addresses.json. Coor
 
 ## Map workspace
 Use the two header buttons to toggle navigation and results independently. Escape closes a profile. Choose Streets, Light or Dark in the map. Click counts to zoom, or Shift-click to list individual projects in a local group. Shared addresses offer a project chooser. The Alberta registry locates CAL-3 in Rocky View County. See docs/DATA_SOURCES.md for precision limits.
+
+## Regional map labels
+Hover or focus a group for its main city and development count. Zoom in for municipality names and click through to street information. Overview labels fill gaps in the basemap. Map navigation is bounded to the Canada and US region.

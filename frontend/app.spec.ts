@@ -108,23 +108,57 @@ test("tray persistence, Toronto drill-down and shared addresses", async ({
   await expect(page.locator("nav,aside")).toHaveCount(0);
   await page.getByTitle("Show navigation").click();
   await page.getByTitle("Show results").click();
-  const toronto = page.locator('.pin[title*="151 Front"]');
+  const toronto = page.locator('.pin[data-projects~="TOR1"]');
   await expect(toronto).toBeVisible();
+  await toronto.hover();
+  await expect(toronto.locator("span")).toHaveAttribute(
+    "data-label",
+    /^Toronto · \d+ developments$/,
+  );
+  await expect(toronto).not.toHaveAttribute("title");
+  await page.mouse.move(0, 0);
   await page.waitForTimeout(8500);
   await page.screenshot({ path: "test-results/national.png" });
   await toronto.click();
-  await expect(toronto).not.toHaveAttribute("title", /Clegg/);
+  await expect(toronto).not.toHaveAttribute("data-projects", /TOR4/);
   await toronto.click();
-  await expect(page.locator('.pin[title*="905 King"]')).not.toHaveAttribute(
-    "title",
-    /151 Front/,
+  await expect(page.locator('.pin[data-projects~="TOR2"]')).not.toHaveAttribute(
+    "data-projects",
+    /TOR1/,
   );
   await page.waitForTimeout(6000);
   await page.screenshot({ path: "test-results/toronto.png" });
   if ((await toronto.textContent()) !== "2") await toronto.click();
   await expect(toronto).toHaveText("2");
+  await expect(toronto).toHaveAccessibleName("Toronto · 2 developments");
   await toronto.click();
   await expect(page.locator(".choices button")).toHaveCount(2);
   await page.locator(".choices button").first().click();
   await expect(page.locator(".profile")).toContainText("151 Front Street West");
+});
+
+test("zooming out stays in the Canada and US region", async ({ page }) => {
+  await page.route("https://tiles.openfreemap.org/**", (route) =>
+    route.abort(),
+  );
+  await page.goto("/?date=2026-12-20");
+  const group = page.locator('.pin[data-projects~="TOR1"]');
+  await expect(group).toHaveAttribute("data-caption", "Toronto");
+  const zoomOut = page.locator(".maplibregl-ctrl-zoom-out");
+  await zoomOut.click();
+  await page.waitForTimeout(600);
+  const request = page.waitForRequest(
+    (r) =>
+      r.url().includes("/api/explore?") &&
+      !!new URL(r.url()).searchParams.get("bbox"),
+  );
+  await page.getByLabel("Search visible map").check();
+  const box = new URL((await request).url()).searchParams
+    .get("bbox")!
+    .split(",")
+    .map(Number);
+  expect(box[0]).toBeGreaterThanOrEqual(-170.01);
+  expect(box[1]).toBeGreaterThanOrEqual(22.99);
+  expect(box[2]).toBeLessThanOrEqual(-50.99);
+  expect(box[3]).toBeLessThanOrEqual(84.01);
 });

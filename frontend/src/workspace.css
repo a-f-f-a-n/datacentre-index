@@ -451,3 +451,35 @@ footer input[type="date"] {
     inset: -6px;
   }
 }
+.pin[data-caption]:before {
+  content: attr(data-caption);
+  position: absolute;
+  top: 50%;
+  transform: translateY(calc(-50% + var(--shift)));
+  color: #152436;
+  font:
+    600 11px "Inter Variable",
+    sans-serif;
+  text-shadow:
+    0 0 3px white,
+    0 0 3px white,
+    0 0 3px white,
+    0 0 3px white;
+  pointer-events: none;
+  white-space: nowrap;
+}
+.pin[data-caption]:is(:hover, :focus-visible):before {
+  display: none;
+}
+.pin span {
+  width: max-content;
+  max-width: min(225px, 65vw);
+  white-space: normal;
+  line-height: 1.4;
+}
+.pin .align-left {
+  left: 0;
+}
+.pin .align-right {
+  right: 0;
+}
