@@ -1,4 +1,5 @@
 import {useEffect,useState} from 'react'
+import {scope} from './data'
 import type {Project,Edge} from './data'
 export type Report={project:string,summary:string,known_by:string,published:string|null,url:string,title:string,publisher:string,kind:string|null,event_date:string|null,capacity_scope:string|null,mw:number|null,basis:string|null,amount:number|null,currency:string|null,scope:string|null,status:string|null,id:string}
 export default function Research({view,rows,edges,date,select}:{view:string,rows:Project[],edges:Edge[],date:string,select:(p:Project)=>void}){
@@ -7,9 +8,10 @@ export default function Research({view,rows,edges,date,select}:{view:string,rows
  useEffect(()=>{
   const abort=new AbortController()
   load([]);fail(false)
-  fetch('/api/reports?as_of='+date,{signal:abort.signal}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(load).catch(()=>{if(!abort.signal.aborted)fail(true)})
+  if(!rows.length)return
+  fetch('/api/reports?as_of='+date+scope(rows),{signal:abort.signal}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(load).catch(()=>{if(!abort.signal.aborted)fail(true)})
   return ()=>abort.abort()
- },[date])
+ },[date,rows])
  const projects=new Map(rows.map(p=>[p.id,p]))
  const links=edges.filter(e=>projects.has(e.project))
  const firms=[...new Set(links.filter(e=>view!=='Contractors'||/contractor|engineering|construction manager/i.test(e.role)).map(e=>e.company))].sort()
@@ -47,7 +49,7 @@ export default function Research({view,rows,edges,date,select}:{view:string,rows
  <><h2>{view==='Investment'?'Original currencies · no conversion':'Evidence in reverse observation order'}</h2>
  {!feed.length&&'No matching disclosures.'}{feed.map(r=><div className="event" key={r.id+r.url}>
  <small>{r.known_by} · {r.kind||'Portfolio report'}</small>{link(r.project)}
- <p>{r.summary}</p>{r.amount!=null&&<b>{r.currency} {Number(r.amount).toLocaleString()} · {r.scope}</b>}
+ <p>{r.summary}</p>{r.amount!=null&&<b>{r.scope?.includes("lower bound")?"More than ":""}{r.currency} {Number(r.amount).toLocaleString()} · {r.scope}</b>}
  <a href={r.url} target="_blank" rel="noreferrer">{r.publisher} ↗</a></div>)}</>}
  </>}</div>
 }

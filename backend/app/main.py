@@ -10,6 +10,10 @@ from app.current import projects as p, locations as loc, claims as c, links, sou
 
 app = FastAPI(title="Datacentre Index", version="0.1")
 app.include_router(router)
+from app.explore import router as explorer
+from fastapi.middleware.gzip import GZipMiddleware
+app.include_router(explorer)
+app.add_middleware(GZipMiddleware, minimum_size=1200, compresslevel=4)
 verified = c.join(links).join(sources)
 evidence = verified.outerjoin(partners).outerjoin(events).outerjoin(statuses).outerjoin(capacity)
 
@@ -94,15 +98,17 @@ def redirects(db: Session = Depends(session)):
 
 
 @app.get("/relationships")
-def relationships(as_of: date = date.max, db: Session = Depends(session)):
+def relationships(ids: list[str] | None = Query(None), as_of: date = date.max, db: Session = Depends(session)):
     stmt = sa.select(c.c.project, partners.c.company, partners.c.role, sources.c.url, sources.c.published.label("known_by")).select_from(
         partners.join(c).join(links).join(sources)
     ).where(visible(as_of)).distinct()
+    if ids is not None:
+        stmt = stmt.where(c.c.project.in_(ids))
     return [dict(row) for row in db.execute(stmt).mappings()]
 
 
 @app.get("/reports")
-def reports(as_of: date = date.max, db: Session = Depends(session)):
+def reports(ids: list[str] | None = Query(None), as_of: date = date.max, db: Session = Depends(session)):
     from app.current import investments as inv
     stmt = sa.select(c.c.id, c.c.project, c.c.summary, c.c.event_date,
                      sources.c.published.label("known_by"),
@@ -112,4 +118,6 @@ def reports(as_of: date = date.max, db: Session = Depends(session)):
                      inv.c.amount, inv.c.currency, inv.c.scope
                      ).select_from(verified.outerjoin(events).outerjoin(statuses).outerjoin(capacity).outerjoin(inv)
                      ).where(visible(as_of), c.c.project.is_not(None)).order_by(sources.c.published.desc(), c.c.id)
+    if ids is not None:
+        stmt = stmt.where(c.c.project.in_(ids))
     return [dict(row) for row in db.execute(stmt).mappings()]

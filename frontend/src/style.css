@@ -66,3 +66,5 @@ summary{cursor:pointer;font-weight:600}
 .track i.forecast{background:#eda644}
 footer select{width:auto;margin:0}aside label{width:100%;margin:6px 0}footer{gap:10px}@media(max-width:800px){footer{padding:5px;max-height:108px}footer select{font-size:12px;padding:4px}}
 form label{justify-content:space-between;margin:6px 0;width:100%}form input{border:1px solid var(--line);width:65%;padding:4px}pre,.event{white-space:pre-wrap;overflow-wrap:anywhere}
+.finance .metrics b{font-size:19px}.finance progress{width:100%;accent-color:var(--accent);height:8px;margin:5px 0 12px}.finance summary{margin-bottom:10px}
+.pager,.scope{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px;padding:8px;background:var(--bg)}.pager button:disabled{opacity:.35}.scope{flex-wrap:wrap}

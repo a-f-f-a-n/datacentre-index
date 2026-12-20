@@ -6,6 +6,7 @@ test('map search, evidence and theme',async({page})=>{
  await page.waitForTimeout(1200)
  await page.screenshot({path:'test-results/atlas.png'})
  await page.getByLabel('Global search').fill('TOR4')
+ await expect(page.locator('.pin')).toHaveCount(1)
  await page.locator('.pin').first().click()
  await expect(page.locator('.profile')).toContainText('15 MW')
  await page.getByTitle('Close',{exact:true}).click()
@@ -54,4 +55,25 @@ test('research tabs and date-scoped investment',async({page})=>{
  await page.getByLabel('First company').selectOption('EllisDon')
  await page.getByLabel('Second company').selectOption('Equinix')
  await expect(page.locator('article')).toContainText('Shared developments · 4')
+})
+
+test('commitments exclude undisclosed values and honour dates',async({page})=>{
+ await page.goto('/?view=Analytics&date=2026-12-20')
+ await expect(page.locator('.finance')).toContainText('645,000,000',{timeout:15000})
+ await expect(page.locator('.finance')).toContainText('322,500,000')
+ await page.locator('input[type=date]').fill('2024-12-31')
+ await expect(page.locator('.finance')).toContainText('145,000,000')
+ await expect(page.locator('.finance')).not.toContainText('645,000,000')
+})
+
+test('contractor coverage and unknowns are distinct',async({page})=>{
+ await page.goto('/?view=Management&date=2026-12-20')
+ const management=page.locator('article')
+ await expect(management).toContainText('Contractor evidence · 9 of 45')
+ await expect(management).toContainText('2 with engineering only · 34 without either')
+ await management.getByText('Review documented scopes').click()
+ await expect(management).toContainText('TR5 · PCL Constructors Canada Inc. · General contractor')
+ const received=page.waitForEvent('download')
+ await management.getByText('Export visible coverage').click()
+ expect((await received).suggestedFilename()).toBe('contractor-coverage.csv')
 })

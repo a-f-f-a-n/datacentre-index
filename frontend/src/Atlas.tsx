@@ -6,7 +6,7 @@ import world from './north.json'
 import {place,points,type Project} from './data'
 
 const countries=feature(world as any,world.objects.countries as any)
-export function Atlas({rows,light,select,bounds}:{bounds:(v:string)=>void,rows:Project[],light:boolean,select:(p:Project)=>void}){
+export function Atlas({rows,light,select,bounds,zoomTo,drill}:{zoomTo:(n:number)=>void,drill:()=>void,bounds:(v:string)=>void,rows:Project[],light:boolean,select:(p:Project)=>void}){
  const container=useRef<HTMLDivElement>(null), map=useRef<Map|null>(null)
  useEffect(()=>{
   const m=new Map({container:container.current!,maxBounds:[[-165,18],[-38,81]],renderWorldCopies:false,maxZoom:10,
@@ -17,8 +17,9 @@ export function Atlas({rows,light,select,bounds}:{bounds:(v:string)=>void,rows:P
     {id:'border',source:'land',type:'line',paint:{'line-color':light?'#abc2ca':'#496173','line-width':1}}
    ]}})
   map.current=m
-  function report(){
+  function report(event?:unknown){
    const b=m.getBounds()
+   if(event)zoomTo(Math.max(0,Math.floor(m.getZoom())))
    bounds([b.getWest(),b.getSouth(),b.getEast(),b.getNorth()].map(n=>n.toFixed(5)).join(','))
   }
   m.on('moveend',report)
@@ -44,14 +45,21 @@ export function Atlas({rows,light,select,bounds}:{bounds:(v:string)=>void,rows:P
    markers=clusters.map(({pos,items})=>{
     const el=document.createElement('button')
     el.className='pin'
-    el.textContent=String(items.length)
-    el.title=items.map(p=>place(p)+' · '+p.name).join(', ')
+    const count=items.reduce((n,p)=>n+(p.weight||1),0)
+    el.textContent=String(count)
+    el.title=count>items.length?count+' developments · Zoom to filter':items.map(p=>place(p)+' · '+p.name).join(', ')
     const label=document.createElement('span')
     const names=[...new Set(items.map(place))]
-    label.textContent=names[0]+(names.length>1?' +'+(names.length-1):'')
+    label.textContent=count>items.length?'Zoom in':names[0]+(names.length>1?' +'+(names.length-1):'')
     if(names.includes('Montreal')||names.includes('Rimouski'))label.style.cssText='top:auto;bottom:36px'
     el.append(label)
     el.onclick=()=>{
+     if(count>items.length){
+      const box=items.map(r=>r.extent!).reduce(([a,b,c,d],[x,y,u,v])=>[Math.min(a,x),Math.min(b,y),Math.max(c,u),Math.max(d,v)] as [number,number,number,number])
+      m.fitBounds([[box[0]-.001,box[1]-.001],[box[2]+.001,box[3]+.001]],{padding:30,maxZoom:10,duration:250})
+      drill()
+      return
+     }
      if(items.length===1)return select(items[0])
      if(items.some(p=>place(p)!==place(items[0])))return m.easeTo({center:pos,zoom:m.getZoom()+2})
      const menu=document.createElement('div')

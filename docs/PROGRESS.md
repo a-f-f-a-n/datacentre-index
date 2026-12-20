@@ -76,3 +76,6 @@ Ten additional documents support sixteen historical role entries. Contractor or 
 
 ## Duplicate review
 Run migration 0004. Management includes normalized name candidates, reference counts and explicit confirmation. Back up before merging. Old IDs redirect, seeds resolve retained IDs and conflicting merges roll back. No production records merged. Nineteen tests passed on SQLite and PostGIS.
+
+## Phase financial and browser audit
+Run migrations and seed before starting the app. Analytics now compares disclosed project totals across all pages and excludes strict bounds. Management exports contractor coverage. Browser workloads use spatial bins and scoped reports. See docs/BENCHMARKS.md and docs/DATA_METHODOLOGY.md. All 23 SQLite and PostGIS tests, six catalogue browser tests, a separate 50,000-project Chromium scenario and the production build passed.

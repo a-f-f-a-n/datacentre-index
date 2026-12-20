@@ -1,5 +1,6 @@
 import {useEffect,useState} from 'react'
 import type {Report} from './Research'
+import {scope} from './data'
 import type {Edge,Project} from './data'
 
 export default function Watch({rows,edges,date,watch,toggle}:{rows:Project[],edges:Edge[],date:string,watch:string[],toggle:(key:string)=>void}){
@@ -9,9 +10,10 @@ export default function Watch({rows,edges,date,watch,toggle}:{rows:Project[],edg
  useEffect(()=>{
   const ctrl=new AbortController()
   set([]);fail(false)
-  fetch('/api/reports?as_of='+date,{signal:ctrl.signal}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(set).catch(()=>{if(!ctrl.signal.aborted)fail(true)})
+  if(!rows.length)return
+  fetch('/api/reports?as_of='+date+scope(rows),{signal:ctrl.signal}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(set).catch(()=>{if(!ctrl.signal.aborted)fail(true)})
   return ()=>ctrl.abort()
- },[date])
+ },[date,rows])
  const ids=new Set(rows.filter(p=>watch.includes(p.id)||watch.includes('Market · '+p.metro)||watch.includes('Province · '+p.region)).map(p=>p.id))
  const relevant=edges.filter(e=>watch.includes('Company · '+e.company))
  const feed=reports.filter(r=>ids.has(r.project)||relevant.some(e=>e.project===r.project&&e.url===r.url))

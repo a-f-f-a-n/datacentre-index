@@ -1,12 +1,14 @@
+import Finance from './Finance'
 import {useEffect,useRef,useState} from 'react'
 import {init,use} from 'echarts/core'
 import {BarChart} from 'echarts/charts'
 import {GridComponent,TooltipComponent,ToolboxComponent} from 'echarts/components'
 import {CanvasRenderer} from 'echarts/renderers'
 import type {Report} from './Research'
+import {scope} from './data'
 import type {Project,Edge} from './data'
 use([BarChart,GridComponent,TooltipComponent,ToolboxComponent,CanvasRenderer])
-export default function Analytics({rows,date,edges}:{rows:Project[],date:string,edges:Edge[]}){
+export default function Analytics({rows,date,edges,totals}:{totals:import("./Finance").Totals,rows:Project[],date:string,edges:Edge[]}){
  const ref=useRef<HTMLDivElement>(null)
  const [by,set]=useState('region')
  const [reports,load]=useState<Report[]>([])
@@ -14,9 +16,11 @@ export default function Analytics({rows,date,edges}:{rows:Project[],date:string,
  useEffect(()=>{
   const ctrl=new AbortController()
   load([]);fail(false)
-  fetch('/api/reports?as_of='+date,{signal:ctrl.signal}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(load).catch(()=>{if(!ctrl.signal.aborted)fail(true)})
+  if(!rows.length)return
+  fetch('/api/reports?as_of='+date+scope(rows),{signal:ctrl.signal}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(load).catch(()=>{if(!ctrl.signal.aborted)fail(true)})
   return ()=>ctrl.abort()
- },[date])
+ },[date,rows])
+ const financial=totals.CAD
  const ids=new Set(rows.map(p=>p.id))
  const used=new Set<string>()
  const currency=by==='cad'
@@ -27,13 +31,15 @@ export default function Analytics({rows,date,edges}:{rows:Project[],date:string,
   used.add(id)
   counts.set(group,(counts.get(group)||0)+value)
  }
- if(by==='region'||by==='last_reported_status'){
+ if(currency){
+  for(const [year,summary] of Object.entries(financial?.groups['Latest disclosure year']||{}))counts.set(year,Number(summary.amount))
+ }else if(by==='region'||by==='last_reported_status'){
   for(const p of rows)add(p.id,p[by]||'Unknown')
  }else if(by==='contractors'){
   for(const edge of edges)if(ids.has(edge.project)&&/contractor|construction manager/i.test(edge.role))add(edge.project+'|'+edge.company,edge.company)
  }else for(const r of reports){
   if(!ids.has(r.project))continue
-  if(currency&&r.scope==='Project'&&r.currency==='CAD'&&r.amount!=null&&r.published)add(r.project,r.published.slice(0,4),Number(r.amount))
+
   if(by==='power'&&r.mw!=null)add(r.project+'|'+r.capacity_scope+'|'+r.basis,r.capacity_scope+' · '+r.basis,Number(r.mw))
   if(by==='open'&&r.published&&r.kind?.startsWith('Opening'))add(r.project,r.published.slice(0,4))
   if(by==='announced'&&r.published&&r.kind==='Project announcement')add(r.project,r.published.slice(0,4))
@@ -47,12 +53,13 @@ export default function Analytics({rows,date,edges}:{rows:Project[],date:string,
   const observer=new ResizeObserver(()=>chart.resize())
   observer.observe(ref.current!)
   return ()=>{observer.disconnect();chart.dispose()}
- },[rows,by,reports,edges])
+ },[rows,by,reports,edges,financial])
  const csv=[['Group',label],...counts].map(row=>row.join(',')).join('\n')
  return <div className="sheet"><h1>Development activity</h1>
- <h2>{rows.length} distinct developments</h2>
+ <h2>{currency&&financial?financial.matched:rows.length} distinct developments</h2>
  <select value={by} onChange={e=>set(e.target.value as typeof by)}><option value="region">Province</option><option value="last_reported_status">Last reported status</option><option value="cad">Latest project commitments · CAD by publication year</option><option value="power">Latest capacity · MW by scope and basis</option><option value="announced">Project announcements by year</option><option value="open">Opening reports by year</option><option value="starts">Confirmed construction starts</option><option value="contractors">Project count by contractor</option></select>
- <small>{error?'Report service unavailable':used.size?used.size+' contributing records · '+label:'No matching disclosures'}</small>
+ <small>{error?'Report service unavailable':currency&&financial?financial.count+' contributing records · CAD · all pages':used.size?used.size+' contributing records · '+label:'No matching disclosures'}</small>
  <div ref={ref} style={{height:400,background:'#101923'}}/>
- <a download="activity.csv" href={'data:text/csv;charset=utf-8,'+encodeURIComponent(csv)}>Download CSV</a></div>
+ <a download="activity.csv" href={'data:text/csv;charset=utf-8,'+encodeURIComponent(csv)}>Download CSV</a>
+ {!error&&<Finance totals={totals} rows={rows} reports={reports}/>}</div>
 }

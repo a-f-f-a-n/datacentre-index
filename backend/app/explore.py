@@ -1,0 +1,115 @@
+"""Bounded map responses. One short-lived index per recent knowledge date."""
+from datetime import date
+from math import floor
+from threading import RLock
+from time import monotonic
+from typing import Literal
+from fastapi import APIRouter, Depends, HTTPException, Query
+import sqlalchemy as sa
+from sqlalchemy.orm import Session
+from app.db import session
+from app.finance import financials
+from app.current import projects as p, locations as loc, claims as c, links, sources, partners, statuses, companies
+
+router = APIRouter()
+_lock = RLock()
+_cache = {}
+
+
+@sa.event.listens_for(Session, "after_commit")
+def expire(session):
+    with _lock:
+        _cache.clear()
+
+
+def build(db, day, actual):
+    clock = sa.func.coalesce(c.c.event_date, sources.c.published) if actual else sources.c.published
+    valid = sa.and_(clock <= day, c.c.verification.in_(["Confirmed","Corroborated"]))
+    evidence = c.join(links).join(sources)
+    # Rank status evidence only, avoiding a join to every historical milestone.
+    latest = sa.select(c.c.project, statuses.c.status, sa.func.row_number().over(
+        partition_by=c.c.project, order_by=(clock.desc(), sources.c.published.desc(),c.c.id.desc())
+    ).label("rank")).select_from(statuses.join(c).join(links).join(sources)).where(valid).subquery()
+    has_evidence = sa.exists(sa.select(1).select_from(evidence).where(
+        c.c.project==p.c.id, valid).offset(0))
+    query = sa.select(p.c.id,p.c.name,loc.c.region,loc.c.metro,loc.c.city,loc.c.accuracy,
+        loc.c.longitude,loc.c.latitude,sa.func.coalesce(latest.c.status,"Unknown").label("last_reported_status")
+    ).select_from(p.join(loc).outerjoin(latest,sa.and_(latest.c.project==p.c.id,latest.c.rank==1))
+    ).where(sa.or_(latest.c.project.is_not(None),has_evidence)).order_by(p.c.name,p.c.id)
+    return [(dict(r), " ".join([r.id,r.name,r.region,r.metro,r.city or "","Canada"]).casefold())
+            for r in db.execute(query).mappings()]
+
+
+def snapshot(db, day, actual):
+    key = (db.get_bind(),day,actual)
+    with _lock:
+        if key not in _cache or _cache[key][0] < monotonic():
+            rows = build(db,day,actual)
+            if len(_cache)>=2:
+                _cache.pop(next(iter(_cache)))
+            _cache[key] = (monotonic()+60,rows)
+        return _cache[key][1]
+
+
+def bins(rows, zoom):
+    # Never invent a facility coordinate. Each tile uses a representative record.
+    width = 360/(2**zoom*8)
+    while True:
+        groups = {}
+        for row in rows:
+            x,y = row["longitude"],row["latitude"]
+            if x is None or y is None:
+                continue
+            cell = (floor(x/width),floor(y/width))
+            if cell not in groups:
+                groups[cell] = dict(row,weight=0,extent=[x,y,x,y])
+            marker=groups[cell]
+            marker["weight"]+=1
+            a,b,d,e=marker["extent"]
+            marker["extent"]=[min(a,x),min(b,y),max(d,x),max(e,y)]
+        if len(groups)<=320:
+            return list(groups.values())
+        width*=2
+
+
+@router.get("/explore")
+def explore(financial:bool=False, as_of:date=date.max, actual:bool=False, q:str="", region:str="", status:str="",
+            company:str="", exclude:bool=False, bbox:str="", zoom:int=Query(4,ge=0,le=20),
+            sort:Literal["name","region","last_reported_status"]="name",
+            page:int=Query(0,ge=0), db:Session=Depends(session)):
+    limits=None
+    if bbox:
+        try:
+            w,s,e,n=map(float,bbox.split(","))
+            if not (-180<=w<=e<=180 and -90<=s<=n<=90):
+                raise ValueError()
+            limits=(w,s,e,n)
+        except ValueError:
+            raise HTTPException(422,"Invalid map extent")
+    index=snapshot(db,as_of,actual)
+    term=q.strip().casefold()
+    def projects_for(predicate):
+        return set(db.scalars(sa.select(c.c.project).select_from(
+            partners.join(c).join(links).join(sources).join(companies,partners.c.company==companies.c.id)
+        ).where(sources.c.published<=as_of,c.c.verification.in_(["Confirmed","Corroborated"]),predicate)))
+    by_company=projects_for(partners.c.company==company) if company else set()
+    by_name=projects_for(sa.or_(companies.c.name.icontains(term,autoescape=True),
+        companies.c.id.icontains(term,autoescape=True))) if term else set()
+    result=[]
+    for row,text in index:
+        if region and row["region"]!=region or status and row["last_reported_status"]!=status:
+            continue
+        if company and (row["id"] in by_company)==exclude:
+            continue
+        if term and term not in text and row["id"] not in by_name:
+            continue
+        if limits and (row["longitude"] is None or row["latitude"] is None or
+            not (w<=row["longitude"]<=e and s<=row["latitude"]<=n)):
+            continue
+        result.append(row)
+    if sort!="name":
+        result.sort(key=lambda row:row[sort])
+    batch=result[page*100:page*100+100]
+    return {"finance":financials(db,result,as_of) if financial else {}, "total":len(result),"items":batch,"markers":bins(result,zoom) if len(result)>100 else result,
+            "regions":sorted({r["region"] for r,_ in index}),
+            "statuses":sorted({r["last_reported_status"] for r,_ in index})}

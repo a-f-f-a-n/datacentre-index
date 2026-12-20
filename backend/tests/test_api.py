@@ -154,3 +154,30 @@ def test_reviewed_merge(api, monkeypatch):
     assert profile["id"]=="TR2"
     assert next(h for h in profile["history"] if h["id"]=="mirror-fact")["companies"][0]["name"]=="Symtech"
     assert api.get("/projects").json()["total"]==45
+
+
+def test_explorer_scope(api):
+    assert api.get("/explore").json()["total"]==45
+    assert api.get("/explore?q=EllisDon").json()["total"]==4
+    assert api.get("/explore?q=EllisDon&as_of=2022-01-01").json()["total"]==0
+    assert api.get("/explore?region=Ontario&company=EllisDon").json()["total"]==2
+    assert api.get("/explore?bbox=-124,49,-123,50").json()["total"]==6
+    assert api.get("/explore?bbox=nonsense").status_code==422
+    assert {r["project"] for r in api.get("/reports?ids=TR5").json()}=={"TR5"}
+    assert {r["project"] for r in api.get("/relationships?ids=TR7").json()}=={"TR7"}
+
+
+def test_binning():
+    from app.explore import bins
+    data=[{"longitude":-125+(i%100)*.5,"latitude":43+(i//100%50)*.3} for i in range(50000)]
+    buckets=bins(data,9)
+    assert len(buckets)<=320
+    assert sum(b["weight"] for b in buckets)==50000
+
+
+def test_financials_not_page_bound(api):
+    stats=api.get("/explore?page=1&financial=true").json()["finance"]["CAD"]
+    assert stats["count"]==2 and float(stats["latest"])==645000000
+    assert stats["other_scope"]==1
+    assert float(api.get("/explore?region=Quebec&financial=true").json()["finance"]["CAD"]["latest"])==500000000
+    assert api.get("/explore?as_of=2024-01-01&financial=true").json()["finance"]=={}
