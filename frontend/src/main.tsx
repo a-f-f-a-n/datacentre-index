@@ -1,3 +1,4 @@
+import {Profile} from './Profile'
 import {Navigation} from './Navigation'
 import {Management} from './Management'
 import {useMemo,useState,useEffect,useCallback,lazy,Suspense} from 'react'
@@ -83,16 +84,10 @@ function App(){
  {code&&<aside className="profile"><h2>Development · {code}<button title="Close" onClick={()=>location.hash=''}><X/></button></h2>
  {detail?<><h1>{detail.name}</h1><button onClick={()=>changeWatch(code)}>{watch.includes(code)?'Unfollow':'Follow development'}</button><small><MapPin/> {place(detail)} · {detail.region} · {detail.accuracy} precision</small>
  <h2>Last reported <span>{detail.last_reported_status}</span></h2>
- <h2>Completion estimates</h2>
- {detail.estimates.length?detail.estimates.map(e=><a href={e.url} key={e.known_by+e.estimate}>{e.known_by} → {e.estimate}</a>):<small>Unknown</small>}
- {detail.shift&&<p>{detail.revision_count} revisions · Net shift {detail.shift.value} {detail.shift.unit}</p>}
- <h2>Investment history</h2>
- {detail.investments.length?detail.investments.map(e=><a key={e.known_by+e.amount} href={e.url}>{e.known_by} · {e.currency} {e.amount}</a>):<small>Unknown</small>}
- <h2>Evidence history</h2>{detail.history.map(h=><div className="event" key={h.id+h.url}><small>{h.published||"Observed "+h.known_by} · {h.kind||'Portfolio report'}</small>{h.event_date&&<small>Event on {h.event_date}</small>}<p>{h.summary}</p>
- {h.companies.map(c=><small key={c.name}>{c.name} · {c.role}</small>)}
- <a href={h.url} target="_blank" rel="noreferrer">{h.publisher} <ExternalLink/></a></div>)}</>:'No evidence loaded for this date.'}</aside>}</section>
+ <Profile key={detail.id} p={detail} rows={rows}/></>:'No evidence loaded for this date.'}</aside>}</section>
  <footer><button onClick={()=>{if(year>=end)jump(2015);play(!playing)}}>{playing?"Pause":"Play"}</button><input aria-label="Knowledge year" type="range" min="2015" max={end} value={year} onChange={e=>{play(false);jump(+e.target.value)}}/> Known by <input type="date" max={today} value={date} onChange={e=>setDate(e.target.value||today)}/><small>City and metro reference points only</small></footer>
  </main>
 }
 createRoot(document.getElementById('root')!).render(<App/>)
+
 

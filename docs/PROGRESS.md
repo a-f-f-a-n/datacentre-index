@@ -40,3 +40,6 @@ Migration 0003 adds geographic coordinates and query indexes. Use /projects?bbox
 
 ## Phase 11
 41 records, 15 primary sources and 9 companies. See backend/app/expansion.json. CAD 500 million for QC24 and CAD 145 million for Cambridge are project commitments. Do not mix planned MW with operational MW. Thirteen SQLite tests passed.
+
+## Phase 12
+Open a project to inspect its source dates, commitments, MW basis, companies and related market records. Tabs use the same dated evidence as the main catalogue.

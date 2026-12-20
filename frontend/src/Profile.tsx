@@ -1,0 +1,45 @@
+import {useState} from 'react'
+import type {Detail,Project} from './data'
+export function Profile({p,rows}:{p:Detail,rows:Project[]}){
+ const [tab,set]=useState('Overview'),[kind,filter]=useState('')
+ const history=p.history.filter(e=>(!kind||e.kind===kind)&&(tab!=='News'||e.published))
+ const years=[...p.history.map(e=>e.known_by),...p.estimates.map(e=>e.estimate)].map(d=>+d.slice(0,4))
+ const start=Math.min(...years),end=Math.max(...years)+1
+ const pos=(value:number)=>100*(value-start)/(end-start)+'%'
+ return <>
+ <div className="tabs">{['Overview','Timeline','Construction','Companies','Investment','Documents','News','Change history','Related'].map(v=><button key={v} className={tab===v?'active':''} onClick={()=>{set(v);filter('')}}>{v}</button>)}</div>
+ {tab==='Overview'&&<>
+ <small>Canada · {new Set(p.history.map(e=>e.url)).size} supporting sources</small>
+ {p.history.filter(e=>e.mw!=null).map(e=><a href={e.url} key={e.id}>{Number(e.mw)} MW · {e.basis} · {e.scope} ↗</a>)}
+ {!p.history.some(e=>e.mw!=null)&&<small>Capacity unknown</small>}
+ <p>{p.history.at(-1)?.summary}</p></>}
+ {['Timeline','Construction'].includes(tab)&&<>
+ <select aria-label="Milestone type" value={kind} onChange={e=>filter(e.target.value)}><option value="">All milestones</option>{[...new Set(p.history.map(e=>e.kind).filter(Boolean))].map(k=><option key={k!}>{k}</option>)}</select>
+ <h2>Evidence dates · {start}–{end-1}</h2>
+ {history.map(e=><a key={e.id+e.url} className="track" href={e.url}>{e.kind||'Portfolio report'} · {e.known_by}
+ <i style={{left:pos(+e.known_by.slice(0,4)+(+e.known_by.slice(5,7)-1)/12)}}/></a>)}
+ {p.estimates.map(e=>{
+ const m=e.estimate.match(/^(\d{4})(?:-(H|Q)?(\d{1,2}))?/)
+ if(!m)return null
+ const n=m[2]==='H'?2:m[2]==='Q'?4:m[3]?12:1
+ return <a className="track" key={e.known_by} href={e.url}>Estimated opening · {e.estimate}<i className="forecast" style={{left:pos(+m[1]+(Number(m[3]||1)-1)/n),width:100/n/(end-start)+'%'}}/></a>
+ })}
+ <small>Dots show evidence dates. Amber ranges show forecasts. Construction duration is unknown without documented start and finish dates.</small></>}
+ {['Overview','Timeline','Construction'].includes(tab)&&<>
+ <h2>Completion estimates</h2>
+ {p.estimates.length?p.estimates.map(e=><a href={e.url} key={e.known_by+e.estimate}>{e.known_by} → {e.estimate}</a>):<small>Unknown</small>}
+ {p.shift&&<p>{p.revision_count} revisions · Net shift {p.shift.value} {p.shift.unit}</p>}</>}
+ {['Overview','Investment'].includes(tab)&&<>
+ <h2>Investment history</h2>
+ {p.investments.length?p.investments.map(e=><a key={e.known_by+e.amount} href={e.url}>{e.known_by} · {e.currency} {Number(e.amount).toLocaleString()}</a>):<small>Unknown</small>}</>}
+ {tab==='Related'?<><h2>Same market · {p.metro}</h2>{rows.filter(r=>r.id!==p.id&&r.metro===p.metro).map(r=><a key={r.id} href={'#'+r.id}>{r.name}</a>)}</>:<>
+ <h2>{tab==='Overview'?'Evidence history':tab}</h2>
+ {history.map(e=><div key={e.id+e.url} className="event">
+ <small>{e.published||'Observed '+e.known_by} · {e.kind||'Portfolio report'}</small>
+ {e.event_date&&<small>Event on {e.event_date}</small>}
+ {tab!=='Companies'&&<p>{e.summary}</p>}
+ {e.companies.map(c=><small key={c.name+c.role}>{c.name} · {c.role}</small>)}
+ <a href={e.url} target="_blank" rel="noreferrer">{tab==='Documents'?e.title:e.publisher} ↗</a>
+ <small>{e.verification} · Retrieved {e.retrieved}</small></div>)}</>}
+ </>
+}

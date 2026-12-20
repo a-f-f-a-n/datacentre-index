@@ -57,3 +57,10 @@ section aside:not(.profile){width:320px}
 .metrics b{font-size:28px;font-weight:500;font-variant-numeric:tabular-nums}
 summary{cursor:pointer;font-weight:600}
 .sheet label{width:100%;margin-bottom:18px}.sheet input{background:transparent}.sheet p{margin:8px 0}
+.tabs{display:flex;gap:5px;flex-wrap:wrap;margin:16px 0}
+.tabs button{font-size:12px;border:1px solid var(--line);padding:5px 8px;border-radius:4px}
+.profile{width:min(470px,100%)}
+.profile p{margin:12px 0}
+.track{display:block;position:relative;border-bottom:2px solid var(--line);padding:6px 0;font-size:12px}
+.track i{position:absolute;width:8px;height:8px;bottom:-5px;border-radius:8px;background:var(--accent)}
+.track i.forecast{background:#eda644}
