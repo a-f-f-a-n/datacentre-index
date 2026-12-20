@@ -4,9 +4,12 @@ import type {Project,Edge} from './data'
 export default function Graph({rows,edges,select}:{rows:Project[],edges:Edge[],select:(p:Project)=>void}){
  const ref=useRef<HTMLDivElement>(null),cy=useRef<cytoscape.Core|null>(null)
  const [company,pick]=useState(''),[role,filter]=useState('')
- const links=edges.filter(e=>rows.some(p=>p.id===e.project)&&(!role||role===e.role))
+ const [expanded,expand]=useState(false),[since,setSince]=useState('')
+ const visible=new Set(rows.map(r=>r.id))
+ const links=edges.filter(e=>e.known_by>=since&&visible.has(e.project)&&(!role||role===e.role))
  const firms=[...new Set(links.map(e=>e.company))]
- const active=links.filter(e=>!company||company===e.company)
+ const shared=new Set(links.filter(e=>e.company===company).map(e=>e.project))
+ const active=links.filter(e=>!company||company===e.company||(expanded&&shared.has(e.project)))
  const ids=new Set(active.map(e=>e.project))
  useEffect(()=>{
   const graph=cytoscape({container:ref.current!,elements:[
@@ -23,10 +26,16 @@ export default function Graph({rows,edges,select}:{rows:Project[],edges:Edge[],s
   })
   cy.current=graph
   return ()=>{graph.destroy()}
- },[rows,edges,company,role])
+ },[rows,edges,company,role,expanded,since])
  return <div className="sheet"><h1>Commercial relationships</h1>
  <select value={role} onChange={e=>{filter(e.target.value);pick('')}}><option value="">All roles</option>{[...new Set(edges.map(e=>e.role))].map(r=><option key={r}>{r}</option>)}</select>
  <select value={company} onChange={e=>pick(e.target.value)}><option value="">All companies</option>{firms.map(f=><option key={f}>{f}</option>)}</select>
+ <label>Evidence since <input type="date" value={since} onChange={e=>{setSince(e.target.value);pick('')}}/></label>
+ {company&&<button onClick={()=>expand(!expanded)}>{expanded?'Collapse partners':'Expand shared projects'}</button>}
+ {company&&expanded&&firms.filter(f=>f!==company).map(f=>{
+ const count=new Set(active.filter(e=>e.company===f).map(e=>e.project)).size
+ return count?<button key={f} onClick={()=>pick(f)}>{f} · {count} shared</button>:null
+ })}
  <div ref={ref} style={{height:370,background:'#101923'}}/>
  <button onClick={()=>{const a=document.createElement('a');a.href=cy.current!.png({full:true,bg:'#101923'});a.download='relationships.png';a.click()}}>Download PNG</button>
  <h2>{company||'Historical involvement'} · {ids.size} developments</h2>

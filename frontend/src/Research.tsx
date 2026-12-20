@@ -12,7 +12,7 @@ export default function Research({view,rows,edges,date,select}:{view:string,rows
  },[date])
  const projects=new Map(rows.map(p=>[p.id,p]))
  const links=edges.filter(e=>projects.has(e.project))
- const firms=[...new Set(links.map(e=>e.company))].sort()
+ const firms=[...new Set(links.filter(e=>view!=='Contractors'||/contractor|engineering/i.test(e.role)).map(e=>e.company))].sort()
  const portfolio=(company:string)=>new Set(links.filter(e=>e.company===company).map(e=>e.project))
  const selected=reports.filter(r=>projects.has(r.project))
  const filtered=selected.filter(r=>[r.publisher,r.title,r.summary,r.kind,r.project].join(' ').toLowerCase().includes(term.toLowerCase()))
@@ -26,7 +26,7 @@ export default function Research({view,rows,edges,date,select}:{view:string,rows
  const link=(code:string)=><button key={code} onClick={()=>select(projects.get(code)!)}>{projects.get(code)?.name} ↗</button>
  const feed=filtered.filter(r=>view==='Investment'?r.amount!=null:view==='Construction'?!!r.kind:true)
  return <div className="sheet"><h1>{view}</h1>{error&&'Unable to load evidence.'}
- {view==='Companies'?<>
+ {(view==='Companies'||view==='Contractors')?<>
  <h2>Compare involvement</h2><select aria-label="First company" value={a} onChange={e=>first(e.target.value)}>{options}</select>
  <select aria-label="Second company" value={b} onChange={e=>second(e.target.value)}>{options}</select>
  {a&&b&&a!==b&&<><h2>Shared developments · {[...portfolio(a)].filter(id=>portfolio(b).has(id)).length}</h2>{[...portfolio(a)].filter(id=>portfolio(b).has(id)).map(link)}</>}

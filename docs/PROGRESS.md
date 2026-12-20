@@ -46,3 +46,6 @@ Open a project to inspect its source dates, commitments, MW basis, companies and
 
 ## Phase 13
 Timeline ranges distinguish known construction start and finish from opening estimates and first observations. No phase progress is interpolated. The seed lacks complete start and finish pairs.
+
+## Phase 14
+Company comparison counts shared projects. Select a company in Relationships and expand project partners to inspect shared work. The Contractors view includes only documented contractor or engineering roles.
