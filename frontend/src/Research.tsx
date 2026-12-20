@@ -1,6 +1,6 @@
 import {useEffect,useState} from 'react'
 import type {Project,Edge} from './data'
-export type Report={project:string,summary:string,known_by:string,published:string|null,url:string,title:string,publisher:string,kind:string|null,event_date:string|null,mw:number|null,basis:string|null,amount:number|null,currency:string|null,scope:string|null,status:string|null,id:string}
+export type Report={project:string,summary:string,known_by:string,published:string|null,url:string,title:string,publisher:string,kind:string|null,event_date:string|null,capacity_scope:string|null,mw:number|null,basis:string|null,amount:number|null,currency:string|null,scope:string|null,status:string|null,id:string}
 export default function Research({view,rows,edges,date,select}:{view:string,rows:Project[],edges:Edge[],date:string,select:(p:Project)=>void}){
  const [reports,load]=useState<Report[]>([]),[term,search]=useState(''),[error,fail]=useState(false)
  const [a,first]=useState(''),[b,second]=useState('')

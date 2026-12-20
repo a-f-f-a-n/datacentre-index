@@ -94,7 +94,7 @@ def reports(as_of: date = date.max, db: Session = Depends(session)):
                      sources.c.published.label("known_by"),
                      sa.case((sources.c.publication_known, sources.c.published)).label("published"),
                      sources.c.url, sources.c.title, sources.c.publisher, events.c.kind,
-                     statuses.c.status, capacity.c.mw, capacity.c.basis,
+                     statuses.c.status, capacity.c.mw, capacity.c.basis, capacity.c.scope.label("capacity_scope"),
                      inv.c.amount, inv.c.currency, inv.c.scope
                      ).select_from(verified.outerjoin(events).outerjoin(statuses).outerjoin(capacity).outerjoin(inv)
                      ).where(visible(as_of), c.c.project.is_not(None)).order_by(sources.c.published.desc(), c.c.id)

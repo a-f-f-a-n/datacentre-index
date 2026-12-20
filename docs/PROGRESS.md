@@ -55,3 +55,6 @@ From backend run python -m app.discovery path.pdf or python -m app.schedule tr2 
 
 ## Phase 16
 Enable Search visible map to restrict list requests to the viewport. Saved views use local storage. Event-first status uses event date with evidence date fallback. Profile evidence and relationships remain restricted to the knowledge date. The isolated benchmark runner is included for validation.
+
+## Phase 17
+Analytics groups the latest sourced project commitments by publication year in CAD. Power groups separate scopes and measurement bases. Empty groups indicate absent disclosures. No currency conversion or inferred construction progress.
