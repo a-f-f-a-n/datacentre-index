@@ -1,4 +1,4 @@
-export type Edge={project:string,company:string,role:string,url:string}
+export type Edge={project:string,company:string,role:string,url:string,known_by:string}
 export type Project={id:string,name:string,region:string,city:string|null,metro:string,accuracy:string,last_reported_status:string}
 export type Evidence={id:string,summary:string,url:string,published:string|null,known_by:string,event_date:string|null,kind:string|null,status:string|null,mw:string|null,basis:string|null,publisher:string,companies:{name:string,role:string}[]}
 export type Detail=Project & {history:Evidence[],estimates:{estimate:string,url:string,known_by:string}[],investments:{amount:string,currency:string,url:string,known_by:string}[],revision_count:number,shift:{value:number,unit:string}|null}

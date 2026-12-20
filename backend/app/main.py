@@ -1,3 +1,4 @@
+from app.admin import router
 from app.revisions import revisions
 from datetime import date
 import sqlalchemy as sa
@@ -7,6 +8,7 @@ from app.db import session
 from app.current import projects as p, locations as loc, claims as c, links, sources, partners, events, statuses, capacity
 
 app = FastAPI(title="Datacentre Index", version="0.1")
+app.include_router(router)
 evidence = c.join(links).join(sources).outerjoin(partners).outerjoin(events).outerjoin(statuses).outerjoin(capacity)
 
 
@@ -65,7 +67,7 @@ def detail(code: str, as_of: date = date.max, db: Session = Depends(session)):
 
 @app.get("/relationships")
 def relationships(as_of: date = date.max, db: Session = Depends(session)):
-    stmt = sa.select(c.c.project, partners.c.company, partners.c.role, sources.c.url).select_from(
+    stmt = sa.select(c.c.project, partners.c.company, partners.c.role, sources.c.url, sources.c.published.label("known_by")).select_from(
         partners.join(c).join(links).join(sources)
     ).where(visible(as_of)).distinct()
     return [dict(row) for row in db.execute(stmt).mappings()]

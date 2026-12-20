@@ -13,6 +13,7 @@ services:
   api:
     build: backend
     environment:
+      ADMIN_TOKEN: ${ADMIN_TOKEN:-}
       DATABASE_URL: postgresql+psycopg://postgres:${POSTGRES_PASSWORD}@db/datacentre
     ports: ["127.0.0.1:8000:8000"]
     depends_on:

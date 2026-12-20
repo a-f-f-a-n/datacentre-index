@@ -58,3 +58,18 @@ def test_relationships(api):
     early = api.get("/relationships?as_of=2022-02-23").json()
     assert {e["company"] for e in early if e["project"] == "TOR4"} == {"CIM Group", "Cologix"}
     assert not any(e["role"] == "Owner" for e in early)
+
+
+def test_management(api, monkeypatch):
+    monkeypatch.setenv("ADMIN_TOKEN", "test-only")
+    assert api.get("/admin/queue").status_code == 403
+    headers = {"Authorization": "Bearer test-only"}
+    assert api.get("/admin/queue", headers=headers).json() == {"pending": [], "errors": []}
+    assert api.post("/admin/queue/absent/rejected", headers=headers).status_code == 409
+
+
+def test_undated(api):
+    rows = api.get("/projects/KA1").json()["history"]
+    assert rows[-1]["published"] is None
+    assert rows[-1]["known_by"] == "2026-12-20"
+    assert len(api.get("/projects/KA1?as_of=2026-12-19").json()["history"]) == 1

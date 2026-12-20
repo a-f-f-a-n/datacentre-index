@@ -19,3 +19,6 @@ Run migrations and seed again. Play steps through annual knowledge snapshots. An
 
 ## Phase 6
 From backend use python -m app.collect tr2 --terms-reviewed --dry-run only after reviewing site terms. Omit dry-run to queue new snapshots. Fixed source list, robots checks, bounded retries, cache and run logs. No live collection attempted. Discovery, scheduling and PDF support pending.
+
+## Phase 7
+Watchlists are stored in the browser. Set ADMIN_TOKEN in the API environment to enable local snapshot review. Full entity editing, user accounts and push notifications remain open.
