@@ -1,3 +1,4 @@
+from app.revisions import revisions
 from datetime import date
 import sqlalchemy as sa
 from fastapi import FastAPI, Depends, HTTPException, Query
@@ -58,4 +59,4 @@ def detail(code: str, as_of: date = date.max, db: Session = Depends(session)):
         item = history.setdefault((entry["id"], entry["url"]), {**entry, "companies": []})
         if company:
             item["companies"].append({"name": company, "role": role})
-    return {**project, "history": list(history.values())}
+    return {**project, **revisions(db, code, visible(as_of)), "history": list(history.values())}

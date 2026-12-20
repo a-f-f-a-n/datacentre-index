@@ -7,3 +7,6 @@
 
 ## Phase 2
 Run npm ci and npm run dev in frontend alongside the API. Search, select a marker or filter reports by publication date. Natural Earth boundaries and GeoNames city points via cities.json are approximate. Browser smoke test passed. Advanced filters remain open.
+
+## Phase 3
+Profiles separate publication and event dates. Compare matching date precisions only. No sourced estimate revisions in the seed. Gantt and conflict handling pending. Five Python tests passed.
