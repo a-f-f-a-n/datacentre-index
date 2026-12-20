@@ -43,3 +43,6 @@ Migration 0003 adds geographic coordinates and query indexes. Use /projects?bbox
 
 ## Phase 12
 Open a project to inspect its source dates, commitments, MW basis, companies and related market records. Tabs use the same dated evidence as the main catalogue.
+
+## Phase 13
+Timeline ranges distinguish known construction start and finish from opening estimates and first observations. No phase progress is interpolated. The seed lacks complete start and finish pairs.

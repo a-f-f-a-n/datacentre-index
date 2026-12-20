@@ -3,7 +3,11 @@ import type {Detail,Project} from './data'
 export function Profile({p,rows}:{p:Detail,rows:Project[]}){
  const [tab,set]=useState('Overview'),[kind,filter]=useState('')
  const history=p.history.filter(e=>(!kind||e.kind===kind)&&(tab!=='News'||e.published))
- const years=[...p.history.map(e=>e.known_by),...p.estimates.map(e=>e.estimate)].map(d=>+d.slice(0,4))
+ const starts=p.history.filter(e=>e.kind==='Construction commencement'&&e.event_date)
+ const finishes=p.history.filter(e=>e.kind==='Construction completion'&&e.event_date)
+ const interval=starts.length===1&&finishes.length===1&&starts[0].event_date!<finishes[0].event_date!
+ const decimal=(d:string)=>{const y=+d.slice(0,4);return y+(Date.parse(d)-Date.UTC(y,0))/(Date.UTC(y+1,0)-Date.UTC(y,0))}
+ const years=[...p.history.flatMap(e=>[e.known_by,e.event_date||e.known_by]),...p.estimates.map(e=>e.estimate)].map(d=>+d.slice(0,4))
  const start=Math.min(...years),end=Math.max(...years)+1
  const pos=(value:number)=>100*(value-start)/(end-start)+'%'
  return <>
@@ -16,6 +20,10 @@ export function Profile({p,rows}:{p:Detail,rows:Project[]}){
  {['Timeline','Construction'].includes(tab)&&<>
  <select aria-label="Milestone type" value={kind} onChange={e=>filter(e.target.value)}><option value="">All milestones</option>{[...new Set(p.history.map(e=>e.kind).filter(Boolean))].map(k=><option key={k!}>{k}</option>)}</select>
  <h2>Evidence dates · {start}–{end-1}</h2>
+ {interval&&<details open><summary>Confirmed construction interval</summary>
+ <div className="track">{starts[0].event_date} → {finishes[0].event_date}
+ <i style={{left:pos(decimal(starts[0].event_date!)),right:100*(end-decimal(finishes[0].event_date!))/(end-start)+'%',width:'auto'}}/></div>
+ <a href={starts[0].url}>Start evidence</a><a href={finishes[0].url}>Finish evidence</a></details>}
  {history.map(e=><a key={e.id+e.url} className="track" href={e.url}>{e.kind||'Portfolio report'} · {e.known_by}
  <i style={{left:pos(+e.known_by.slice(0,4)+(+e.known_by.slice(5,7)-1)/12)}}/></a>)}
  {p.estimates.map(e=>{
@@ -28,6 +36,7 @@ export function Profile({p,rows}:{p:Detail,rows:Project[]}){
  {['Overview','Timeline','Construction'].includes(tab)&&<>
  <h2>Completion estimates</h2>
  {p.estimates.length?p.estimates.map(e=><a href={e.url} key={e.known_by+e.estimate}>{e.known_by} → {e.estimate}</a>):<small>Unknown</small>}
+ {p.estimates.length>0&&<small>Original {p.estimates[0].estimate} · Latest {p.estimates.at(-1)?.estimate} · Actual {finishes[0]?.event_date||'unknown'}</small>}
  {p.shift&&<p>{p.revision_count} revisions · Net shift {p.shift.value} {p.shift.unit}</p>}</>}
  {['Overview','Investment'].includes(tab)&&<>
  <h2>Investment history</h2>
