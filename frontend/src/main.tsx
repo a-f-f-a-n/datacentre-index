@@ -3,6 +3,7 @@ import {createRoot} from 'react-dom/client'
 import {Layers,Search,Sun,Moon,X,PanelLeft,MapPin,ExternalLink,ArrowUpRight} from 'lucide-react'
 import {catalogue,place,type Edge,type Detail,type Project} from './data'
 import './style.css'
+const Analytics=lazy(()=>import('./Analytics'))
 const Graph=lazy(()=>import('./Graph'))
 const Atlas=lazy(()=>import('./Atlas').then(m=>({default:m.Atlas})))
 const params=new URLSearchParams(location.search)
@@ -11,6 +12,15 @@ function App(){
  const [rows,setRows]=useState<Project[]>([]),[error,fail]=useState(''),[loading,busy]=useState(true)
  const [edges,setEdges]=useState<Edge[]>([])
  const [date,setDate]=useState(params.get('date')||today)
+ const [playing,play]=useState(false)
+ const year=Number(date.slice(0,4)),end=Number(today.slice(0,4))
+ const jump=(y:number)=>setDate(y>=end?today:y+'-12-31')
+ useEffect(()=>{
+  if(!playing||loading)return
+  if(year>=end){play(false);return}
+  const timer=setTimeout(()=>jump(year+1),1200)
+  return ()=>clearTimeout(timer)
+ },[playing,loading,date])
  const [q,search]=useState(params.get('q')||''),[region,filter]=useState(params.get('region')||''),[status,setStatus]=useState(params.get('status')||'')
  const [light,toggle]=useState(localStorage.theme==='light'),[side,show]=useState(innerWidth>700)
  const [view,open]=useState(params.get('view')||'Map')
@@ -48,25 +58,25 @@ function App(){
  <label><Search/><input type="search" placeholder="Search projects, cities, provinces…" value={q} onChange={e=>search(e.target.value)}/></label>
  <button title="Switch theme" onClick={()=>toggle(!light)}>{light?<Moon/>:<Sun/>}</button></header>
  <nav><button title="Toggle filters" onClick={()=>show(!side)}><PanelLeft/></button>
- {['Map','Developments','Relationships'].map(v=><button key={v} className={v===view?'active':''} onClick={()=>open(v)}>{v}</button>)}
+ {['Map','Developments','Relationships','Analytics'].map(v=><button key={v} className={v===view?'active':''} onClick={()=>open(v)}>{v}</button>)}
  <small>CANADA</small></nav>
  <section>{side&&<aside><h2>Filters<button onClick={()=>{filter('');setStatus('');search('')}}>Reset</button></h2>
  <select aria-label="Province" value={region} onChange={e=>filter(e.target.value)}><option value="">All provinces</option>{[...new Set(rows.map(p=>p.region))].sort().map(r=><option key={r}>{r}</option>)}</select>
  <select aria-label="Status" value={status} onChange={e=>setStatus(e.target.value)}><option value="">All reported statuses</option>{[...new Set(rows.map(p=>p.last_reported_status))].map(s=><option key={s}>{s}</option>)}</select>
  <h2>Developments <span>{results.length}</span></h2>{list}</aside>}
- <article><Suspense fallback="Loading…">{view==='Relationships'?<Graph rows={results} edges={edges} select={select}/>:view==='Map'?<Atlas rows={results} light={light} select={select}/>:<div className="sheet"><h1>Developments</h1>{list}</div>}</Suspense></article>
+ <article><Suspense fallback="Loading…">{view==='Analytics'?<Analytics rows={results}/>:view==='Relationships'?<Graph rows={results} edges={edges} select={select}/>:view==='Map'?<Atlas rows={results} light={light} select={select}/>:<div className="sheet"><h1>Developments</h1>{list}</div>}</Suspense></article>
  {code&&<aside className="profile"><h2>Development · {code}<button title="Close" onClick={()=>location.hash=''}><X/></button></h2>
  {detail?<><h1>{detail.name}</h1><small><MapPin/> {place(detail)} · {detail.region} · {detail.accuracy} precision</small>
  <h2>Last reported <span>{detail.last_reported_status}</span></h2>
  <h2>Completion estimates</h2>
- {detail.estimates.length?detail.estimates.map(e=><a href={e.url} key={e.published+e.estimate}>{e.published} → {e.estimate}</a>):<small>Unknown</small>}
+ {detail.estimates.length?detail.estimates.map(e=><a href={e.url} key={e.known_by+e.estimate}>{e.known_by} → {e.estimate}</a>):<small>Unknown</small>}
  {detail.shift&&<p>{detail.revision_count} revisions · Net shift {detail.shift.value} {detail.shift.unit}</p>}
  <h2>Investment history</h2>
- {detail.investments.length?detail.investments.map(e=><a key={e.published+e.amount} href={e.url}>{e.published} · {e.currency} {e.amount}</a>):<small>Unknown</small>}
- <h2>Evidence history</h2>{detail.history.map(h=><div className="event" key={h.id+h.url}><small>{h.published} · {h.kind||'Portfolio report'}</small>{h.event_date&&<small>Event on {h.event_date}</small>}<p>{h.summary}</p>
+ {detail.investments.length?detail.investments.map(e=><a key={e.known_by+e.amount} href={e.url}>{e.known_by} · {e.currency} {e.amount}</a>):<small>Unknown</small>}
+ <h2>Evidence history</h2>{detail.history.map(h=><div className="event" key={h.id+h.url}><small>{h.published||"Observed "+h.known_by} · {h.kind||'Portfolio report'}</small>{h.event_date&&<small>Event on {h.event_date}</small>}<p>{h.summary}</p>
  {h.companies.map(c=><small key={c.name}>{c.name} · {c.role}</small>)}
  <a href={h.url} target="_blank" rel="noreferrer">{h.publisher} <ExternalLink/></a></div>)}</>:'No evidence loaded for this date.'}</aside>}</section>
- <footer>Published by <input type="date" max={today} value={date} onChange={e=>setDate(e.target.value||today)}/><small>City and metro reference points only</small></footer>
+ <footer><button onClick={()=>{if(year>=end)jump(2015);play(!playing)}}>{playing?"Pause":"Play"}</button><input aria-label="Knowledge year" type="range" min="2015" max={end} value={year} onChange={e=>{play(false);jump(+e.target.value)}}/> Known by <input type="date" max={today} value={date} onChange={e=>setDate(e.target.value||today)}/><small>City and metro reference points only</small></footer>
  </main>
 }
 createRoot(document.getElementById('root')!).render(<App/>)

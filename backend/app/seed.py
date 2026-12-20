@@ -3,7 +3,7 @@ from datetime import date
 import json
 from pathlib import Path
 from sqlalchemy import select
-from app import schema_v1 as s
+from app import current as s
 from app.db import engine
 
 MARKETS = [
@@ -22,12 +22,12 @@ def seed(db):
         row = db.execute(select(table).where(table.c.id == key)).mappings().first()
         if not row:
             db.execute(table.insert().values(id=key, **values))
-        elif any(row[k] != v for k, v in values.items()):
+        elif any(row[table.c[k]] != v for k, v in values.items()):
             raise ValueError(f"Append a new revision for {table.name}/{key}")
 
     docs = json.loads(Path(__file__).with_name("sources.json").read_text(encoding="utf8"))
     for key, doc in docs.items():
-        doc["published"] = date.fromisoformat(doc["published"])
+        doc["published"] = date.fromisoformat(doc.pop("published"))
         add(s.sources, key, **doc, retrieved=date(2026, 12, 20), kind="Press release")
 
     def evidence(code, source, summary, role, companies, milestone=None, status=None,
@@ -55,6 +55,13 @@ def seed(db):
                      "Operator", ["Equinix"], status="Operational")
     evidence("TR2", "tr2", "Equinix opened TR2 in Toronto.", "Operator", ["Equinix"],
              "Opening", "Operational", date(2015, 4, 16))
+    add(s.sources, "ellisdon", title="Equinix – Data Center Upgrade", publisher="EllisDon",
+        url="https://www.ellisdon.com/project/equinix-data-center-upgrade",
+        published=date(2026, 12, 20), retrieved=date(2026, 12, 20),
+        publication_known=False, kind="Contractor portfolio")
+    for site in ["KA1", "CL3", "TR2"]:
+        evidence(site, "ellisdon", f"EllisDon identifies upgrade work at Equinix {site}.",
+                 "Construction contractor", ["EllisDon"], "Upgrade portfolio")
     add(s.locations, "Markham", region="Ontario", metro="Toronto", city="Markham", accuracy="City")
     add(s.projects, "TOR4", name="Cologix TOR4", location="Markham")
     venture = ["Cologix", "CIM Group"]

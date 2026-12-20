@@ -1,0 +1,18 @@
+"""Current metadata, isolated from the frozen baseline."""
+import sqlalchemy as sa
+from app import schema_v1 as original
+
+metadata = sa.MetaData()
+for table in original.metadata.sorted_tables:
+    table.to_metadata(metadata)
+globals().update(metadata.tables)
+sources = metadata.tables["sources"]
+# SQLAlchemy retains the original column key after a database rename.
+sources.c.published.name = "known_by"
+sources.append_column(sa.Column("publication_known", sa.Boolean, nullable=False, server_default=sa.true()))
+links = claim_sources
+partners = project_companies
+events = milestones
+statuses = status_history
+capacity = capacity_history
+roles = company_roles

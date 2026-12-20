@@ -4,7 +4,7 @@ import sqlalchemy as sa
 from fastapi import FastAPI, Depends, HTTPException, Query
 from sqlalchemy.orm import Session
 from app.db import session
-from app.schema_v1 import projects as p, locations as loc, claims as c, links, sources, partners, events, statuses, capacity
+from app.current import projects as p, locations as loc, claims as c, links, sources, partners, events, statuses, capacity
 
 app = FastAPI(title="Datacentre Index", version="0.1")
 evidence = c.join(links).join(sources).outerjoin(partners).outerjoin(events).outerjoin(statuses).outerjoin(capacity)
@@ -47,7 +47,7 @@ def detail(code: str, as_of: date = date.max, db: Session = Depends(session)):
     if not project:
         raise HTTPException(404, "No published evidence at this date")
     stmt = sa.select(c.c.id, c.c.summary, c.c.verification, c.c.event_date, c.c.recorded,
-                     sources.c.title, sources.c.publisher, sources.c.url, sources.c.published,
+                     sources.c.title, sources.c.publisher, sources.c.url, sources.c.published.label("known_by"), sources.c.publication_known,
                      sources.c.retrieved, events.c.kind, statuses.c.status, capacity.c.mw,
                      capacity.c.basis, capacity.c.scope, partners.c.company, partners.c.role
                      ).select_from(evidence).where(visible(as_of), c.c.project == code).order_by(
@@ -55,6 +55,7 @@ def detail(code: str, as_of: date = date.max, db: Session = Depends(session)):
     history = {}
     for row in db.execute(stmt).mappings():
         entry = dict(row)
+        entry["published"] = entry["known_by"] if entry.pop("publication_known") else None
         company, role = entry.pop("company"), entry.pop("role")
         item = history.setdefault((entry["id"], entry["url"]), {**entry, "companies": []})
         if company:

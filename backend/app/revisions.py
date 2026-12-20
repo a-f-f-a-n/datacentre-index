@@ -1,7 +1,7 @@
 import re
 from datetime import date
 import sqlalchemy as sa
-from app.schema_v1 import claims, links, sources, metadata
+from app.current import claims, links, sources, metadata
 
 
 def shift(first: str, last: str):
@@ -24,7 +24,7 @@ def shift(first: str, last: str):
 def revisions(db, code, cutoff):
     def records(name):
         table = metadata.tables[name]
-        query = sa.select(table, sources.c.url, sources.c.published).select_from(
+        query = sa.select(table, sources.c.url, sources.c.published.label("known_by")).select_from(
             table.join(claims).join(links).join(sources)
         ).where(claims.c.project == code, cutoff).order_by(sources.c.published, table.c.id)
         result = {}

@@ -13,3 +13,6 @@ Profiles separate publication and event dates. Compare matching date precisions 
 
 ## Phase 4
 Use Relationships to filter by role, inspect historical links, open sources and export PNG. Six API and calculation tests passed. Contractor sourcing and comparison still pending.
+
+## Phase 5
+Run migrations and seed again. Play steps through annual knowledge snapshots. Analytics counts distinct developments and exports CSV or PNG. EllisDon identifies CL3, KA1 and TR2 in its undated public portfolio. The first observation date limits visibility. Actual-state reconstruction and financial charts remain open.
