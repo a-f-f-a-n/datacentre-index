@@ -1,3 +1,4 @@
+import Watch from './Watch'
 import {Profile} from './Profile'
 import {Navigation} from './Navigation'
 import {Management} from './Management'
@@ -71,13 +72,15 @@ function App(){
   }
   return index
  },[edges])
+ const [recent,remember]=useState<string[]>(JSON.parse(localStorage.recent||'[]'))
+ const suggestions=useMemo(()=>[...new Set([...recent,...rows.flatMap(r=>[r.name,r.metro,r.region]),...edges.map(e=>e.company)])],[recent,rows,edges])
  const results=useMemo(()=>rows.filter(p=>(!company||!!companies.get(p.id)?.includes(company)!==exclude)&&(!region||region===p.region)&&(!status||status===p.last_reported_status)&&[p.name,p.region,place(p),p.metro,'Canada',...(companies.get(p.id)||[])].join(' ').toLowerCase().includes(q.trim().toLowerCase())).sort((a,b)=>String(a[sort]).localeCompare(String(b[sort]))),[rows,companies,q,status,region,sort,company,exclude])
  const list=<>{loading?'Loading catalogue…':error||(!results.length?'No matching developments':null)}
  {results.map(p=><button key={p.id} className={'row '+(code===p.id?'chosen':'')} onClick={()=>select(p)}>
  <i className={p.last_reported_status}/><div><b>{p.name}</b><small>{place(p)} · {p.region}</small></div><small>{p.last_reported_status}</small><ArrowUpRight/></button>)}</>
  return <main className={light?'light':''}>
  <header><strong><Layers/>Datacentre<span>Index</span></strong>
- <label><Search/><input type="search" placeholder="Search projects, companies, cities…" value={q} onChange={e=>search(e.target.value)}/></label>
+ <label><Search/><input type="search" aria-label="Global search" list="suggestions" onKeyDown={e=>{if(e.key==='Enter'&&q.trim()){const next=[...new Set([q,...recent])].slice(0,8);remember(next);localStorage.recent=JSON.stringify(next);if(results.length===1)select(results[0])}}} placeholder="Search projects, companies, cities…" value={q} onChange={e=>search(e.target.value)}/><datalist id="suggestions">{suggestions.slice(0,500).map(v=><option key={v} value={v}/>)}</datalist></label>
  <button title="Switch theme" onClick={()=>toggle(!light)}>{light?<Moon/>:<Sun/>}</button></header>
  <section><Navigation view={view} open={v=>{open(v);if(innerWidth<801)show(false)}} filters={()=>show(!side)}/>{side&&<aside><h2>Filters<button onClick={()=>{filter('');setStatus('');search('');pick('');omit(false)}}>Reset</button></h2>
  <select aria-label="Province" value={region} onChange={e=>filter(e.target.value)}><option value="">All provinces</option>{[...new Set(rows.map(p=>p.region))].sort().map(r=><option key={r}>{r}</option>)}</select>
@@ -90,9 +93,7 @@ function App(){
  <button onClick={()=>{const next=[...new Set([...saved,location.search])];save(next);localStorage.views=JSON.stringify(next)}}>Save view</button>
  {saved.map((url,i)=><div key={url}><a href={url}>View {i+1} · {new URLSearchParams(url).get('date')}</a><button onClick={()=>{const next=saved.filter(s=>s!==url);save(next);localStorage.views=JSON.stringify(next)}}>Remove</button></div>)}</details>
  <h2>Developments <span>{results.length}</span></h2>{list}</aside>}
- <article><Suspense fallback="Loading…">{['Companies','Contractors','Sources','News','Timeline','Construction','Investment','Overview'].includes(view)?<Research key={view} view={view} date={date} rows={results} edges={edges} select={select}/>:view==='Management'?<Management rows={results} edges={edges}/>:view==='Watchlist'?<div className="sheet"><h1>Watchlist</h1>
- {!watch.length&&'Follow a development from its profile.'}
- {edges.filter(e=>watch.includes(e.project)&&results.some(p=>p.id===e.project)).sort((a,b)=>b.known_by.localeCompare(a.known_by)).map(e=><div className="event" key={e.project+e.company+e.url}><button onClick={()=>location.hash=e.project}>{e.project} · {e.company} · {e.role}</button><a href={e.url}>Evidence known by {e.known_by} ↗</a></div>)}</div>:view==='Analytics'?<Analytics date={date} edges={edges} rows={results}/>:view==='Relationships'?<Graph rows={results} edges={edges} select={select}/>:view==='Map'?<Atlas bounds={setBounds} rows={results} light={light} select={select}/>:<div className="sheet"><h1>Developments</h1>{list}</div>}</Suspense></article>
+ <article><Suspense fallback="Loading…">{['Companies','Contractors','Sources','News','Timeline','Construction','Investment','Overview'].includes(view)?<Research key={view} view={view} date={date} rows={results} edges={edges} select={select}/>:view==='Management'?<Management rows={results} edges={edges}/>:view==='Watchlist'?<Watch rows={results} edges={edges} date={date} watch={watch} toggle={changeWatch}/>: view==='Analytics'?<Analytics date={date} edges={edges} rows={results}/>:view==='Relationships'?<Graph rows={results} edges={edges} select={select}/>:view==='Map'?<Atlas bounds={setBounds} rows={results} light={light} select={select}/>:<div className="sheet"><h1>Developments</h1>{list}</div>}</Suspense></article>
  {code&&<aside className="profile"><h2>Development · {code}<button title="Close" onClick={()=>location.hash=''}><X/></button></h2>
  {detail?<><h1>{detail.name}</h1><button onClick={()=>changeWatch(code)}>{watch.includes(code)?'Unfollow':'Follow development'}</button><small><MapPin/> {place(detail)} · {detail.region} · {detail.accuracy} precision</small>
  <h2>Last reported <span>{detail.last_reported_status}</span></h2>
@@ -102,5 +103,6 @@ function App(){
  </main>
 }
 createRoot(document.getElementById('root')!).render(<App/>)
+
 
 

@@ -61,3 +61,6 @@ Analytics groups the latest sourced project commitments by publication year in C
 
 ## Phase 18
 Use Management with ADMIN_TOKEN to submit source metadata and project facts. Confirm manual records separately. Collector snapshots cannot be directly published. Added cursor paging via after for large catalogues. Full record merges and conflict resolution remain open.
+
+## Phase 19
+Press Enter to remember a search. Follow projects, companies, provinces and markets from Watchlist. Read state and follows are local to this browser. Evidence reloads on visit or date change.
