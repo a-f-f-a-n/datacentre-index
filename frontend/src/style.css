@@ -65,3 +65,4 @@ summary{cursor:pointer;font-weight:600}
 .track i{position:absolute;width:8px;height:8px;bottom:-5px;border-radius:8px;background:var(--accent)}
 .track i.forecast{background:#eda644}
 footer select{width:auto;margin:0}aside label{width:100%;margin:6px 0}footer{gap:10px}@media(max-width:800px){footer{padding:5px;max-height:108px}footer select{font-size:12px;padding:4px}}
+form label{justify-content:space-between;margin:6px 0;width:100%}form input{border:1px solid var(--line);width:65%;padding:4px}pre,.event{white-space:pre-wrap;overflow-wrap:anywhere}

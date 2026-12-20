@@ -17,22 +17,25 @@ def visible(as_of: date):
     return sa.and_(sources.c.published <= as_of, c.c.verification.in_(["Confirmed", "Corroborated"]))
 
 
-def catalogue(as_of: date, actual: bool = False):
+def catalogue(as_of: date, actual: bool = False, cursor: bool = False):
     clock = sa.func.coalesce(c.c.event_date, sources.c.published) if actual else sources.c.published
     cutoff = sa.and_(clock <= as_of, c.c.verification.in_(["Confirmed","Corroborated"]))
     latest = sa.select(statuses.c.status).select_from(verified.join(statuses)).where(
         cutoff, c.c.project == p.c.id, statuses.c.status.is_not(None)
     ).order_by(clock.desc(), sources.c.published.desc(), c.c.id.desc()).limit(1).correlate(p)
+    permitted = sa.select(1).select_from(verified).where(c.c.project == p.c.id, cutoff)
+    if cursor:
+        permitted = permitted.offset(0)  # Keep PostgreSQL on indexed per-project probes for small pages.
     return sa.select(p.c.id, p.c.name, loc.c.region, loc.c.metro, loc.c.city, loc.c.accuracy, loc.c.latitude, loc.c.longitude,
                      latest.scalar_subquery().label("last_reported_status")).select_from(p.join(loc)).where(
-        sa.exists(sa.select(1).select_from(verified).where(c.c.project == p.c.id, cutoff)))
+        sa.exists(permitted))
 
 
 @app.get("/projects")
 def listing(q: str = "", region: str | None = None, as_of: date = date.max,
-            actual: bool = False, bbox: str | None = None, limit: int = Query(25, ge=1, le=100), offset: int = Query(0, ge=0),
+            after: str | None = None, actual: bool = False, bbox: str | None = None, limit: int = Query(25, ge=1, le=100), offset: int = Query(0, ge=0),
             db: Session = Depends(session)):
-    stmt = catalogue(as_of, actual)
+    stmt = catalogue(as_of, actual, after is not None)
     if bbox:
         try:
             west, south, east, north = map(float, bbox.split(","))
@@ -52,6 +55,10 @@ def listing(q: str = "", region: str | None = None, as_of: date = date.max,
             visible(as_of), partners.c.company.icontains(term, autoescape=True))
         stmt = stmt.where(sa.or_(p.c.id.in_(matches), *[
             col.icontains(term, autoescape=True) for col in (p.c.name, loc.c.region, loc.c.city, loc.c.metro)]))
+    if after is not None:
+        page = db.execute(stmt.where(p.c.id > after).order_by(p.c.id).limit(limit+1)).mappings().all()
+        return {"items": [dict(row) for row in page[:limit]],
+                "next": page[limit-1]["id"] if len(page)>limit else None}
     total = db.scalar(stmt.with_only_columns(sa.func.count(), maintain_column_froms=True))
     rows = db.execute(stmt.order_by(p.c.id).offset(offset).limit(limit)).mappings()
     return {"total": total, "items": [dict(row) for row in rows]}

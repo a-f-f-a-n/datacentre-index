@@ -11,11 +11,13 @@ export const points:Record<string,[number,number]>={
 export const place=(p:Project)=>p.city||p.metro
 export async function catalogue(date:string,signal:AbortSignal,actual=false,bbox=""){
  const rows:Project[]=[]
+ let cursor=""
  for(;;){
-  const response=await fetch('/api/projects?limit=100&offset='+rows.length+'&actual='+actual+'&as_of='+date+(bbox?'&bbox='+bbox:''),{signal})
+  const response=await fetch('/api/projects?limit=100&after='+encodeURIComponent(cursor)+'&actual='+actual+'&as_of='+date+(bbox?'&bbox='+bbox:''),{signal})
   if(!response.ok) throw Error('Catalogue unavailable')
   const page=await response.json()
   rows.push(...page.items)
-  if(!page.items.length||rows.length>=page.total)return rows
+  if(!page.next)return rows
+  cursor=page.next
  }
 }

@@ -58,3 +58,6 @@ Enable Search visible map to restrict list requests to the viewport. Saved views
 
 ## Phase 17
 Analytics groups the latest sourced project commitments by publication year in CAD. Power groups separate scopes and measurement bases. Empty groups indicate absent disclosures. No currency conversion or inferred construction progress.
+
+## Phase 18
+Use Management with ADMIN_TOKEN to submit source metadata and project facts. Confirm manual records separately. Collector snapshots cannot be directly published. Added cursor paging via after for large catalogues. Full record merges and conflict resolution remain open.

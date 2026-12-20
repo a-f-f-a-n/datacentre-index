@@ -91,3 +91,26 @@ def test_reports(api):
     assert {r["project"] for r in reports if r["amount"]} == {"QC24", "OVH-CAM"}
     assert not any(r["id"] == "CAL-3-caltenant" for r in reports)
     assert api.get("/projects/QC24").json()["history"][0]["basis"] == "IT load"
+
+
+def test_publication(api, monkeypatch):
+    monkeypatch.setenv("ADMIN_TOKEN", "test-only")
+    headers = {"Authorization":"Bearer test-only"}
+    body = {"project":"TR2","title":"Test source","url":"https://example.invalid/revision",
+            "publisher":"Fixture","published":"2024-02-01","summary":"Isolated test evidence",
+            "kind":"Revised estimate","estimate":"2027-Q2"}
+    result = api.post("/admin/submissions",json=body,headers=headers)
+    assert result.status_code == 201
+    assert not api.get("/projects/TR2").json()["estimates"]
+    key = result.json()["id"]
+    assert api.post("/admin/publish/"+key,headers=headers).status_code == 200
+    assert api.get("/projects/TR2").json()["estimates"][0]["estimate"] == "2027-Q2"
+    assert not api.get("/projects/TR2?as_of=2023-12-31").json()["estimates"]
+    assert api.post("/admin/submissions",json=body,headers=headers).status_code == 409
+
+
+def test_cursor(api):
+    page = api.get("/projects?after=&limit=5").json()
+    assert page["next"] == page["items"][-1]["id"]
+    page2 = api.get("/projects",params={"after":page["next"],"limit":5}).json()
+    assert page2["items"][0]["id"] > page["next"]

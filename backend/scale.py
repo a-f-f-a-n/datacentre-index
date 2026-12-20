@@ -33,7 +33,7 @@ with engine.connect() as conn:
         sql("ANALYZE " + table)
         print(table, sql("SELECT count(*) FROM " + table).scalar(), flush=True)
     with Session(bind=conn) as db:
-        for name,call in [("list",lambda:listing(limit=25,offset=0,db=db)),
+        for name,call in [("cursor",lambda:listing(after="",limit=25,offset=0,db=db)),("list",lambda:listing(limit=25,offset=0,db=db)),
                           ("detail",lambda:detail("P5000",db=db))]:
             times=[]
             for _ in range(5):
