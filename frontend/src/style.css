@@ -43,3 +43,17 @@ footer{border-top:1px solid var(--line);min-height:56px}
 article .atlas.maplibregl-map{position:absolute;width:100%;height:100%}
 .atlas a{display:inline;margin:0}.pin[title*="KA1"] span{top:auto;bottom:36px}
 @media(max-width:800px){footer{flex-wrap:wrap;font-size:12px;gap:6px}footer input[type=range]{width:70px}footer input[type=date]{padding:4px}.sheet{padding:14px}.row>small{font-size:11px}.profile{z-index:4}nav{scrollbar-width:thin}}
+section nav{display:flex;flex-direction:column;align-items:stretch;gap:3px;padding:10px 8px;min-width:176px;overflow:auto;border-right:1px solid var(--line)}
+section nav button{flex:none;height:38px;border:0;padding:0 10px;border-radius:5px;color:var(--muted);font-size:13px}
+nav button span{color:inherit}
+nav button:hover,nav button.active{background:color-mix(in srgb,var(--accent) 12%,transparent);color:var(--accent)}
+nav.compact{min-width:54px}
+nav.compact span{display:none}
+nav .collapse{margin-top:auto}
+section aside:not(.profile){width:320px}
+@media(max-width:800px){section nav{min-width:46px;padding:6px 4px}nav button span,nav .collapse{display:none}section aside:not(.profile){left:46px;max-width:calc(100% - 46px)}.profile{left:auto}}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));margin:24px 0;border-top:1px solid var(--line)}
+.metrics div,details{padding:14px 0;border-bottom:1px solid var(--line)}
+.metrics b{font-size:28px;font-weight:500;font-variant-numeric:tabular-nums}
+summary{cursor:pointer;font-weight:600}
+.sheet label{width:100%;margin-bottom:18px}.sheet input{background:transparent}.sheet p{margin:8px 0}

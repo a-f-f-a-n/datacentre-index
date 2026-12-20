@@ -31,3 +31,6 @@ Run python -m app.seed again to load 37 facilities, 4 companies and 10 sources. 
 
 ## Phase 8.2
 37 records on Windows SQLite. Map transfer via Vite fell from 5396839 to 4821225 bytes. Single Chromium first-marker samples were 1068 and 905 ms. Median list time varied from 10.4 to 11.1 ms and Toronto search from 11.8 to 11.3 ms over 50 warm calls. No general database speedup established. Rebuild regional TopoJSON with node prepare-map.mjs.
+
+## Phase 9
+Use the collapsible navigation for overview, construction, company comparison, timeline, investment, news and source research. Counts are limited to the selected catalogue. News currently groups dated primary evidence.

@@ -1,9 +1,11 @@
+import {Navigation} from './Navigation'
 import {Management} from './Management'
 import {useMemo,useState,useEffect,useCallback,lazy,Suspense} from 'react'
 import {createRoot} from 'react-dom/client'
 import {Layers,Search,Sun,Moon,X,PanelLeft,MapPin,ExternalLink,ArrowUpRight} from 'lucide-react'
 import {catalogue,place,type Edge,type Detail,type Project} from './data'
 import './style.css'
+const Research=lazy(()=>import('./Research'))
 const Analytics=lazy(()=>import('./Analytics'))
 const Graph=lazy(()=>import('./Graph'))
 const Atlas=lazy(()=>import('./Atlas').then(m=>({default:m.Atlas})))
@@ -71,14 +73,11 @@ function App(){
  <header><strong><Layers/>Datacentre<span>Index</span></strong>
  <label><Search/><input type="search" placeholder="Search projects, companies, cities…" value={q} onChange={e=>search(e.target.value)}/></label>
  <button title="Switch theme" onClick={()=>toggle(!light)}>{light?<Moon/>:<Sun/>}</button></header>
- <nav><button title="Toggle filters" onClick={()=>show(!side)}><PanelLeft/></button>
- {['Map','Developments','Relationships','Analytics','Watchlist','Management'].map(v=><button key={v} className={v===view?'active':''} onClick={()=>open(v)}>{v}</button>)}
- <small>CANADA</small></nav>
- <section>{side&&<aside><h2>Filters<button onClick={()=>{filter('');setStatus('');search('')}}>Reset</button></h2>
+ <section><Navigation view={view} open={v=>{open(v);if(innerWidth<801)show(false)}} filters={()=>show(!side)}/>{side&&<aside><h2>Filters<button onClick={()=>{filter('');setStatus('');search('')}}>Reset</button></h2>
  <select aria-label="Province" value={region} onChange={e=>filter(e.target.value)}><option value="">All provinces</option>{[...new Set(rows.map(p=>p.region))].sort().map(r=><option key={r}>{r}</option>)}</select>
  <select aria-label="Status" value={status} onChange={e=>setStatus(e.target.value)}><option value="">All reported statuses</option>{[...new Set(rows.map(p=>p.last_reported_status))].map(s=><option key={s}>{s}</option>)}</select>
  <h2>Developments <span>{results.length}</span></h2>{list}</aside>}
- <article><Suspense fallback="Loading…">{view==='Management'?<Management rows={results} edges={edges}/>:view==='Watchlist'?<div className="sheet"><h1>Watchlist</h1>
+ <article><Suspense fallback="Loading…">{['Companies','Sources','News','Timeline','Construction','Investment','Overview'].includes(view)?<Research key={view} view={view} date={date} rows={results} edges={edges} select={select}/>:view==='Management'?<Management rows={results} edges={edges}/>:view==='Watchlist'?<div className="sheet"><h1>Watchlist</h1>
  {!watch.length&&'Follow a development from its profile.'}
  {edges.filter(e=>watch.includes(e.project)&&results.some(p=>p.id===e.project)).sort((a,b)=>b.known_by.localeCompare(a.known_by)).map(e=><div className="event" key={e.project+e.company+e.url}><button onClick={()=>location.hash=e.project}>{e.project} · {e.company} · {e.role}</button><a href={e.url}>Evidence known by {e.known_by} ↗</a></div>)}</div>:view==='Analytics'?<Analytics rows={results}/>:view==='Relationships'?<Graph rows={results} edges={edges} select={select}/>:view==='Map'?<Atlas rows={results} light={light} select={select}/>:<div className="sheet"><h1>Developments</h1>{list}</div>}</Suspense></article>
  {code&&<aside className="profile"><h2>Development · {code}<button title="Close" onClick={()=>location.hash=''}><X/></button></h2>
@@ -96,3 +95,4 @@ function App(){
  </main>
 }
 createRoot(document.getElementById('root')!).render(<App/>)
+

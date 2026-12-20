@@ -72,3 +72,17 @@ def relationships(as_of: date = date.max, db: Session = Depends(session)):
         partners.join(c).join(links).join(sources)
     ).where(visible(as_of)).distinct()
     return [dict(row) for row in db.execute(stmt).mappings()]
+
+
+@app.get("/reports")
+def reports(as_of: date = date.max, db: Session = Depends(session)):
+    from app.current import investments as inv
+    stmt = sa.select(c.c.id, c.c.project, c.c.summary, c.c.event_date,
+                     sources.c.published.label("known_by"),
+                     sa.case((sources.c.publication_known, sources.c.published)).label("published"),
+                     sources.c.url, sources.c.title, sources.c.publisher, events.c.kind,
+                     statuses.c.status, capacity.c.mw, capacity.c.basis,
+                     inv.c.amount, inv.c.currency, inv.c.scope
+                     ).select_from(verified.outerjoin(events).outerjoin(statuses).outerjoin(capacity).outerjoin(inv)
+                     ).where(visible(as_of), c.c.project.is_not(None)).order_by(sources.c.published.desc(), c.c.id)
+    return [dict(row) for row in db.execute(stmt).mappings()]
