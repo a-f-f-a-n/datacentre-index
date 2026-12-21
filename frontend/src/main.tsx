@@ -1,3 +1,4 @@
+import {cached, read} from "./cache";
 import Watch from "./Watch";
 import { Profile } from "./Profile";
 import { Navigation } from "./Navigation";
@@ -36,6 +37,7 @@ const Analytics = lazy(() => import("./Analytics"));
 const Graph = lazy(() => import("./Graph"));
 const Atlas = lazy(() => import("./Atlas").then((m) => ({ default: m.Atlas })));
 type Snapshot = {
+  companies: string[];
   finance: import("./Finance").Totals;
   total: number;
   items: Project[];
@@ -143,6 +145,7 @@ function App() {
     [page, turn] = useState(0),
     [zoom, zoomTo] = useState(4);
   const financial = view === "Analytics" || view === "Investment";
+  const mapZoom = (snapshot?.total ?? 0)>320 ? zoom : 4;
   const box = viewport && view === "Map" ? bounds : "";
   useEffect(
     () => turn(0),
@@ -190,31 +193,20 @@ function App() {
       exclude: String(exclude),
       actual: String(actual),
       bbox: box,
-      zoom: String(zoom),
+      zoom: String(mapZoom),
       page: String(page),
     });
     busy(true);
     fail("");
     const { signal } = controller;
+    const url = "/api/explore?" + query;
     const timer = setTimeout(async () => {
       try {
-        const response = await fetch("/api/explore?" + query, { signal });
-        if (!response.ok) throw Error();
-        const hit: Snapshot = await response.json();
+        const hit = await read<Snapshot>(url,signal);
         if (signal.aborted) return;
         mapReady.current = true;
         setSnapshot(hit);
         setRows(hit.items);
-        setEdges([]);
-        if (hit.items.length) {
-          const links = await fetch(
-            "/api/relationships?as_of=" + date + scope(hit.items),
-            { signal },
-          );
-          if (!links.ok) throw Error();
-          const data = await links.json();
-          if (!signal.aborted) setEdges(data);
-        }
       } catch {
         if (!signal.aborted) {
           fail("Could not load catalogue. Check the API connection.");
@@ -224,7 +216,7 @@ function App() {
       } finally {
         if (!signal.aborted) busy(false);
       }
-    }, 130);
+    }, cached(url) ? 0 : 130);
     return () => {
       clearTimeout(timer);
       controller.abort();
@@ -240,10 +232,21 @@ function App() {
     exclude,
     actual,
     box,
-    zoom,
+    mapZoom,
     page,
     financial,
   ]);
+  const needsLinks = !["Map","Developments"].includes(view);
+  const [linkError,setLinkError]=useState(false);
+  useEffect(()=>{
+    setEdges([]);setLinkError(false);
+    if(!needsLinks || !rows.length)return;
+    const controller=new AbortController();
+    read<Edge[]>("/api/relationships?as_of="+date+scope(rows),controller.signal)
+      .then(data=>{if(!controller.signal.aborted)setEdges(data)})
+      .catch(()=>{if(!controller.signal.aborted)setLinkError(true)});
+    return ()=>controller.abort();
+  },[needsLinks,date,rows]);
   useEffect(() => {
     setDetail(undefined);
     if (!code) return;
@@ -264,10 +267,10 @@ function App() {
       ...new Set([
         ...recent,
         ...rows.flatMap((r) => [r.name, r.metro, r.region]),
-        ...edges.map((e) => e.company),
+        ...(snapshot?.companies || []),
       ]),
     ],
-    [recent, rows, edges],
+    [recent, rows, snapshot],
   );
   const results = rows;
   const total = snapshot?.total ?? 0;
@@ -441,7 +444,7 @@ function App() {
                   onChange={(e) => pick(e.target.value)}
                 >
                   <option value="">All companies</option>
-                  {[...new Set(edges.map((e) => e.company))].sort().map((c) => (
+                  {(snapshot?.companies || []).map((c) => (
                     <option key={c}>{c}</option>
                   ))}
                 </select>
@@ -500,6 +503,7 @@ function App() {
               {pager}
             </div>
           )}
+          {linkError && <div role="alert">Company links unavailable. Project data is still available.</div>}
           <Suspense fallback="Loading…">
             {[
               "Companies",

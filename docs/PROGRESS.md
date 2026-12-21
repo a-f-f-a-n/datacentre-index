@@ -112,3 +112,6 @@ The US catalogue now includes 191 entries across 36 states and Washington, D.C. 
 
 ## Phase 21 — Measure cold map and repeated search latency
 Run node benchmark.cjs from frontend against Vite. Local Chromium at 885 × 589 with external tiles blocked took 738 ms to first pin and 233–334 ms per search, with 6 explore and 5 relationship requests. Single development run, no production latency guarantee.
+
+## Phase 22 — Cache recent catalogue responses and isolate relationship failures
+Bounded 30 second LRU with 24 entries. The same benchmark made 3 catalogue requests and zero relationship requests. Repeated searches took 79 and 75 ms. Cold queries still vary.

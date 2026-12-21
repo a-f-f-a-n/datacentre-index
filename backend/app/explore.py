@@ -118,6 +118,8 @@ def explore(country:str="", financial:bool=False, as_of:date=date.max, actual:bo
     if sort!="name":
         result.sort(key=lambda row:row[sort])
     batch=result[page*100:page*100+100]
-    return {"finance":financials(db,result,as_of) if financial else {}, "total":len(result),"items":batch,"markers":bins(result,zoom) if len(result)>320 else result,
+    names = db.scalars(sa.select(partners.c.company).select_from(partners.join(c).join(links).join(sources)).where(
+        sources.c.published <= as_of, c.c.verification.in_(["Confirmed","Corroborated"])).distinct().order_by(partners.c.company)).all()
+    return {"companies":names, "finance":financials(db,result,as_of) if financial else {}, "total":len(result),"items":batch,"markers":bins(result,zoom) if len(result)>320 else result,
             "regions":sorted({r["region"] for r,_ in index if not country or r["country"]==country}),
             "statuses":sorted({r["last_reported_status"] for r,_ in index})}
