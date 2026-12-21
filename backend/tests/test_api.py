@@ -24,7 +24,7 @@ def api(tmp_path_factory):
 
 
 def test_search_and_reseed(api):
-    assert api.get("/projects").json()["total"] == 45
+    assert api.get("/projects").json()["total"] == 82
     result = api.get("/projects?region=Ontario&q=Equinix&limit=2").json()
     assert result["total"] == 6 and len(result["items"]) == 2
     assert api.get("/projects?limit=101").status_code == 422
@@ -57,7 +57,7 @@ def test_orphan_rejected(api):
 def test_relationships(api):
     early = api.get("/relationships?as_of=2022-02-23").json()
     assert {e["company"] for e in early if e["project"] == "TOR4"} == {"CIM Group", "Cologix"}
-    assert not any(e["role"] == "Owner" for e in early)
+    assert not any(e["role"] == "Owner" for e in early if e["project"] == "TOR4")
 
 
 def test_management(api, monkeypatch):
@@ -82,13 +82,13 @@ def test_partial_estimate_and_market_listings(api):
 
 
 def test_viewport(api):
-    assert api.get("/projects?bbox=-124,49,-123,50").json()["total"] == 6
+    assert api.get("/projects?bbox=-124,49,-123,50").json()["total"] == 10
     assert api.get("/projects?bbox=1,2").status_code == 422
 
 
 def test_reports(api):
     reports = api.get("/reports?as_of=2025-02-27").json()
-    assert {r["project"] for r in reports if r["amount"]} == {"QC24", "OVH-CAM"}
+    assert {r["project"] for r in reports if r["scope"] == "Project"} == {"QC24", "OVH-CAM"}
     assert not any(r["id"] == "CAL-3-caltenant" for r in reports)
     assert api.get("/projects/QC24").json()["history"][0]["basis"] == "IT load"
 
@@ -153,15 +153,15 @@ def test_reviewed_merge(api, monkeypatch):
     profile=api.get("/projects/mirror").json()
     assert profile["id"]=="TR2"
     assert next(h for h in profile["history"] if h["id"]=="mirror-fact")["companies"][0]["name"]=="Symtech"
-    assert api.get("/projects").json()["total"]==45
+    assert api.get("/projects").json()["total"]==82
 
 
 def test_explorer_scope(api):
-    assert api.get("/explore").json()["total"]==45
+    assert api.get("/explore").json()["total"]==82
     assert api.get("/explore?q=EllisDon").json()["total"]==4
     assert api.get("/explore?q=EllisDon&as_of=2022-01-01").json()["total"]==0
     assert api.get("/explore?region=Ontario&company=EllisDon").json()["total"]==2
-    assert api.get("/explore?bbox=-124,49,-123,50").json()["total"]==6
+    assert api.get("/explore?bbox=-124,49,-123,50").json()["total"]==10
     assert api.get("/explore?bbox=nonsense").status_code==422
     assert {r["project"] for r in api.get("/reports?ids=TR5").json()}=={"TR5"}
     assert {r["project"] for r in api.get("/relationships?ids=TR7").json()}=={"TR7"}
@@ -178,9 +178,10 @@ def test_binning():
 def test_financials_not_page_bound(api):
     stats=api.get("/explore?page=1&financial=true").json()["finance"]["CAD"]
     assert stats["count"]==2 and float(stats["latest"])==645000000
-    assert stats["other_scope"]==1
+    assert stats["other_scope"]==4
     assert float(api.get("/explore?region=Quebec&financial=true").json()["finance"]["CAD"]["latest"])==500000000
-    assert api.get("/explore?as_of=2024-01-01&financial=true").json()["finance"]=={}
+    early = api.get("/explore?as_of=2024-01-01&financial=true").json()["finance"]["CAD"]
+    assert early["other_scope"] == 2 and early["latest"] is None
 
 
 def test_reviewed_locations(api):
@@ -193,5 +194,25 @@ def test_reviewed_locations(api):
     assert api.get("/projects/TR6").json()["city"] == "Brampton"
     for route in ("/projects", "/explore"):
         matches = api.get(route, params={"bbox": "-79.385,43.644,-79.383,43.646"}).json()
-        assert {r["id"] for r in matches["items"]} == {"TOR1", "TR1"}
+        assert {r["id"] for r in matches["items"]} == {"TOR1", "TR1", "EST-TOR-1"}
         assert api.get(route, params={"q": "905 King"}).json()["total"] == 2
+
+
+def test_canadian_expansion(api):
+    rows = api.get("/explore").json()["items"]
+    assert len({p["region"] for p in rows}) == 8
+    assert all(-141 < p["longitude"] < -52 and 41 < p["latitude"] < 84 for p in rows)
+    assert api.get("/projects/META-STU?as_of=2026-07-07").status_code == 404
+    meta = api.get("/projects/META-STU?as_of=2026-07-08").json()
+    assert meta["city"] == "Sturgeon County"
+    assert meta["investments"][0]["scope"] == "Project lower bound (strict)"
+    assert float(meta["history"][0]["mw"]) == 1000
+    assert api.get("/projects/BELL-TRU?as_of=2025-12-31").json()["last_reported_status"] == "Announced"
+    tru = api.get("/projects/BELL-TRU").json()
+    assert tru["last_reported_status"] == "Under construction"
+    assert tru["estimates"][0]["estimate"] == "2027" and tru["shift"] is None
+    assert api.get("/explore?company=eStruxture").json()["total"] == 16
+    history = api.get("/projects/IBM-BAR").json()["history"]
+    fit = next(r for r in history if r["event_date"] == "2016-09-29")
+    assert fit["known_by"] == "2016-10-11"
+    assert {"name":"Claybar Group Limited","role":"Fit-out contractor"} in fit["companies"]

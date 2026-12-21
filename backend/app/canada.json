@@ -1,0 +1,1207 @@
+{
+  "sources": {
+    "est-tor": {
+      "publisher": "eStruxture",
+      "title": "eStruxture data centres in the Toronto market",
+      "url": "https://www.estruxture.com/data-centers/toronto/",
+      "kind": "Operator directory"
+    },
+    "est-cal": {
+      "publisher": "eStruxture",
+      "title": "eStruxture data centres in the Calgary market",
+      "url": "https://www.estruxture.com/data-centers/calgary",
+      "kind": "Operator directory"
+    },
+    "est-mtl": {
+      "publisher": "eStruxture",
+      "title": "eStruxture data centres in the Montreal market",
+      "url": "https://www.estruxture.com/data-centers/montreal",
+      "kind": "Operator directory"
+    },
+    "est-van": {
+      "publisher": "eStruxture",
+      "title": "eStruxture data centres in the Vancouver market",
+      "url": "https://www.estruxture.com/data-centers/vancouver",
+      "kind": "Operator directory"
+    },
+    "cal2-open": {
+      "publisher": "eStruxture",
+      "title": "CAL-2 opening in the Calgary region",
+      "url": "https://www.estruxture.com/press-releases/estruxture-officially-opens-its-second-data-center-in-calgary-reinforcing-the-companys-commitment-to-growing-its-business-in-canada",
+      "kind": "Press release",
+      "published": "2023-03-01"
+    },
+    "mtl2-open": {
+      "publisher": "eStruxture",
+      "title": "Launch of MTL-2 in Montréal",
+      "url": "https://www.estruxture.com/press-releases/estruxture-data-centers-celebrates-official-opening-of-mtl-2-facility",
+      "kind": "Press release",
+      "published": "2019-10-22"
+    },
+    "mtl2-vertiv": {
+      "publisher": "eStruxture",
+      "title": "MTL-2 conversion with Vertiv",
+      "url": "https://www.estruxture.com/press-releases/estruxture-partners-with-vertiv",
+      "kind": "Press release",
+      "published": "2019-12-11"
+    },
+    "cal2-build": {
+      "publisher": "eStruxture",
+      "title": "Construction lessons from CAL-2",
+      "url": "https://www.estruxture.com/blog/estruxtures-expansion-journey-the-four-lessons-weve-learned-while-building-our-new-cal-2-data-center",
+      "kind": "Construction update",
+      "published": "2022-09-23"
+    },
+    "amp-meta-stu": {
+      "publisher": "Government of Alberta",
+      "title": "Meta Data Centre",
+      "url": "https://majorprojects.alberta.ca/details/Meta-Data-Centre/12183",
+      "kind": "Project registry"
+    },
+    "meta-start": {
+      "publisher": "Meta",
+      "title": "Breaking Ground on Meta’s First Data Center in Canada",
+      "url": "https://about.fb.com/news/2026/07/breaking-ground-on-metas-first-data-center-in-canada/",
+      "kind": "Press release",
+      "published": "2026-07-08"
+    },
+    "meta-team": {
+      "publisher": "Clark Builders",
+      "title": "Sturgeon Data Centre",
+      "url": "https://www.clarkbuilders.com/sturgeon-data-centre",
+      "kind": "Contractor portfolio"
+    },
+    "amp-beacon-ind": {
+      "publisher": "Government of Alberta",
+      "title": "Beacon Indus Data Centre Hub",
+      "url": "https://majorprojects.alberta.ca/details/Beacon-Langdon-Artificial-Intelligence-Hub/11492",
+      "kind": "Project registry"
+    },
+    "amp-goldfinch": {
+      "publisher": "Government of Alberta",
+      "title": "Goldfinch Technology Park",
+      "url": "https://www.majorprojects.alberta.ca/details/Goldfinch-Technology-Park/12205",
+      "kind": "Project registry"
+    },
+    "amp-blindman": {
+      "publisher": "Government of Alberta",
+      "title": "Blindman Industrial Park AI Data Centre",
+      "url": "https://majorprojects.alberta.ca/details/Blindman-Industrial-Park-AI-Data-Centre/11890",
+      "kind": "Project registry"
+    },
+    "amp-wild-rose": {
+      "publisher": "Government of Alberta",
+      "title": "Wild Rose Power Hub",
+      "url": "https://majorprojects.alberta.ca/details/Wild-Rose-Power-Hub/12207",
+      "kind": "Project registry"
+    },
+    "amp-clive": {
+      "publisher": "Government of Alberta",
+      "title": "Data Centre (Clive)",
+      "url": "https://majorprojects.alberta.ca/details/Data-Center-Clive/12068",
+      "kind": "Project registry"
+    },
+    "amp-mihta": {
+      "publisher": "Government of Alberta",
+      "title": "Mihta Askiy Data Centre",
+      "url": "https://majorprojects.alberta.ca/details/Mihta-Askiy-Data-Centre/12097",
+      "kind": "Project registry"
+    },
+    "amp-wonder": {
+      "publisher": "Government of Alberta",
+      "title": "Wonder Valley AI Data Centre Park (Phase 1)",
+      "url": "https://majorprojects.alberta.ca/details/Wonder-Valley-AI-Data-Centre-Park/11477/",
+      "kind": "Project registry"
+    },
+    "ibm-open": {
+      "publisher": "IBM Canada",
+      "title": "IBM Smarter Data Centre Opens in Canada",
+      "url": "https://www.newswire.ca/news-releases/ibm-smarter-data-centre-opens-in-canada-510806991.html",
+      "kind": "Press release",
+      "published": "2012-09-21"
+    },
+    "ssc-2014": {
+      "publisher": "Shared Services Canada",
+      "title": "Harper Government Generating Savings through Data Centre Consolidation - Canada.ca",
+      "url": "https://www.canada.ca/en/news/archive/2014/10/harper-government-generating-savings-through-data-centre-consolidation.html",
+      "kind": "Press release",
+      "published": "2014-10-07"
+    },
+    "ibm-clark": {
+      "publisher": "Clark Builders",
+      "title": "IBM Leadership Data Centre",
+      "url": "https://www.clarkbuilders.com/ibm-leadership-data-centre",
+      "kind": "Contractor portfolio"
+    },
+    "ibm-east": {
+      "publisher": "Eastern Construction",
+      "title": "IBM (CLDC) Data Hall Build-Out | Eastern Construction",
+      "url": "https://www.easternconstruction.com/projects/ibm-cldc-data-hall-build-out",
+      "kind": "Contractor portfolio"
+    },
+    "ibm-fit": {
+      "publisher": "Daily Commercial News",
+      "title": "IBM CLDC Data Hall No. 1 substantial performance",
+      "url": "https://canada.constructconnect.com/dcn/certificates-and-notices/9EE98BDA-D16E-46F2-9846-57059249FDBF",
+      "kind": "Certificate",
+      "published": "2016-10-11"
+    },
+    "ibm-concrete": {
+      "publisher": "Huinink",
+      "title": "IBM Canadian Leadership Data Centre (CLDC) — Huinink Infrastructure Ltd.",
+      "url": "https://www.huininkinfrastructure.com/ibm-canadian-leadership-data-centre-cldc",
+      "kind": "Contractor portfolio"
+    },
+    "bmo-start": {
+      "publisher": "BMO Financial Group",
+      "title": "BMO Financial Group Begins Construction of Technology Facility in Barrie   - Mar 10, 2005",
+      "url": "https://newsroom.bmo.com/2005-03-10-BMO-Financial-Group-Begins-Construction-of-Technology-Facility-in-Barrie",
+      "kind": "Press release",
+      "published": "2005-03-10"
+    },
+    "bmo-pcl": {
+      "publisher": "PCL Construction",
+      "title": "BMO Data Centre",
+      "url": "https://www.pcl.com/ca/en/our-work/bmo-data-centre",
+      "kind": "Contractor portfolio"
+    },
+    "borden-award": {
+      "publisher": "Shared Services Canada",
+      "title": "Government of Canada Modernizes Data Centre - Canada.ca",
+      "url": "https://www.canada.ca/en/shared-services/news/2016/05/government-of-canada-modernizes-data-centre.html",
+      "kind": "Press release",
+      "published": "2016-05-24"
+    },
+    "borden-open": {
+      "publisher": "Shared Services Canada",
+      "title": "Government of Canada opens new, state-of-the-art enterprise data centre - Canada.ca",
+      "url": "https://www.canada.ca/en/shared-services/news/2018/09/government-of-canada-opens-new-state-of-the-art-enterprise-data-centre.html",
+      "kind": "Press release",
+      "published": "2018-09-17"
+    },
+    "borden-walsh": {
+      "publisher": "The Walsh Group",
+      "title": "Enterprise Data Center",
+      "url": "https://www.walshgroup.com/ourexperience/building/datacenters/enterprisedatacenter.html",
+      "kind": "Contractor portfolio"
+    },
+    "eastlink": {
+      "publisher": "Eastlink",
+      "title": "Eastlink chooses Nova Scotia for 2nd Data Centre",
+      "url": "https://www.newswire.ca/news-releases/eastlink-chooses-nova-scotia-for-2nd-data-centre-513579961.html",
+      "kind": "Press release",
+      "published": "2014-01-20"
+    },
+    "pennant": {
+      "publisher": "Eastlink",
+      "title": "Data Center Colocation Services in Halifax | Eastlink",
+      "url": "https://business.eastlink.ca/advanced-solutions/colocation/",
+      "kind": "Operator directory"
+    },
+    "q01-qc": {
+      "publisher": "Gouvernement du Québec",
+      "title": "Québec supports the QScale development in Lévis",
+      "url": "https://www.newswire.ca/news-releases/investissement-de-pres-de-870-m-en-chaudiere-appalaches-quebec-accorde-90-m-pour-soutenir-l-implantation-d-un-centre-de-traitement-de-donnees-a-levis-836478551.html",
+      "kind": "Government release",
+      "published": "2021-07-13"
+    },
+    "q01-hpe": {
+      "publisher": "QScale",
+      "title": "QScale Welcomes Hewlett Packard Enterprise as First Anchor Tenant at Q01 Campus",
+      "url": "https://www.qscale.com/news/hewlett-packard-enterprise-hpe-q01-campus",
+      "kind": "Press release",
+      "published": "2023-05-22"
+    },
+    "q01-b": {
+      "publisher": "QScale",
+      "title": "QScale Begins Construction of Its Second Building at the Q01 Campus, Adding 60 MW of AI-Ready Infrastructure in Quebec",
+      "url": "https://www.qscale.com/news/q01-building-b-60mw-ai-ready-infrastructure",
+      "kind": "Press release",
+      "published": "2026-06-04"
+    },
+    "vantage-growth": {
+      "publisher": "Vantage Data Centers",
+      "title": "Vantage Data Centers Invests CAD$900 Million to Expand Canadian Operations - Vantage Data Centers",
+      "url": "https://vantage-dc.com/news/vantage-data-centers-invests-cad900-million-to-expand-canadian-operations/",
+      "kind": "Press release",
+      "published": "2022-03-17"
+    },
+    "qc1": {
+      "publisher": "Vantage Data Centers",
+      "title": "Montreal I, Canada Data Center - Vantage Data Centers",
+      "url": "https://vantage-dc.com/data-center-locations/north-america/montreal-i-canada/",
+      "kind": "Operator directory"
+    },
+    "qc4": {
+      "publisher": "Vantage Data Centers",
+      "title": "Montreal II, Canada Data Center Campus - Vantage Data Centers",
+      "url": "https://vantage-dc.com/data-center-locations/north-america/montreal-ii-canada/",
+      "kind": "Operator directory"
+    },
+    "revenco": {
+      "publisher": "Revenco",
+      "title": "Vantage Data Centers QC4  ⚡  Revenco",
+      "url": "https://revenco.ca/en/projects/vantage-data-centers-qc4/",
+      "kind": "Contractor portfolio"
+    },
+    "bell-bc": {
+      "publisher": "Bell Canada",
+      "title": "Bell Canada Increases Sovereign AI Capacity with Bell AI Fabric",
+      "url": "https://www.newswire.ca/news-releases/bell-canada-increases-sovereign-ai-capacity-with-bell-ai-fabric-875549746.html",
+      "kind": "Press release",
+      "published": "2025-05-28"
+    },
+    "bell-live": {
+      "publisher": "BCE",
+      "title": "BCE reports second quarter 2025 results",
+      "url": "https://www.newswire.ca/news-releases/bce-reports-second-quarter-2025-results-840795225.html",
+      "kind": "Press release",
+      "published": "2025-08-07"
+    },
+    "merritt": {
+      "publisher": "Bell Canada",
+      "title": "Bell Canada and BUZZ HPC partner to advance sovereign accelerated GPU infrastructure at Bell AI Fabric facility in Merritt, B.C.",
+      "url": "https://www.newswire.ca/news-releases/bell-canada-and-buzz-hpc-partner-to-advance-sovereign-accelerated-gpu-infrastructure-at-bell-ai-fabric-facility-in-merritt-b-c--877274334.html",
+      "kind": "Press release",
+      "published": "2026-03-25"
+    },
+    "merritt-team": {
+      "publisher": "Bell Canada",
+      "title": "Bell AI Fabric, Cohere, Hypertec and BUZZ HPC announce landmark deal to advance sovereign AI in Canada",
+      "url": "https://www.newswire.ca/news-releases/bell-ai-fabric-cohere-hypertec-and-buzz-hpc-announce-landmark-deal-to-advance-sovereign-ai-in-canada-804262049.html",
+      "kind": "Press release",
+      "published": "2026-06-18"
+    },
+    "hillside": {
+      "publisher": "Thompson Rivers University",
+      "title": "TRU Community Trust advances data centre development – TRU Newsroom",
+      "url": "https://inside.tru.ca/2026/04/09/tru-community-trust-advances-data-centre-development/",
+      "kind": "Press release",
+      "published": "2026-04-09"
+    },
+    "tnsi": {
+      "publisher": "TrueNorth Sustainable Infrastructure Inc.",
+      "title": "Hillside - TrueNorth Sustainable Infrastructure Inc.",
+      "url": "https://tnsiinc.com/hillside/",
+      "kind": "Developer portfolio"
+    },
+    "telus-plan": {
+      "publisher": "TELUS",
+      "title": "TELUS to launch Sovereign AI Factories in Kamloops and Rimouski, propelling Canada to the forefront of AI innovation",
+      "url": "https://www.telus.com/en/about/news-and-events/media-releases/telus-to-launch-sovereign-ai-factories-in-kamloops-and-rimouski-propelling-canada-to-the-forefront-of-ai-innovation",
+      "kind": "Press release",
+      "published": "2025-04-15"
+    },
+    "telus-west": {
+      "publisher": "TELUS",
+      "title": "TELUS and Government of Canada advance work to scale Canada’s sovereign AI infrastructure",
+      "url": "https://www.telus.com/en/about/news-and-events/media-releases/TELUS-and-Government-of-Canada-advance-work-to-scale-Canadas-sovereign-AI-infrastructure",
+      "kind": "Press release",
+      "published": "2026-05-11"
+    }
+  },
+  "projects": {
+    "EST-TOR-1": {
+      "name": "eStruxture TOR-1",
+      "location": "Toronto",
+      "entries": [
+        {
+          "source": "est-tor",
+          "summary": "The operator lists TOR-1 at 151 Front Street West in Toronto.",
+          "roles": {
+            "Operator": "eStruxture"
+          }
+        }
+      ]
+    },
+    "EST-TOR-2": {
+      "name": "eStruxture TOR-2",
+      "location": "Toronto",
+      "entries": [
+        {
+          "source": "est-tor",
+          "summary": "The operator lists TOR-2 at 145 King Street West in Toronto.",
+          "roles": {
+            "Operator": "eStruxture"
+          }
+        }
+      ]
+    },
+    "EST-TOR-3": {
+      "name": "eStruxture TOR-3",
+      "location": "Toronto",
+      "entries": [
+        {
+          "source": "est-tor",
+          "summary": "The operator lists TOR-3 at 431 Horner Avenue in Toronto.",
+          "roles": {
+            "Operator": "eStruxture"
+          }
+        }
+      ]
+    },
+    "EST-TOR-4": {
+      "name": "eStruxture TOR-4",
+      "location": "Toronto",
+      "entries": [
+        {
+          "source": "est-tor",
+          "summary": "The operator lists TOR-4 at 20 Pullman Court in Toronto.",
+          "roles": {
+            "Operator": "eStruxture"
+          }
+        }
+      ]
+    },
+    "EST-TOR-5": {
+      "name": "eStruxture TOR-5",
+      "location": "Barrie",
+      "entries": [
+        {
+          "source": "est-tor",
+          "summary": "The operator lists TOR-5 at 612 Welham Road in Barrie.",
+          "roles": {
+            "Operator": "eStruxture"
+          }
+        }
+      ]
+    },
+    "EST-CAL-1": {
+      "name": "eStruxture CAL-1",
+      "location": "Calgary",
+      "entries": [
+        {
+          "source": "est-cal",
+          "summary": "The operator lists CAL-1 at 7007 54 Street SE in Calgary.",
+          "roles": {
+            "Operator": "eStruxture"
+          }
+        }
+      ]
+    },
+    "EST-CAL-2": {
+      "name": "eStruxture CAL-2",
+      "location": "Calgary",
+      "entries": [
+        {
+          "source": "est-cal",
+          "summary": "The operator lists CAL-2 at 149 High Plains Place in Rocky View County.",
+          "roles": {
+            "Operator": "eStruxture"
+          }
+        },
+        {
+          "source": "cal2-build",
+          "summary": "The developer forecast a fourth-quarter 2022 opening for CAL-2 during construction.",
+          "roles": {
+            "Developer": "eStruxture"
+          },
+          "status": "Under construction",
+          "estimate": [
+            "2022-Q4",
+            "quarter"
+          ]
+        },
+        {
+          "source": "cal2-open",
+          "summary": "eStruxture announced the opening of CAL-2 and reported 20 MW of power. The announcement does not establish the precise commissioning date.",
+          "roles": {
+            "Operator": "eStruxture"
+          },
+          "status": "Operational",
+          "event": "Opening announcement",
+          "power": [
+            20,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "EST-MTL-1": {
+      "name": "eStruxture MTL-1",
+      "location": "Montreal",
+      "entries": [
+        {
+          "source": "est-mtl",
+          "summary": "The operator lists MTL-1 at 800 Rue du Square-Victoria in Montréal.",
+          "roles": {
+            "Operator": "eStruxture"
+          }
+        }
+      ]
+    },
+    "EST-MTL-2": {
+      "name": "eStruxture MTL-2",
+      "location": "Montreal",
+      "entries": [
+        {
+          "source": "est-mtl",
+          "summary": "The operator lists MTL-2 at 7001 Rue Saint-Jacques in Montréal.",
+          "roles": {
+            "Operator": "eStruxture"
+          }
+        },
+        {
+          "source": "mtl2-open",
+          "summary": "eStruxture launched MTL-2 after converting a printing plant. The planned full build was 30 MW.",
+          "roles": {
+            "Operator": "eStruxture"
+          },
+          "status": "Operational",
+          "event": "Opening announcement",
+          "power": [
+            30,
+            "Unspecified",
+            "Planned"
+          ]
+        },
+        {
+          "source": "mtl2-vertiv",
+          "summary": "The developer identified Vertiv as a partner in the conversion and confirmed October 10 as the launch date.",
+          "roles": {
+            "Infrastructure partner": "Vertiv"
+          },
+          "event": "Opening",
+          "date": "2019-10-10"
+        }
+      ]
+    },
+    "EST-MTL-3": {
+      "name": "eStruxture MTL-3",
+      "location": "Montreal",
+      "entries": [
+        {
+          "source": "est-mtl",
+          "summary": "The operator lists MTL-3 at 1350 Rue Nobel in Boucherville.",
+          "roles": {
+            "Operator": "eStruxture"
+          }
+        }
+      ]
+    },
+    "EST-MTL-4": {
+      "name": "eStruxture MTL-4",
+      "location": "Montreal",
+      "entries": [
+        {
+          "source": "est-mtl",
+          "summary": "The operator lists MTL-4 at 17500 Route Transcanadienne in Kirkland.",
+          "roles": {
+            "Operator": "eStruxture"
+          }
+        }
+      ]
+    },
+    "EST-MTL-5": {
+      "name": "eStruxture MTL-5",
+      "location": "Montreal",
+      "entries": [
+        {
+          "source": "est-mtl",
+          "summary": "The operator lists MTL-5 at 1080 Côte du Beaver Hall in Montréal.",
+          "roles": {
+            "Operator": "eStruxture"
+          }
+        }
+      ]
+    },
+    "EST-VAN-1": {
+      "name": "eStruxture VAN-1",
+      "location": "Vancouver",
+      "entries": [
+        {
+          "source": "est-van",
+          "summary": "The operator lists VAN-1 at 55 East 7th Avenue in Vancouver.",
+          "roles": {
+            "Operator": "eStruxture"
+          }
+        }
+      ]
+    },
+    "EST-VAN-2": {
+      "name": "eStruxture VAN-2",
+      "location": "Vancouver",
+      "entries": [
+        {
+          "source": "est-van",
+          "summary": "The operator lists VAN-2 at 555 West Hastings Street in Vancouver.",
+          "roles": {
+            "Operator": "eStruxture"
+          }
+        }
+      ]
+    },
+    "EST-VAN-3": {
+      "name": "eStruxture VAN-3",
+      "location": "Vancouver",
+      "entries": [
+        {
+          "source": "est-van",
+          "summary": "The operator lists VAN-3 at 4590 Canada Way in Burnaby.",
+          "roles": {
+            "Operator": "eStruxture"
+          }
+        }
+      ]
+    },
+    "META-STU": {
+      "name": "Meta Sturgeon Data Centre",
+      "location": "Sturgeon County",
+      "entries": [
+        {
+          "source": "amp-meta-stu",
+          "summary": "Alberta lists Frost Collective as the general contractor, a joint venture of Clark Builders and PCL Construction.",
+          "roles": {
+            "General contractor": "Frost Collective",
+            "Joint venture contractor": [
+              "Clark Builders",
+              "PCL Construction"
+            ]
+          },
+          "status": "Under construction"
+        },
+        {
+          "source": "meta-start",
+          "summary": "Meta broke ground on its first Canadian campus and disclosed an investment exceeding CAD 13 billion for a planned 1 GW development.",
+          "date": "2026-07-08",
+          "event": "Groundbreaking",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "status": "Under construction",
+          "power": [
+            1000,
+            "Unspecified",
+            "Planned"
+          ],
+          "investment": [
+            13000000000,
+            "Project lower bound (strict)"
+          ]
+        },
+        {
+          "source": "meta-team",
+          "summary": "Clark Builders confirms joint delivery with PCL Construction in the Edmonton region.",
+          "roles": {
+            "Delivery partner": [
+              "Clark Builders",
+              "PCL Construction"
+            ]
+          }
+        }
+      ],
+      "area": {
+        "city": "Sturgeon County",
+        "longitude": -113.174222,
+        "latitude": 53.819923,
+        "accuracy": "Project area",
+        "location_source": "https://majorprojects.alberta.ca/details/Meta-Data-Centre/12183"
+      }
+    },
+    "BEACON-IND": {
+      "name": "Beacon Indus Data Centre Hub",
+      "location": "Rocky View County",
+      "entries": [
+        {
+          "source": "amp-beacon-ind",
+          "summary": "The proposed campus is near Indus. The associated generating station has a separate power rating.",
+          "roles": {
+            "Developer": "Beacon Data Centers"
+          },
+          "status": "Proposed"
+        }
+      ],
+      "area": {
+        "city": "Rocky View County",
+        "longitude": -113.808832,
+        "latitude": 50.931226,
+        "accuracy": "Project area",
+        "location_source": "https://majorprojects.alberta.ca/details/Beacon-Langdon-Artificial-Intelligence-Hub/11492"
+      }
+    },
+    "GOLDFINCH": {
+      "name": "Goldfinch Technology Park",
+      "location": "Wheatland County",
+      "entries": [
+        {
+          "source": "amp-goldfinch",
+          "summary": "The registry describes a proposed campus in Goldfinch Industrial Park. The development schedule spans 2028 to 2036.",
+          "roles": {
+            "Developer": "Diode Ventures LLC"
+          },
+          "status": "Proposed"
+        }
+      ],
+      "area": {
+        "city": "Wheatland County",
+        "longitude": -113.56788665096268,
+        "latitude": 50.860568057934266,
+        "accuracy": "Project area",
+        "location_source": "https://www.majorprojects.alberta.ca/details/Goldfinch-Technology-Park/12205"
+      }
+    },
+    "BLINDMAN": {
+      "name": "Blindman Industrial Park AI Data Centre",
+      "location": "Red Deer County",
+      "entries": [
+        {
+          "source": "amp-blindman",
+          "summary": "Alberta lists a modular build in Blindman Industrial Park as under construction.",
+          "roles": {
+            "Developer": "Havenz Smart Communities"
+          },
+          "status": "Under construction"
+        }
+      ],
+      "area": {
+        "city": "Red Deer County",
+        "longitude": -113.77533,
+        "latitude": 52.346414,
+        "accuracy": "Project area",
+        "location_source": "https://majorprojects.alberta.ca/details/Blindman-Industrial-Park-AI-Data-Centre/11890"
+      }
+    },
+    "WILD-ROSE": {
+      "name": "Wild Rose Power Hub",
+      "location": "Rocky View County",
+      "entries": [
+        {
+          "source": "amp-wild-rose",
+          "summary": "The proposal is a grid-supplied data centre development in Rocky View County.",
+          "roles": {
+            "Developer": "Chinook Development LP"
+          },
+          "status": "Proposed"
+        }
+      ],
+      "area": {
+        "city": "Rocky View County",
+        "longitude": -113.714204,
+        "latitude": 50.948249,
+        "accuracy": "Project area",
+        "location_source": "https://majorprojects.alberta.ca/details/Wild-Rose-Power-Hub/12207"
+      }
+    },
+    "CLIVE": {
+      "name": "Clive modular data centre",
+      "location": "Lacombe County",
+      "entries": [
+        {
+          "source": "amp-clive",
+          "summary": "The proposal covers modular computing infrastructure near Clive. The gas generation rating is separate from IT capacity.",
+          "roles": {
+            "Developer": [
+              "VL Energy",
+              "Amada Nowlitt Energy"
+            ]
+          },
+          "status": "Proposed"
+        }
+      ],
+      "area": {
+        "city": "Lacombe County",
+        "longitude": -113.46719227374491,
+        "latitude": 52.4735697471652,
+        "accuracy": "Project area",
+        "location_source": "https://majorprojects.alberta.ca/details/Data-Center-Clive/12068"
+      }
+    },
+    "MIHTA": {
+      "name": "Mihta Askiy Data Centre",
+      "location": "Northern Sunrise County",
+      "entries": [
+        {
+          "source": "amp-mihta",
+          "summary": "A developer proposes reusing a partially completed power project near Peace River. The registry indicates a 2027 start.",
+          "roles": {
+            "Developer": "Mihta Askiy Datacenter LP"
+          },
+          "status": "Proposed"
+        }
+      ],
+      "area": {
+        "city": "Northern Sunrise County",
+        "longitude": -116.747932,
+        "latitude": 56.381443,
+        "accuracy": "Project area",
+        "location_source": "https://majorprojects.alberta.ca/details/Mihta-Askiy-Data-Centre/12097"
+      }
+    },
+    "WONDER": {
+      "name": "Wonder Valley AI Data Centre Park",
+      "location": "Greenview No. 16",
+      "entries": [
+        {
+          "source": "amp-wonder",
+          "summary": "Alberta lists the first phase of the Wonder Valley development as proposed in Greenview.",
+          "roles": {
+            "Developer": "O’Leary Digital Limited"
+          },
+          "status": "Proposed"
+        }
+      ],
+      "area": {
+        "city": "Greenview No. 16",
+        "longitude": -118.68335,
+        "latitude": 54.811926,
+        "accuracy": "Project area",
+        "location_source": "https://majorprojects.alberta.ca/details/Wonder-Valley-AI-Data-Centre-Park/11477/"
+      }
+    },
+    "IBM-BAR": {
+      "name": "IBM Canada Leadership Data Centre",
+      "location": "Barrie",
+      "entries": [
+        {
+          "source": "ibm-open",
+          "summary": "IBM opened its Barrie centre and reported a $90 million investment as part of its wider research network.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "IBM Canada"
+          },
+          "event": "Opening"
+        },
+        {
+          "source": "ssc-2014",
+          "summary": "The government awarded IBM a contract for EDC Barrie within its existing facility.",
+          "roles": {
+            "Hosting provider": "IBM Canada",
+            "Customer": "Shared Services Canada"
+          },
+          "event": "Contract award"
+        },
+        {
+          "source": "ibm-clark",
+          "summary": "Clark Builders lists construction management delivery and credits Gensler with the architecture.",
+          "roles": {
+            "Construction manager": "Clark Builders",
+            "Architect": "Gensler"
+          }
+        },
+        {
+          "source": "ibm-east",
+          "summary": "Eastern Construction identifies a separate data hall expansion for CBRE in April 2015.",
+          "roles": {
+            "General contractor": "Eastern Construction",
+            "Client": "CBRE"
+          }
+        },
+        {
+          "source": "ibm-fit",
+          "date": "2016-09-29",
+          "summary": "Claybar reached substantial performance on the Hall 1 interior fit-out. WZMH certified this scope.",
+          "event": "Substantial performance",
+          "roles": {
+            "Fit-out contractor": "Claybar Group Limited",
+            "Certifier": "WZMH Architects",
+            "Owner": "IBM Canada"
+          }
+        },
+        {
+          "source": "ibm-concrete",
+          "summary": "Huinink documents concrete repairs for the Barrie facility.",
+          "roles": {
+            "Concrete repair contractor": "Huinink"
+          }
+        }
+      ]
+    },
+    "BMO-BAR": {
+      "name": "BMO Barrie Data Centre",
+      "location": "Barrie",
+      "entries": [
+        {
+          "source": "bmo-start",
+          "summary": "BMO reported that construction had started with an April 2006 completion target.",
+          "event": "Construction update",
+          "status": "Under construction",
+          "roles": {
+            "Developer": "BMO Financial Group"
+          },
+          "estimate": [
+            "2006-04",
+            "month"
+          ]
+        },
+        {
+          "source": "bmo-pcl",
+          "summary": "PCL describes completing the Barrie build and obtaining Tier IV certification.",
+          "status": "Completed",
+          "roles": {
+            "Construction contractor": "PCL Construction"
+          }
+        }
+      ]
+    },
+    "SSC-BOR": {
+      "name": "Enterprise Data Centre Borden",
+      "location": "Borden",
+      "entries": [
+        {
+          "source": "ssc-2014",
+          "summary": "Shared Services Canada announced the opening of its second enterprise centre in Borden.",
+          "roles": {
+            "Operator": "Shared Services Canada"
+          },
+          "event": "Opening",
+          "status": "Operational"
+        },
+        {
+          "source": "borden-award",
+          "summary": "The expansion contract included finance and long-term operations. Initial workloads were expected in autumn 2017.",
+          "roles": {
+            "Design-build contractor": "Uptime Infrastructure Partners"
+          },
+          "event": "Expansion contract",
+          "investment": [
+            322000000,
+            "PPP contract including operations"
+          ]
+        },
+        {
+          "source": "borden-open",
+          "summary": "Federal partners announced the new Borden facility had opened under a 25-year public-private partnership.",
+          "roles": {
+            "Public partner": [
+              "Shared Services Canada",
+              "Defence Construction Canada",
+              "Department of National Defence"
+            ]
+          },
+          "status": "Operational",
+          "event": "Expansion opening"
+        },
+        {
+          "source": "borden-walsh",
+          "summary": "Walsh identifies its design-build work on the multi-phase Borden project.",
+          "roles": {
+            "Design-build contractor": "The Walsh Group"
+          }
+        }
+      ]
+    },
+    "PENNANT": {
+      "name": "Eastlink Pennant Point",
+      "location": "Sambro",
+      "entries": [
+        {
+          "source": "eastlink",
+          "summary": "Eastlink announced a second location in Sambro, Nova Scotia.",
+          "status": "Announced",
+          "roles": {
+            "Operator": "Eastlink"
+          }
+        },
+        {
+          "source": "pennant",
+          "summary": "Eastlink offers colocation at Pennant Point outside Halifax.",
+          "roles": {
+            "Operator": "Eastlink"
+          },
+          "status": "Operational"
+        }
+      ]
+    },
+    "QS-Q01": {
+      "name": "QScale Q01 campus",
+      "location": "Lévis",
+      "entries": [
+        {
+          "source": "q01-qc",
+          "summary": "Québec described eight phases and an estimated CAD 867 million project. Support included a loan and an equity stake.",
+          "roles": {
+            "Developer": "QScale",
+            "Investor": "Gouvernement du Québec"
+          },
+          "status": "Announced",
+          "investment": [
+            867000000,
+            "Campus estimate"
+          ]
+        },
+        {
+          "source": "q01-hpe",
+          "summary": "QScale named Hewlett Packard Enterprise as the first anchor tenant at Q01.",
+          "roles": {
+            "Anchor tenant": "Hewlett Packard Enterprise"
+          },
+          "event": "Tenant announcement"
+        },
+        {
+          "source": "q01-b",
+          "summary": "QScale confirmed a $700 million second building was under construction. The additional 60 MW is specific to Building B.",
+          "status": "Under construction",
+          "roles": {
+            "Developer": "QScale"
+          },
+          "power": [
+            60,
+            "IT load",
+            "Building B planned"
+          ],
+          "event": "Building B construction"
+        }
+      ]
+    },
+    "VAN-QC1": {
+      "name": "Vantage Montréal I (QC1)",
+      "location": "Montreal",
+      "entries": [
+        {
+          "source": "qc1",
+          "summary": "Vantage describes a purpose-built facility offering 11 MW of critical IT load.",
+          "roles": {
+            "Operator": "Vantage Data Centers"
+          },
+          "power": [
+            11,
+            "IT load",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "VAN-QC4": {
+      "name": "Vantage Montréal II (QC4)",
+      "location": "Montreal",
+      "entries": [
+        {
+          "source": "vantage-growth",
+          "summary": "Vantage described a third QC4 building targeting Q4 2022. The CAD 900 million announcement covered multiple Canadian campuses.",
+          "roles": {
+            "Developer": "Vantage Data Centers"
+          },
+          "event": "Campus expansion"
+        },
+        {
+          "source": "qc4",
+          "summary": "Vantage specifies three facilities and a planned campus total of 50 MW at full build.",
+          "roles": {
+            "Operator": "Vantage Data Centers"
+          },
+          "power": [
+            50,
+            "IT load",
+            "Campus planned"
+          ]
+        },
+        {
+          "source": "revenco",
+          "summary": "Revenco documents electrical fit-out in QC41 and corrective maintenance elsewhere on QC4.",
+          "roles": {
+            "Electrical contractor": "Revenco"
+          }
+        }
+      ]
+    },
+    "VAN-QC6": {
+      "name": "Vantage Montréal III (QC6)",
+      "location": "Montreal",
+      "entries": [
+        {
+          "source": "vantage-growth",
+          "summary": "Vantage reported that construction had started on its third Montréal campus. No separate campus investment was given.",
+          "status": "Under construction",
+          "roles": {
+            "Developer": "Vantage Data Centers"
+          },
+          "event": "Construction update"
+        }
+      ]
+    },
+    "BELL-KAM": {
+      "name": "Bell AI Fabric Kamloops – Groq",
+      "location": "Kamloops",
+      "entries": [
+        {
+          "source": "bell-bc",
+          "summary": "Bell expected the first Kamloops facility to open in June 2025 with Groq.",
+          "status": "Announced",
+          "roles": {
+            "Developer": "Bell Canada",
+            "Technology partner": "Groq"
+          },
+          "power": [
+            7,
+            "Unspecified",
+            "Planned"
+          ],
+          "estimate": [
+            "2025-06",
+            "month"
+          ]
+        },
+        {
+          "source": "bell-live",
+          "summary": "BCE confirmed the first Kamloops AI Fabric site had opened in its second-quarter results.",
+          "roles": {
+            "Operator": "Bell Canada"
+          },
+          "status": "Operational",
+          "event": "Opening confirmation"
+        }
+      ]
+    },
+    "BELL-TRU": {
+      "name": "Hillside Data Centre at TRU",
+      "location": "Kamloops",
+      "entries": [
+        {
+          "source": "bell-bc",
+          "summary": "Bell targeted a 2026 opening for the 26 MW facility at Thompson Rivers University.",
+          "status": "Announced",
+          "roles": {
+            "Partner": [
+              "Bell Canada",
+              "Thompson Rivers University"
+            ]
+          },
+          "power": [
+            26,
+            "Unspecified",
+            "Planned"
+          ],
+          "event": "Opening forecast"
+        },
+        {
+          "source": "hillside",
+          "summary": "The university confirmed construction and identified TrueNorth as lead developer. It forecast completion in late 2027, a construction target distinct from service commencement.",
+          "status": "Under construction",
+          "roles": {
+            "Developer": "TrueNorth Sustainable Infrastructure Inc."
+          },
+          "event": "Construction update",
+          "estimate": [
+            "2027",
+            "year"
+          ]
+        },
+        {
+          "source": "tnsi",
+          "summary": "The developer describes two 13 MW phases within one Hillside facility. Both phases are in construction.",
+          "roles": {
+            "Developer": "TrueNorth Sustainable Infrastructure Inc."
+          }
+        }
+      ]
+    },
+    "BELL-MER": {
+      "name": "Bell AI Fabric Merritt",
+      "location": "Merritt",
+      "entries": [
+        {
+          "source": "bell-bc",
+          "summary": "Bell forecast an initial 7 MW site in Merritt by the end of 2025.",
+          "status": "Announced",
+          "roles": {
+            "Developer": "Bell Canada"
+          },
+          "power": [
+            7,
+            "Unspecified",
+            "Planned"
+          ],
+          "estimate": [
+            "2025",
+            "year"
+          ]
+        },
+        {
+          "source": "merritt",
+          "summary": "BUZZ secured 6.5 MW gross. This allocation is not the total facility capacity. Bell expected service in the following weeks.",
+          "roles": {
+            "Capacity customer": "BUZZ HPC"
+          },
+          "event": "Capacity agreement"
+        },
+        {
+          "source": "merritt-team",
+          "summary": "Bell named the platform partners for a deployment supporting Cohere workloads.",
+          "roles": {
+            "Cloud partner": "BUZZ HPC",
+            "Hardware partner": "Hypertec",
+            "Customer": "Cohere"
+          },
+          "event": "Commercial agreement"
+        }
+      ]
+    },
+    "TEL-KAM": {
+      "name": "TELUS Sovereign AI Factory Kamloops",
+      "location": "Kamloops",
+      "entries": [
+        {
+          "source": "telus-plan",
+          "summary": "TELUS announced sovereign computing facilities in Kamloops and Rimouski.",
+          "roles": {
+            "Developer": "TELUS"
+          },
+          "status": "Announced"
+        },
+        {
+          "source": "telus-west",
+          "summary": "TELUS reported expanding the existing Kamloops facility with service expected later in 2026.",
+          "roles": {
+            "Developer": "TELUS"
+          },
+          "estimate": [
+            "2026",
+            "year"
+          ],
+          "event": "Expansion update"
+        }
+      ]
+    },
+    "TEL-M3": {
+      "name": "TELUS M3 Mount Pleasant",
+      "location": "Vancouver",
+      "entries": [
+        {
+          "source": "telus-west",
+          "summary": "TELUS and Westbank identified M3 Mount Pleasant in Vancouver with service targeted for 2026. The announced BC power allocation covers several projects.",
+          "roles": {
+            "Developer": "TELUS",
+            "Partner": "Westbank"
+          },
+          "estimate": [
+            "2026",
+            "year"
+          ],
+          "status": "Announced"
+        }
+      ]
+    },
+    "TEL-WG": {
+      "name": "TELUS 150 West Georgia",
+      "location": "Vancouver",
+      "entries": [
+        {
+          "source": "telus-west",
+          "summary": "TELUS and Westbank identified 150 West Georgia in Vancouver with service targeted for 2029. The announced BC power allocation covers several projects.",
+          "roles": {
+            "Developer": "TELUS",
+            "Partner": "Westbank"
+          },
+          "estimate": [
+            "2029",
+            "year"
+          ],
+          "status": "Announced"
+        }
+      ]
+    },
+    "RIM-AI": {
+      "entries": [
+        {
+          "source": "telus-plan",
+          "summary": "TELUS identified Rimouski as one of two planned Canadian AI factories.",
+          "roles": {
+            "Developer": "TELUS"
+          },
+          "status": "Announced"
+        }
+      ]
+    }
+  }
+}

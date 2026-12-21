@@ -1,4 +1,28 @@
 {
+  "EST-VAN-1": [
+    "55 East 7th Avenue",
+    "Vancouver",
+    "BC",
+    "https://www.peeringdb.com/fac/5712"
+  ],
+  "EST-MTL-2": [
+    "7001 Rue Saint-Jacques",
+    "Montréal",
+    "QC",
+    "https://www.peeringdb.com/fac/5229"
+  ],
+  "VAN-QC1": [
+    "2900 Avenue Marie Curie",
+    "Montréal",
+    "QC",
+    "https://www.peeringdb.com/fac/5682"
+  ],
+  "VAN-QC4": [
+    "2800 Route Transcanadienne",
+    "Pointe-Claire",
+    "QC",
+    "https://www.peeringdb.com/fac/8256"
+  ],
   "TOR1": [
     "151 Front Street West",
     "Toronto",
@@ -226,5 +250,95 @@
     "Winnipeg",
     "MB",
     "https://www.newswire.ca/news-releases/mts-breaks-ground-for-new-epic-data-centre-514251271.html"
+  ],
+  "EST-TOR-1": [
+    "151 Front Street West",
+    "Toronto",
+    "ON",
+    "https://www.estruxture.com/data-centers/toronto/"
+  ],
+  "EST-TOR-2": [
+    "145 King Street West",
+    "Toronto",
+    "ON",
+    "https://www.estruxture.com/data-centers/toronto/"
+  ],
+  "EST-TOR-3": [
+    "431 Horner Avenue",
+    "Toronto",
+    "ON",
+    "https://www.estruxture.com/data-centers/toronto/"
+  ],
+  "EST-TOR-4": [
+    "20 Pullman Court",
+    "Toronto",
+    "ON",
+    "https://www.estruxture.com/data-centers/toronto/"
+  ],
+  "EST-TOR-5": [
+    "612 Welham Road",
+    "Barrie",
+    "ON",
+    "https://www.estruxture.com/data-centers/toronto/"
+  ],
+  "EST-MTL-1": [
+    "800 Rue du Square-Victoria",
+    "Montréal",
+    "QC",
+    "https://www.estruxture.com/data-centers/montreal"
+  ],
+  "EST-MTL-3": [
+    "1350 Rue Nobel",
+    "Boucherville",
+    "QC",
+    "https://www.estruxture.com/data-centers/montreal"
+  ],
+  "EST-MTL-4": [
+    "17500 Route Transcanadienne",
+    "Kirkland",
+    "QC",
+    "https://www.estruxture.com/data-centers/montreal"
+  ],
+  "EST-MTL-5": [
+    "1080 Côte du Beaver Hall",
+    "Montréal",
+    "QC",
+    "https://www.estruxture.com/data-centers/montreal"
+  ],
+  "EST-VAN-2": [
+    "555 West Hastings Street",
+    "Vancouver",
+    "BC",
+    "https://www.estruxture.com/data-centers/vancouver"
+  ],
+  "EST-VAN-3": [
+    "4590 Canada Way",
+    "Burnaby",
+    "BC",
+    "https://www.estruxture.com/data-centers/vancouver"
+  ],
+  "EST-CAL-1": [
+    "7007 54 Street SE",
+    "Calgary",
+    "AB",
+    "https://www.estruxture.com/data-centers/calgary"
+  ],
+  "EST-CAL-2": [
+    "149 High Plains Place",
+    "Rocky View County",
+    "AB",
+    "https://www.estruxture.com/data-centers/calgary"
+  ],
+  "IBM-BAR": [
+    "505 Bayview Drive",
+    "Barrie",
+    "ON",
+    "https://canada.constructconnect.com/dcn/certificates-and-notices/9EE98BDA-D16E-46F2-9846-57059249FDBF"
+  ],
+  "BELL-TRU": [
+    "1452 McGill Road",
+    "Kamloops",
+    "BC",
+    "https://inside.tru.ca/2026/04/09/tru-community-trust-advances-data-centre-development/"
   ]
 }

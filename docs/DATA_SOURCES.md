@@ -22,3 +22,15 @@ The map uses [OpenFreeMap](https://openfreemap.org/quick_start/) styles and Open
 Each entry in [addresses.json](../backend/app/addresses.json) includes a public source link. The [Canadian Geolocator](https://geolocator.api.geo.ca/) supplied candidate coordinates. Check the municipality, province, street, direction and number before accepting a candidate. The first hit can be in another province. The API serves the reviewed values from [coordinates.json](../backend/app/coordinates.json) without a live geocoding request. An address estimate interpolates a building number along a road. A street midpoint has lower precision. Neither identifies a surveyed building footprint. Multiple projects may have the same address.
 
 [Alberta Major Projects](https://majorprojects.alberta.ca/details/eStruxture-CAL-3-Data-Centre/11416) supplies the approximate CAL-3 project geometry in Rocky View County. Six projects retain city or metro precision. These reference locations apply across the historical slider. Dates govern the availability of projects and evidence.
+
+## Canadian expansion reviewed December 20, 2026
+
+The [Canadian evidence file](../backend/app/canada.json) adds 37 projects and 64 evidence entries across 46 publications, directories and registry records. The expanded catalogue has 82 development records. This counts separately documented operator projects, campus developments and facilities. It is not a count of distinct physical buildings. Addresses are not unique identifiers.
+
+- IBM and federal releases identify the Barrie hosting agreement as work in an existing facility. The Borden expansion is also part of the original record. Keep the IBM construction packages separate by contractor and date.
+- For the Alberta entries use the geometry of the registry project rather than the nearby power plant. Hold the separate Beacon Heartland entry for review against Meta Sturgeon. Do not allocate combined budgets across locations, use generator output as IT capacity or count a power plant as another site.
+- Bell described a 2026 opening at TRU. The later university release gives a late 2027 construction completion target. Both are shown in history. No measured slip is inferred across unlike milestones.
+- The CAD 322 million Borden contract includes long-term operation. The initial QScale estimate covers the campus. Meta disclosed a strict lower bound. These are outside the exact commitment series. Dollar figures without verified currency remain narrative.
+- Undated material uses the review date for availability. Registry schedules and portfolio completion years are not publication dates. Status is the most recent explicit evidence, which can be historical.
+- Four additional reference points use public PeeringDB facility listings linked from addresses.json. Locations labelled Directory geocode indicate the listing coordinates rounded to five decimal places.
+- Run python -m app.seed from backend to import. The database transaction checks existing IDs. Restart the API after changing location reference files.

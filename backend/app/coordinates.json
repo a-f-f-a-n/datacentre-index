@@ -1,4 +1,24 @@
 {
+  "55 East 7th Avenue Vancouver BC": [
+    -123.10374,
+    49.2649,
+    "Directory geocode"
+  ],
+  "7001 Rue Saint-Jacques Montréal QC": [
+    -73.63205,
+    45.45769,
+    "Directory geocode"
+  ],
+  "2900 Avenue Marie Curie Montréal QC": [
+    -73.75541,
+    45.48646,
+    "Directory geocode"
+  ],
+  "2800 Route Transcanadienne Pointe-Claire QC": [
+    -73.80085,
+    45.47507,
+    "Directory geocode"
+  ],
   "625 Boulevard René-Lévesque Ouest Montréal QC": [-73.56684,45.50257,"Address estimate"],
   "151 Front Street West Toronto ON": [
     -79.38402,
@@ -153,6 +173,71 @@
   "1460 Bunker Road Kamloops BC": [
     -120.37986,
     50.67466,
+    "Street midpoint"
+  ],
+  "145 King Street West Toronto ON": [
+    -79.38418,
+    43.64778,
+    "Address estimate"
+  ],
+  "431 Horner Avenue Toronto ON": [
+    -79.53945,
+    43.60302,
+    "Address estimate"
+  ],
+  "20 Pullman Court Toronto ON": [
+    -79.23821,
+    43.82093,
+    "Address estimate"
+  ],
+  "612 Welham Road Barrie ON": [
+    -79.66963,
+    44.33804,
+    "Address estimate"
+  ],
+  "800 Rue du Square-Victoria Montréal QC": [
+    -73.56136,
+    45.50112,
+    "Address estimate"
+  ],
+  "1350 Rue Nobel Boucherville QC": [
+    -73.43068,
+    45.56846,
+    "Address estimate"
+  ],
+  "17500 Route Transcanadienne Kirkland QC": [
+    -73.84449,
+    45.45593,
+    "Street midpoint"
+  ],
+  "1080 Côte du Beaver Hall Montréal QC": [
+    -73.56496,
+    45.5024,
+    "Address estimate"
+  ],
+  "4590 Canada Way Burnaby BC": [
+    -122.9488,
+    49.23055,
+    "Street midpoint"
+  ],
+  "7007 54 Street SE Calgary AB": [
+    -113.95491,
+    50.99351,
+    "Address estimate"
+  ],
+  "149 High Plains Place Rocky View County AB": [
+    -113.93087,
+    51.20111,
+    "Street midpoint"
+  ],
+  "505 Bayview Drive Barrie ON": [
+    -79.67891,
+    44.34017,
+    "Address estimate"
+  ],
+  "1452 McGill Road Kamloops BC": [
+    -120.37127,
+    50.66818,
     "Street midpoint"
   ]
 }

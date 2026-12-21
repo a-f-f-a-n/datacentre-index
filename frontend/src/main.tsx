@@ -586,7 +586,7 @@ function App() {
         <button
           aria-label={playing ? "Pause" : "Play"}
           onClick={() => {
-            if (year >= end) jump(2014);
+            if (year >= end) jump(2005);
             play(!playing);
           }}
         >
@@ -596,7 +596,7 @@ function App() {
           <input
             aria-label="Knowledge year"
             type="range"
-            min="2014"
+            min="2005"
             max={end}
             value={year}
             onChange={(e) => {
@@ -605,7 +605,7 @@ function App() {
             }}
           />
           <div>
-            {[2014, 2017, 2020, 2023, end].map((y) => (
+            {[2005, 2010, 2015, 2020, end].map((y) => (
               <button key={y} onClick={() => jump(y)}>
                 {y}
               </button>

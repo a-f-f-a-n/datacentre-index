@@ -56,7 +56,13 @@ function groupName(items: Project[]) {
     const name = item.metro || place(item);
     weights.set(name, (weights.get(name) || 0) + (item.weight || 1));
   }
-  return [...weights].sort((a, b) => b[1] - a[1])[0][0];
+  const ranked = [...weights].sort(
+    (a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "en-CA"),
+  );
+  if (ranked.length === 2 && ranked[0][1] === ranked[1][1]) {
+    return ranked.map(([name]) => name).join(" / ");
+  }
+  return ranked[0][0];
 }
 
 function normalize(name: string) {

@@ -35,6 +35,7 @@ export default function Finance({rows,reports,totals}:{rows:Project[],reports:Re
  <a download="financial-groups.csv" href={'data:text/csv;charset=utf-8,'+encodeURIComponent([[dimension,'Currency','Projects','Latest total'],...Object.entries(stats.groups[dimension]||{}).map(([k,v])=>[k,currency,v.count,v.amount])].map(row=>row.join(',')).join('\n'))}>Export full breakdown</a></>}</>}
  <h2>Current page · evidence</h2>
  {events.filter(e=>e.scope?.includes('lower bound')).map(e=><a href={e.url} key={e.id}>{e.project} · More than {currency} {format(e.amount!)} · excluded ↗</a>)}
+ {events.filter(e=>e.scope && e.scope!=='Project'&&!e.scope.includes('lower bound')).map(e=><a href={e.url} key={e.id}>{e.project} · {e.scope} · {currency} {format(e.amount!)} · excluded ↗</a>)}
  {items.map(p=><div className="event" key={p.id}><b>{p.name}</b><a href={p.firstSource}>First · {format(p.original)}</a><a href={p.url}>Latest · {format(p.latest)} · {p.date} ↗</a></div>)}
  <a href={'data:text/csv;charset=utf-8,'+encodeURIComponent(csv)} download="commitments.csv">Export current page commitments</a>
  <small>Only project-level commitments in one currency. Actual spending, contractor awards, estimates and campus totals are excluded. Missing figures are unknown.</small>

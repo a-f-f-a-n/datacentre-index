@@ -97,3 +97,6 @@ City labels persist through regional drill-down. Individual sites show project n
 
 ## Visible site names
 At regional zoom, individual pins show project names without hovering. City names accompany them when useful and space permits. Numbered groups keep city labels.
+
+## Canadian catalogue expansion
+Run python -m app.seed from backend and restart the API. The catalogue now covers 82 developments across eight provinces. Playback begins in 2005. Estimates, mixed contracts and strict lower bounds are excluded from comparable investment totals. See docs/DATA_SOURCES.md for the evidence rules.

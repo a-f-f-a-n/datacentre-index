@@ -40,7 +40,7 @@ export function Profile({p,rows}:{p:Detail,rows:Project[]}){
  {p.shift&&<p>{p.revision_count} revisions · Net shift {p.shift.value} {p.shift.unit}</p>}</>}
  {['Overview','Investment'].includes(tab)&&<>
  <h2>Investment history</h2>
- {p.investments.length?p.investments.map(e=><a key={e.known_by+e.amount} href={e.url}>{e.known_by} · {e.scope.includes("lower bound")?"More than ":""}{e.currency} {Number(e.amount).toLocaleString()}</a>):<small>Unknown</small>}</>}
+ {p.investments.length?p.investments.map(e=><a key={e.known_by+e.amount} href={e.url}>{e.known_by} · {e.scope.includes("lower bound")?"More than ":""}{e.currency} {Number(e.amount).toLocaleString()} · {e.scope}</a>):<small>Unknown</small>}</>}
  {tab==='Related'?<><h2>Same market · {p.metro}</h2>{rows.filter(r=>r.id!==p.id&&r.metro===p.metro).map(r=><a key={r.id} href={'#'+r.id}>{r.name}</a>)}</>:<>
  <h2>{tab==='Overview'?'Evidence history':tab}</h2>
  {history.map(e=><div key={e.id+e.url} className="event">

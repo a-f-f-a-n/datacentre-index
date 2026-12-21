@@ -31,7 +31,7 @@ test("historical graph, chart, follows and review gate", async ({ page }) => {
     timeout: 20000,
   });
   await page.locator("input[type=date]").fill("2015-12-31");
-  await expect(page.locator("article")).toContainText("3 distinct");
+  await expect(page.locator("article")).toContainText("7 distinct");
   await page.getByRole("button", { name: "Management" }).click();
   await page.getByText("Load queue").click();
   await expect(page.locator("article")).toContainText(
@@ -49,7 +49,7 @@ test("mobile list and profile", async ({ page }) => {
 
 test("research tabs and date-scoped investment", async ({ page }) => {
   await page.goto("/?view=Overview&date=2026-12-20");
-  await expect(page.locator("article")).toContainText("45");
+  await expect(page.locator("article")).toContainText("82");
   await page.getByRole("button", { name: "Investment", exact: true }).click();
   await expect(page.locator("article")).toContainText("500,000,000");
   await page.locator("article").getByText("Vantage QC24").click();
@@ -84,9 +84,9 @@ test("commitments exclude undisclosed values and honour dates", async ({
 test("contractor coverage and unknowns are distinct", async ({ page }) => {
   await page.goto("/?view=Management&date=2026-12-20");
   const management = page.locator("article");
-  await expect(management).toContainText("Contractor evidence · 9 of 45");
+  await expect(management).toContainText("Contractor evidence · 14 of 82");
   await expect(management).toContainText(
-    "2 with engineering only · 34 without either",
+    "2 with engineering only · 66 without either",
   );
   await management.getByText("Review documented scopes").click();
   await expect(management).toContainText(
@@ -128,11 +128,11 @@ test("tray persistence, Toronto drill-down and shared addresses", async ({
   );
   await page.waitForTimeout(6000);
   await page.screenshot({ path: "test-results/toronto.png" });
-  if ((await toronto.textContent()) !== "2") await toronto.click();
-  await expect(toronto).toHaveText("2");
-  await expect(toronto).toHaveAccessibleName("Toronto · 2 developments");
+  if ((await toronto.textContent()) !== "3") await toronto.click();
+  await expect(toronto).toHaveText("3");
+  await expect(toronto).toHaveAccessibleName("Toronto · 3 developments");
   await toronto.click();
-  await expect(page.locator(".choices button")).toHaveCount(2);
+  await expect(page.locator(".choices button")).toHaveCount(3);
   await page.locator(".choices button").first().click();
   await expect(page.locator(".profile")).toContainText("151 Front Street West");
 });
@@ -178,13 +178,23 @@ test("compact overview keeps both eastern city labels clear of adjacent pins", a
   await page.mouse.wheel(0, 75);
   await page.mouse.move(0, 0);
   await page.waitForTimeout(650);
-  for (const city of ["Saint John", "Quebec City", "Rimouski", "Montreal"]) {
+  for (const city of [
+    "Saint John",
+    "Lévis / Quebec City",
+    "Rimouski",
+    "Montreal",
+  ]) {
     const pin = page.locator('.pin[data-city="' + city + '"]');
     await expect
       .soft(pin)
       .toHaveAttribute("data-caption", city, { timeout: 1500 });
   }
   await page.screenshot({ path: "test-results/compact.png" });
+  const pair = page.locator('.pin[data-projects~="QC24"]');
+  await expect(pair).toHaveAttribute("data-projects", /QS-Q01/);
+  await pair.click();
+  await expect(pair).toHaveAttribute("data-projects", "QC24");
+  await expect(page.locator('.pin[data-projects="QS-Q01"]')).toBeInViewport();
 });
 
 test("regional drill-down labels every visible site and cluster across markets", async ({

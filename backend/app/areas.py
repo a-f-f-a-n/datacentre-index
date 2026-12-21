@@ -1,5 +1,6 @@
 """Reviewed public locations, independent of historical status and capacity evidence."""
 import json
+from app.canada import catalogue
 from pathlib import Path
 
 folder = Path(__file__).parent
@@ -12,6 +13,7 @@ areas = {
         location_source="https://majorprojects.alberta.ca/details/eStruxture-CAL-3-Data-Centre/11416",
     )
 }
+areas.update({code: row["area"] for code, row in catalogue["projects"].items() if "area" in row})
 for code, (street, city, region, source) in json.loads(
     (folder / "addresses.json").read_text(encoding="utf8")
 ).items():
