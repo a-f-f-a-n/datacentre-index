@@ -1,6 +1,6 @@
 import {useState} from 'react'
 type Draft={kind:string,duplicate:string,canonical:string,reason:string}
-type Audit={groups:{kind:string,ids:string[]}[],history:Draft[]}
+type Audit={shared_addresses:{address:string,ids:string[]}[],groups:{kind:string,ids:string[]}[],history:Draft[]}
 const blank={kind:'company',duplicate:'',canonical:'',reason:''}
 export default function Merge({token}:{token:string}){
  const [draft,change]=useState<Draft>(blank),[audit,set]=useState<Audit>(),[preview,review]=useState(''),[error,fail]=useState('')
@@ -23,6 +23,9 @@ export default function Merge({token}:{token:string}){
  <button onClick={()=>request('scan')}>Find candidates and history</button>
  {audit&&<><small>{audit.groups.length} candidate groups</small>
  {audit.groups.map(g=><button key={g.kind+g.ids[0]} onClick={()=>edit({...blank,kind:g.kind,duplicate:g.ids[0],canonical:g.ids[1]})}>{g.ids.join(' · ')}</button>)}
+ <details><summary>Shared addresses ({audit.shared_addresses.length})</summary>
+ <p>Multiple operators or buildings can share one address. Review separately.</p>
+ {audit.shared_addresses.map(a=><p key={a.address}>{a.address}<br/>{a.ids.join(', ')}</p>)}</details>
  {audit.history.map(h=><small key={h.kind+h.duplicate}>{h.duplicate} → {h.canonical} · {h.reason}</small>)}</>}
  <form onSubmit={e=>{e.preventDefault();request('preview')}}>
  <select aria-label="Entity type" value={draft.kind} onChange={e=>edit({...blank,kind:e.target.value})}><option value="company">Company</option><option value="project">Development</option></select>

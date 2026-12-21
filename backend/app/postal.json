@@ -1,0 +1,1394 @@
+{
+  "US-DLR-ACC4": {
+    "latitude": 39.041947,
+    "longitude": -77.47813,
+    "accuracy": "ZIP area reference",
+    "city": "Ashburn",
+    "reported_address": "44480 Hastings Drive, Ashburn, VA 20147",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/northern-virginia"
+  },
+  "US-DLR-ACC5": {
+    "latitude": 39.041947,
+    "longitude": -77.47813,
+    "accuracy": "ZIP area reference",
+    "city": "Ashburn",
+    "reported_address": "44521 Hastings Drive, Ashburn, VA 20147",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/northern-virginia"
+  },
+  "US-DLR-ACC6": {
+    "latitude": 39.041947,
+    "longitude": -77.47813,
+    "accuracy": "ZIP area reference",
+    "city": "Ashburn",
+    "reported_address": "44461 Chilum Place, Ashburn, VA 20147",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/northern-virginia"
+  },
+  "US-DLR-ACC7": {
+    "latitude": 39.041947,
+    "longitude": -77.47813,
+    "accuracy": "ZIP area reference",
+    "city": "Ashburn",
+    "reported_address": "21625 Gresham Drive, Ashburn, VA 20147",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/northern-virginia"
+  },
+  "US-DLR-IAD12": {
+    "latitude": 39.041947,
+    "longitude": -77.47813,
+    "accuracy": "ZIP area reference",
+    "city": "Ashburn",
+    "reported_address": "43881 Devin Shafron Drive (Bldg B), Ashburn, VA 20147",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/northern-virginia"
+  },
+  "US-DLR-IAD14": {
+    "latitude": 39.041947,
+    "longitude": -77.47813,
+    "accuracy": "ZIP area reference",
+    "city": "Ashburn",
+    "reported_address": "43791 Devin Shafron Drive (Bldg D), Ashburn, VA 20147",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/northern-virginia"
+  },
+  "US-DLR-IAD24": {
+    "latitude": 39.041947,
+    "longitude": -77.47813,
+    "accuracy": "ZIP area reference",
+    "city": "Ashburn",
+    "reported_address": "43830 Devin Shafron Drive (Bldg F), Ashburn, VA 20147",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/northern-virginia"
+  },
+  "US-DLR-IAD35": {
+    "latitude": 39.041947,
+    "longitude": -77.47813,
+    "accuracy": "ZIP area reference",
+    "city": "Ashburn",
+    "reported_address": "43940 Digital Loudoun Plaza (Bldg G), Ashburn, VA 20147",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/northern-virginia"
+  },
+  "US-DLR-IAD37": {
+    "latitude": 39.041947,
+    "longitude": -77.47813,
+    "accuracy": "ZIP area reference",
+    "city": "Ashburn",
+    "reported_address": "44060 Digital Loudoun Plaza (Bldg K), Ashburn, VA 20147",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/northern-virginia"
+  },
+  "US-DLR-IAD38": {
+    "latitude": 39.041947,
+    "longitude": -77.47813,
+    "accuracy": "ZIP area reference",
+    "city": "Ashburn",
+    "reported_address": "44100 Digital Loudoun Plaza (Bldg J), Ashburn, VA 20147",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/northern-virginia"
+  },
+  "US-DLR-IAD39": {
+    "latitude": 39.041947,
+    "longitude": -77.47813,
+    "accuracy": "ZIP area reference",
+    "city": "Ashburn",
+    "reported_address": "44274 Round Table Plaza (Bldg L), Ashburn, VA 20147",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/northern-virginia"
+  },
+  "US-DLR-IAD40": {
+    "latitude": 39.041947,
+    "longitude": -77.47813,
+    "accuracy": "ZIP area reference",
+    "city": "Ashburn",
+    "reported_address": "44372 Round Table Plaza (Bldg M), Ashburn, VA 20147",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/northern-virginia"
+  },
+  "US-DLR-IAD44": {
+    "latitude": 38.970032,
+    "longitude": -77.464002,
+    "accuracy": "ZIP area reference",
+    "city": "Sterling",
+    "reported_address": "43704 Efficiency Drive, Sterling, VA 20166",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/northern-virginia"
+  },
+  "US-DLR-VA3": {
+    "latitude": 38.959187,
+    "longitude": -77.34107,
+    "accuracy": "ZIP area reference",
+    "city": "Reston",
+    "reported_address": "1780 Business Center Drive, Reston, VA 20190",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/northern-virginia"
+  },
+  "US-DLR-OAK10": {
+    "latitude": 37.808842,
+    "longitude": -122.304697,
+    "accuracy": "ZIP area reference",
+    "city": "Oakland",
+    "reported_address": "720 2nd Street, Oakland, CA 94607",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley"
+  },
+  "US-DLR-SC1": {
+    "latitude": 37.350431,
+    "longitude": -121.952405,
+    "accuracy": "ZIP area reference",
+    "city": "Santa Clara",
+    "reported_address": "2220 De La Cruz Boulevard, Santa Clara, CA 95050",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley"
+  },
+  "US-DLR-SFO10": {
+    "latitude": 37.728995,
+    "longitude": -122.381315,
+    "accuracy": "ZIP area reference",
+    "city": "San Francisco",
+    "reported_address": "200 Paul Avenue, San Francisco, CA 94124",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley"
+  },
+  "US-DLR-SFO12": {
+    "latitude": 37.791575,
+    "longitude": -122.393733,
+    "accuracy": "ZIP area reference",
+    "city": "San Francisco",
+    "reported_address": "365 Main Street, San Francisco, CA 94105",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley"
+  },
+  "US-DLR-SJC10": {
+    "latitude": 37.393099,
+    "longitude": -121.964796,
+    "accuracy": "ZIP area reference",
+    "city": "Santa Clara",
+    "reported_address": "1100 Space Park Drive, Santa Clara, CA 95054",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley"
+  },
+  "US-DLR-SJC11": {
+    "latitude": 37.393099,
+    "longitude": -121.964796,
+    "accuracy": "ZIP area reference",
+    "city": "Santa Clara",
+    "reported_address": "3011 Lafayette Street, Santa Clara, CA 95054",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley"
+  },
+  "US-DLR-SJC14": {
+    "latitude": 37.393099,
+    "longitude": -121.964796,
+    "accuracy": "ZIP area reference",
+    "city": "Santa Clara",
+    "reported_address": "1500 Space Park Drive, Santa Clara, CA 95054",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley"
+  },
+  "US-DLR-SJC15": {
+    "latitude": 37.393099,
+    "longitude": -121.964796,
+    "accuracy": "ZIP area reference",
+    "city": "Santa Clara",
+    "reported_address": "1201 Comstock Street, Santa Clara, CA 95054",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley"
+  },
+  "US-DLR-SJC16": {
+    "latitude": 37.393099,
+    "longitude": -121.964796,
+    "accuracy": "ZIP area reference",
+    "city": "Santa Clara",
+    "reported_address": "1525 Comstock Street, Santa Clara, CA 95054",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley"
+  },
+  "US-DLR-SJC29": {
+    "latitude": 37.393099,
+    "longitude": -121.964796,
+    "accuracy": "ZIP area reference",
+    "city": "Santa Clara",
+    "reported_address": "1725 Comstock Street, Santa Clara, CA 95054",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley"
+  },
+  "US-DLR-SJC30": {
+    "latitude": 37.393099,
+    "longitude": -121.964796,
+    "accuracy": "ZIP area reference",
+    "city": "Santa Clara",
+    "reported_address": "3105 Alfred Street, Santa Clara, CA 95054",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley"
+  },
+  "US-DLR-SJC31": {
+    "latitude": 37.350431,
+    "longitude": -121.952405,
+    "accuracy": "ZIP area reference",
+    "city": "Santa Clara",
+    "reported_address": "2805 Lafayette Street, Santa Clara, CA 95050",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley"
+  },
+  "US-DLR-SJC34": {
+    "latitude": 37.348311,
+    "longitude": -121.984435,
+    "accuracy": "ZIP area reference",
+    "city": "Santa Clara",
+    "reported_address": "2820 Northwestern Parkway, Santa Clara, CA 95051",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley"
+  },
+  "US-DLR-SJC35": {
+    "latitude": 37.393099,
+    "longitude": -121.964796,
+    "accuracy": "ZIP area reference",
+    "city": "Santa Clara",
+    "reported_address": "3205 Alfred Street, Santa Clara, CA 95054",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley"
+  },
+  "US-DLR-SJC37": {
+    "latitude": 37.350431,
+    "longitude": -121.952405,
+    "accuracy": "ZIP area reference",
+    "city": "Santa Clara",
+    "reported_address": "641 Walsh Ave, Santa Clara, CA 95050",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley"
+  },
+  "US-DLR-DFW10": {
+    "latitude": 32.788309,
+    "longitude": -96.799572,
+    "accuracy": "ZIP area reference",
+    "city": "Dallas",
+    "reported_address": "2323 Bryan Street, Dallas, TX 75201",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/dallas"
+  },
+  "US-DLR-DFW11": {
+    "latitude": 33.005262,
+    "longitude": -96.896742,
+    "accuracy": "ZIP area reference",
+    "city": "Carrollton",
+    "reported_address": "4025 Midway Rd, Carrollton, TX 75007",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/dallas"
+  },
+  "US-DLR-DFW12": {
+    "latitude": 32.962141,
+    "longitude": -96.898585,
+    "accuracy": "ZIP area reference",
+    "city": "Carrollton",
+    "reported_address": "2440 Marsh Lane, Carrollton, TX 75006",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/dallas"
+  },
+  "US-DLR-DFW16": {
+    "latitude": 32.949566,
+    "longitude": -96.70742,
+    "accuracy": "ZIP area reference",
+    "city": "Richardson",
+    "reported_address": "1232 Alma Road, Richardson, TX 75081",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/dallas"
+  },
+  "US-DLR-DFW17": {
+    "latitude": 32.949566,
+    "longitude": -96.70742,
+    "accuracy": "ZIP area reference",
+    "city": "Richardson",
+    "reported_address": "900 Quality Way, Richardson, TX 75081",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/dallas"
+  },
+  "US-DLR-DFW18": {
+    "latitude": 32.949566,
+    "longitude": -96.70742,
+    "accuracy": "ZIP area reference",
+    "city": "Richardson",
+    "reported_address": "1210 Integrity Drive, Richardson, TX 75081",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/dallas"
+  },
+  "US-DLR-DFW25": {
+    "latitude": 32.949566,
+    "longitude": -96.70742,
+    "accuracy": "ZIP area reference",
+    "city": "Richardson",
+    "reported_address": "1215 Integrity Drive, Richardson, TX 75081",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/dallas"
+  },
+  "US-DLR-DFW26": {
+    "latitude": 33.075699,
+    "longitude": -96.908088,
+    "accuracy": "ZIP area reference",
+    "city": "Lewisville",
+    "reported_address": "2501 State Highway 121, Lewisville, TX 75056",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/dallas"
+  },
+  "US-DLR-DFW28": {
+    "latitude": 32.949566,
+    "longitude": -96.70742,
+    "accuracy": "ZIP area reference",
+    "city": "Richardson",
+    "reported_address": "850 E. Collins Boulevard, Richardson, TX 75081",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/dallas"
+  },
+  "US-DLR-DFW29": {
+    "latitude": 32.949566,
+    "longitude": -96.70742,
+    "accuracy": "ZIP area reference",
+    "city": "Richardson",
+    "reported_address": "950 E. Collins Boulevard, Richardson, TX 75081",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/dallas"
+  },
+  "US-DLR-DFW35": {
+    "latitude": 32.949566,
+    "longitude": -96.70742,
+    "accuracy": "ZIP area reference",
+    "city": "Richardson",
+    "reported_address": "907 Security Row, Richardson, TX 75081",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/dallas"
+  },
+  "US-DLR-DFW36": {
+    "latitude": 32.814402,
+    "longitude": -96.878295,
+    "accuracy": "ZIP area reference",
+    "city": "Dallas",
+    "reported_address": "8435 N. Stemmons Freeway, Dallas, TX 75247",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/dallas"
+  },
+  "US-DLR-CH1": {
+    "latitude": 42.023966,
+    "longitude": -87.999755,
+    "accuracy": "ZIP area reference",
+    "city": "Elk Grove Village",
+    "reported_address": "2200 Busse Road, Elk Grove Village, IL 60007",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/chicago"
+  },
+  "US-DLR-CH2": {
+    "latitude": 42.023966,
+    "longitude": -87.999755,
+    "accuracy": "ZIP area reference",
+    "city": "Elk Grove Village",
+    "reported_address": "2299 Busse Road, Elk Grove Village, IL 60007",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/chicago"
+  },
+  "US-DLR-ORD10": {
+    "latitude": 41.844883,
+    "longitude": -87.624032,
+    "accuracy": "ZIP area reference",
+    "city": "Chicago",
+    "reported_address": "350 East Cermak, Chicago, IL 60616",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/chicago"
+  },
+  "US-DLR-ORD11": {
+    "latitude": 41.867566,
+    "longitude": -87.617228,
+    "accuracy": "ZIP area reference",
+    "city": "Chicago",
+    "reported_address": "600 South Federal Street, Chicago, IL 60605",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/chicago"
+  },
+  "US-DLR-ORD12": {
+    "latitude": 41.937783,
+    "longitude": -87.883025,
+    "accuracy": "ZIP area reference",
+    "city": "Franklin Park",
+    "reported_address": "9333 Grand Avenue, Franklin Park, IL 60131",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/chicago"
+  },
+  "US-DLR-ORD13": {
+    "latitude": 41.937783,
+    "longitude": -87.883025,
+    "accuracy": "ZIP area reference",
+    "city": "Franklin Park",
+    "reported_address": "9355 Grand Avenue, Franklin Park, IL 60131",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/chicago"
+  },
+  "US-DLR-ORD14": {
+    "latitude": 41.937783,
+    "longitude": -87.883025,
+    "accuracy": "ZIP area reference",
+    "city": "Franklin Park",
+    "reported_address": "9377 Grand Avenue, Franklin Park, IL 60131",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/chicago"
+  },
+  "US-DLR-ORD23": {
+    "latitude": 41.91669,
+    "longitude": -87.901182,
+    "accuracy": "ZIP area reference",
+    "city": "Northlake",
+    "reported_address": "505 North Railroad Avenue, Northlake, IL 60164",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/chicago"
+  },
+  "US-DLR-EWR11": {
+    "latitude": 40.539658,
+    "longitude": -74.462791,
+    "accuracy": "ZIP area reference",
+    "city": "Piscataway",
+    "reported_address": "3 Corporate Place, Piscataway Township, NJ 08854",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/new-york"
+  },
+  "US-DLR-EWR12": {
+    "latitude": 40.539658,
+    "longitude": -74.462791,
+    "accuracy": "ZIP area reference",
+    "city": "Piscataway",
+    "reported_address": "365 S. Randolphville Road, Piscataway Township, NJ 08854",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/new-york"
+  },
+  "US-DLR-EWR20": {
+    "latitude": 40.831339,
+    "longitude": -74.135419,
+    "accuracy": "ZIP area reference",
+    "city": "Clifton",
+    "reported_address": "100 Delawanna Avenue, Clifton, NJ 07014",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/new-york"
+  },
+  "US-DLR-EWR21": {
+    "latitude": 40.831339,
+    "longitude": -74.135419,
+    "accuracy": "ZIP area reference",
+    "city": "Clifton",
+    "reported_address": "2 Peekay Drive, Clifton, NJ 07014",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/new-york"
+  },
+  "US-DLR-JFK10": {
+    "latitude": 40.74184,
+    "longitude": -74.000528,
+    "accuracy": "ZIP area reference",
+    "city": "New York",
+    "reported_address": "111 8th Avenue, New York, NY 10011",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/new-york"
+  },
+  "US-DLR-JFK12": {
+    "latitude": 40.720051,
+    "longitude": -74.004809,
+    "accuracy": "ZIP area reference",
+    "city": "New York",
+    "reported_address": "60 Hudson Street, New York, NY 10013",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/new-york"
+  },
+  "US-DLR-JFK13": {
+    "latitude": 40.720051,
+    "longitude": -74.004809,
+    "accuracy": "ZIP area reference",
+    "city": "New York",
+    "reported_address": "32 Avenue of the Americas, New York, NY 10013",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/new-york"
+  },
+  "US-DLR-ATL13": {
+    "latitude": 33.752845,
+    "longitude": -84.390226,
+    "accuracy": "ZIP area reference",
+    "city": "Atlanta",
+    "reported_address": "56 Marietta Street, Atlanta, GA 30303",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/atlanta"
+  },
+  "US-DLR-ATL14": {
+    "latitude": 33.752845,
+    "longitude": -84.390226,
+    "accuracy": "ZIP area reference",
+    "city": "Atlanta",
+    "reported_address": "250 Williams Street NW, Atlanta, GA 30303",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/atlanta"
+  },
+  "US-DLR-BUR10": {
+    "latitude": 34.213006,
+    "longitude": -118.317736,
+    "accuracy": "ZIP area reference",
+    "city": "Burbank",
+    "reported_address": "3015 Winona Avenue, Burbank, CA 91504",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/los-angeles"
+  },
+  "US-DLR-LAX10": {
+    "latitude": 34.053098,
+    "longitude": -118.264505,
+    "accuracy": "ZIP area reference",
+    "city": "Los Angeles",
+    "reported_address": "600 West 7th Street, Los Angeles, CA 90017",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/los-angeles"
+  },
+  "US-DLR-LAX11": {
+    "latitude": 33.917145,
+    "longitude": -118.401554,
+    "accuracy": "ZIP area reference",
+    "city": "El Segundo",
+    "reported_address": "200 North Nash Street, El Segundo, CA 90245",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/los-angeles"
+  },
+  "US-DLR-LAX12": {
+    "latitude": 33.917145,
+    "longitude": -118.401554,
+    "accuracy": "ZIP area reference",
+    "city": "El Segundo",
+    "reported_address": "2260 East El Segundo Boulevard, El Segundo, CA 90245",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/los-angeles"
+  },
+  "US-DLR-PHX10": {
+    "latitude": 33.451609,
+    "longitude": -112.06988,
+    "accuracy": "ZIP area reference",
+    "city": "Phoenix",
+    "reported_address": "120 East Van Buren Street, Phoenix, AZ 85004",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/phoenix"
+  },
+  "US-DLR-PHX15": {
+    "latitude": 33.272273,
+    "longitude": -111.833863,
+    "accuracy": "ZIP area reference",
+    "city": "Chandler",
+    "reported_address": "2121 South Price Road, Chandler, AZ 85286",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/phoenix"
+  },
+  "US-DLR-PDX10": {
+    "latitude": 45.569212,
+    "longitude": -122.947174,
+    "accuracy": "ZIP area reference",
+    "city": "Hillsboro",
+    "reported_address": "3825 NW Aloclek Street, Hillsboro, OR 97124",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/portland"
+  },
+  "US-DLR-PDX12": {
+    "latitude": 45.569212,
+    "longitude": -122.947174,
+    "accuracy": "ZIP area reference",
+    "city": "Hillsboro",
+    "reported_address": "5870 NE Schaaf Street, Hillsboro, OR 97124",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/portland"
+  },
+  "US-DLR-BOS14": {
+    "latitude": 42.299563,
+    "longitude": -71.231215,
+    "accuracy": "ZIP area reference",
+    "city": "Needham",
+    "reported_address": "128 First Avenue, Needham, MA 02494",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/boston"
+  },
+  "US-DLR-AUS11": {
+    "latitude": 30.177791,
+    "longitude": -97.725147,
+    "accuracy": "ZIP area reference",
+    "city": "Austin",
+    "reported_address": "7500 Metro Center Drive, Austin, TX 78744",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/austin"
+  },
+  "US-DLR-CLT10": {
+    "latitude": 35.227271,
+    "longitude": -80.844194,
+    "accuracy": "ZIP area reference",
+    "city": "Charlotte",
+    "reported_address": "113 North Myers Street, Charlotte, NC 28202",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/charlotte"
+  },
+  "US-DLR-IAH10": {
+    "latitude": 29.935512,
+    "longitude": -95.397624,
+    "accuracy": "ZIP area reference",
+    "city": "Houston",
+    "reported_address": "12001 North Freeway, Houston, TX 77060",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/houston"
+  },
+  "US-DLR-MIA10": {
+    "latitude": 25.776585,
+    "longitude": -80.173242,
+    "accuracy": "ZIP area reference",
+    "city": "Miami",
+    "reported_address": "36 NE 2nd Street, Miami, FL 33132",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/miami"
+  },
+  "US-DLR-SEA10": {
+    "latitude": 47.615192,
+    "longitude": -122.350581,
+    "accuracy": "ZIP area reference",
+    "city": "Seattle",
+    "reported_address": "2001 Sixth Avenue (Westin Building), Seattle, WA 98121",
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/seattle"
+  },
+  "US-DBK-DFW1": {
+    "latitude": 32.778463,
+    "longitude": -96.803734,
+    "accuracy": "ZIP area reference",
+    "city": "Dallas",
+    "reported_address": "400 South Akard, Dallas, TX 75202",
+    "location_source": "https://www.databank.com/data-centers/dallas/"
+  },
+  "US-DBK-DFW2": {
+    "latitude": 32.949566,
+    "longitude": -96.70742,
+    "accuracy": "ZIP area reference",
+    "city": "Richardson",
+    "reported_address": "904 Quality Way, Richardson, TX 75081",
+    "location_source": "https://www.databank.com/data-centers/dallas/"
+  },
+  "US-DBK-DFW3": {
+    "latitude": 33.077854,
+    "longitude": -96.811028,
+    "accuracy": "ZIP area reference",
+    "city": "Plano",
+    "reported_address": "8375 Dominion Pkwy, Plano, TX 75024",
+    "location_source": "https://www.databank.com/data-centers/dallas/"
+  },
+  "US-DBK-DFW4": {
+    "latitude": 32.814402,
+    "longitude": -96.878295,
+    "accuracy": "ZIP area reference",
+    "city": "Dallas",
+    "reported_address": "1100 Empire Central Place, Dallas, TX 75247",
+    "location_source": "https://www.databank.com/data-centers/dallas/"
+  },
+  "US-DBK-DFW5": {
+    "latitude": 32.7877,
+    "longitude": -96.820656,
+    "accuracy": "ZIP area reference",
+    "city": "Dallas",
+    "reported_address": "1950 North Stemmons Freeway, Suite #4006, Dallas, TX 75207",
+    "location_source": "https://www.databank.com/data-centers/dallas/"
+  },
+  "US-DBK-DFW6": {
+    "latitude": 32.7877,
+    "longitude": -96.820656,
+    "accuracy": "ZIP area reference",
+    "city": "Dallas",
+    "reported_address": "8600 Harry Hines Boulevard, Suite #200, Dallas, TX 75207",
+    "location_source": "https://www.databank.com/data-centers/dallas/"
+  },
+  "US-DBK-DFW7": {
+    "latitude": 32.930154,
+    "longitude": -96.792727,
+    "accuracy": "ZIP area reference",
+    "city": "Dallas",
+    "reported_address": "6606 LBJ Freeway, Suite #145, Dallas, TX 75240",
+    "location_source": "https://www.databank.com/data-centers/dallas/"
+  },
+  "US-DBK-DFW8": {
+    "latitude": 33.077854,
+    "longitude": -96.811028,
+    "accuracy": "ZIP area reference",
+    "city": "Plano",
+    "reported_address": "8375 Dominion Pkwy, Plano, TX 75024",
+    "location_source": "https://www.databank.com/data-centers/dallas/"
+  },
+  "US-DBK-IAD1": {
+    "latitude": 39.041947,
+    "longitude": -77.47813,
+    "accuracy": "ZIP area reference",
+    "city": "Ashburn",
+    "reported_address": "21635 Red Rum Drive, Ashburn, VA 20147",
+    "location_source": "https://www.databank.com/data-centers/northern-virginia/"
+  },
+  "US-DBK-IAD2": {
+    "latitude": 38.950951,
+    "longitude": -77.229553,
+    "accuracy": "ZIP area reference",
+    "city": "McLean",
+    "reported_address": "1764A Old Meadow Lane, McLean, VA 22102",
+    "location_source": "https://www.databank.com/data-centers/northern-virginia/"
+  },
+  "US-DBK-IAD3": {
+    "latitude": 39.041947,
+    "longitude": -77.47813,
+    "accuracy": "ZIP area reference",
+    "city": "Ashburn",
+    "reported_address": "21630 Red Rum Drive, Ashburn, VA 20147",
+    "location_source": "https://www.databank.com/data-centers/northern-virginia/"
+  },
+  "US-DBK-IAD4": {
+    "latitude": 39.041947,
+    "longitude": -77.47813,
+    "accuracy": "ZIP area reference",
+    "city": "Ashburn",
+    "reported_address": "21625 Red Rum Drive, Ashburn, VA 20147",
+    "location_source": "https://www.databank.com/data-centers/northern-virginia/"
+  },
+  "US-DBK-IAD5": {
+    "latitude": 38.425697,
+    "longitude": -78.010459,
+    "accuracy": "ZIP area reference",
+    "city": "Culpeper",
+    "reported_address": "14601 Germanna Hwy, Culpeper, VA 22701",
+    "location_source": "https://www.databank.com/data-centers/northern-virginia/"
+  },
+  "US-DBK-IAD6": {
+    "latitude": 38.425697,
+    "longitude": -78.010459,
+    "accuracy": "ZIP area reference",
+    "city": "Culpeper",
+    "reported_address": "14601 Germanna Hwy, Culpeper, VA 22701",
+    "location_source": "https://www.databank.com/data-centers/northern-virginia/"
+  },
+  "US-DBK-SLC1": {
+    "latitude": 40.755812,
+    "longitude": -111.884261,
+    "accuracy": "ZIP area reference",
+    "city": "Salt Lake City",
+    "reported_address": "179 E Social Hall Ave, Suite #200, Salt Lake City, UT 84111",
+    "location_source": "https://www.databank.com/data-centers/salt-lake-city/"
+  },
+  "US-DBK-SLC2": {
+    "latitude": 40.493936,
+    "longitude": -111.943725,
+    "accuracy": "ZIP area reference",
+    "city": "Bluffdale",
+    "reported_address": "14944 S Pony Express Rd, Bluffdale, UT 84065",
+    "location_source": "https://www.databank.com/data-centers/salt-lake-city/"
+  },
+  "US-DBK-SLC3": {
+    "latitude": 40.493936,
+    "longitude": -111.943725,
+    "accuracy": "ZIP area reference",
+    "city": "Bluffdale",
+    "reported_address": "14926 S Pony Express Rd, Bluffdale, UT 84065",
+    "location_source": "https://www.databank.com/data-centers/salt-lake-city/"
+  },
+  "US-DBK-SLC4": {
+    "latitude": 40.493936,
+    "longitude": -111.943725,
+    "accuracy": "ZIP area reference",
+    "city": "Bluffdale",
+    "reported_address": "14860 S Pony Express Rd, Bluffdale, UT 84065",
+    "location_source": "https://www.databank.com/data-centers/salt-lake-city/"
+  },
+  "US-DBK-SLC5": {
+    "latitude": 40.493936,
+    "longitude": -111.943725,
+    "accuracy": "ZIP area reference",
+    "city": "Bluffdale",
+    "reported_address": "14850 S Pony Express Rd, Bluffdale, UT 84065",
+    "location_source": "https://www.databank.com/data-centers/salt-lake-city/"
+  },
+  "US-DBK-SLC6": {
+    "latitude": 40.493936,
+    "longitude": -111.943725,
+    "accuracy": "ZIP area reference",
+    "city": "Bluffdale",
+    "reported_address": "14870 S Pony Express Road, Bluffdale, UT 84065",
+    "location_source": "https://www.databank.com/data-centers/salt-lake-city/"
+  },
+  "US-DBK-ATL1": {
+    "latitude": 33.770959,
+    "longitude": -84.377736,
+    "accuracy": "ZIP area reference",
+    "city": "Atlanta",
+    "reported_address": "760 W Peachtree St NW, Atlanta, GA 30308",
+    "location_source": "https://www.databank.com/data-centers/atlanta/"
+  },
+  "US-DBK-ATL2": {
+    "latitude": 33.726889,
+    "longitude": -84.428926,
+    "accuracy": "ZIP area reference",
+    "city": "Atlanta",
+    "reported_address": "1100 White Street Southwest, Atlanta, GA 30310",
+    "location_source": "https://www.databank.com/data-centers/atlanta/"
+  },
+  "US-DBK-ATL3": {
+    "latitude": 33.726889,
+    "longitude": -84.428926,
+    "accuracy": "ZIP area reference",
+    "city": "Atlanta",
+    "reported_address": "1150 White Street Southwest, Atlanta, GA 30310",
+    "location_source": "https://www.databank.com/data-centers/atlanta/"
+  },
+  "US-DBK-ATL4": {
+    "latitude": 33.735444,
+    "longitude": -84.568978,
+    "accuracy": "ZIP area reference",
+    "city": "Atlanta",
+    "reported_address": "200 Selig Dr SW, Atlanta, GA 30336",
+    "location_source": "https://www.databank.com/data-centers/atlanta/"
+  },
+  "US-DBK-ATL5": {
+    "latitude": 33.735444,
+    "longitude": -84.568978,
+    "accuracy": "ZIP area reference",
+    "city": "Atlanta",
+    "reported_address": "4764 Bakers Ferry Rd. SW, South Fulton, GA 30336",
+    "location_source": "https://www.databank.com/data-centers/atlanta/"
+  },
+  "US-DBK-ATL6": {
+    "latitude": 33.735444,
+    "longitude": -84.568978,
+    "accuracy": "ZIP area reference",
+    "city": "Atlanta",
+    "reported_address": "4764 Bakers Ferry Rd. SW, South Fulton, GA 30336",
+    "location_source": "https://www.databank.com/data-centers/atlanta/"
+  },
+  "US-DBK-DEN1": {
+    "latitude": 39.573236,
+    "longitude": -104.86489,
+    "accuracy": "ZIP area reference",
+    "city": "Englewood",
+    "reported_address": "393 Inverness Parkway, Englewood, CO 80112",
+    "location_source": "https://www.databank.com/data-centers/denver/"
+  },
+  "US-DBK-DEN2": {
+    "latitude": 39.573236,
+    "longitude": -104.86489,
+    "accuracy": "ZIP area reference",
+    "city": "Centennial",
+    "reported_address": "6900 South Peoria Street, Centennial, CO 80112",
+    "location_source": "https://www.databank.com/data-centers/denver/"
+  },
+  "US-DBK-DEN3": {
+    "latitude": 39.751526,
+    "longitude": -104.997673,
+    "accuracy": "ZIP area reference",
+    "city": "Denver",
+    "reported_address": "1500 Champa Street, Denver, CO 80202",
+    "location_source": "https://www.databank.com/data-centers/denver/"
+  },
+  "US-DBK-DEN4": {
+    "latitude": 39.890663,
+    "longitude": -105.113724,
+    "accuracy": "ZIP area reference",
+    "city": "Westminster",
+    "reported_address": "7579 W. 103rd Avenue, Westminster, CO 80021",
+    "location_source": "https://www.databank.com/data-centers/denver/"
+  },
+  "US-DBK-DEN5": {
+    "latitude": 39.573236,
+    "longitude": -104.86489,
+    "accuracy": "ZIP area reference",
+    "city": "Centennial",
+    "reported_address": "6961 S. Quentin Street, Centennial, CO 80112",
+    "location_source": "https://www.databank.com/data-centers/denver/"
+  },
+  "US-DBK-MSP1": {
+    "latitude": 44.873981,
+    "longitude": -93.335255,
+    "accuracy": "ZIP area reference",
+    "city": "Edina",
+    "reported_address": "7700 France Ave S, Edina, MN 55435",
+    "location_source": "https://www.databank.com/data-centers/minneapolis/"
+  },
+  "US-DBK-MSP2": {
+    "latitude": 44.845873,
+    "longitude": -93.159565,
+    "accuracy": "ZIP area reference",
+    "city": "Eagan",
+    "reported_address": "3255 Neil Armstrong Blvd, Eagan, MN 55121",
+    "location_source": "https://www.databank.com/data-centers/minneapolis/"
+  },
+  "US-DBK-MSP3": {
+    "latitude": 45.122441,
+    "longitude": -93.379184,
+    "accuracy": "ZIP area reference",
+    "city": "Brooklyn Park",
+    "reported_address": "8111 Oxbow Creek N, Brooklyn Park, MN 55445",
+    "location_source": "https://www.databank.com/data-centers/minneapolis/"
+  },
+  "US-DBK-MSP4": {
+    "latitude": 44.974644,
+    "longitude": -93.257815,
+    "accuracy": "ZIP area reference",
+    "city": "Minneapolis",
+    "reported_address": "511 11th Avenue S, Minneapolis, MN 55415",
+    "location_source": "https://www.databank.com/data-centers/minneapolis/"
+  },
+  "US-DBK-ORD1": {
+    "latitude": 41.867566,
+    "longitude": -87.617228,
+    "accuracy": "ZIP area reference",
+    "city": "Chicago",
+    "reported_address": "600 South Federal Street, Suites 150 & 142, Chicago, IL 60605",
+    "location_source": "https://www.databank.com/data-centers/chicago/"
+  },
+  "US-DBK-ORD2": {
+    "latitude": 41.874806,
+    "longitude": -87.654543,
+    "accuracy": "ZIP area reference",
+    "city": "Chicago",
+    "reported_address": "840 S. Canal Street, Chicago, IL 60607",
+    "location_source": "https://www.databank.com/data-centers/chicago/"
+  },
+  "US-DBK-ORD3": {
+    "latitude": 42.065378,
+    "longitude": -87.93471,
+    "accuracy": "ZIP area reference",
+    "city": "Mount Prospect",
+    "reported_address": "800 E. Business Center Drive, Mount Prospect, IL 60056",
+    "location_source": "https://www.databank.com/data-centers/chicago/"
+  },
+  "US-DBK-ORD4": {
+    "latitude": 41.836395,
+    "longitude": -87.953173,
+    "accuracy": "ZIP area reference",
+    "city": "Oak Brook",
+    "reported_address": "1808 Swift Drive, Suite B & C, Oak Brook, IL 60523",
+    "location_source": "https://www.databank.com/data-centers/chicago/"
+  },
+  "US-DBK-LGA1": {
+    "latitude": 40.720051,
+    "longitude": -74.004809,
+    "accuracy": "ZIP area reference",
+    "city": "New York",
+    "reported_address": "60 Hudson Street, Suite #1903, New York, NY 10013",
+    "location_source": "https://www.databank.com/data-centers/new-york-city/"
+  },
+  "US-DBK-LGA2": {
+    "latitude": 40.74184,
+    "longitude": -74.000528,
+    "accuracy": "ZIP area reference",
+    "city": "New York",
+    "reported_address": "111 Eighth Ave, Suite #311A, New York, NY 10011",
+    "location_source": "https://www.databank.com/data-centers/new-york-city/"
+  },
+  "US-DBK-LGA3": {
+    "latitude": 41.049007,
+    "longitude": -73.962103,
+    "accuracy": "ZIP area reference",
+    "city": "Orangeburg",
+    "reported_address": "2000 Corporate Dr., Orangeburg, NY 10962",
+    "location_source": "https://www.databank.com/data-centers/new-york-city/"
+  },
+  "US-DBK-LGA4": {
+    "latitude": 41.049007,
+    "longitude": -73.962103,
+    "accuracy": "ZIP area reference",
+    "city": "Orangeburg",
+    "reported_address": "2000 Corporate Dr., Orangeburg, NY 10962",
+    "location_source": "https://www.databank.com/data-centers/new-york-city/"
+  },
+  "US-DBK-HOU1": {
+    "latitude": 29.857781,
+    "longitude": -95.585719,
+    "accuracy": "ZIP area reference",
+    "city": "Houston",
+    "reported_address": "5150 Westway Park Blvd, Houston, TX 77041",
+    "location_source": "https://www.databank.com/data-centers/houston/"
+  },
+  "US-DBK-HOU2": {
+    "latitude": 29.857781,
+    "longitude": -95.585719,
+    "accuracy": "ZIP area reference",
+    "city": "Houston",
+    "reported_address": "5170 Westway Park Blvd, Houston, TX 77041",
+    "location_source": "https://www.databank.com/data-centers/houston/"
+  },
+  "US-DBK-HOU3": {
+    "latitude": 29.857781,
+    "longitude": -95.585719,
+    "accuracy": "ZIP area reference",
+    "city": "Houston",
+    "reported_address": "11003 Corporate Centre Dr., Houston, TX 77041",
+    "location_source": "https://www.databank.com/data-centers/houston/"
+  },
+  "US-DBK-HOU5": {
+    "latitude": 29.739314,
+    "longitude": -95.446424,
+    "accuracy": "ZIP area reference",
+    "city": "Houston",
+    "reported_address": "4201 Southwest Freeway, Houston, TX 77027",
+    "location_source": "https://www.databank.com/data-centers/houston/"
+  },
+  "US-DBK-EWR1": {
+    "latitude": 40.735659,
+    "longitude": -74.173605,
+    "accuracy": "ZIP area reference",
+    "city": "Newark",
+    "reported_address": "165 Halsey Street, Suite #500, Newark, NJ 07102",
+    "location_source": "https://www.databank.com/data-centers/new-jersey/"
+  },
+  "US-DBK-EWR2": {
+    "latitude": 40.539658,
+    "longitude": -74.462791,
+    "accuracy": "ZIP area reference",
+    "city": "Piscataway",
+    "reported_address": "25 Corporate Place South, Piscataway, NJ 08854",
+    "location_source": "https://www.databank.com/data-centers/new-jersey/"
+  },
+  "US-DBK-SEA1": {
+    "latitude": 47.630583,
+    "longitude": -122.345596,
+    "accuracy": "ZIP area reference",
+    "city": "Seattle",
+    "reported_address": "2001 6th Ave 12th Floor, Suite #12500, Seattle, WA 98109",
+    "location_source": "https://www.databank.com/data-centers/seattle/"
+  },
+  "US-DBK-SEA2": {
+    "latitude": 47.489569,
+    "longitude": -122.29996,
+    "accuracy": "ZIP area reference",
+    "city": "Tukwila",
+    "reported_address": "3311 South 120th Place, Suite #120, Tukwila, WA 98168",
+    "location_source": "https://www.databank.com/data-centers/seattle/"
+  },
+  "US-DBK-MCI2": {
+    "latitude": 38.963579,
+    "longitude": -94.713965,
+    "accuracy": "ZIP area reference",
+    "city": "Overland Park",
+    "reported_address": "10605 W. 84th Terrace, Overland Park, KS 66214",
+    "location_source": "https://www.databank.com/data-centers/kansas-city/"
+  },
+  "US-DBK-MCI3": {
+    "latitude": 38.953198,
+    "longitude": -94.778381,
+    "accuracy": "ZIP area reference",
+    "city": "Lenexa",
+    "reported_address": "11200 Lakeview Ave, Lenexa, KS 66219",
+    "location_source": "https://www.databank.com/data-centers/kansas-city/"
+  },
+  "US-DBK-PIT1": {
+    "latitude": 40.45712,
+    "longitude": -79.994555,
+    "accuracy": "ZIP area reference",
+    "city": "Pittsburgh",
+    "reported_address": "100 S Commons #126, Pittsburgh, PA 15212",
+    "location_source": "https://www.databank.com/data-centers/pittsburgh/"
+  },
+  "US-DBK-PIT2": {
+    "latitude": 40.452443,
+    "longitude": -80.184114,
+    "accuracy": "ZIP area reference",
+    "city": "Pittsburgh",
+    "reported_address": "35 Summit Park Dr, Pittsburgh, PA 15275",
+    "location_source": "https://www.databank.com/data-centers/pittsburgh/"
+  },
+  "US-DBK-IND1": {
+    "latitude": 39.740314,
+    "longitude": -86.163255,
+    "accuracy": "ZIP area reference",
+    "city": "Indianapolis",
+    "reported_address": "731 West Henry Street, Indianapolis, IN 46225",
+    "location_source": "https://www.databank.com/data-centers/indianapolis/"
+  },
+  "US-DBK-IND2": {
+    "latitude": 39.740314,
+    "longitude": -86.163255,
+    "accuracy": "ZIP area reference",
+    "city": "Indianapolis",
+    "reported_address": "650 West Henry Street, Indianapolis, IN 46225",
+    "location_source": "https://www.databank.com/data-centers/indianapolis/"
+  },
+  "US-DBK-SNA1": {
+    "latitude": 33.677951,
+    "longitude": -117.83457,
+    "accuracy": "ZIP area reference",
+    "city": "Irvine",
+    "reported_address": "17222 Von Karman Avenue, Irvine, CA 92614",
+    "location_source": "https://www.databank.com/data-centers/irvine/"
+  },
+  "US-DBK-SNA2": {
+    "latitude": 33.677951,
+    "longitude": -117.83457,
+    "accuracy": "ZIP area reference",
+    "city": "Irvine",
+    "reported_address": "17400 Von Karman Avenue, Irvine, CA 92614",
+    "location_source": "https://www.databank.com/data-centers/irvine/"
+  },
+  "US-DBK-LAX1": {
+    "latitude": 34.053098,
+    "longitude": -118.264505,
+    "accuracy": "ZIP area reference",
+    "city": "Los Angeles",
+    "reported_address": "624 South Grand Avenue, Suite #2900, Los Angeles, CA 90017",
+    "location_source": "https://www.databank.com/data-centers/los-angeles/"
+  },
+  "US-DBK-LAX2": {
+    "latitude": 34.002844,
+    "longitude": -118.2164,
+    "accuracy": "ZIP area reference",
+    "city": "Los Angeles",
+    "reported_address": "3094 E. Vernon Avenue, Vernon, CA 90058",
+    "location_source": "https://www.databank.com/data-centers/los-angeles/"
+  },
+  "US-DBK-SFO1": {
+    "latitude": 37.393099,
+    "longitude": -121.964796,
+    "accuracy": "ZIP area reference",
+    "city": "Santa Clara",
+    "reported_address": "5101 Lafayette Street, Santa Clara, CA 95054",
+    "location_source": "https://www.databank.com/data-centers/silicon-valley/"
+  },
+  "US-DBK-BOS1": {
+    "latitude": 42.358254,
+    "longitude": -71.051927,
+    "accuracy": "ZIP area reference",
+    "city": "Boston",
+    "reported_address": "1 Summer Street, Suite #704, Boston, MA 02110",
+    "location_source": "https://www.databank.com/data-centers/boston/"
+  },
+  "US-DBK-CLE1": {
+    "latitude": 41.493539,
+    "longitude": -81.671188,
+    "accuracy": "ZIP area reference",
+    "city": "Cleveland",
+    "reported_address": "1255 Euclid Ave, Suite #200, Cleveland, OH 44115",
+    "location_source": "https://www.databank.com/data-centers/cleveland/"
+  },
+  "US-DBK-MEM1": {
+    "latitude": 35.212941,
+    "longitude": -89.794711,
+    "accuracy": "ZIP area reference",
+    "city": "Memphis",
+    "reported_address": "7620 Appling Center Drive, Memphis, TN 38133",
+    "location_source": "https://www.databank.com/data-centers/memphis/"
+  },
+  "US-DBK-MIA1": {
+    "latitude": 25.776585,
+    "longitude": -80.173242,
+    "accuracy": "ZIP area reference",
+    "city": "Miami",
+    "reported_address": "36 Northeast 2nd Street, Suite #700, Miami, FL 33132",
+    "location_source": "https://www.databank.com/data-centers/miami/"
+  },
+  "US-DBK-PHL1": {
+    "latitude": 39.959865,
+    "longitude": -75.160829,
+    "accuracy": "ZIP area reference",
+    "city": "Philadelphia",
+    "reported_address": "401 North Broad Street, Suite #240, Philadelphia, PA 19108",
+    "location_source": "https://www.databank.com/data-centers/philadelphia/"
+  },
+  "US-DBK-LAS1": {
+    "latitude": 36.08452,
+    "longitude": -115.146071,
+    "accuracy": "ZIP area reference",
+    "city": "Las Vegas",
+    "reported_address": "7185 Pollock Drive, Las Vegas, NV 89119",
+    "location_source": "https://www.databank.com/data-centers/las-vegas/"
+  },
+  "US-DBK-AUS1": {
+    "latitude": 30.457246,
+    "longitude": -97.756419,
+    "accuracy": "ZIP area reference",
+    "city": "Austin",
+    "reported_address": "7218 McNeil Dr, Suite #300, Austin, TX 78729",
+    "location_source": "https://www.databank.com/data-centers/austin/"
+  },
+  "US-DBK-ACT1": {
+    "latitude": 31.552011,
+    "longitude": -97.1382,
+    "accuracy": "ZIP area reference",
+    "city": "Waco",
+    "reported_address": "700 Austin Avenue, Waco, TX 76701",
+    "location_source": "https://www.databank.com/data-centers/waco/waco-700-austin-avenue/"
+  },
+  "US-H5-ALBUQUERQUE": {
+    "latitude": 35.082377,
+    "longitude": -106.646684,
+    "accuracy": "ZIP area reference",
+    "city": "Albuquerque",
+    "reported_address": "505 Marquette Ave NW, Albuquerque, NM 87102",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-ASHBURN": {
+    "latitude": 39.041947,
+    "longitude": -77.47813,
+    "accuracy": "ZIP area reference",
+    "city": "Ashburn",
+    "reported_address": "21800 Beaumeade Circle, Ashburn, VA 20147",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-ATLANTA": {
+    "latitude": 33.770959,
+    "longitude": -84.377736,
+    "accuracy": "ZIP area reference",
+    "city": "Atlanta",
+    "reported_address": "345 Courtland Street NE, Atlanta, GA 30308",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-BUFFALO-I": {
+    "latitude": 43.157758,
+    "longitude": -78.701995,
+    "accuracy": "ZIP area reference",
+    "city": "Lockport",
+    "reported_address": "5319 Enterprise Dr., Lockport, NY 14094",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-BUFFALO-II": {
+    "latitude": 43.157758,
+    "longitude": -78.701995,
+    "accuracy": "ZIP area reference",
+    "city": "Lockport",
+    "reported_address": "5319 Enterprise Dr., Lockport, NY 14094",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-BUFFALO-III": {
+    "latitude": 42.881493,
+    "longitude": -78.877484,
+    "accuracy": "ZIP area reference",
+    "city": "Buffalo",
+    "reported_address": "350 Main Street, Buffalo, NY 14202",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-CHARLOTTE": {
+    "latitude": 35.322061,
+    "longitude": -80.739972,
+    "accuracy": "ZIP area reference",
+    "city": "Charlotte",
+    "reported_address": "10105 David Taylor Drive, Charlotte, NC 28262",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-CHICAGO": {
+    "latitude": 41.84688,
+    "longitude": -87.670664,
+    "accuracy": "ZIP area reference",
+    "city": "Chicago",
+    "reported_address": "1951 W. Hastings St., Chicago, IL 60608",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-CINCINNATI-I": {
+    "latitude": 39.105294,
+    "longitude": -84.533529,
+    "accuracy": "ZIP area reference",
+    "city": "Cincinnati",
+    "reported_address": "360 Gest Street, Cincinnati, OH 45203",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-CINCINNATI-II": {
+    "latitude": 39.105294,
+    "longitude": -84.533529,
+    "accuracy": "ZIP area reference",
+    "city": "Cincinnati",
+    "reported_address": "925 Dalton Avenue, Cincinnati, OH 45203",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-CLEVELAND": {
+    "latitude": 41.52025,
+    "longitude": -81.678617,
+    "accuracy": "ZIP area reference",
+    "city": "Cleveland",
+    "reported_address": "1625 Rockwell Avenue, Cleveland, OH 44114",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-DENVER": {
+    "latitude": 39.612004,
+    "longitude": -104.882787,
+    "accuracy": "ZIP area reference",
+    "city": "Greenwood Village",
+    "reported_address": "5350 South Valentia Way, Greenwood Village, CO 80111",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-HERNDON": {
+    "latitude": 38.979842,
+    "longitude": -77.37975,
+    "accuracy": "ZIP area reference",
+    "city": "Herndon",
+    "reported_address": "470 Springpark Pl, Herndon, VA 20170",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-MINNEAPOLIS": {
+    "latitude": 44.982322,
+    "longitude": -93.174657,
+    "accuracy": "ZIP area reference",
+    "city": "Saint Paul",
+    "reported_address": "1125 Energy Park Dr., Suite 100, St. Paul, MN 55108",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-NASHVILLE": {
+    "latitude": 36.166986,
+    "longitude": -86.77832,
+    "accuracy": "ZIP area reference",
+    "city": "Nashville",
+    "reported_address": "211 Commerce St., Suite 700, Nashville, TN 37201",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-NEW-JERSEY": {
+    "latitude": 40.781958,
+    "longitude": -74.067649,
+    "accuracy": "ZIP area reference",
+    "city": "Secaucus",
+    "reported_address": "200B Meadowlands Parkway, Secaucus, NJ 07094",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-NEW-YORK": {
+    "latitude": 40.720051,
+    "longitude": -74.004809,
+    "accuracy": "ZIP area reference",
+    "city": "New York",
+    "reported_address": "325 Hudson St., New York, NY 10013",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-OMAHA": {
+    "latitude": 41.178452,
+    "longitude": -96.07087,
+    "accuracy": "ZIP area reference",
+    "city": "Omaha",
+    "reported_address": "10917 Harry Watanabe Pkwy, Omaha, NE 68128",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-PHILADELPHIA": {
+    "latitude": 39.967502,
+    "longitude": -75.174671,
+    "accuracy": "ZIP area reference",
+    "city": "Philadelphia",
+    "reported_address": "1500 Spring Garden St., Suite 520, Philadelphia, PA 19130",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-PHOENIX": {
+    "latitude": 33.272273,
+    "longitude": -111.833863,
+    "accuracy": "ZIP area reference",
+    "city": "Chandler",
+    "reported_address": "2600 W Germann Rd, Chandler, AZ 85286",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-PITTSBURGH": {
+    "latitude": 40.449644,
+    "longitude": -79.990714,
+    "accuracy": "ZIP area reference",
+    "city": "Pittsburgh",
+    "reported_address": "2202 Liberty Ave., Pittsburgh, PA 15222",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-PORTLAND": {
+    "latitude": 45.531124,
+    "longitude": -122.683951,
+    "accuracy": "ZIP area reference",
+    "city": "Portland",
+    "reported_address": "1233 NW 12th Avenue, Suite 201, Portland, OR 97209",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-QUINCY": {
+    "latitude": 47.168643,
+    "longitude": -119.842939,
+    "accuracy": "ZIP area reference",
+    "city": "Quincy",
+    "reported_address": "1711 M Street NE, Quincy, WA 98848",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-QUINCY-II": {
+    "latitude": 47.168643,
+    "longitude": -119.842939,
+    "accuracy": "ZIP area reference",
+    "city": "Quincy",
+    "reported_address": "1305 Intermodal Way NE, Quincy, WA 98848",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-QUINCY-III": {
+    "latitude": 47.168643,
+    "longitude": -119.842939,
+    "accuracy": "ZIP area reference",
+    "city": "Quincy",
+    "reported_address": "1500 M Street NE, Quincy, WA 98848",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-SAN-LUIS-OBISPO": {
+    "latitude": 35.235871,
+    "longitude": -120.615914,
+    "accuracy": "ZIP area reference",
+    "city": "San Luis Obispo",
+    "reported_address": "3610 Sacramento Drive, San Luis Obispo, CA 93401",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-SAN-ANTONIO": {
+    "latitude": 29.423945,
+    "longitude": -98.48642,
+    "accuracy": "ZIP area reference",
+    "city": "San Antonio",
+    "reported_address": "100 Taylor St., San Antonio, TX 78205",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-SEATTLE": {
+    "latitude": 47.630583,
+    "longitude": -122.345596,
+    "accuracy": "ZIP area reference",
+    "city": "Seattle",
+    "reported_address": "1000 Denny Way, Seattle, WA 98109",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-SILICON-VALLEY": {
+    "latitude": 37.371634,
+    "longitude": -122.023202,
+    "accuracy": "ZIP area reference",
+    "city": "Sunnyvale",
+    "reported_address": "1360 Kifer Rd, Sunnyvale, CA 94086",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-ST-LOUIS": {
+    "latitude": 38.631397,
+    "longitude": -90.192753,
+    "accuracy": "ZIP area reference",
+    "city": "St. Louis",
+    "reported_address": "710 N. Tucker Blvd., Suite 610, St. Louis, MO 63101",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-TAMPA": {
+    "latitude": 27.953704,
+    "longitude": -82.45631,
+    "accuracy": "ZIP area reference",
+    "city": "Tampa",
+    "reported_address": "655 North Franklin Street, Tampa, FL 33602",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  },
+  "US-H5-VIRGINIA": {
+    "latitude": 38.897187,
+    "longitude": -77.443874,
+    "accuracy": "ZIP area reference",
+    "city": "Chantilly",
+    "reported_address": "4050 Lafayette Center Dr, Chantilly, VA 20151",
+    "location_source": "https://h5datacenters.com/data-centers.html"
+  }
+}

@@ -150,3 +150,7 @@ Chromium checks cover all 14 workspace views at desktop and mobile widths, offli
 ## Phase 31 — Verify operating status against operator disclosures
 
 44 previously unknown sites now have operator evidence. Profiles link to the reported status and distinguish publication and observation dates. Unknown status is consistent across list and profile APIs.
+
+## Phase 32 — Refine postal references and separate shared addresses from duplicates
+
+174 operator addresses now use approximate Census ZIP area points. Canal Flats uses the official village reference. The duplicate audit separates 11 shared addresses from normalized name matches. No records were merged.

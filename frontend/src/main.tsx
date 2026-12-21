@@ -701,7 +701,7 @@ function App() {
                         target="_blank"
                         rel="noreferrer"
                       >
-                        {detail.street || "Project registry"}
+                        {detail.street || detail.reported_address || "Location source"}
                         <ExternalLink />
                       </a>
                     )}

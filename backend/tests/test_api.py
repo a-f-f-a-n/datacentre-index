@@ -448,3 +448,12 @@ def test_operator_status_dates(api):
     assert api.get("/projects/US-GOOGLE-NE-LINCOLN?as_of=2026-12-20").json()["last_reported_status"]=="Unknown"
     assert api.get("/projects/US-META-ID-KUNA?as_of=2026-09-02").status_code==404
     assert api.get("/projects/US-META-ID-KUNA?as_of=2026-09-03").json()["last_reported_status"]=="Operational"
+
+
+def test_area_references(api):
+    from app.areas import areas
+    from app.merging import fingerprint
+    assert areas["CA-IREN-CANAL-FLATS"]["city"] == "Canal Flats"
+    assert areas["US-DLR-ACC4"]["accuracy"] == "ZIP area reference"
+    assert api.get("/explore?q=44480%20Hastings").json()["total"] >= 1
+    assert fingerprint("Data Centre Inc", "company") == fingerprint("Data Center", "company")

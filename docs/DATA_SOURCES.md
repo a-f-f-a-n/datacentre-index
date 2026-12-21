@@ -74,3 +74,7 @@ Three additional append-only catalogues expand the index from 273 to **662 devel
 ### Operating status review
 
 On December 21, 2026 the review added 44 status confirmations. [CoreSite](https://www.coresite.com/data-centers/locations) describes an operated estate and names 28 matching facility codes. Its original directory observation remains dated December 20. Meta announcements use publication dates. Google location histories and the [IREN operating portfolio](https://iren.com/volumes/documents/IREN-Limited-Modern-Slavery-Statement-2024-Updated.pdf#page=3) use the review date where the precise publication day was unavailable. Operational means the operator has reported service at the site. It does not imply full capacity, completion of all phases or present utilization.
+
+## Location references
+
+Run `python postal_review.py 2025_Gaz_zcta_national.zip` from backend with the [2025 Census national ZCTA Gazetteer](https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2025.html). Operator directory addresses provide the ZIP. Internal points represent statistical areas, never building coordinates. Only city-level records within 25 km of the reference point qualify. [Canadian Geographical Names Database](https://geonames.nrcan.gc.ca/search-place-names/unique?id=JBZXG) supplies the Canal Flats village reference.

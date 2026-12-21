@@ -87,7 +87,7 @@ def listing(country: str = "", q: str = "", region: str | None = None, as_of: da
         matches = sa.select(c.c.project).select_from(verified.join(partners)).where(
             visible(as_of), partners.c.company.icontains(term, autoescape=True))
         near = [key for key, area in areas.items()
-                if term.casefold() in (area.get("street", "") + " " + area["city"]).casefold()]
+                if term.casefold() in (area.get("street", area.get("reported_address", "")) + " " + area["city"]).casefold()]
         stmt = stmt.where(sa.or_(regions.c.country == match_country, p.c.id.in_(near), p.c.id.in_(matches), *[
             col.icontains(term, autoescape=True) for col in (p.c.name, loc.c.region, loc.c.city, loc.c.metro)]))
     if after is not None:

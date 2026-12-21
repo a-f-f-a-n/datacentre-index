@@ -22,5 +22,13 @@ for code, (street, city, region, source) in json.loads(
                        longitude=lon, latitude=lat, accuracy=accuracy)
 
 
+areas.update(json.loads((folder / "postal.json").read_text(encoding="utf8")))
+areas["CA-IREN-CANAL-FLATS"] = dict(
+    city="Canal Flats", latitude=50.160278, longitude=-115.808889,
+    accuracy="Village reference",
+    location_source="https://geonames.nrcan.gc.ca/search-place-names/unique?id=JBZXG",
+)
+
+
 def locate(row):
     return {**row, **areas.get(row["id"], {})}

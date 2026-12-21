@@ -10,6 +10,7 @@ import sqlalchemy as sa
 from app import current as s
 from app.db import session
 from app.admin import router
+from app.areas import areas
 
 
 def fingerprint(name, kind):
@@ -18,7 +19,7 @@ def fingerprint(name, kind):
     if kind == "company":
         while words and words[-1] in {"inc","incorporated","ltd","limited","corp","corporation","llc"}:
             words.pop()
-    return "".join(words)
+    return "".join(words).replace("datacentre", "datacenter")
 
 
 def aliases(db, kind):
@@ -30,6 +31,7 @@ def aliases(db, kind):
 def duplicates(db=Depends(session)):
     result = []
     history = []
+    shared = defaultdict(list)
     for kind, source in (("project",s.projects),("company",s.companies)):
         log = s.metadata.tables[kind+"_merges"]
         history.extend(dict(r,kind=kind) for r in db.execute(sa.select(log).order_by(
@@ -37,11 +39,20 @@ def duplicates(db=Depends(session)):
         candidates = defaultdict(list)
         rows = db.execute(sa.select(source).where(source.c.id.not_in(sa.select(log.c.duplicate)))).mappings()
         for row in rows:
+            if kind == "project":
+                site = areas.get(row["id"], {})
+                address = site.get("reported_address")
+                if site.get("street"):
+                    address = f'{site["street"]}, {site["city"]}'
+                if address:
+                    shared[address].append(row["id"])
             key = fingerprint(row["name"],kind)
             if key:
                 candidates[(row.get("location"),key)].append(row["id"])
         result.extend({"kind":kind,"ids":ids} for ids in candidates.values() if len(ids)>1)
-    return {"groups":result[:100],"history":history}
+    return {"groups":result[:100],"history":history,
+            "shared_addresses":[dict(address=a, ids=sorted(ids))
+                                for a, ids in sorted(shared.items()) if len(ids)>1]}
 
 
 class Merge(BaseModel):

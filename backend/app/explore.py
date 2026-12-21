@@ -45,7 +45,7 @@ def build(db, day, actual):
     for row in db.execute(query).mappings():
         item = locate(row)
         terms = [row.id, row.name, row.region, row.metro, row.city or "",
-                 item["city"] or "", item.get("street", ""), "United States USA" if row.country == "US" else "Canada"]
+                 item["city"] or "", item.get("street", item.get("reported_address", "")), "United States USA" if row.country == "US" else "Canada"]
         result.append((item, fold(" ".join(terms))))
     firms = db.execute(sa.select(c.c.project,partners.c.company)
         .select_from(partners.join(c).join(links).join(sources))

@@ -8,6 +8,7 @@ export type Edge = {
 export type Project = {
   country: string;
   street?: string;
+  reported_address?: string;
   location_source?: string;
   weight?: number;
   members?: {id:string;name:string;address:string}[];
