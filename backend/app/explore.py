@@ -123,7 +123,7 @@ def explore(country:str="", financial:bool=False, as_of:date=date.max, actual:bo
     by_name=set()
     if term:
         for name,ids in catalogue.firms.items():
-            if term in fold(name):
+            if term in catalogue.labels[name]:
                 by_name.update(ids)
     def matching(table, *criteria):
         return set(db.scalars(sa.select(c.c.project).select_from(
@@ -144,8 +144,10 @@ def explore(country:str="", financial:bool=False, as_of:date=date.max, actual:bo
         constraints.append(set(db.scalars(sa.select(c.c.project).select_from(c.join(links).join(sources)).where(
             sources.c.published.between(since,as_of),c.c.verification.in_(["Confirmed","Corroborated"])))))
     fuzzy=[]
-    result=[]
-    for row,text in index:
+    direct = not (country or selected or status or company or constraints or limits or term or sort!="name")
+    result=catalogue.projects if direct else []
+    candidates = catalogue.window(w,e) if limits else index
+    for row,text in (() if direct else candidates):
         if country and row["country"] != country:
             continue
         if selected and row["region"] not in selected or status and row["last_reported_status"]!=status:
@@ -172,7 +174,22 @@ def explore(country:str="", financial:bool=False, as_of:date=date.max, actual:bo
     if research_page is not None:
         return result[research_page*1000:(research_page+1)*1000]
     batch=result[page*100:page*100+100]
-    names = sorted(catalogue.firms)
-    return {"approximate":approximate,"companies":names, "finance":financials(db,result,as_of) if financial else {}, "total":len(result),"items":batch,"markers":bins(result,zoom) if len(result)>320 else result,
-            "regions":sorted({r["region"] for r,_ in index if not country or r["country"]==country}),
-            "statuses":sorted({r["last_reported_status"] for r,_ in index})}
+    names = catalogue.names
+    limited = len(names)>250
+    if limited:
+        # Global search doubles as company lookup for large directories.
+        from itertools import islice
+        choices = (name for name in names if term in catalogue.labels[name])
+        names = sorted(set(islice(choices,250)) | (set(company.split("|")) & catalogue.firms.keys()))
+    markers=result
+    if len(result)>320:
+        if direct:
+            # Only 21 valid zoom keys per immutable date snapshot.
+            markers=catalogue.tiles.get(zoom)
+            if markers is None:
+                markers=catalogue.tiles.setdefault(zoom,bins(result,zoom))
+        else:
+            markers=bins(result,zoom)
+    return {"company_lookup":limited,"approximate":approximate,"companies":names, "finance":financials(db,result,as_of) if financial else {}, "total":len(result),"items":batch,"markers":markers,
+            "regions":catalogue.regions if not country else sorted({r["region"] for r,_ in index if r["country"]==country}),
+            "statuses":catalogue.statuses}

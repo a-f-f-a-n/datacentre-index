@@ -133,3 +133,6 @@ Wider touch controls, focus indicators, profile focus restoration, accessible na
 
 ## Phase 28 — Prefetch one timeline step during playback
 Playback warms the next year, stops when hidden and cancels speculative reads on pause. The API promotes recently accessed date snapshots. Historical tests target the catalogue date separately from the evidence filter.
+
+## Phase 29 — Stress test 100k records and bound repeated map queries
+Run python stress_catalogue.py in backend for the isolated synthetic API benchmark. A sorted longitude index narrows viewport scans. Per-date zoom caches reuse grid summaries. See docs/BENCHMARKS.md for timings, scope and limitations.

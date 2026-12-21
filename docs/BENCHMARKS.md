@@ -46,3 +46,27 @@ Create an empty disposable PostgreSQL database named browser_fixture_v1 on 127.0
 
 ### Street map and smaller markers
 The same Chromium scenario passed with 132 initial markers after reducing the grouping distance. First marker took 3,658 ms, second page 557 ms, search 635 ms and profile 671 ms. Initial API transfer sizes were unchanged. First marker measures catalogue availability, not completion of external basemap tile loading.
+
+## Phases 21–29
+
+Run `node benchmark.cjs` in frontend against the local Vite server. External tiles are blocked to measure application work. The initial 885 × 589 Chromium run reached a pin in 738 ms and took 334, 254, 233 and 235 ms to alternate two queries. After introducing the LRU it reached a pin in 681 ms and took 435, 245, 79 and 75 ms. The two uncached searches varied. The client made three catalogue requests and no relationship requests on Map, down from six and five respectively.
+
+The initial stress fixture built 100,000 synthetic projects and claims across 10,000 locations in memory. FastAPI TestClient timings include decoding. Each warm number is the median of four requests following the first. Values below are from development runs, with other processes active.
+
+| Request | Before index changes | After index changes |
+| --- | ---: | ---: |
+| Overview zoom 4 | 185 ms | 15.5 ms |
+| Overview zoom 12 | 555.5 ms | 15.5 ms |
+| Search by name | 216 ms | 58 ms |
+| Narrow viewport | 82.5 ms | 17 ms |
+
+The first cold request including snapshot construction took 3.18 seconds after changes, compared with 2.91 seconds before. Reuse helps subsequent requests. Cold dates remain expensive. This fixture measures the map API and excludes company links, real tile delivery, multiple users, large graph layouts and production network latency. A separate Playwright case checks a simulated 320-marker response weighted to 100,000 projects.
+
+Run `python stress_catalogue.py` in backend for the extended fixture. It adds 100,000 developer relationships across 1,000 firms. A concurrent build and test run measured 6.07 seconds cold, then 29.5 ms and 30 ms warm map medians, 144 ms project search, 165.5 ms company search and 25.5 ms viewport filtering. The company selector returns at most 250 matches plus selected names. Global search narrows the list. The browser caption sweep checked 137 US reference locations at three zoom levels and three viewport sizes with the external basemap blocked. All 1,233 views had captions on visible pins.
+
+### Design decisions
+
+- Compare candidate pins in adjacent screen grid cells to preserve first-anchor ordering and existing regional spacing. [Supercluster](https://github.com/mapbox/supercluster) is an alternative for very large client-side datasets. The API caps the client at 320 representatives and preserves project coordinates.
+- Merge weighted grid cells up a hierarchy. Cache unfiltered zoom levels per snapshot. For narrow bounding boxes, binary search a sorted longitude index and test latitude on candidates. Broad queries retain sequential order.
+- Use accent folding and length-bucketed inverted word indexes. Single-edit matching only runs after exact search fails. This keeps SQLite and PostgreSQL behaviour consistent. [SQLite FTS5](https://www.sqlite.org/fts5.html) remains an option for a separate full-text document search.
+- Use a 24-entry, 30-second browser LRU and two 60-second server snapshots. Filtered research reads use up to three concurrent requests. The browser still holds the final matched research dataset, so very large exports and relationship views need separate scale validation.

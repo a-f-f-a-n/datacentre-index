@@ -278,3 +278,18 @@ def test_search_fallback_and_combined_filters(api):
     assert explore(since="2026-12-21",as_of="2026-12-20")["total"]==0
     assert len(explore(research_page=0))==273
 
+
+def test_grid_transition_and_geographic_index():
+    from app.explore import bins
+    from app.search import Catalogue
+    rows=[dict(id=str(i),longitude=-120+i/10,latitude=45,region="A",last_reported_status="Unknown")
+          for i in range(321)]
+    indexed=Catalogue([(row,"") for row in reversed(rows)],[])
+    assert [r["id"] for r,_ in indexed.window(-119.9,-119.7)]==["3","2","1"]
+    for size in (319,320,321):
+        cells=bins(rows[:size],18)
+        assert len(cells)<=320
+        assert sum(c["weight"] for c in cells)==size
+        assert all(c["extent"][0]<=c["longitude"]<=c["extent"][2] for c in cells)
+    assert "weight" not in rows[0]
+

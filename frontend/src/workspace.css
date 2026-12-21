@@ -563,8 +563,8 @@ main[data-density=compact] .row {padding-block:6px;font-size:12px}
   .directory h2,.profile h2:first-child{padding-block:6px}
   footer{grid-template-columns:38px minmax(0,1fr) auto}
   footer .years button{min-height:20px}
-  footer select:last-of-type{width:65%}
-  footer input[type=date]{min-width:0}
+  footer select:last-of-type{width:60%}
+  footer input[type=date]{min-width:0;width:53%}
 }
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{transition-duration:0s!important;animation-duration:0s!important;scroll-behavior:auto!important}

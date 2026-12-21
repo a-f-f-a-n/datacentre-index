@@ -319,3 +319,36 @@ test("timeline warms the next year and reuses its response",async({page})=>{
   await page.getByRole("button",{name:"Pause",exact:true}).click();
   expect(calls).toBe(1);
 });
+
+test("100k map response stays bounded and panning preserves pins", async ({page})=>{
+  await page.setViewportSize({width:885,height:589});
+  await page.route("https://tiles.openfreemap.org/**",r=>r.abort());
+  await page.route("**/api/explore?*",r=>{
+    const markers=Array.from({length:320},(_,i)=>{
+      const longitude=-122+i%20*2.5, latitude=29+Math.floor(i/20)*1.4;
+      return {country:"US",longitude,latitude,id:"S"+i,name:"Example "+i,region:"Sample",
+        metro:"City "+i,city:"City "+i,last_reported_status:"Unknown",accuracy:"City",
+        weight:i<160?313:312,extent:[longitude,latitude,longitude+0.1,latitude+0.1]};
+    });
+    return r.fulfill({json:{total:100000,items:markers.slice(0,100),markers,companies:[],finance:{},regions:[],statuses:[]}});
+  });
+  await page.goto("/?date=2026-12-20&country=US");
+  await expect(page.locator(".directory h2 span")).toHaveText("100000");
+  await page.getByTitle("Hide results").click();
+  await expect(page.locator(".pin").first()).toBeVisible();
+  await expect.poll(()=>page.locator(".pin").evaluateAll(nodes=>nodes.reduce((s,n)=>s+Number(n.textContent),0))).toBe(100000);
+  const canvas=page.locator("canvas").first();
+  await canvas.focus();
+  const first=await page.locator(".pin").first().elementHandle();
+  await canvas.press("ArrowLeft");
+  await page.waitForTimeout(700);
+  expect(await first!.evaluate(el=>el.isConnected)).toBeTruthy();
+  expect(await page.locator(".pin").count()).toBeLessThanOrEqual(320);
+});
+
+test("relationship failure leaves projects usable",async({page})=>{
+ await page.route("**/api/relationships?*",r=>r.fulfill({status:503}));
+ await page.goto("/?date=2026-12-20&view=Companies");
+ await expect(page.getByRole("alert")).toContainText("Company links unavailable");
+ await expect(page.locator(".directory .row")).toHaveCount(100);
+});

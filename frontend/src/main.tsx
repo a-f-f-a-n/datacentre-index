@@ -39,6 +39,7 @@ const Analytics = lazy(() => import("./Analytics"));
 const Graph = lazy(() => import("./Graph"));
 const Atlas = lazy(() => import("./Atlas").then((m) => ({ default: m.Atlas })));
 type Snapshot = {
+  company_lookup:boolean;
   approximate:boolean;
   companies: string[];
   finance: import("./Finance").Totals;
@@ -492,6 +493,7 @@ function App() {
                 <select aria-label="List density" value={density} onChange={e=>{setDensity(e.target.value);localStorage.density=e.target.value}}>
                   <option value="comfortable">Comfortable rows</option><option value="compact">Compact rows</option>
                 </select>
+                {snapshot?.company_lookup && <small>Showing up to 250 companies. Use global search to narrow the list.</small>}
                 <select
                   aria-label="Company filter"
                   value={company.includes("|")?"":company}
