@@ -1176,3 +1176,26 @@ main[data-density="compact"] .row {
     scroll-behavior: auto !important;
   }
 }
+
+/* Long project and status names wrap within narrow research panels. */
+.sheet .row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+  width: 100%;
+  margin-inline: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.sheet .row > .status-tag { max-width: 96px; text-align: right; }
+.sheet .event button {
+  max-width: 100%;
+  margin-inline: 0;
+  white-space: normal;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 600px) {
+  .sheet .row { grid-template-columns: auto minmax(0, 1fr) auto; }
+  .sheet .row > .status-tag { grid-column: 2; max-width: none; text-align: left; margin: 0; }
+  .sheet .row > svg { grid-column: 3; grid-row: 1 / 3; }
+}

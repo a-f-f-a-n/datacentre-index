@@ -136,3 +136,9 @@ Playback warms the next year, stops when hidden and cancels speculative reads on
 
 ## Phase 29 — Stress test 100k records and bound repeated map queries
 Run python stress_catalogue.py in backend for the isolated synthetic API benchmark. A sorted longitude index narrows viewport scans. Per-date zoom caches reuse grid summaries. See docs/BENCHMARKS.md for timings, scope and limitations.
+
+## Catalogue navigation after the 662-record expansion
+
+Map pins keep city captions when the API groups records. Shared coordinates offer a project chooser. The map prioritizes high-count markets and reserves space for country names. Related lists use the profile date and market within the same region across directory pages. Suggestions use filtered catalogue data before pagination. On large catalogues the server bounds the suggestion response, then updates candidates as the user narrows the query.
+
+Chromium checks cover all 14 workspace views at desktop and mobile widths, offline map labels, later-page suggestions and market links. Mobile development rows and timeline links now wrap.

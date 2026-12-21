@@ -119,7 +119,11 @@ def detail(code: str, as_of: date = date.max, db: Session = Depends(session)):
         item = history.setdefault((entry["id"], entry["url"]), {**entry, "companies": []})
         if company:
             item["companies"].append({"name": company, "role": role})
-    return {**locate(project), **revisions(db, code, visible(as_of)), "history": list(history.values())}
+    # Related sites belong to the selected market, independent of the directory page.
+    market = catalogue(as_of).where(loc.c.region == project.region, loc.c.metro == project.metro,
+                                     p.c.id != code).order_by(p.c.name, p.c.id)
+    related = [{"id": row.id, "name": row.name} for row in db.execute(market)]
+    return {"related": related, **locate(project), **revisions(db, code, visible(as_of)), "history": list(history.values())}
 
 
 @app.get("/redirects")

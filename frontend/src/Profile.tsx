@@ -1,6 +1,6 @@
 import {useState} from 'react'
-import type {Detail,Project} from './data'
-export function Profile({p,rows}:{p:Detail,rows:Project[]}){
+import type {Detail} from './data'
+export function Profile({p}:{p:Detail}){
  const [tab,set]=useState('Overview'),[kind,filter]=useState('')
  const history=p.history.filter(e=>(!kind||e.kind===kind)&&(tab!=='News'||e.published))
  const starts=p.history.filter(e=>e.kind==='Construction commencement'&&e.event_date)
@@ -42,7 +42,7 @@ export function Profile({p,rows}:{p:Detail,rows:Project[]}){
  {['Overview','Investment'].includes(tab)&&<>
  <h2>Investment history</h2>
  {p.investments.length?p.investments.map(e=><a key={e.known_by+e.currency+e.amount+e.scope+e.url} href={e.url} target="_blank" rel="noreferrer">{e.known_by} · {e.scope.includes("lower bound")?"More than ":""}{e.currency} {Number(e.amount).toLocaleString()} · {e.scope}</a>):<small>Unknown</small>}</>}
- {tab==='Related'?<><h2>Same market · {p.metro}</h2>{rows.filter(r=>r.id!==p.id&&r.metro===p.metro).map(r=><a key={r.id} href={'#'+r.id}>{r.name}</a>)}</>:<>
+ {tab==='Related'?<><h2>Same market · {p.metro}</h2>{p.related.length===0 && <p>No other developments in this market at this date.</p>}{p.related.map(r=><a key={r.id} href={'#'+r.id}>{r.name}</a>)}</>:<>
  <h2>{tab==='Overview'?'Evidence history':tab}</h2>
  {history.map(e=><div key={e.id+e.url} className="event">
  <small>{e.published||'Observed '+e.known_by} · {e.kind||'Portfolio report'}</small>

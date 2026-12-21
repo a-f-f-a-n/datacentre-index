@@ -371,3 +371,35 @@ test("recovers from corrupted localStorage and invalid basemap", async ({ page }
   await expect(page.locator("article h1")).toHaveText("Watchlist");
   expect(errors).toEqual([]);
 });
+
+test("all pages contribute suggestions and market links",async({page})=>{
+  await page.goto("/?date=2026-12-20&view=Developments");
+  await expect(page.locator('#suggestions option[value="eStruxture VAN-3"]')).toHaveCount(1);
+  await page.getByLabel("Global search").fill("eStruxture VAN-3");
+  await page.locator(".directory .row").filter({hasText:"eStruxture VAN-3"}).click();
+  await page.getByRole("button",{name:"Related",exact:true}).click();
+  await expect(page.locator(".profile")).toContainText("eStruxture VAN-2");
+  await expect(page.locator(".profile")).toContainText("Equinix VA1");
+});
+
+test("combined overview names weighted clusters without external tiles",async({page})=>{
+  await page.route("https://tiles.openfreemap.org/**",r=>r.abort());
+  await page.setViewportSize({width:885,height:589});
+  await page.goto("/?date=2026-12-20");
+  await page.getByTitle("Hide results").click();
+  await page.mouse.move(0,0);
+  await expect(page.locator(".warning")).toBeVisible();
+  for(const city of ["Toronto","Ashburn","Chicago","Vancouver"])
+    await expect(page.locator('.pin[data-caption^="'+city+'"]').first()).toBeVisible();
+  for(const [width,height] of [[885,589],[390,844],[1440,900]]){
+    await page.setViewportSize({width,height});
+    await page.waitForTimeout(500);
+    await expect.poll(()=>page.locator(".atlas").evaluate(map=>{
+      const rect=map.getBoundingClientRect();
+      return Array.from(map.querySelectorAll<HTMLElement>(".pin")).filter(pin=>{
+        const r=pin.getBoundingClientRect(),x=r.x+r.width/2,y=r.y+r.height/2;
+        return x>=rect.left && x<=rect.right && y>=rect.top && y<=rect.bottom && !pin.dataset.caption;
+      }).map(pin=>pin.getAttribute("aria-label"));
+    })).toEqual([]);
+  }
+});

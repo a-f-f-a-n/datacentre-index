@@ -41,6 +41,7 @@ const Atlas = lazy(() => import("./Atlas").then((m) => ({ default: m.Atlas })));
 type Snapshot = {
   company_lookup:boolean;
   approximate:boolean;
+  suggestions: string[];
   companies: string[];
   finance: import("./Finance").Totals;
   total: number;
@@ -191,13 +192,13 @@ function App() {
     [zoom, zoomTo] = useState(4);
   const needsLinks = !["Map","Developments"].includes(view);
   const financial = view === "Analytics" || view === "Investment";
-  const mapZoom = (snapshot?.total ?? 0)>320 ? zoom : 4;
+  const mapZoom = (snapshot?.total ?? 0)>1000 ? zoom : 4;
   const box = viewport && view === "Map" ? bounds : "";
   useEffect(
     () => turn(0),
     [date, q, company, country, region, status, sort, exclude, actual, box, ranges],
   );
-  const select = useCallback((p: Project) => {
+  const select = useCallback((p: Pick<Project,"id">) => {
     location.hash = p.id;
   }, []);
   useEffect(() => {
@@ -336,11 +337,11 @@ function App() {
     () => [
       ...new Set([
         ...recent,
-        ...rows.flatMap((r) => [r.name, r.metro, r.region]),
+        ...(snapshot?.suggestions || []),
         ...(snapshot?.companies || []),
       ]),
     ],
-    [recent, rows, snapshot],
+    [recent, snapshot],
   );
   const results = snapshot?.items || [];
   const total = snapshot?.total ?? 0;
@@ -433,7 +434,7 @@ function App() {
             onChange={(e) => search(e.target.value)}
           />
           <datalist id="suggestions">
-            {suggestions.slice(0, 500).map((v) => (
+            {suggestions.map((v) => (
               <option key={v} value={v} />
             ))}
           </datalist>
@@ -711,7 +712,7 @@ function App() {
                 <h2>
                   Last reported <span>{detail.last_reported_status}</span>
                 </h2>
-                <Profile key={detail.id} p={detail} rows={rows} />
+                <Profile key={detail.id} p={detail} />
               </>
             ) : (
               "No evidence loaded for this date."

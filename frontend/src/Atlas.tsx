@@ -18,6 +18,7 @@ import { readString, writeString } from "./storage";
 const canada = new LngLatBounds([-128, 40], [-61, 56]);
 const unitedStates = new LngLatBounds([-125, 26], [-72, 49]);
 const northAmerica = new LngLatBounds([-128, 26], [-61, 57]);
+const overviewPadding = (bounds: LngLatBounds) => bounds === canada ? 32 : {top:32,left:32,right:32,bottom:58};
 const BASEMAPS = ["liberty", "positron", "dark"];
 function offlineStyle(light: boolean): StyleSpecification {
   return {
@@ -72,7 +73,7 @@ function groupName(items: Project[]) {
   if (ranked.length === 2 && ranked[0][1] === ranked[1][1]) {
     return ranked.map(([name]) => name).join(" / ");
   }
-  if (items.some((p) => p.country === "US")) return place(items[0]) + " +";
+  if (items.some((p) => p.country === "US")) return ranked[0][0] + " +";
   return ranked[0][0];
 }
 
@@ -91,8 +92,9 @@ function labelMarkers(m: Map, markers: Marker[]) {
   const overview = zoom < 6;
   const container = m.getContainer();
   const { clientWidth: width, clientHeight: height } = container;
+  const warning = container.parentElement?.querySelector(".warning");
   const measure = document.createElement("canvas").getContext("2d");
-  if (measure) measure.font = '600 11px "Inter Variable", sans-serif';
+  if (measure) measure.font = overview ? '600 11px "Inter Variable", sans-serif' : '500 10.5px "IBM Plex Mono", monospace';
   const pins = markers.flatMap((marker) => {
     const el = marker.getElement();
     delete el.dataset.caption;
@@ -100,7 +102,8 @@ function labelMarkers(m: Map, markers: Marker[]) {
     const { x, y } = m.project(marker.getLngLat());
     return x >= 0 && y >= 0 && x <= width && y <= height ? [{ x, y, el }] : [];
   });
-  const base = new Set<string>();
+  const used: { x: number; y: number; w: number }[] = [];
+  const base = new globalThis.Map<string, {x:number;y:number}[]>();
   if (overview && m.isStyleLoaded()) {
     for (const f of m.queryRenderedFeatures()) {
       if (
@@ -109,8 +112,19 @@ function labelMarkers(m: Map, markers: Marker[]) {
         !f.layer.layout?.["text-field"]
       )
         continue;
-      for (const key of ["name", "name:en", "name_en"])
-        if (f.properties[key]) base.add(normalize(f.properties[key]));
+      if (f.geometry.type !== "Point") continue;
+      const point = m.project(f.geometry.coordinates as Position);
+      // Country labels often wrap to two lines on the continental map.
+      if (f.properties.class === "country" || f.layer.id.includes("country")) {
+        used.push({x:point.x,y:point.y-7,w:52},{x:point.x,y:point.y+7,w:52});
+      }
+      for (const key of ["name", "name:en", "name_en"]) {
+        if (!f.properties[key]) continue;
+        const name = normalize(f.properties[key]);
+        const positions = base.get(name) || [];
+        positions.push(point);
+        base.set(name,positions);
+      }
     }
   }
   const repeated = new Set<string>(),
@@ -120,7 +134,6 @@ function labelMarkers(m: Map, markers: Marker[]) {
     if (seen.has(city)) repeated.add(city);
     seen.add(city);
   }
-  const used: { x: number; y: number; w: number }[] = [];
   // Give pins with the fewest free slots first choice. Short identifiers
   // remain available where the full project name will not fit.
   const labels = pins.flatMap(({ el, x, y }) => {
@@ -130,7 +143,7 @@ function labelMarkers(m: Map, markers: Marker[]) {
         : el.dataset.city;
     if (!city) return [];
     const multiple = repeated.has(normalize(city));
-    if (!multiple && base.has(normalize(city))) return [];
+    if (!multiple && base.get(normalize(city))?.some(p=>Math.hypot(x-p.x,y-p.y)<30)) return [];
     const site = el.dataset.site;
     const id = el.dataset.projects?.split(" ")[0];
     const names = new Set<string>();
@@ -143,6 +156,7 @@ function labelMarkers(m: Map, markers: Marker[]) {
         names.add(city + " · " + site);
       }
       names.add(site);
+      if (!multiple) names.add(city);
     } else {
       names.add(site && multiple ? city + " · " + id : city);
     }
@@ -194,7 +208,9 @@ function labelMarkers(m: Map, markers: Marker[]) {
           cx < w ||
           cx + w > width ||
           cy < 12 ||
-          cy > height - 28 ||
+          cy > height - 16 ||
+          (cx + w > width - 48 && cy > height - 52) ||
+          (cx - w < 345 && cy > height - 71 && warning) ||
           (cx - w < 160 && cy < 53) ||
           (cx + w > width - 48 && cy < 120) ||
           pins.some(
@@ -288,7 +304,7 @@ export function Atlas({
   drill: () => void;
   bounds: (v: string) => void;
   rows: Project[];
-  select: (p: Project) => void;
+  select: (p: Pick<Project,"id">) => void;
   light?: boolean;
 }) {
   const extent=country==="US"?unitedStates:country==="CA"?canada:northAmerica;
@@ -312,13 +328,14 @@ export function Atlas({
     const m = new Map({
       container: container.current!,
       renderWorldCopies: false,
+      attributionControl: { compact: true },
       maxZoom: 18,
       maxBounds: [
         [-170, 23],
         [-51, 84],
       ],
       bounds: extent,
-      fitBoundsOptions: { padding: 32 },
+      fitBoundsOptions: { padding: overviewPadding(extent) },
       style: offlineStyle(light),
     });
     map.current = m;
@@ -338,6 +355,27 @@ export function Atlas({
     }
     m.on("moveend", report);
     report();
+    // MapLibre starts compact credits expanded. Minimize them once if they
+    // cover a pin, preserving the user's choice after any manual toggle.
+    const credits = container.current!.querySelector(".maplibregl-ctrl-attrib");
+    function stopChecking() {
+      m.off("idle", checkCredits);
+      credits?.removeEventListener("click", stopChecking);
+    }
+    function checkCredits() {
+      if (!credits?.classList.contains("maplibregl-compact-show")) return;
+      const rect = credits.getBoundingClientRect();
+      const covered = Array.from(m.getContainer().querySelectorAll(".pin")).some(pin => {
+        const r = pin.getBoundingClientRect();
+        return r.right>rect.left && r.left<rect.right && r.bottom>rect.top && r.top<rect.bottom;
+      });
+      if (covered) {
+        credits.classList.remove("maplibregl-compact-show");
+        stopChecking();
+      }
+    }
+    credits?.addEventListener("click", stopChecking);
+    m.on("idle", checkCredits);
     m.addControl(new NavigationControl({ showCompass: false })).addControl(
       new FullscreenControl(),
     );
@@ -345,10 +383,11 @@ export function Atlas({
       const overview =
         m.getZoom() < 4.1 && Math.abs(m.getCenter().lng - activeExtent.current.getCenter().lng) < 1;
       m.resize();
-      if (overview) m.fitBounds(activeExtent.current, { padding: 32, duration: 0 });
+      if (overview) m.fitBounds(activeExtent.current, { padding: overviewPadding(activeExtent.current), duration: 0 });
     });
     observer.observe(container.current!);
     return () => {
+      stopChecking();
       observer.disconnect();
       m.remove();
     };
@@ -357,7 +396,7 @@ export function Atlas({
     if(activeExtent.current!==extent){
       activeExtent.current=extent;
       previous.current=null;
-      map.current!.fitBounds(extent,{padding:32,duration:0});
+      map.current!.fitBounds(extent,{padding:overviewPadding(extent),duration:0});
     }
   },[extent]);
   useEffect(() => {
@@ -456,7 +495,7 @@ export function Atlas({
         el.className =
           "pin " +
           (count === 1 ? "single " : m.getZoom() < 6 ? "small " : "") +
-          (items.some((p) => p.id === selected?.id) ? "selected" : "");
+          (items.some((p) => p.id === selected?.id || p.members?.some(v=>v.id===selected?.id)) ? "selected" : "");
         el.style.minWidth = count > 99 ? "29px" : "";
         el.textContent = count === 1 ? "" : String(count);
         const city = groupName(items);
@@ -464,16 +503,17 @@ export function Atlas({
           city +
           " · " +
           (count === 1 ? items[0].name : count + " developments");
-        const aggregate = count > items.length;
+        const aggregate = items.some(p => (p.weight || 1)>1 && !p.members);
+        const members=items.flatMap(p=>p.members || [{id:p.id,name:p.name,address:p.street || place(p)}]);
         const tooltip = document.createElement("span");
         tooltip.dataset.label = summary;
         el.setAttribute(
           "aria-label",
           summary + (aggregate ? " · Zoom to filter" : ""),
         );
-        if (!aggregate) el.dataset.city = city;
+        el.dataset.city = city;
         if (count === 1) el.dataset.site = items[0].name;
-        el.dataset.projects = items.map((p) => p.id).join(" ");
+        el.dataset.projects = members.map((p) => p.id).join(" ");
         el.onpointerenter=el.onfocus=()=>{
           const screen=m.project(pos);
           tooltip.className=screen.x<120?"align-left":screen.x>m.getContainer().clientWidth-120?"align-right":"";
@@ -484,11 +524,11 @@ export function Atlas({
         function choose() {
           const menu = document.createElement("div");
           menu.className = "choices";
-          items.forEach((p) => {
+          members.forEach((p) => {
             const b = document.createElement("button");
             b.textContent = p.name;
             const address = document.createElement("small");
-            address.textContent = p.street || place(p);
+            address.textContent = p.address;
             b.append(address);
             b.onclick = () => {
               popup.remove();
@@ -506,7 +546,7 @@ export function Atlas({
             box.getWest() === box.getEast() &&
             box.getNorth() === box.getSouth();
           if (
-            count === items.length &&
+            !aggregate &&
             (shared || m.getZoom() >= 17.9 || e.shiftKey)
           )
             return choose();
@@ -515,7 +555,7 @@ export function Atlas({
             maxZoom: 18,
             duration: 430,
           });
-          if (count > items.length) drill();
+          if (aggregate) drill();
         };
         const marker=new Marker({ element: el }).setLngLat(pos).addTo(m);
         next.set(key,marker);
@@ -551,7 +591,7 @@ export function Atlas({
       <div className="maptools">
         <button
           title={country==="US"?"Fit United States":country==="CA"?"Fit Canada":"Fit North America"}
-          onClick={() => map.current?.fitBounds(extent, { padding: 32 })}
+          onClick={() => map.current?.fitBounds(extent, { padding: overviewPadding(extent) })}
         >
           <LocateFixed />
         </button>

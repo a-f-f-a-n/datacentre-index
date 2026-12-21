@@ -10,6 +10,7 @@ export type Project = {
   street?: string;
   location_source?: string;
   weight?: number;
+  members?: {id:string;name:string;address:string}[];
   extent?: [number, number, number, number];
   id: string;
   name: string;
@@ -40,6 +41,7 @@ export type Evidence = {
   companies: { name: string; role: string }[];
 };
 export type Detail = Project & {
+  related: Pick<Project,"id"|"name">[];
   history: Evidence[];
   estimates: { estimate: string; url: string; known_by: string }[];
   investments: {

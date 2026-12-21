@@ -417,3 +417,25 @@ def test_north_american_expansion(api):
     assert api.get("/projects/MTL8?as_of=2026-03-04").status_code == 404
     assert api.get("/projects/MTL8?as_of=2026-03-05").json()["last_reported_status"] == "Operational"
 
+
+def test_cross_page_discovery(api):
+    first=api.get("/explore").json()
+    last=api.get("/explore?page=6").json()
+    assert first["suggestions"] == last["suggestions"]
+    assert {r["name"] for r in last["items"]} <= set(first["suggestions"])
+    assert "eStruxture VAN-3" not in {r["name"] for r in first["items"]}
+    related=api.get("/projects/EST-VAN-3").json()["related"]
+    assert {"VA1","EST-VAN-2"} <= {r["id"] for r in related}
+    assert all(r["id"]!="EST-VAN-3" for r in related)
+    early=api.get("/projects/TOR4?as_of=2022-02-23").json()
+    assert "EST-TOR-4" not in {r["id"] for r in early["related"]}
+
+
+def test_coincident_markers_preserve_member_ids():
+    from app.explore import bins
+    projects=[dict(id=str(i), name=str(i), metro="Test", longitude=-90+i%3, latitude=40)
+              for i in range(662)]
+    markers=bins(projects,4)
+    assert len(markers)==3
+    assert {r["id"] for m in markers for r in m["members"]}=={p["id"] for p in projects}
+

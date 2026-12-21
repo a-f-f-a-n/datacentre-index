@@ -1,4 +1,5 @@
 """Bounded map responses. One short-lived index per recent knowledge date."""
+from collections import Counter, defaultdict
 from datetime import date
 from itertools import islice
 from math import floor
@@ -68,6 +69,35 @@ def snapshot(db, day, actual):
 
 def bins(rows, zoom):
     # Never invent a facility coordinate. Each tile uses a representative record.
+    # For modest catalogues collapse identical coordinates first. Leave the
+    # screen-space grouping to the client unless we exceed its marker budget.
+    if 320 < len(rows) <= 1000 and "name" in rows[0]:
+        sites = defaultdict(list)
+        for row in rows:
+            point = (row["longitude"], row["latitude"])
+            if None not in point:
+                sites[point].append(row)
+        width = 0.0001
+        while len(sites)>320:
+            cells = defaultdict(list)
+            for x,y in sites:
+                cells[floor(x/width),floor(y/width)].extend(sites[x,y])
+            if len(cells)<=320:
+                sites=cells
+            width*=2
+        pins = []
+        for members in sites.values():
+            metros = Counter(r["metro"] for r in members)
+            anchor = min(members,key=lambda r:(-metros[r["metro"]],r["id"]))
+            pin = dict(anchor, weight=len(members))
+            if len(members)>1:
+                xs,ys=zip(*[(r["longitude"],r["latitude"]) for r in members])
+                pin["extent"]=[min(xs),min(ys),max(xs),max(ys)]
+                if min(xs)==max(xs) and min(ys)==max(ys):
+                    pin["members"] = [dict(id=r["id"], name=r["name"], address=r.get("street") or r.get("city") or r["metro"])
+                                      for r in members]
+            pins.append(pin)
+        return sorted(pins, key=lambda pin: (-pin["weight"],pin["id"]))
     width = 360/(2**zoom*8)
     # Merge child cells into parents without rescanning the original records.
     groups = {}
@@ -215,6 +245,11 @@ def explore(country:str="", financial:bool=False, as_of:date=date.max, actual:bo
                     catalogue.tiles[zoom]=markers
         else:
             markers=bins(result,zoom)
-    return {"company_lookup":limited,"approximate":approximate,"companies":names, "finance":financials(db,result,as_of) if financial else {}, "total":len(result),"items":batch,"markers":markers,
+    # Bound the payload while using the complete filtered set before pagination.
+    # A narrower query reselects candidates even in catalogues above the cap.
+    suggestions = list(dict.fromkeys(islice(
+        (value for row in result for value in (row["name"],row["city"],row["metro"],row["region"]) if value),
+        4000)))
+    return {"suggestions":suggestions,"company_lookup":limited,"approximate":approximate,"companies":names, "finance":financials(db,result,as_of) if financial else {}, "total":len(result),"items":batch,"markers":markers,
             "regions":catalogue.regions if not country else sorted({r["region"] for r,_ in index if r["country"]==country}),
             "statuses":catalogue.statuses}
