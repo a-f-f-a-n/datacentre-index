@@ -1217,3 +1217,7 @@ main[data-density="compact"] .row {
   .maptools button,.maptools label {padding:0 5px}
   .maptools label svg {display:none}
 }
+
+.sheet .firm-search {display:grid;gap:6px;max-width:320px;margin:12px 0}
+.sheet .firm-search input {min-width:0;padding:8px;border:1px solid var(--line-strong);background:var(--panel);color:var(--fg)}
+.sheet .firm-source {display:flex;gap:10px;align-items:center;flex-wrap:wrap}

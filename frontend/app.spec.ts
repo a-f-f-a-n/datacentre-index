@@ -418,3 +418,13 @@ test("status map preserves mixed groups and the layer preference",async({page})=
   await page.getByTitle("Color by status").click();
   await expect(page.locator(".pin[data-status]")).toHaveCount(0);
 });
+
+test("contractor discovery, coverage and portfolio export",async({page})=>{
+  await page.goto("/?date=2026-12-20&view=Contractors");
+  await page.getByLabel("Find a firm").fill("EllisDon");
+  await expect(page.locator(".sheet summary").first()).toContainText("EllisDon");
+  await page.locator(".sheet summary").first().click();
+  await expect(page.locator(".sheet")).toContainText("Also named on the same developments");
+  await expect(page.getByText("Export portfolios (1)")).toHaveAttribute("href",/^data:text\/csv/);
+  await page.screenshot({path:"test-results/portfolio.png"});
+})

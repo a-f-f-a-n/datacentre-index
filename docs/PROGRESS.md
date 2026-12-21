@@ -158,3 +158,7 @@ Chromium checks cover all 14 workspace views at desktop and mobile widths, offli
 ## Phase 33 — Add a persistent status layer and weighted cluster breakdowns
 
 Use Status on the map to distinguish operating, planned, unknown and mixed groups. Key lists counts across mapped results. Hover or focus for a breakdown. Both aggregation paths preserve status totals.
+
+## Phase 34 — Rank company portfolios and compare documented construction roles
+
+Companies and Contractors rank distinct projects, show roles and coverage, compare shared developments and export filtered portfolios. Shared project counts describe co-involvement only. Contractor coverage includes 34 firms across 23 developments. The production build, 42 backend tests and 25 browser tests passed.
