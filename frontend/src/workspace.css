@@ -528,3 +528,16 @@ footer input[type="date"] {
 .pin:is(:hover, :focus-visible) .leader {
   display: none;
 }
+
+.divider { display:none }
+@media(min-width:801px){
+  section aside.directory { width:min(var(--directoryWidth,316px),38vw); flex-shrink:0 }
+  .divider { display:block; width:9px; flex:none; margin:0 -4px; cursor:col-resize; touch-action:none; z-index:3 }
+  .divider:hover,.divider:focus-visible,.divider:active { background:linear-gradient(to right,transparent 3px,var(--accent) 3px 6px,transparent 6px) }
+}
+@media(max-width:1050px){.profile-divider{display:none}}
+@media(min-width:1051px){section aside.profile{width:min(var(--profileWidth,400px),34vw)}}
+main[data-density=compact] .row {padding-block:6px;font-size:12px}
+.row:hover, .row:focus-visible {background:color-mix(in srgb,var(--accent) 9%,transparent)}
+.loading-lines {height:126px;background:repeating-linear-gradient(transparent 0 15px,var(--line) 15px 25px,transparent 25px 42px);opacity:.6}
+

@@ -1,4 +1,5 @@
 import {cached, read} from "./cache";
+import {Divider} from "./Divider";
 import Watch from "./Watch";
 import { Profile } from "./Profile";
 import { Navigation } from "./Navigation";
@@ -50,6 +51,7 @@ type Snapshot = {
 const params = new URLSearchParams(location.search);
 const today = new Date().toISOString().slice(0, 10);
 function App() {
+  const [density,setDensity]=useState(localStorage.density || "comfortable");
   const [rows, setRows] = useState<Project[]>([]),
     [error, fail] = useState(""),
     [loading, busy] = useState(true);
@@ -299,7 +301,7 @@ function App() {
   const list = (
     <>
       {loading
-        ? "Loading catalogue…"
+        ? (results.length ? null : <div role="status" aria-label="Loading catalogue" className="loading-lines"/>)
         : error || (!results.length ? "No matching developments" : null)}
       {results.map((p) => (
         <button
@@ -321,7 +323,7 @@ function App() {
     </>
   );
   return (
-    <main className={light ? "light" : ""}>
+    <main data-density={density} className={light ? "light" : ""}>
       <header>
         <button
           title={navigation ? "Hide navigation" : "Show navigation"}
@@ -443,6 +445,9 @@ function App() {
               )}
               <details>
                 <summary>More filters & saved views</summary>
+                <select aria-label="List density" value={density} onChange={e=>{setDensity(e.target.value);localStorage.density=e.target.value}}>
+                  <option value="comfortable">Comfortable rows</option><option value="compact">Compact rows</option>
+                </select>
                 <select
                   aria-label="Company filter"
                   value={company}
@@ -501,6 +506,7 @@ function App() {
             <div className="entries">{list}</div>
           </aside>
         )}
+        {side && <Divider panel="directory" />}
         <article>
           {total > 100 && view === "Developments" && (
             <div className="scope">
@@ -564,6 +570,7 @@ function App() {
             )}
           </Suspense>
         </article>
+        {code && <Divider panel="profile" />}
         {code && (
           <aside className="profile">
             <h2>

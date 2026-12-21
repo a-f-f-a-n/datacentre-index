@@ -121,3 +121,6 @@ A grid lookup checks nearby anchors in original order. Panning preserves markers
 
 ## Phase 24 — Separate directory paging from research scope
 Full matching projects feed research and analytics. Evidence reads use ordered batches of 75 with three workers. Company and project indexes replace repeated portfolio scans.
+
+## Phase 25 — Add resizable panels and compact results
+Drag a desktop divider or use arrow keys. Double-click restores defaults. List density and panel widths persist locally.
