@@ -54,11 +54,14 @@ def build(db, day, actual):
 def snapshot(db, day, actual):
     key = (db.get_bind(),day,actual)
     with _lock:
-        if key not in _cache or _cache[key][0] < monotonic():
+        hit=_cache.pop(key,None)
+        if hit is None or hit[0] < monotonic():
             rows = build(db,day,actual)
             if len(_cache)>=2:
                 _cache.pop(next(iter(_cache)))
             _cache[key] = (monotonic()+60,rows)
+        else:
+            _cache[key]=hit
         return _cache[key][1]
 
 

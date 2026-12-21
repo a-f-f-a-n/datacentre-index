@@ -101,16 +101,29 @@ function App() {
   const [playing, play] = useState(false);
   const year = Number(date.slice(0, 4)),
     end = Number(today.slice(0, 4));
-  const jump = (y: number) => setDate(y >= end ? today : y + "-12-31");
+  const currentQuery=useRef("");
+  const dayFor=(y:number)=>y>=end?today:y+"-12-31";
+  const jump = (y:number)=>setDate(dayFor(y));
+  useEffect(()=>{
+    const pause=()=>{if(document.hidden)play(false)};
+    document.addEventListener("visibilitychange",pause);
+    return ()=>document.removeEventListener("visibilitychange",pause);
+  },[]);
   useEffect(() => {
     if (!playing || loading) return;
-    if (year >= end) {
+    if (year >= end || error) {
       play(false);
       return;
     }
-    const timer = setTimeout(() => jump(year + 1), speed);
-    return () => clearTimeout(timer);
-  }, [playing, loading, date, speed]);
+    const next=new URLSearchParams(currentQuery.current);
+    next.set("as_of",dayFor(year+1));
+    next.set("page","0");
+    const controller=new AbortController();
+    // Speculate one step ahead only. A normal foreground read retries failures.
+    void read<Snapshot>("/api/explore?"+next,controller.signal).catch(()=>{});
+    const timer=setTimeout(()=>jump(year+1),speed);
+    return ()=>{clearTimeout(timer);controller.abort()};
+  }, [playing, loading, date, speed, error]);
   const [ranges,setRanges]=useState<Record<string,string>>(()=>Object.fromEntries(
     ["min_mw","max_mw","min_cost","max_cost","currency","since"].flatMap(k=>params.get(k)?[[k,params.get(k)!]]:[])));
   const changeRange=(k:string,v:string)=>setRanges(old=>{
@@ -225,6 +238,7 @@ function App() {
     busy(true);
     fail("");
     const { signal } = controller;
+    currentQuery.current=query.toString();
     const url = "/api/explore?" + query;
     const timer = setTimeout(async () => {
       try {
@@ -683,7 +697,7 @@ function App() {
           />
           <div>
             {[2005, 2010, 2015, 2020, end].map((y) => (
-              <button key={y} onClick={() => jump(y)}>
+              <button key={y} onClick={() => {play(false);jump(y)}}>
                 {y}
               </button>
             ))}
@@ -711,7 +725,7 @@ function App() {
           type="date"
           max={today}
           value={date}
-          onChange={(e) => setDate(e.target.value || today)}
+          onChange={(e) => {play(false);setDate(e.target.value || today)}}
         />
       </footer>
     </main>

@@ -130,3 +130,6 @@ Search folds accents and suggests single-edit matches for alphabetic queries whe
 
 ## Phase 27 — Improve mobile controls and keyboard navigation
 Wider touch controls, focus indicators, profile focus restoration, accessible navigation and reduced CSS motion. Keyboard tests cover resizing, search and returning to the list.
+
+## Phase 28 — Prefetch one timeline step during playback
+Playback warms the next year, stops when hidden and cancels speculative reads on pause. The API promotes recently accessed date snapshots. Historical tests target the catalogue date separately from the evidence filter.

@@ -30,7 +30,7 @@ test("historical graph, chart, follows and review gate", async ({ page }) => {
   await expect(page.locator("article canvas:visible").first()).toBeVisible({
     timeout: 20000,
   });
-  await page.locator("input[type=date]").fill("2015-12-31");
+  await page.getByLabel("Catalogue date").fill("2015-12-31");
   await expect(page.locator("article")).toContainText("7 distinct");
   await page.getByRole("button", { name: "Management" }).click();
   await page.getByText("Load queue").click();
@@ -76,7 +76,7 @@ test("commitments exclude undisclosed values and honour dates", async ({
     timeout: 15000,
   });
   await expect(page.locator(".finance")).toContainText("322,500,000");
-  await page.locator("input[type=date]").fill("2024-12-31");
+  await page.getByLabel("Catalogue date").fill("2024-12-31");
   await expect(page.locator(".finance")).toContainText("145,000,000");
   await expect(page.locator(".finance")).not.toContainText("645,000,000");
 });
@@ -306,4 +306,16 @@ test("keyboard resize, approximate search and profile focus",async({page})=>{
   await expect(page.locator(".profile")).toBeFocused();
   await page.keyboard.press("Escape");
   await expect(row).toBeFocused();
+});
+
+test("timeline warms the next year and reuses its response",async({page})=>{
+  let calls=0;
+  page.on("request",r=>{if(r.url().includes("/api/explore?")&&r.url().includes("as_of=2025-12-31"))calls++});
+  await page.goto("/?country=CA&date=2024-12-31&view=Developments");
+  await expect(page.locator(".directory .row").first()).toBeVisible();
+  await page.getByRole("button",{name:"Play",exact:true}).click();
+  await expect.poll(()=>calls).toBe(1);
+  await expect(page.getByLabel("Catalogue date")).toHaveValue("2025-12-31");
+  await page.getByRole("button",{name:"Pause",exact:true}).click();
+  expect(calls).toBe(1);
 });
