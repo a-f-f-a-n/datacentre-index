@@ -10,7 +10,7 @@ from sqlalchemy.orm import Session
 from app.areas import locate
 from app.db import session
 from app.finance import financials
-from app.current import projects as p, locations as loc, claims as c, links, sources, partners, statuses, companies
+from app.current import regions, projects as p, locations as loc, claims as c, links, sources, partners, statuses, companies
 
 router = APIRouter()
 _lock = RLock()
@@ -33,15 +33,15 @@ def build(db, day, actual):
     ).label("rank")).select_from(statuses.join(c).join(links).join(sources)).where(valid).subquery()
     has_evidence = sa.exists(sa.select(1).select_from(evidence).where(
         c.c.project==p.c.id, valid).offset(0))
-    query = sa.select(p.c.id,p.c.name,loc.c.region,loc.c.metro,loc.c.city,loc.c.accuracy,
+    query = sa.select(p.c.id,p.c.name,regions.c.country,loc.c.region,loc.c.metro,loc.c.city,loc.c.accuracy,
         loc.c.longitude,loc.c.latitude,sa.func.coalesce(latest.c.status,"Unknown").label("last_reported_status")
-    ).select_from(p.join(loc).outerjoin(latest,sa.and_(latest.c.project==p.c.id,latest.c.rank==1))
+    ).select_from(p.join(loc).join(regions).outerjoin(latest,sa.and_(latest.c.project==p.c.id,latest.c.rank==1))
     ).where(sa.or_(latest.c.project.is_not(None),has_evidence)).order_by(p.c.name,p.c.id)
     result = []
     for row in db.execute(query).mappings():
         item = locate(row)
         terms = [row.id, row.name, row.region, row.metro, row.city or "",
-                 item["city"] or "", item.get("street", ""), "Canada"]
+                 item["city"] or "", item.get("street", ""), "United States USA" if row.country == "US" else "Canada"]
         result.append((item, " ".join(terms).casefold()))
     return result
 
@@ -79,7 +79,7 @@ def bins(rows, zoom):
 
 
 @router.get("/explore")
-def explore(financial:bool=False, as_of:date=date.max, actual:bool=False, q:str="", region:str="", status:str="",
+def explore(country:str="", financial:bool=False, as_of:date=date.max, actual:bool=False, q:str="", region:str="", status:str="",
             company:str="", exclude:bool=False, bbox:str="", zoom:int=Query(4,ge=0,le=20),
             sort:Literal["name","region","last_reported_status"]="name",
             page:int=Query(0,ge=0), db:Session=Depends(session)):
@@ -103,6 +103,8 @@ def explore(financial:bool=False, as_of:date=date.max, actual:bool=False, q:str=
         companies.c.id.icontains(term,autoescape=True))) if term else set()
     result=[]
     for row,text in index:
+        if country and row["country"] != country:
+            continue
         if region and row["region"]!=region or status and row["last_reported_status"]!=status:
             continue
         if company and (row["id"] in by_company)==exclude:
@@ -116,6 +118,6 @@ def explore(financial:bool=False, as_of:date=date.max, actual:bool=False, q:str=
     if sort!="name":
         result.sort(key=lambda row:row[sort])
     batch=result[page*100:page*100+100]
-    return {"finance":financials(db,result,as_of) if financial else {}, "total":len(result),"items":batch,"markers":bins(result,zoom) if len(result)>100 else result,
-            "regions":sorted({r["region"] for r,_ in index}),
+    return {"finance":financials(db,result,as_of) if financial else {}, "total":len(result),"items":batch,"markers":bins(result,zoom) if len(result)>320 else result,
+            "regions":sorted({r["region"] for r,_ in index if not country or r["country"]==country}),
             "statuses":sorted({r["last_reported_status"] for r,_ in index})}

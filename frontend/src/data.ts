@@ -6,6 +6,7 @@ export type Edge = {
   known_by: string;
 };
 export type Project = {
+  country: string;
   street?: string;
   location_source?: string;
   weight?: number;

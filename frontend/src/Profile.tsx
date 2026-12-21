@@ -13,7 +13,7 @@ export function Profile({p,rows}:{p:Detail,rows:Project[]}){
  return <>
  <div className="tabs">{['Overview','Timeline','Construction','Companies','Investment','Documents','News','Change history','Related'].map(v=><button key={v} className={tab===v?'active':''} onClick={()=>{set(v);filter('')}}>{v}</button>)}</div>
  {tab==='Overview'&&<>
- <small>Canada · {new Set(p.history.map(e=>e.url)).size} supporting sources</small>
+ <small>{p.country==="US"?"United States":"Canada"} · {new Set(p.history.map(e=>e.url)).size} supporting sources</small>
  {p.history.filter(e=>e.mw!=null).map(e=><a href={e.url} key={e.id}>{Number(e.mw)} MW · {e.basis} · {e.scope} ↗</a>)}
  {!p.history.some(e=>e.mw!=null)&&<small>Capacity unknown</small>}
  <p>{p.history.at(-1)?.summary}</p></>}

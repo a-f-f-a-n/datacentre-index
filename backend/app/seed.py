@@ -139,6 +139,8 @@ def seed(db):
         currency="CAD",scope="Project lower bound (strict)")
     from app.canada import extend as add_canadian_projects
     add_canadian_projects(add)
+    from app.us import extend as add_us_projects
+    add_us_projects(add)
     # GeoNames representative city points via cities.json 1.1.67, CC BY 4.0.
     for name, (lon, lat) in json.loads(Path(__file__).with_name("points.json").read_text(encoding="utf8")).items():
         db.execute(s.locations.update().where(s.locations.c.id == name).values(longitude=lon, latitude=lat))

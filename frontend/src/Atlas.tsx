@@ -15,6 +15,8 @@ import world from "./north.json";
 import { place, points, type Project } from "./data";
 
 const canada = new LngLatBounds([-128, 40], [-61, 56]);
+const unitedStates = new LngLatBounds([-125, 26], [-72, 49]);
+const northAmerica = new LngLatBounds([-128, 26], [-61, 57]);
 const offline: StyleSpecification = {
   version: 8,
   sources: {
@@ -62,6 +64,7 @@ function groupName(items: Project[]) {
   if (ranked.length === 2 && ranked[0][1] === ranked[1][1]) {
     return ranked.map(([name]) => name).join(" / ");
   }
+  if (items.some((p) => p.country === "US")) return place(items[0]) + " +";
   return ranked[0][0];
 }
 
@@ -135,13 +138,21 @@ function labelMarkers(m: Map, markers: Marker[]) {
     } else {
       names.add(site && multiple ? city + " · " + id : city);
     }
-    if (site && id) names.add(id);
-    const options = [...names].flatMap((text) => {
+    if (overview) {
+      const compact = city.replace(/ County\b/g, " Co.").replace(/ Township\b/g, " Twp.");
+      names.add(compact);
+      if (compact.includes(" / ")) names.add(compact.split(" / ")[0] + " +");
+    }
+    if (site && id && !id.startsWith("US-")) names.add(id);
+    const candidates = (extended = false) => [...names].flatMap((text) => {
       if (!text) return [];
       const w =
         Math.ceil((measure?.measureText(text).width ?? text.length * 7) / 2) +
         6;
-      return [
+      // Search a finer grid only for stranded pins near the viewport edge.
+      const offsets = extended ? Array.from({length: 31 * 25}, (_, i) =>
+        [(i % 31 - 15) * 10, (Math.floor(i / 31) - 12) * 10]
+      ) : [
         [0, 23],
         [0, -23],
         [w + 13, 0],
@@ -167,7 +178,8 @@ function labelMarkers(m: Map, markers: Marker[]) {
           ),
         ),
         ...[-66, 66, -88, 88].flatMap((dy) => [0, w, -w].map((dx) => [dx, dy])),
-      ].flatMap(([dx, dy]) => {
+      ];
+      return offsets.flatMap(([dx, dy]) => {
         const cx = x + dx,
           cy = y + dy;
         if (
@@ -185,16 +197,16 @@ function labelMarkers(m: Map, markers: Marker[]) {
         return [{ text, x: cx, y: cy, w, dx, dy }];
       });
     });
-    return [{ el, options }];
+    return [{ el, options: candidates(), candidates }];
   });
   labels.sort((a, b) => a.options.length - b.options.length);
-  for (const { el, options } of labels) {
-    const slot = options.find(
-      (s) =>
+  for (const { el, options, candidates } of labels) {
+    const available = (s: (typeof options)[number]) =>
         !used.some(
           (p) => Math.abs(p.x - s.x) < p.w + s.w && Math.abs(p.y - s.y) < 20,
-        ),
-    );
+        );
+    const slot = options.find(available) ?? candidates(true).filter(available)
+      .sort((a,b) => Math.hypot(a.dx,a.dy) - Math.hypot(b.dx,b.dy))[0];
     if (!slot) continue;
     el.dataset.caption = slot.text;
     // Connect displaced labels to their marker, stopping at the text edge.
@@ -217,11 +229,14 @@ function labelMarkers(m: Map, markers: Marker[]) {
 }
 function groups(m: Map, rows: Project[]) {
   const clusters: { pos: Position; items: Project[]; box: LngLatBounds }[] = [];
-  const gap = m.getZoom() < 6 ? 19 : 24;
+  const zoom = m.getZoom();
+  // Dense US markets need room for names at continental scale.
+  const usGap = zoom < 5 ? 48 : zoom < 6 ? 36 : 24;
   for (const p of rows) {
     const pos = position(p);
     if (!pos) continue;
     const screen = m.project(pos);
+    const gap = p.country === "US" ? usGap : zoom < 6 ? 19 : 24;
     let group = clusters.find((g) => m.project(g.pos).dist(screen) < gap);
     if (!group) {
       group = { pos, items: [], box: new LngLatBounds(pos, pos) };
@@ -234,6 +249,7 @@ function groups(m: Map, rows: Project[]) {
   return clusters;
 }
 export function Atlas({
+  country,
   rows,
   select,
   bounds,
@@ -241,6 +257,7 @@ export function Atlas({
   drill,
   selected,
 }: {
+  country:string;
   selected?: Project;
   zoomTo: (n: number) => void;
   drill: () => void;
@@ -248,6 +265,7 @@ export function Atlas({
   rows: Project[];
   select: (p: Project) => void;
 }) {
+  const extent=country==="US"?unitedStates:country==="CA"?canada:northAmerica;
   const container = useRef<HTMLDivElement>(null),
     map = useRef<Map | null>(null);
   const [style, change] = useState(localStorage.basemap || "liberty");
@@ -262,7 +280,7 @@ export function Atlas({
         [-170, 23],
         [-51, 84],
       ],
-      bounds: canada,
+      bounds: extent,
       fitBoundsOptions: { padding: 32 },
       style: offline,
     });
@@ -283,9 +301,9 @@ export function Atlas({
     );
     const observer = new ResizeObserver(() => {
       const overview =
-        m.getZoom() < 4.1 && Math.abs(m.getCenter().lng + 94.5) < 1;
+        m.getZoom() < 4.1 && Math.abs(m.getCenter().lng - extent.getCenter().lng) < 1;
       m.resize();
-      if (overview) m.fitBounds(canada, { padding: 32, duration: 0 });
+      if (overview) m.fitBounds(extent, { padding: 32, duration: 0 });
     });
     observer.observe(container.current!);
     return () => {
@@ -347,7 +365,7 @@ export function Atlas({
       };
       m.easeTo({
         center: position(selected),
-        zoom: Math.max(m.getZoom(), selected.street ? 15 : 10),
+        zoom: Math.max(m.getZoom(), selected.street ? 15 : selected.accuracy==="County"?8:10),
         duration: 500,
       });
     } else if (previous.current) {
@@ -459,8 +477,8 @@ export function Atlas({
       <div className="atlas" ref={container} />
       <div className="maptools">
         <button
-          title="Fit Canada"
-          onClick={() => map.current?.fitBounds(canada, { padding: 32 })}
+          title={country==="US"?"Fit United States":country==="CA"?"Fit Canada":"Fit North America"}
+          onClick={() => map.current?.fitBounds(extent, { padding: 32 })}
         >
           <LocateFixed />
         </button>

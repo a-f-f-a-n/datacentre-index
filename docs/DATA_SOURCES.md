@@ -38,3 +38,11 @@ The [Canadian evidence file](../backend/app/canada.json) adds 37 projects and 66
 ### Vancouver geocoding
 
 Contains information licensed under the [Open Government Licence – Vancouver](https://opendata.vancouver.ca/pages/licence/). Consult [Property addresses](https://opendata.vancouver.ca/explore/dataset/property-addresses/) for civic number and standardized street pairs. The four existing street midpoints replaced were 555 W Hastings, 1050 W Pender, 2828 Natal and 175 W Cordova. Five parcel points match 111 E 5th Avenue. Use their approximate centre for M3. The [Issued building permits](https://opendata.vancouver.ca/explore/dataset/issued-building-permits/) point for BP-2021-04972 identifies 150 W Georgia. This earlier permit only establishes location. It does not demonstrate approval or construction of the later AI proposal. Allied and TELUS supply the development evidence.
+
+### United States
+
+The December 20, 2026 collection covers 95 entries across 31 states. The [Meta](https://datacenters.atmeta.com/us-locations/), [Google](https://www.datacenters.google/locations/) and [Vantage](https://vantage-dc.com/data-center-locations) directories describe a mix of markets and campuses. Each entry can represent several buildings. The collection is partial. Undated directory observations enter the timeline on the review date. A directory listing alone does not establish operating status.
+
+The [2025 Census Gazetteer](https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2025.html) supplies reference points for places, counties and county subdivisions. Location IDs preserve the GEOID after the US prefix. Points are approximate and may be shared. Check the linked operator evidence for the geographic scope.
+
+Google’s Lowcountry regional listing overlaps county entries and is omitted. The [Stargate announcement](https://openai.com/index/five-new-stargate-sites/) supplies additional evidence for the corresponding Vantage projects in Wisconsin and Texas. Only comparable project amounts enter the USD total. Minimum commitments, estimates, ceilings and wider program figures remain separate. CAD and USD have independent totals.

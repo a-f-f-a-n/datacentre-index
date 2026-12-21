@@ -20,11 +20,12 @@ export default function Analytics({rows,date,edges,totals}:{totals:import("./Fin
   fetch('/api/reports?as_of='+date+scope(rows),{signal:ctrl.signal}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(load).catch(()=>{if(!ctrl.signal.aborted)fail(true)})
   return ()=>ctrl.abort()
  },[date,rows])
- const financial=totals.CAD
+ const unit=by==='usd'?'USD':'CAD'
+ const financial=totals[unit]
  const ids=new Set(rows.map(p=>p.id))
  const used=new Set<string>()
- const currency=by==='cad'
- const label=currency?'CAD':by==='power'?'MW':'Developments'
+ const currency=by==='cad'||by==='usd'
+ const label=currency?unit:by==='power'?'MW':'Developments'
  const counts=new Map<string,number>()
  function add(id:string,group:string,value=1){
   if(used.has(id))return
@@ -57,8 +58,8 @@ export default function Analytics({rows,date,edges,totals}:{totals:import("./Fin
  const csv=[['Group',label],...counts].map(row=>row.join(',')).join('\n')
  return <div className="sheet"><h1>Development activity</h1>
  <h2>{currency&&financial?financial.matched:rows.length} distinct developments</h2>
- <select value={by} onChange={e=>set(e.target.value as typeof by)}><option value="region">Province</option><option value="last_reported_status">Last reported status</option><option value="cad">Latest project commitments · CAD by publication year</option><option value="power">Latest capacity · MW by scope and basis</option><option value="announced">Project announcements by year</option><option value="open">Opening reports by year</option><option value="starts">Confirmed construction starts</option><option value="contractors">Project count by contractor</option></select>
- <small>{error?'Report service unavailable':currency&&financial?financial.count+' contributing records · CAD · all pages':used.size?used.size+' contributing records · '+label:'No matching disclosures'}</small>
+ <select value={by} onChange={e=>set(e.target.value as typeof by)}><option value="region">State / province</option><option value="last_reported_status">Last reported status</option><option value="cad">Latest project commitments · CAD by publication year</option><option value="usd">Latest project commitments · USD by publication year</option><option value="power">Latest capacity · MW by scope and basis</option><option value="announced">Project announcements by year</option><option value="open">Opening reports by year</option><option value="starts">Confirmed construction starts</option><option value="contractors">Project count by contractor</option></select>
+ <small>{error?'Report service unavailable':currency&&financial?financial.count+' contributing records · '+unit+' · all pages':used.size?used.size+' contributing records · '+label:'No matching disclosures'}</small>
  <div ref={ref} style={{height:400,background:'#101923'}}/>
  <a download="activity.csv" href={'data:text/csv;charset=utf-8,'+encodeURIComponent(csv)}>Download CSV</a>
  {!error&&<Finance totals={totals} rows={rows} reports={reports}/>}</div>

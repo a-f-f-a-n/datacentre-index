@@ -17,6 +17,10 @@ def extend(add):
     ]:
         add(s.locations, name, region=province, city=name, metro=name, accuracy="City")
 
+    add_records(add, catalogue, "CAD")
+
+
+def add_records(add, catalogue, currency):
     for key, source in catalogue["sources"].items():
         fields = dict(source)
         published = fields.pop("published", None)
@@ -51,5 +55,5 @@ def extend(add):
                 add(s.completion_estimates, key, claim=key, estimate=estimate, precision=precision)
             if "investment" in entry:
                 amount, scope = entry["investment"]
-                add(s.investments, key, claim=key, amount=amount, scope=scope, currency="CAD")
+                add(s.investments, key, claim=key, amount=amount, scope=scope, currency=currency)
 

@@ -1,0 +1,2444 @@
+{
+  "sources": {
+    "us-meta": {
+      "url": "https://datacenters.atmeta.com/us-locations/",
+      "publisher": "Meta",
+      "title": "United States data center locations",
+      "kind": "Operator directory"
+    },
+    "us-google": {
+      "url": "https://www.datacenters.google/locations/",
+      "publisher": "Google",
+      "title": "Google data center locations",
+      "kind": "Operator directory"
+    },
+    "us-vantage": {
+      "url": "https://vantage-dc.com/data-center-locations",
+      "publisher": "Vantage Data Centers",
+      "title": "Data center locations in North America",
+      "kind": "Operator directory"
+    },
+    "us-metin0": {
+      "publisher": "Meta",
+      "url": "https://about.fb.com/news/2026/02/metas-new-data-center-lebanon-indiana-marks-milestone-ai-investment/",
+      "title": "Meta’s New Data Center in Lebanon, Indiana Marks a Milestone AI Investment",
+      "published": "2026-02-11",
+      "kind": "Announcement"
+    },
+    "us-tus0": {
+      "publisher": "Meta",
+      "url": "https://about.fb.com/news/2026/04/breaking-ground-new-ai-optimized-data-center-tulsa-oklahoma/",
+      "title": "Breaking Ground on a New AI-Optimized Data Center in Tulsa, Oklahoma",
+      "published": "2026-04-21",
+      "kind": "Announcement"
+    },
+    "us-metla0": {
+      "publisher": "Meta",
+      "url": "https://about.fb.com/news/2025/12/metas-richland-parish-data-center-supports-louisiana-economy-875-million-in-contracts/",
+      "title": "One Year In: Meta's Richland Parish Data Center Supports Louisiana Economy With $875M In Contracts",
+      "published": "2025-12-19",
+      "kind": "Announcement"
+    },
+    "us-mfl0": {
+      "publisher": "Meta",
+      "url": "https://datacenters.atmeta.com/2026/07/deepening-our-investment-in-richland-parish-louisiana/",
+      "title": "Deepening our investment in Richland Parish, Louisiana - Meta Data Centers",
+      "published": "2026-07-13",
+      "kind": "Announcement"
+    },
+    "us-googsc0": {
+      "publisher": "Google",
+      "url": "https://blog.google/company-news/inside-google/company-announcements/google-american-innovation-south-carolina/",
+      "title": "Google announces new $9 billion investment in South Carolina",
+      "published": "2025-10-13",
+      "kind": "Announcement"
+    },
+    "us-gsc0": {
+      "publisher": "Google",
+      "url": "https://datacenters.google/locations/south-carolina/",
+      "title": "South Carolina – Google Data Center Location",
+      "kind": "Operator directory"
+    },
+    "us-vproc0": {
+      "publisher": "Vantage Data Centers",
+      "url": "https://vantage-dc.com/news/vantage-data-centers-unveils-plans-for-frontier-a-25b-mega-campus-in-texas-to-meet-unprecedented-ai-demand/",
+      "title": "Vantage Data Centers Unveils Plans for “Frontier,” a $25B Mega-campus in Texas to Meet Unprecedented AI Demand - Vantage Data Centers",
+      "published": "2025-08-19",
+      "kind": "Announcement"
+    },
+    "us-uswis1": {
+      "publisher": "Vantage Data Centers",
+      "url": "https://vantage-dc.com/news/openai-oracle-and-vantage-data-centers-announce-stargate-data-center-site-in-wisconsin/",
+      "title": "OpenAI, Oracle and Vantage Data Centers Announce Stargate Data Center Site in Wisconsin - Vantage Data Centers",
+      "published": "2025-10-22",
+      "kind": "Announcement"
+    },
+    "us-openus1": {
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/five-new-stargate-sites/",
+      "title": "OpenAI, Oracle, and SoftBank expand Stargate with five new AI data center sites",
+      "published": "2025-09-23",
+      "kind": "Announcement"
+    },
+    "us-tctr0": {
+      "publisher": "Crusoe",
+      "url": "https://www.crusoe.ai/resources/newsroom/crusoe-wins-north-american-data-center-project-of-the-year-at-2025-data-center-dynamics-global-awards",
+      "title": "Crusoe wins DCD North American data center award",
+      "published": "2025-12-22",
+      "kind": "Announcement"
+    },
+    "us-crusoe1": {
+      "publisher": "Crusoe",
+      "url": "https://www.crusoe.ai/resources/newsroom/crusoe-and-lancium-announce-1-gigawatt-ai-data-center-campus-in-childress-texas",
+      "title": "Crusoe and Lancium Announce 1.0 Gigawatt AI Data Center Campus in Childress, Texas",
+      "published": "2026-07-15",
+      "kind": "Announcement"
+    },
+    "us-awsus3": {
+      "publisher": "Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/aws-10-billion-investment-mississippi",
+      "title": "AWS plans to invest $10 billion in Mississippi",
+      "published": "2024-01-25",
+      "kind": "Announcement"
+    },
+    "us-awsus0": {
+      "publisher": "Amazon",
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-25-billion-mississippi-data-centers",
+      "title": "Amazon to invest $25 billion in Mississippi data centers",
+      "published": "2026-04-09",
+      "kind": "Announcement"
+    },
+    "us-awsus1": {
+      "publisher": "Amazon",
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-3-billion-mississippi-data-center-investment",
+      "title": "Amazon plans to invest $3 billion in Mississippi data centers",
+      "published": "2025-11-20",
+      "kind": "Announcement"
+    },
+    "us-awsind0": {
+      "publisher": "Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/aws-indiana-investment-11-billion",
+      "title": "AWS plans $11 billion Indiana investment",
+      "published": "2024-04-25",
+      "kind": "Announcement"
+    },
+    "us-msus1": {
+      "publisher": "Microsoft",
+      "url": "https://blogs.microsoft.com/on-the-issues/2025/09/18/made-in-wisconsin-the-worlds-most-powerful-ai-datacenter/",
+      "title": "Made in Wisconsin: The world’s most powerful AI datacenter - Microsoft On the Issues",
+      "published": "2025-09-18",
+      "kind": "Announcement"
+    },
+    "us-coreus0": {
+      "publisher": "CoreWeave",
+      "url": "https://investors.coreweave.com/news/news-details/2025/CoreWeave-Announces-Multi-Billion-Dollar-Commitment-to-AI-Infrastructure-in-Pennsylvania/default.aspx",
+      "title": "CoreWeave - CoreWeave Announces Multi-Billion Dollar Commitment to AI Infrastructure in Pennsylvania",
+      "published": "2025-07-15",
+      "kind": "Announcement"
+    },
+    "us-gctr0": {
+      "publisher": "Turner Construction Company",
+      "url": "https://www.turnerconstruction.com/insights/coreweave-announces-multi-billion-dollar-commitment-to-ai-infrastructure-in-pennsylvania",
+      "title": "CoreWeave Announces Multi-Billion Dollar Commitment to AI Infrastructure in Pennsylvania",
+      "published": "2025-07-21",
+      "kind": "Announcement"
+    },
+    "us-eqxus0": {
+      "publisher": "Equinix",
+      "url": "https://blog.equinix.com/blog/2026/11/11/inside-equinix-ch5-10-photos-of-our-new-air-cooled-chicago-area-data-center/",
+      "title": "Inside Equinix CH5: 10 Photos of Our New Air-Cooled Chicago-Area Data Center - Interconnections - The Equinix Blog",
+      "published": "2026-11-11",
+      "kind": "Announcement"
+    },
+    "us-eqxus1": {
+      "publisher": "Equinix",
+      "url": "https://investor.equinix.com/news-events/press-releases/detail/104/equinix-expands-dallas-infomart-campus-with-new-142m-data",
+      "title": "Equinix Expands Dallas Infomart Campus with New $142M Data Center and 5G Proof of Concept Center :: Equinix, Inc. (EQIX)",
+      "published": "2020-06-24",
+      "kind": "Announcement"
+    },
+    "us-eqxus2": {
+      "publisher": "Equinix",
+      "url": "https://newsroom.equinix.com/2015-03-09-Equinix-Expands-New-York-Campus-with-State-of-the-Art-Facility%2C1",
+      "title": "Equinix Expands New York Campus with State-of-the-Art Facility - Mar 9, 2015",
+      "published": "2015-03-09",
+      "kind": "Announcement"
+    }
+  },
+  "locations": {
+    "US-0137000": {
+      "state": "Alabama",
+      "city": "Huntsville",
+      "longitude": -86.67667,
+      "latitude": 34.69772,
+      "accuracy": "City"
+    },
+    "US-0151000": {
+      "state": "Alabama",
+      "city": "Montgomery",
+      "longitude": -86.267307,
+      "latitude": 32.348503,
+      "accuracy": "City"
+    },
+    "US-0446000": {
+      "state": "Arizona",
+      "city": "Mesa",
+      "longitude": -111.715968,
+      "latitude": 33.399355,
+      "accuracy": "City"
+    },
+    "US-13217": {
+      "state": "Georgia",
+      "city": "Newton County",
+      "longitude": -83.85136,
+      "latitude": 33.552751,
+      "accuracy": "County"
+    },
+    "US-1644290": {
+      "state": "Idaho",
+      "city": "Kuna",
+      "longitude": -116.403639,
+      "latitude": 43.52484,
+      "accuracy": "City"
+    },
+    "US-1719161": {
+      "state": "Illinois",
+      "city": "DeKalb",
+      "longitude": -88.747585,
+      "latitude": 41.928186,
+      "accuracy": "City"
+    },
+    "US-1838358": {
+      "state": "Indiana",
+      "city": "Jeffersonville",
+      "longitude": -85.701172,
+      "latitude": 38.337498,
+      "accuracy": "City"
+    },
+    "US-1842624": {
+      "state": "Indiana",
+      "city": "Lebanon",
+      "longitude": -86.46107,
+      "latitude": 40.036378,
+      "accuracy": "City"
+    },
+    "US-1901630": {
+      "state": "Iowa",
+      "city": "Altoona",
+      "longitude": -93.480018,
+      "latitude": 41.650639,
+      "accuracy": "City"
+    },
+    "US-22083": {
+      "state": "Louisiana",
+      "city": "Richland Parish",
+      "longitude": -91.748353,
+      "latitude": 32.413158,
+      "accuracy": "County"
+    },
+    "US-2755726": {
+      "state": "Minnesota",
+      "city": "Rosemount",
+      "longitude": -93.068864,
+      "latitude": 44.745814,
+      "accuracy": "City"
+    },
+    "US-2938000": {
+      "state": "Missouri",
+      "city": "Kansas City",
+      "longitude": -94.550313,
+      "latitude": 39.125155,
+      "accuracy": "City"
+    },
+    "US-31153": {
+      "state": "Nebraska",
+      "city": "Sarpy County",
+      "longitude": -96.109125,
+      "latitude": 41.115064,
+      "accuracy": "County"
+    },
+    "US-3543370": {
+      "state": "New Mexico",
+      "city": "Los Lunas",
+      "longitude": -106.788691,
+      "latitude": 34.80087,
+      "accuracy": "City"
+    },
+    "US-3724080": {
+      "state": "North Carolina",
+      "city": "Forest City",
+      "longitude": -81.870751,
+      "latitude": 35.334708,
+      "accuracy": "City"
+    },
+    "US-3907972": {
+      "state": "Ohio",
+      "city": "Bowling Green",
+      "longitude": -83.649584,
+      "latitude": 41.377677,
+      "accuracy": "City"
+    },
+    "US-3953970": {
+      "state": "Ohio",
+      "city": "New Albany",
+      "longitude": -82.776349,
+      "latitude": 40.09,
+      "accuracy": "City"
+    },
+    "US-4075000": {
+      "state": "Oklahoma",
+      "city": "Tulsa",
+      "longitude": -95.902316,
+      "latitude": 36.127949,
+      "accuracy": "City"
+    },
+    "US-4159850": {
+      "state": "Oregon",
+      "city": "Prineville",
+      "longitude": -120.860718,
+      "latitude": 44.29854,
+      "accuracy": "City"
+    },
+    "US-4500550": {
+      "state": "South Carolina",
+      "city": "Aiken",
+      "longitude": -81.725073,
+      "latitude": 33.531594,
+      "accuracy": "City"
+    },
+    "US-4728540": {
+      "state": "Tennessee",
+      "city": "Gallatin",
+      "longitude": -86.467021,
+      "latitude": 36.381524,
+      "accuracy": "City"
+    },
+    "US-4824000": {
+      "state": "Texas",
+      "city": "El Paso",
+      "longitude": -106.431106,
+      "latitude": 31.84778,
+      "accuracy": "City"
+    },
+    "US-4827000": {
+      "state": "Texas",
+      "city": "Fort Worth",
+      "longitude": -97.348573,
+      "latitude": 32.781954,
+      "accuracy": "City"
+    },
+    "US-4872176": {
+      "state": "Texas",
+      "city": "Temple",
+      "longitude": -97.388512,
+      "latitude": 31.104936,
+      "accuracy": "City"
+    },
+    "US-4920810": {
+      "state": "Utah",
+      "city": "Eagle Mountain",
+      "longitude": -112.011983,
+      "latitude": 40.314272,
+      "accuracy": "City"
+    },
+    "US-51087": {
+      "state": "Virginia",
+      "city": "Henrico County",
+      "longitude": -77.300333,
+      "latitude": 37.43752,
+      "accuracy": "County"
+    },
+    "US-5505900": {
+      "state": "Wisconsin",
+      "city": "Beaver Dam",
+      "longitude": -88.827871,
+      "latitude": 43.475368,
+      "accuracy": "City"
+    },
+    "US-5613900": {
+      "state": "Wyoming",
+      "city": "Cheyenne",
+      "longitude": -104.799155,
+      "latitude": 41.128275,
+      "accuracy": "City"
+    },
+    "US-48011": {
+      "state": "Texas",
+      "city": "Armstrong County",
+      "longitude": -101.356636,
+      "latitude": 34.964179,
+      "accuracy": "County"
+    },
+    "US-45015": {
+      "state": "South Carolina",
+      "city": "Berkeley County",
+      "longitude": -79.953655,
+      "latitude": 33.2077,
+      "accuracy": "County"
+    },
+    "US-1912000": {
+      "state": "Iowa",
+      "city": "Cedar Rapids",
+      "longitude": -91.67917,
+      "latitude": 41.96419,
+      "accuracy": "City"
+    },
+    "US-51041": {
+      "state": "Virginia",
+      "city": "Chesterfield County",
+      "longitude": -77.585847,
+      "latitude": 37.378434,
+      "accuracy": "County"
+    },
+    "US-13073": {
+      "state": "Georgia",
+      "city": "Columbia County",
+      "longitude": -82.249608,
+      "latitude": 33.552075,
+      "accuracy": "County"
+    },
+    "US-3918000": {
+      "state": "Ohio",
+      "city": "Columbus",
+      "longitude": -82.985594,
+      "latitude": 39.985531,
+      "accuracy": "City"
+    },
+    "US-1916860": {
+      "state": "Iowa",
+      "city": "Council Bluffs",
+      "longitude": -95.852805,
+      "latitude": 41.236585,
+      "accuracy": "City"
+    },
+    "US-4172950": {
+      "state": "Oregon",
+      "city": "The Dalles",
+      "longitude": -121.152411,
+      "latitude": 45.598386,
+      "accuracy": "City"
+    },
+    "US-45035": {
+      "state": "South Carolina",
+      "city": "Dorchester County",
+      "longitude": -80.404697,
+      "latitude": 33.082186,
+      "accuracy": "County"
+    },
+    "US-13097": {
+      "state": "Georgia",
+      "city": "Douglas County",
+      "longitude": -84.767314,
+      "latitude": 33.701242,
+      "accuracy": "County"
+    },
+    "US-1825000": {
+      "state": "Indiana",
+      "city": "Fort Wayne",
+      "longitude": -85.142791,
+      "latitude": 41.088193,
+      "accuracy": "City"
+    },
+    "US-3928532": {
+      "state": "Ohio",
+      "city": "Franklin Furnace",
+      "longitude": -82.850084,
+      "latitude": 38.625917,
+      "accuracy": "City"
+    },
+    "US-4832696": {
+      "state": "Texas",
+      "city": "Haskell",
+      "longitude": -99.732032,
+      "latitude": 33.159775,
+      "accuracy": "City"
+    },
+    "US-3231900": {
+      "state": "Nevada",
+      "city": "Henderson",
+      "longitude": -115.0268,
+      "latitude": 36.008958,
+      "accuracy": "City"
+    },
+    "US-2728682": {
+      "state": "Minnesota",
+      "city": "Hermantown",
+      "longitude": -92.240837,
+      "latitude": 46.802343,
+      "accuracy": "City"
+    },
+    "US-01071": {
+      "state": "Alabama",
+      "city": "Jackson County",
+      "longitude": -85.980056,
+      "latitude": 34.764114,
+      "accuracy": "County"
+    },
+    "US-1344340": {
+      "state": "Georgia",
+      "city": "LaGrange",
+      "longitude": -85.038261,
+      "latitude": 33.02698,
+      "accuracy": "City"
+    },
+    "US-3941720": {
+      "state": "Ohio",
+      "city": "Lancaster",
+      "longitude": -82.605246,
+      "latitude": 39.725228,
+      "accuracy": "City"
+    },
+    "US-3737760": {
+      "state": "North Carolina",
+      "city": "Lenoir",
+      "longitude": -81.524827,
+      "latitude": 35.907679,
+      "accuracy": "City"
+    },
+    "US-3128000": {
+      "state": "Nebraska",
+      "city": "Lincoln",
+      "longitude": -96.674856,
+      "latitude": 40.810284,
+      "accuracy": "City"
+    },
+    "US-51107": {
+      "state": "Virginia",
+      "city": "Loudoun County",
+      "longitude": -77.638898,
+      "latitude": 39.0812,
+      "accuracy": "County"
+    },
+    "US-1848798": {
+      "state": "Indiana",
+      "city": "Michigan City",
+      "longitude": -86.866875,
+      "latitude": 41.708776,
+      "accuracy": "City"
+    },
+    "US-4848096": {
+      "state": "Texas",
+      "city": "Midlothian",
+      "longitude": -96.990724,
+      "latitude": 32.468198,
+      "accuracy": "City"
+    },
+    "US-47125": {
+      "state": "Tennessee",
+      "city": "Montgomery County",
+      "longitude": -87.380887,
+      "latitude": 36.500354,
+      "accuracy": "County"
+    },
+    "US-18109": {
+      "state": "Indiana",
+      "city": "Morgan County",
+      "longitude": -86.447457,
+      "latitude": 39.482646,
+      "accuracy": "County"
+    },
+    "US-40101": {
+      "state": "Oklahoma",
+      "city": "Muskogee County",
+      "longitude": -95.383911,
+      "latitude": 35.617551,
+      "accuracy": "County"
+    },
+    "US-2951770": {
+      "state": "Missouri",
+      "city": "New Florence",
+      "longitude": -91.454789,
+      "latitude": 38.908466,
+      "accuracy": "City"
+    },
+    "US-3137000": {
+      "state": "Nebraska",
+      "city": "Omaha",
+      "longitude": -96.053475,
+      "latitude": 41.262705,
+      "accuracy": "City"
+    },
+    "US-4854912": {
+      "state": "Texas",
+      "city": "Pampa",
+      "longitude": -100.96503,
+      "latitude": 35.547853,
+      "accuracy": "City"
+    },
+    "US-3138295": {
+      "state": "Nebraska",
+      "city": "Papillion",
+      "longitude": -96.07852,
+      "latitude": 41.143206,
+      "accuracy": "City"
+    },
+    "US-2751136": {
+      "state": "Minnesota",
+      "city": "Pine Island",
+      "longitude": -92.628119,
+      "latitude": 44.198124,
+      "accuracy": "City"
+    },
+    "US-51153": {
+      "state": "Virginia",
+      "city": "Prince William County",
+      "longitude": -77.479579,
+      "latitude": 38.701119,
+      "accuracy": "County"
+    },
+    "US-40097": {
+      "state": "Oklahoma",
+      "city": "Mayes County",
+      "longitude": -95.235638,
+      "latitude": 36.303804,
+      "accuracy": "County"
+    },
+    "US-4861196": {
+      "state": "Texas",
+      "city": "Red Oak",
+      "longitude": -96.78398,
+      "latitude": 32.509552,
+      "accuracy": "City"
+    },
+    "US-4070300": {
+      "state": "Oklahoma",
+      "city": "Stillwater",
+      "longitude": -97.074464,
+      "latitude": 36.131496,
+      "accuracy": "City"
+    },
+    "US-32029": {
+      "state": "Nevada",
+      "city": "Storey County",
+      "longitude": -119.524646,
+      "latitude": 39.438385,
+      "accuracy": "County"
+    },
+    "US-2616381660": {
+      "state": "Michigan",
+      "city": "Van Buren Township",
+      "longitude": -83.484263,
+      "latitude": 42.220726,
+      "accuracy": "Township"
+    },
+    "US-0574540": {
+      "state": "Arkansas",
+      "city": "West Memphis",
+      "longitude": -90.199266,
+      "latitude": 35.149554,
+      "accuracy": "City"
+    },
+    "US-48487": {
+      "state": "Texas",
+      "city": "Wilbarger County",
+      "longitude": -99.24244,
+      "latitude": 34.08492,
+      "accuracy": "County"
+    },
+    "US-5103320": {
+      "state": "Virginia",
+      "city": "Ashburn",
+      "longitude": -77.471322,
+      "latitude": 39.027296,
+      "accuracy": "City"
+    },
+    "US-5129744": {
+      "state": "Virginia",
+      "city": "Fredericksburg",
+      "longitude": -77.486658,
+      "latitude": 38.299272,
+      "accuracy": "City"
+    },
+    "US-0455000": {
+      "state": "Arizona",
+      "city": "Phoenix",
+      "longitude": -112.090132,
+      "latitude": 33.572154,
+      "accuracy": "City"
+    },
+    "US-5564450": {
+      "state": "Wisconsin",
+      "city": "Port Washington",
+      "longitude": -87.884134,
+      "latitude": 43.384921,
+      "accuracy": "City"
+    },
+    "US-5357115": {
+      "state": "Washington",
+      "city": "Quincy",
+      "longitude": -119.849079,
+      "latitude": 47.235877,
+      "accuracy": "City"
+    },
+    "US-3260600": {
+      "state": "Nevada",
+      "city": "Reno",
+      "longitude": -119.849907,
+      "latitude": 39.549097,
+      "accuracy": "City"
+    },
+    "US-4865000": {
+      "state": "Texas",
+      "city": "San Antonio",
+      "longitude": -98.524635,
+      "latitude": 29.462809,
+      "accuracy": "City"
+    },
+    "US-0669084": {
+      "state": "California",
+      "city": "Santa Clara",
+      "longitude": -121.967973,
+      "latitude": 37.364621,
+      "accuracy": "City"
+    },
+    "US-48417": {
+      "state": "Texas",
+      "city": "Shackelford County",
+      "longitude": -99.347005,
+      "latitude": 32.74382,
+      "accuracy": "County"
+    },
+    "US-5175376": {
+      "state": "Virginia",
+      "city": "Sterling",
+      "longitude": -77.405368,
+      "latitude": 39.004733,
+      "accuracy": "City"
+    },
+    "US-4801000": {
+      "state": "Texas",
+      "city": "Abilene",
+      "longitude": -99.738147,
+      "latitude": 32.454514,
+      "accuracy": "City"
+    },
+    "US-4814668": {
+      "state": "Texas",
+      "city": "Childress",
+      "longitude": -100.282382,
+      "latitude": 34.435452,
+      "accuracy": "City"
+    },
+    "US-48331": {
+      "state": "Texas",
+      "city": "Milam County",
+      "longitude": -96.984395,
+      "latitude": 30.791242,
+      "accuracy": "County"
+    },
+    "US-35013": {
+      "state": "New Mexico",
+      "city": "Doña Ana County",
+      "longitude": -106.834968,
+      "latitude": 32.349919,
+      "accuracy": "County"
+    },
+    "US-3944912": {
+      "state": "Ohio",
+      "city": "Lordstown",
+      "longitude": -80.866271,
+      "latitude": 41.170976,
+      "accuracy": "City"
+    },
+    "US-28089": {
+      "state": "Mississippi",
+      "city": "Madison County",
+      "longitude": -90.03416,
+      "latitude": 32.63437,
+      "accuracy": "County"
+    },
+    "US-28149": {
+      "state": "Mississippi",
+      "city": "Warren County",
+      "longitude": -90.852384,
+      "latitude": 32.356095,
+      "accuracy": "County"
+    },
+    "US-18141": {
+      "state": "Indiana",
+      "city": "St. Joseph County",
+      "longitude": -86.288048,
+      "latitude": 41.617723,
+      "accuracy": "County"
+    },
+    "US-5554875": {
+      "state": "Wisconsin",
+      "city": "Mount Pleasant",
+      "longitude": -87.884894,
+      "latitude": 42.708832,
+      "accuracy": "City"
+    },
+    "US-4241216": {
+      "state": "Pennsylvania",
+      "city": "Lancaster",
+      "longitude": -76.30099,
+      "latitude": 40.042061,
+      "accuracy": "City"
+    },
+    "US-1723256": {
+      "state": "Illinois",
+      "city": "Elk Grove Village",
+      "longitude": -87.992348,
+      "latitude": 42.005271,
+      "accuracy": "City"
+    },
+    "US-4819000": {
+      "state": "Texas",
+      "city": "Dallas",
+      "longitude": -96.766513,
+      "latitude": 32.793333,
+      "accuracy": "City"
+    },
+    "US-3466570": {
+      "state": "New Jersey",
+      "city": "Secaucus",
+      "longitude": -74.067649,
+      "latitude": 40.781958,
+      "accuracy": "City"
+    }
+  },
+  "projects": {
+    "US-META-AL-HUNTSVILLE": {
+      "name": "Meta Huntsville",
+      "location": "US-0137000",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2018 as the groundbreaking year for Huntsville, Alabama. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            1500000000,
+            "Project minimum"
+          ]
+        }
+      ]
+    },
+    "US-META-AL-MONTGOMERY": {
+      "name": "Meta Montgomery",
+      "location": "US-0151000",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2024 as the groundbreaking year for Montgomery, Alabama. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            1500000000,
+            "Project minimum"
+          ]
+        }
+      ]
+    },
+    "US-META-AZ-MESA": {
+      "name": "Meta Mesa",
+      "location": "US-0446000",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2021 as the groundbreaking year for Mesa, Arizona. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            1000000000,
+            "Project minimum"
+          ]
+        }
+      ]
+    },
+    "US-META-GA-NEWTON-COUNTY": {
+      "name": "Meta Stanton Springs",
+      "location": "US-13217",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2018 as the groundbreaking year for Stanton Springs, Georgia. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            1500000000,
+            "Project minimum"
+          ]
+        }
+      ]
+    },
+    "US-META-ID-KUNA": {
+      "name": "Meta Kuna",
+      "location": "US-1644290",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2022 as the groundbreaking year for Kuna, Idaho. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            1200000000,
+            "Project minimum"
+          ]
+        }
+      ]
+    },
+    "US-META-IL-DEKALB": {
+      "name": "Meta DeKalb",
+      "location": "US-1719161",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2020 as the groundbreaking year for DeKalb, Illinois. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            1000000000,
+            "Project minimum"
+          ]
+        }
+      ]
+    },
+    "US-META-IN-JEFFERSONVILLE": {
+      "name": "Meta Jeffersonville",
+      "location": "US-1838358",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2024 as the groundbreaking year for Jeffersonville, Indiana. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            800000000,
+            "Project minimum"
+          ]
+        }
+      ]
+    },
+    "US-META-IN-LEBANON": {
+      "name": "Meta Lebanon",
+      "location": "US-1842624",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2026 as the groundbreaking year for Lebanon, Indiana. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            10000000000,
+            "Project minimum"
+          ]
+        },
+        {
+          "source": "us-metin0",
+          "summary": "Meta broke ground on a planned 1 GW AI campus. The announcement exceeded USD 10 billion including community infrastructure.",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "event": "Construction commencement",
+          "date": "2026-02-11",
+          "status": "Under construction",
+          "power": [
+            1000,
+            "Unspecified",
+            "Planned"
+          ]
+        }
+      ]
+    },
+    "US-META-IA-ALTOONA": {
+      "name": "Meta Altoona",
+      "location": "US-1901630",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2013 as the groundbreaking year for Altoona, Iowa. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            2500000000,
+            "Project minimum"
+          ]
+        }
+      ]
+    },
+    "US-META-LA-RICHLAND-PARISH": {
+      "name": "Meta Richland Parish",
+      "location": "US-22083",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2024 as the groundbreaking year for Richland Parish, Louisiana. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            50000000000,
+            "Project minimum"
+          ]
+        },
+        {
+          "source": "us-metla0",
+          "summary": "Meta said construction began in December 2024. Local business contracts passed USD 875 million in the first year.",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "status": "Under construction",
+          "event": "Construction update"
+        },
+        {
+          "source": "us-mfl0",
+          "summary": "Meta named the three general contractors and reported local contracts exceeding USD 1.6 billion. These packages are part of the wider development.",
+          "roles": {
+            "General contractor": [
+              "DPR Construction",
+              "Turner Construction Company",
+              "Mortenson Construction"
+            ]
+          },
+          "event": "Contractor update"
+        }
+      ]
+    },
+    "US-META-MN-ROSEMOUNT": {
+      "name": "Meta Rosemount",
+      "location": "US-2755726",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2024 as the groundbreaking year for Rosemount, Minnesota. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            800000000,
+            "Project minimum"
+          ]
+        }
+      ]
+    },
+    "US-META-MO-KANSAS-CITY": {
+      "name": "Meta Kansas City",
+      "location": "US-2938000",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2022 as the groundbreaking year for Kansas City, Missouri. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            1200000000,
+            "Project minimum"
+          ]
+        }
+      ]
+    },
+    "US-META-NE-SARPY-COUNTY": {
+      "name": "Meta Sarpy",
+      "location": "US-31153",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2017 as the groundbreaking year for Sarpy, Nebraska. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            2500000000,
+            "Project minimum"
+          ]
+        }
+      ]
+    },
+    "US-META-NM-LOS-LUNAS": {
+      "name": "Meta Los Lunas",
+      "location": "US-3543370",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2016 as the groundbreaking year for Los Lunas, New Mexico. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            2500000000,
+            "Project minimum"
+          ]
+        }
+      ]
+    },
+    "US-META-NC-FOREST-CITY": {
+      "name": "Meta Forest City",
+      "location": "US-3724080",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2010 as the groundbreaking year for Forest City, North Carolina. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            750000000,
+            "Project minimum"
+          ]
+        }
+      ]
+    },
+    "US-META-OH-BOWLING-GREEN": {
+      "name": "Meta Bowling Green",
+      "location": "US-3907972",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2025 as the groundbreaking year for Bowling Green, Ohio. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            800000000,
+            "Project minimum"
+          ]
+        }
+      ]
+    },
+    "US-META-OH-NEW-ALBANY": {
+      "name": "Meta New Albany",
+      "location": "US-3953970",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2017 as the groundbreaking year for New Albany, Ohio. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            1500000000,
+            "Project minimum"
+          ]
+        }
+      ]
+    },
+    "US-META-OK-TULSA": {
+      "name": "Meta Tulsa",
+      "location": "US-4075000",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2026 as the groundbreaking year for Tulsa, Oklahoma. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            1000000000,
+            "Project minimum"
+          ]
+        },
+        {
+          "source": "us-tus0",
+          "summary": "Meta announced groundbreaking on the Tulsa campus and projected investment exceeding USD 1 billion.",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "event": "Groundbreaking announcement",
+          "status": "Under construction"
+        }
+      ]
+    },
+    "US-META-OR-PRINEVILLE": {
+      "name": "Meta Prineville",
+      "location": "US-4159850",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2010 as the groundbreaking year for Prineville, Oregon. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            2000000000,
+            "Project minimum"
+          ]
+        }
+      ]
+    },
+    "US-META-SC-AIKEN": {
+      "name": "Meta Aiken",
+      "location": "US-4500550",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2024 as the groundbreaking year for Aiken, South Carolina. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            800000000,
+            "Project minimum"
+          ]
+        }
+      ]
+    },
+    "US-META-TN-GALLATIN": {
+      "name": "Meta Gallatin",
+      "location": "US-4728540",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2020 as the groundbreaking year for Gallatin, Tennessee. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            1500000000,
+            "Project minimum"
+          ]
+        }
+      ]
+    },
+    "US-META-TX-EL-PASO": {
+      "name": "Meta El Paso",
+      "location": "US-4824000",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2025 as the groundbreaking year for El Paso, Texas. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            10000000000,
+            "Project minimum"
+          ]
+        }
+      ]
+    },
+    "US-META-TX-FORT-WORTH": {
+      "name": "Meta Fort Worth",
+      "location": "US-4827000",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2015 as the groundbreaking year for Fort Worth, Texas. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            1500000000,
+            "Project minimum"
+          ]
+        }
+      ]
+    },
+    "US-META-TX-TEMPLE": {
+      "name": "Meta Temple",
+      "location": "US-4872176",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2022 as the groundbreaking year for Temple, Texas. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            1200000000,
+            "Project"
+          ]
+        }
+      ]
+    },
+    "US-META-UT-EAGLE-MOUNTAIN": {
+      "name": "Meta Eagle Mountain",
+      "location": "US-4920810",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2018 as the groundbreaking year for Eagle Mountain, Utah. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            3000000000,
+            "Project minimum"
+          ]
+        }
+      ]
+    },
+    "US-META-VA-HENRICO-COUNTY": {
+      "name": "Meta Henrico",
+      "location": "US-51087",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2017 as the groundbreaking year for Henrico, Virginia. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            1000000000,
+            "Project minimum"
+          ]
+        }
+      ]
+    },
+    "US-META-WI-BEAVER-DAM": {
+      "name": "Meta Beaver Dam",
+      "location": "US-5505900",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2025 as the groundbreaking year for Beaver Dam, Wisconsin. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            1000000000,
+            "Project minimum"
+          ]
+        }
+      ]
+    },
+    "US-META-WY-CHEYENNE": {
+      "name": "Meta Cheyenne",
+      "location": "US-5613900",
+      "entries": [
+        {
+          "source": "us-meta",
+          "summary": "Meta lists 2024 as the groundbreaking year for Cheyenne, Wyoming. The directory gives no exact start date.",
+          "event": "Groundbreaking year reported",
+          "roles": {
+            "Developer": "Meta Platforms Inc."
+          },
+          "investment": [
+            1200000000,
+            "Project"
+          ]
+        }
+      ]
+    },
+    "US-GOOGLE-TX-ARMSTRONG-COUNTY": {
+      "name": "Google Armstrong County",
+      "location": "US-48011",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Armstrong County in Texas as a location in development.",
+          "roles": {
+            "Developer": "Google"
+          },
+          "status": "In development"
+        }
+      ]
+    },
+    "US-GOOGLE-SC-BERKELEY-COUNTY": {
+      "name": "Google Berkeley County",
+      "location": "US-45015",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Berkeley County in South Carolina in its data centre directory. The listing does not give an opening date.",
+          "roles": {
+            "Developer": "Google"
+          }
+        },
+        {
+          "source": "us-googsc0",
+          "summary": "Google announced a Berkeley County campus expansion. The USD 9 billion statewide programme also includes Dorchester County.",
+          "roles": {
+            "Developer": "Google"
+          },
+          "event": "Expansion announcement"
+        },
+        {
+          "source": "us-gsc0",
+          "summary": "Google identifies 2007 as the original build year for its Berkeley County data centre.",
+          "roles": {
+            "Operator": "Google"
+          }
+        }
+      ]
+    },
+    "US-GOOGLE-IA-CEDAR-RAPIDS": {
+      "name": "Google Cedar Rapids",
+      "location": "US-1912000",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Cedar Rapids in Iowa as a location in development.",
+          "roles": {
+            "Developer": "Google"
+          },
+          "status": "In development"
+        }
+      ]
+    },
+    "US-GOOGLE-VA-CHESTERFIELD-COUNTY": {
+      "name": "Google Chesterfield County",
+      "location": "US-51041",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Chesterfield County in Virginia as a location in development.",
+          "roles": {
+            "Developer": "Google"
+          },
+          "status": "In development"
+        }
+      ]
+    },
+    "US-GOOGLE-GA-COLUMBIA-COUNTY": {
+      "name": "Google Columbia County",
+      "location": "US-13073",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Columbia County in Georgia as a location in development.",
+          "roles": {
+            "Developer": "Google"
+          },
+          "status": "In development"
+        }
+      ]
+    },
+    "US-GOOGLE-OH-COLUMBUS": {
+      "name": "Google Columbus",
+      "location": "US-3918000",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Columbus in Ohio in its data centre directory. The listing does not give an opening date.",
+          "roles": {
+            "Developer": "Google"
+          }
+        }
+      ]
+    },
+    "US-GOOGLE-IA-COUNCIL-BLUFFS": {
+      "name": "Google Council Bluffs",
+      "location": "US-1916860",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Council Bluffs in Iowa in its data centre directory. The listing does not give an opening date.",
+          "roles": {
+            "Developer": "Google"
+          }
+        }
+      ]
+    },
+    "US-GOOGLE-OR-THE-DALLES": {
+      "name": "Google The Dalles",
+      "location": "US-4172950",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies The Dalles in Oregon in its data centre directory. The listing does not give an opening date.",
+          "roles": {
+            "Developer": "Google"
+          }
+        }
+      ]
+    },
+    "US-GOOGLE-SC-DORCHESTER-COUNTY": {
+      "name": "Google Dorchester County",
+      "location": "US-45035",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Dorchester County in South Carolina as a location in development.",
+          "roles": {
+            "Developer": "Google"
+          }
+        },
+        {
+          "source": "us-googsc0",
+          "summary": "Google confirmed construction at two Dorchester County sites. This record groups both sites at county level.",
+          "roles": {
+            "Developer": "Google"
+          },
+          "event": "Construction update",
+          "status": "Under construction"
+        },
+        {
+          "source": "us-gsc0",
+          "summary": "Google reports an opening in Dorchester County. This confirms at least one opening, not completion of both builds.",
+          "roles": {
+            "Operator": "Google"
+          },
+          "status": "Partially operational",
+          "event": "Opening report"
+        }
+      ]
+    },
+    "US-GOOGLE-GA-DOUGLAS-COUNTY": {
+      "name": "Google Douglas County",
+      "location": "US-13097",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Douglas County in Georgia in its data centre directory. The listing does not give an opening date.",
+          "roles": {
+            "Developer": "Google"
+          }
+        }
+      ]
+    },
+    "US-GOOGLE-IN-FORT-WAYNE": {
+      "name": "Google Fort Wayne",
+      "location": "US-1825000",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Fort Wayne in Indiana in its data centre directory. The listing does not give an opening date.",
+          "roles": {
+            "Developer": "Google"
+          }
+        }
+      ]
+    },
+    "US-GOOGLE-OH-FRANKLIN-FURNACE": {
+      "name": "Google Franklin Furnace",
+      "location": "US-3928532",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Franklin Furnace in Ohio as a location in development.",
+          "roles": {
+            "Developer": "Google"
+          },
+          "status": "In development"
+        }
+      ]
+    },
+    "US-GOOGLE-TX-HASKELL": {
+      "name": "Google Haskell",
+      "location": "US-4832696",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Haskell in Texas as a location in development.",
+          "roles": {
+            "Developer": "Google"
+          },
+          "status": "In development"
+        }
+      ]
+    },
+    "US-GOOGLE-NV-HENDERSON": {
+      "name": "Google Henderson",
+      "location": "US-3231900",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Henderson in Nevada in its data centre directory. The listing does not give an opening date.",
+          "roles": {
+            "Developer": "Google"
+          }
+        }
+      ]
+    },
+    "US-GOOGLE-MN-HERMANTOWN": {
+      "name": "Google Hermantown",
+      "location": "US-2728682",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Hermantown in Minnesota as a location in development.",
+          "roles": {
+            "Developer": "Google"
+          },
+          "status": "In development"
+        }
+      ]
+    },
+    "US-GOOGLE-AL-JACKSON-COUNTY": {
+      "name": "Google Jackson County",
+      "location": "US-01071",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Jackson County in Alabama in its data centre directory. The listing does not give an opening date.",
+          "roles": {
+            "Developer": "Google"
+          }
+        }
+      ]
+    },
+    "US-GOOGLE-MO-KANSAS-CITY": {
+      "name": "Google Kansas City",
+      "location": "US-2938000",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Kansas City in Missouri as a location in development.",
+          "roles": {
+            "Developer": "Google"
+          },
+          "status": "In development"
+        }
+      ]
+    },
+    "US-GOOGLE-GA-LAGRANGE": {
+      "name": "Google LaGrange",
+      "location": "US-1344340",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies LaGrange in Georgia as a location in development.",
+          "roles": {
+            "Developer": "Google"
+          },
+          "status": "In development"
+        }
+      ]
+    },
+    "US-GOOGLE-OH-LANCASTER": {
+      "name": "Google Lancaster",
+      "location": "US-3941720",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Lancaster in Ohio in its data centre directory. The listing does not give an opening date.",
+          "roles": {
+            "Developer": "Google"
+          }
+        }
+      ]
+    },
+    "US-GOOGLE-NC-LENOIR": {
+      "name": "Google Lenoir",
+      "location": "US-3737760",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Lenoir in North Carolina in its data centre directory. The listing does not give an opening date.",
+          "roles": {
+            "Developer": "Google"
+          }
+        }
+      ]
+    },
+    "US-GOOGLE-NE-LINCOLN": {
+      "name": "Google Lincoln",
+      "location": "US-3128000",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Lincoln in Nebraska in its data centre directory. The listing does not give an opening date.",
+          "roles": {
+            "Developer": "Google"
+          }
+        }
+      ]
+    },
+    "US-GOOGLE-VA-LOUDOUN-COUNTY": {
+      "name": "Google Loudoun County",
+      "location": "US-51107",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Loudoun County in Virginia in its data centre directory. The listing does not give an opening date.",
+          "roles": {
+            "Developer": "Google"
+          }
+        }
+      ]
+    },
+    "US-GOOGLE-AZ-MESA": {
+      "name": "Google Mesa",
+      "location": "US-0446000",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Mesa in Arizona in its data centre directory. The listing does not give an opening date.",
+          "roles": {
+            "Developer": "Google"
+          }
+        }
+      ]
+    },
+    "US-GOOGLE-IN-MICHIGAN-CITY": {
+      "name": "Google Michigan City",
+      "location": "US-1848798",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Michigan City in Indiana as a location in development.",
+          "roles": {
+            "Developer": "Google"
+          },
+          "status": "In development"
+        }
+      ]
+    },
+    "US-GOOGLE-TX-MIDLOTHIAN": {
+      "name": "Google Midlothian",
+      "location": "US-4848096",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Midlothian in Texas in its data centre directory. The listing does not give an opening date.",
+          "roles": {
+            "Developer": "Google"
+          }
+        }
+      ]
+    },
+    "US-GOOGLE-TN-MONTGOMERY-COUNTY": {
+      "name": "Google Montgomery County",
+      "location": "US-47125",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Montgomery County in Tennessee in its data centre directory. The listing does not give an opening date.",
+          "roles": {
+            "Developer": "Google"
+          }
+        }
+      ]
+    },
+    "US-GOOGLE-IN-MORGAN-COUNTY": {
+      "name": "Google Morgan County",
+      "location": "US-18109",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Morgan County in Indiana as a location in development.",
+          "roles": {
+            "Developer": "Google"
+          },
+          "status": "In development"
+        }
+      ]
+    },
+    "US-GOOGLE-OK-MUSKOGEE-COUNTY": {
+      "name": "Google Muskogee County",
+      "location": "US-40101",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Muskogee County in Oklahoma as a location in development.",
+          "roles": {
+            "Developer": "Google"
+          },
+          "status": "In development"
+        }
+      ]
+    },
+    "US-GOOGLE-OH-NEW-ALBANY": {
+      "name": "Google New Albany",
+      "location": "US-3953970",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies New Albany in Ohio in its data centre directory. The listing does not give an opening date.",
+          "roles": {
+            "Developer": "Google"
+          }
+        }
+      ]
+    },
+    "US-GOOGLE-MO-NEW-FLORENCE": {
+      "name": "Google New Florence",
+      "location": "US-2951770",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies New Florence in Missouri as a location in development.",
+          "roles": {
+            "Developer": "Google"
+          },
+          "status": "In development"
+        }
+      ]
+    },
+    "US-GOOGLE-NE-OMAHA": {
+      "name": "Google Omaha",
+      "location": "US-3137000",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Omaha in Nebraska in its data centre directory. The listing does not give an opening date.",
+          "roles": {
+            "Developer": "Google"
+          }
+        }
+      ]
+    },
+    "US-GOOGLE-TX-PAMPA": {
+      "name": "Google Pampa",
+      "location": "US-4854912",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Pampa in Texas as a location in development.",
+          "roles": {
+            "Developer": "Google"
+          },
+          "status": "In development"
+        }
+      ]
+    },
+    "US-GOOGLE-NE-PAPILLION": {
+      "name": "Google Papillion",
+      "location": "US-3138295",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Papillion in Nebraska in its data centre directory. The listing does not give an opening date.",
+          "roles": {
+            "Developer": "Google"
+          }
+        }
+      ]
+    },
+    "US-GOOGLE-MN-PINE-ISLAND": {
+      "name": "Google Pine Island",
+      "location": "US-2751136",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Pine Island in Minnesota as a location in development.",
+          "roles": {
+            "Developer": "Google"
+          },
+          "status": "In development"
+        }
+      ]
+    },
+    "US-GOOGLE-VA-PRINCE-WILLIAM-COUNTY": {
+      "name": "Google Prince William County",
+      "location": "US-51153",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Prince William County in Virginia in its data centre directory. The listing does not give an opening date.",
+          "roles": {
+            "Developer": "Google"
+          }
+        }
+      ]
+    },
+    "US-GOOGLE-OK-MAYES-COUNTY": {
+      "name": "Google Pryor, Mayes County",
+      "location": "US-40097",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Pryor, Mayes County in Oklahoma in its data centre directory. The listing does not give an opening date.",
+          "roles": {
+            "Developer": "Google"
+          }
+        }
+      ]
+    },
+    "US-GOOGLE-TX-RED-OAK": {
+      "name": "Google Red Oak",
+      "location": "US-4861196",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Red Oak in Texas in its data centre directory. The listing does not give an opening date.",
+          "roles": {
+            "Developer": "Google"
+          }
+        }
+      ]
+    },
+    "US-GOOGLE-OK-STILLWATER": {
+      "name": "Google Stillwater",
+      "location": "US-4070300",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Stillwater in Oklahoma as a location in development.",
+          "roles": {
+            "Developer": "Google"
+          },
+          "status": "In development"
+        }
+      ]
+    },
+    "US-GOOGLE-NV-STOREY-COUNTY": {
+      "name": "Google Storey County",
+      "location": "US-32029",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Storey County in Nevada in its data centre directory. The listing does not give an opening date.",
+          "roles": {
+            "Developer": "Google"
+          }
+        }
+      ]
+    },
+    "US-GOOGLE-OK-TULSA": {
+      "name": "Google Tulsa",
+      "location": "US-4075000",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Tulsa in Oklahoma as a location in development.",
+          "roles": {
+            "Developer": "Google"
+          },
+          "status": "In development"
+        }
+      ]
+    },
+    "US-GOOGLE-MI-VAN-BUREN-TOWNSHIP": {
+      "name": "Google Van Buren Township",
+      "location": "US-2616381660",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Van Buren Township in Michigan as a location in development.",
+          "roles": {
+            "Developer": "Google"
+          },
+          "status": "In development"
+        }
+      ]
+    },
+    "US-GOOGLE-AR-WEST-MEMPHIS": {
+      "name": "Google West Memphis",
+      "location": "US-0574540",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies West Memphis in Arkansas as a location in development.",
+          "roles": {
+            "Developer": "Google"
+          },
+          "status": "In development"
+        }
+      ]
+    },
+    "US-GOOGLE-TX-WILBARGER-COUNTY": {
+      "name": "Google Wilbarger County",
+      "location": "US-48487",
+      "entries": [
+        {
+          "source": "us-google",
+          "summary": "Google identifies Wilbarger County in Texas as a location in development.",
+          "roles": {
+            "Developer": "Google"
+          },
+          "status": "In development"
+        }
+      ]
+    },
+    "US-VANTAGE-VA-ASHBURN": {
+      "name": "Vantage Ashburn",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-vantage",
+          "summary": "Vantage lists Ashburn, Virginia in its North American portfolio. This entry represents a market location without a separate count for each building.",
+          "roles": {
+            "Developer": "Vantage Data Centers"
+          }
+        }
+      ]
+    },
+    "US-VANTAGE-VA-FREDERICKSBURG": {
+      "name": "Vantage Fredericksburg",
+      "location": "US-5129744",
+      "entries": [
+        {
+          "source": "us-vantage",
+          "summary": "Vantage lists Fredericksburg, Virginia in its North American portfolio. This entry represents a market location without a separate count for each building.",
+          "roles": {
+            "Developer": "Vantage Data Centers"
+          }
+        }
+      ]
+    },
+    "US-VANTAGE-OH-NEW-ALBANY": {
+      "name": "Vantage New Albany",
+      "location": "US-3953970",
+      "entries": [
+        {
+          "source": "us-vantage",
+          "summary": "Vantage lists New Albany, Ohio in its North American portfolio. This entry represents a market location without a separate count for each building.",
+          "roles": {
+            "Developer": "Vantage Data Centers"
+          }
+        }
+      ]
+    },
+    "US-VANTAGE-AZ-PHOENIX": {
+      "name": "Vantage Phoenix",
+      "location": "US-0455000",
+      "entries": [
+        {
+          "source": "us-vantage",
+          "summary": "Vantage lists Phoenix, Arizona in its North American portfolio. This entry represents a market location without a separate count for each building.",
+          "roles": {
+            "Developer": "Vantage Data Centers"
+          }
+        }
+      ]
+    },
+    "US-VANTAGE-WI-PORT-WASHINGTON": {
+      "name": "Vantage Stargate Port Washington",
+      "location": "US-5564450",
+      "entries": [
+        {
+          "source": "us-vantage",
+          "summary": "Vantage lists Port Washington, Wisconsin in its North American portfolio. This entry represents a market location without a separate count for each building.",
+          "roles": {
+            "Developer": "Vantage Data Centers"
+          }
+        },
+        {
+          "source": "us-uswis1",
+          "summary": "Vantage, OpenAI and Oracle announced a Stargate campus in Port Washington. Vantage described an investment of USD 15 billion or more.",
+          "roles": {
+            "Developer": "Vantage Data Centers",
+            "Partner": [
+              "OpenAI",
+              "Oracle"
+            ]
+          },
+          "status": "Announced",
+          "event": "Project announcement",
+          "investment": [
+            15000000000,
+            "Project minimum"
+          ]
+        }
+      ]
+    },
+    "US-VANTAGE-WA-QUINCY": {
+      "name": "Vantage Quincy",
+      "location": "US-5357115",
+      "entries": [
+        {
+          "source": "us-vantage",
+          "summary": "Vantage lists Quincy, Washington in its North American portfolio. This entry represents a market location without a separate count for each building.",
+          "roles": {
+            "Developer": "Vantage Data Centers"
+          }
+        }
+      ]
+    },
+    "US-VANTAGE-NV-RENO": {
+      "name": "Vantage Reno",
+      "location": "US-3260600",
+      "entries": [
+        {
+          "source": "us-vantage",
+          "summary": "Vantage lists Reno, Nevada in its North American portfolio. This entry represents a market location without a separate count for each building.",
+          "roles": {
+            "Developer": "Vantage Data Centers"
+          }
+        }
+      ]
+    },
+    "US-VANTAGE-TX-SAN-ANTONIO": {
+      "name": "Vantage San Antonio",
+      "location": "US-4865000",
+      "entries": [
+        {
+          "source": "us-vantage",
+          "summary": "Vantage lists San Antonio, Texas in its North American portfolio. This entry represents a market location without a separate count for each building.",
+          "roles": {
+            "Developer": "Vantage Data Centers"
+          }
+        }
+      ]
+    },
+    "US-VANTAGE-CA-SANTA-CLARA": {
+      "name": "Vantage Santa Clara",
+      "location": "US-0669084",
+      "entries": [
+        {
+          "source": "us-vantage",
+          "summary": "Vantage lists Santa Clara, California in its North American portfolio. This entry represents a market location without a separate count for each building.",
+          "roles": {
+            "Developer": "Vantage Data Centers"
+          }
+        }
+      ]
+    },
+    "US-VANTAGE-TX-SHACKELFORD-COUNTY": {
+      "name": "Vantage Frontier – Shackelford County",
+      "location": "US-48417",
+      "entries": [
+        {
+          "source": "us-vantage",
+          "summary": "Vantage lists Shackelford County, Texas in its North American portfolio. This entry represents a market location without a separate count for each building.",
+          "roles": {
+            "Developer": "Vantage Data Centers"
+          }
+        },
+        {
+          "source": "us-vproc0",
+          "summary": "Construction began on Frontier, with initial delivery targeted for the second half of 2026 and expected investment exceeding USD 25 billion.",
+          "roles": {
+            "Developer": "Vantage Data Centers"
+          },
+          "status": "Under construction",
+          "estimate": [
+            "2026-H2",
+            "half-year"
+          ],
+          "power": [
+            1400,
+            "Unspecified",
+            "Planned"
+          ],
+          "investment": [
+            25000000000,
+            "Project lower bound (strict)"
+          ],
+          "event": "Construction update"
+        },
+        {
+          "source": "us-openus1",
+          "summary": "OpenAI identified Shackelford County as a Stargate site with Oracle. This record groups the county announcement with Frontier.",
+          "roles": {
+            "Partner": [
+              "OpenAI",
+              "Oracle"
+            ]
+          },
+          "event": "Project announcement"
+        }
+      ]
+    },
+    "US-VANTAGE-VA-STERLING": {
+      "name": "Vantage Sterling",
+      "location": "US-5175376",
+      "entries": [
+        {
+          "source": "us-vantage",
+          "summary": "Vantage lists Sterling, Virginia in its North American portfolio. This entry represents a market location without a separate count for each building.",
+          "roles": {
+            "Developer": "Vantage Data Centers"
+          }
+        }
+      ]
+    },
+    "US-ABILENE": {
+      "name": "Stargate Abilene",
+      "location": "US-4801000",
+      "entries": [
+        {
+          "source": "us-openus1",
+          "summary": "OpenAI confirmed early workloads at the Abilene campus on Oracle infrastructure. Expansion work continued.",
+          "roles": {
+            "Customer": "OpenAI",
+            "Cloud provider": "Oracle"
+          },
+          "event": "Opening report",
+          "status": "Partially operational"
+        },
+        {
+          "source": "us-tctr0",
+          "summary": "Crusoe reported 1.2 GW for its Abilene development serving Oracle Cloud Infrastructure.",
+          "roles": {
+            "Developer": "Crusoe"
+          },
+          "power": [
+            1200,
+            "Unspecified",
+            "Campus"
+          ]
+        },
+        {
+          "source": "us-crusoe1",
+          "summary": "Crusoe dates the original groundbreaking to June 2024 on land owned by Lancium. The additional adjacent development is outside the original 1.2 GW figure.",
+          "roles": {
+            "Land owner": "Lancium",
+            "Developer": "Crusoe"
+          },
+          "event": "Expansion update"
+        }
+      ]
+    },
+    "US-CHILDRESS": {
+      "name": "Crusoe Childress",
+      "location": "US-4814668",
+      "entries": [
+        {
+          "source": "us-crusoe1",
+          "summary": "Crusoe and Lancium announced plans for a 1 GW campus in Childress.",
+          "roles": {
+            "Developer": [
+              "Crusoe",
+              "Lancium"
+            ]
+          },
+          "status": "Announced",
+          "power": [
+            1000,
+            "Grid capacity",
+            "Planned"
+          ],
+          "event": "Project announcement"
+        }
+      ]
+    },
+    "US-MILAM": {
+      "name": "Stargate Milam County",
+      "location": "US-48331",
+      "entries": [
+        {
+          "source": "us-openus1",
+          "summary": "OpenAI and SoftBank identified Milam County as a Stargate site with SB Energy supplying powered infrastructure.",
+          "roles": {
+            "Partner": [
+              "OpenAI",
+              "SoftBank"
+            ],
+            "Infrastructure partner": "SB Energy"
+          },
+          "event": "Project announcement",
+          "status": "Announced"
+        }
+      ]
+    },
+    "US-DONA-ANA": {
+      "name": "Stargate Doña Ana County",
+      "location": "US-35013",
+      "entries": [
+        {
+          "source": "us-openus1",
+          "summary": "OpenAI named Doña Ana County as a new site in its Oracle development programme.",
+          "roles": {
+            "Partner": "OpenAI",
+            "Developer": "Oracle"
+          },
+          "event": "Project announcement",
+          "status": "Announced"
+        }
+      ]
+    },
+    "US-LORDSTOWN": {
+      "name": "Stargate Lordstown",
+      "location": "US-3944912",
+      "entries": [
+        {
+          "source": "us-openus1",
+          "summary": "OpenAI reported SoftBank had broken ground at Lordstown.",
+          "roles": {
+            "Partner": "OpenAI",
+            "Developer": "SoftBank"
+          },
+          "event": "Project announcement",
+          "status": "Under construction"
+        }
+      ]
+    },
+    "US-AWS-MADISON": {
+      "name": "AWS Madison County development",
+      "location": "US-28089",
+      "entries": [
+        {
+          "source": "us-awsus3",
+          "summary": "AWS plans two complexes across industrial parks in Madison County. The joint USD 10 billion budget covers both.",
+          "roles": {
+            "Developer": "Amazon Web Services"
+          },
+          "investment": [
+            10000000000,
+            "Multiple complexes"
+          ],
+          "event": "Project announcement",
+          "status": "Announced"
+        },
+        {
+          "source": "us-awsus0",
+          "summary": "Amazon confirmed a 2024 groundbreaking in Madison County. The updated USD 25 billion figure applies statewide.",
+          "roles": {
+            "Developer": "Amazon Web Services"
+          },
+          "status": "Under construction",
+          "event": "Construction update"
+        }
+      ]
+    },
+    "US-AWS-WARREN": {
+      "name": "AWS Warren County",
+      "location": "US-28149",
+      "entries": [
+        {
+          "source": "us-awsus1",
+          "summary": "Amazon committed at least USD 3 billion to a planned Warren County campus.",
+          "roles": {
+            "Developer": "Amazon Web Services"
+          },
+          "investment": [
+            3000000000,
+            "Project minimum"
+          ],
+          "status": "Announced",
+          "event": "Project announcement"
+        }
+      ]
+    },
+    "US-AWS-SJC": {
+      "name": "AWS St. Joseph County",
+      "location": "US-18141",
+      "entries": [
+        {
+          "source": "us-awsind0",
+          "summary": "AWS announced a St. Joseph County development with a programme estimate of USD 11 billion.",
+          "roles": {
+            "Developer": "Amazon Web Services"
+          },
+          "status": "Announced",
+          "event": "Project announcement",
+          "investment": [
+            11000000000,
+            "Programme estimate"
+          ]
+        }
+      ]
+    },
+    "US-FAIRWATER": {
+      "name": "Microsoft Fairwater Wisconsin",
+      "location": "US-5554875",
+      "entries": [
+        {
+          "source": "us-msus1",
+          "summary": "Microsoft reported final construction stages at Mount Pleasant and targeted early 2026 service. The initial USD 3.3 billion pledge excludes a second planned investment.",
+          "roles": {
+            "Developer": "Microsoft"
+          },
+          "event": "Construction update",
+          "investment": [
+            3300000000,
+            "Project"
+          ],
+          "status": "Under construction",
+          "estimate": [
+            "2026",
+            "year"
+          ]
+        }
+      ]
+    },
+    "US-LANCASTER": {
+      "name": "CoreWeave Lancaster",
+      "location": "US-4241216",
+      "entries": [
+        {
+          "source": "us-coreus0",
+          "summary": "CoreWeave announced an initial 100 MW facility with a potential expansion to 300 MW. Its equipment commitment is capped at USD 6 billion.",
+          "roles": {
+            "Developer": "CoreWeave"
+          },
+          "event": "Project announcement",
+          "power": [
+            100,
+            "Unspecified",
+            "Initial planned"
+          ],
+          "investment": [
+            6000000000,
+            "Equipment ceiling"
+          ],
+          "status": "Announced"
+        },
+        {
+          "source": "us-gctr0",
+          "summary": "Turner identified its joint venture with Wohlsen for construction of the Lancaster data centre.",
+          "roles": {
+            "Joint venture contractor": [
+              "Turner Construction Company",
+              "Wohlsen Construction"
+            ]
+          },
+          "event": "Contractor appointment"
+        }
+      ]
+    },
+    "US-CH5": {
+      "name": "Equinix CH5",
+      "location": "US-1723256",
+      "entries": [
+        {
+          "source": "us-eqxus0",
+          "summary": "Equinix confirmed the CH5 opening in Elk Grove Village with an initial investment of USD 215 million.",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "status": "Operational",
+          "event": "Opening announcement",
+          "investment": [
+            215000000,
+            "Project"
+          ]
+        }
+      ]
+    },
+    "US-INFOMART": {
+      "name": "Equinix Dallas Infomart expansion",
+      "location": "US-4819000",
+      "entries": [
+        {
+          "source": "us-eqxus1",
+          "summary": "Equinix announced a new USD 142 million facility at its Dallas Infomart campus.",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "status": "Operational",
+          "event": "Opening announcement",
+          "investment": [
+            142000000,
+            "Project"
+          ]
+        }
+      ]
+    },
+    "US-NY6": {
+      "name": "Equinix NY6",
+      "location": "US-3466570",
+      "entries": [
+        {
+          "source": "us-eqxus2",
+          "summary": "Equinix opened NY6 in Secaucus, New Jersey, to serve the New York metro area.",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "status": "Operational",
+          "event": "Opening announcement"
+        }
+      ]
+    }
+  }
+}

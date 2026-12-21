@@ -24,7 +24,7 @@ def api(tmp_path_factory):
 
 
 def test_search_and_reseed(api):
-    assert api.get("/projects").json()["total"] == 82
+    assert api.get("/projects").json()["total"] == 177
     result = api.get("/projects?region=Ontario&q=Equinix&limit=2").json()
     assert result["total"] == 6 and len(result["items"]) == 2
     assert api.get("/projects?limit=101").status_code == 422
@@ -42,7 +42,7 @@ def test_knowledge(api):
 
 
 def test_evidence(api):
-    for project in api.get("/projects?limit=100").json()["items"]:
+    for project in api.get("/explore").json()["markers"]:
         rows = api.get("/projects/" + project["id"]).json()["history"]
         assert rows and all(r["url"].startswith("https://") and r["summary"] for r in rows)
 
@@ -88,7 +88,7 @@ def test_viewport(api):
 
 def test_reports(api):
     reports = api.get("/reports?as_of=2025-02-27").json()
-    assert {r["project"] for r in reports if r["scope"] == "Project"} == {"QC24", "OVH-CAM"}
+    assert {r["project"] for r in reports if r["scope"] == "Project"} == {"QC24", "OVH-CAM", "US-INFOMART"}
     assert not any(r["id"] == "CAL-3-caltenant" for r in reports)
     assert api.get("/projects/QC24").json()["history"][0]["basis"] == "IT load"
 
@@ -153,11 +153,11 @@ def test_reviewed_merge(api, monkeypatch):
     profile=api.get("/projects/mirror").json()
     assert profile["id"]=="TR2"
     assert next(h for h in profile["history"] if h["id"]=="mirror-fact")["companies"][0]["name"]=="Symtech"
-    assert api.get("/projects").json()["total"]==82
+    assert api.get("/projects").json()["total"]==177
 
 
 def test_explorer_scope(api):
-    assert api.get("/explore").json()["total"]==82
+    assert api.get("/explore?country=CA").json()["total"]==82
     assert api.get("/explore?q=EllisDon").json()["total"]==4
     assert api.get("/explore?q=EllisDon&as_of=2022-01-01").json()["total"]==0
     assert api.get("/explore?region=Ontario&company=EllisDon").json()["total"]==2
@@ -199,7 +199,7 @@ def test_reviewed_locations(api):
 
 
 def test_canadian_expansion(api):
-    rows = api.get("/explore").json()["items"]
+    rows = api.get("/explore?country=CA").json()["items"]
     assert len({p["region"] for p in rows}) == 8
     assert all(-141 < p["longitude"] < -52 and 41 < p["latitude"] < 84 for p in rows)
     assert api.get("/projects/META-STU?as_of=2026-07-07").status_code == 404
@@ -229,3 +229,23 @@ def test_vancouver_sites_and_historical_scope(api):
     assert early["history"][0]["basis"] == "Utility supply"
     assert georgia["last_reported_status"] == "Announced"
     assert not georgia["investments"]
+
+
+def test_us_country_scope(api):
+    for endpoint in ("/projects", "/explore"):
+        assert api.get(endpoint, params={"country":"US"}).json()["total"] == 95
+        assert api.get(endpoint, params={"country":"CA"}).json()["total"] == 82
+        assert api.get(endpoint, params={"country":"US","region":"Ontario"}).json()["total"] == 0
+        assert api.get(endpoint, params={"q":"USA"}).json()["total"] == 95
+    both = api.get("/explore?financial=true").json()
+    assert len(both["markers"]) == both["total"] == 177
+    assert set(both["finance"]) == {"CAD","USD"}
+    assert float(both["finance"]["USD"]["latest"]) == 6057000000
+    us = api.get("/explore?country=US&financial=true").json()
+    assert len(us["regions"]) == 31 and "Ontario" not in us["regions"]
+    assert set(us["finance"]) == {"USD"}
+    assert all(p["country"] == "US" and -125 < p["longitude"] < -66
+               and 24 < p["latitude"] < 50 for p in us["items"])
+    assert api.get("/projects/US-NY6").json()["region"] == "New Jersey"
+    assert api.get("/projects/US-LANCASTER?as_of=2025-07-14").status_code == 404
+    assert api.get("/projects/US-LANCASTER?as_of=2025-07-15").json()["country"] == "US"

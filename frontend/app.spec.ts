@@ -16,7 +16,7 @@ test("map search, evidence and theme", async ({ page }) => {
 
 test("historical graph, chart, follows and review gate", async ({ page }) => {
   test.setTimeout(60000);
-  await page.goto("/?date=2026-12-20");
+  await page.goto("/?country=CA&date=2026-12-20");
   await page.getByText("Equinix KA1", { exact: true }).first().click();
   await page.getByText("Follow development", { exact: true }).click();
   await page.getByTitle("Close", { exact: true }).click();
@@ -41,14 +41,14 @@ test("historical graph, chart, follows and review gate", async ({ page }) => {
 
 test("mobile list and profile", async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto("/?view=Developments");
+  await page.goto("/?country=CA&view=Developments");
   await page.locator(".row").first().click();
   await expect(page.locator(".profile h1")).toBeVisible();
   await page.screenshot({ path: "test-results/mobile.png" });
 });
 
 test("research tabs and date-scoped investment", async ({ page }) => {
-  await page.goto("/?view=Overview&date=2026-12-20");
+  await page.goto("/?country=CA&view=Overview&date=2026-12-20");
   await expect(page.locator("article")).toContainText("82");
   await page.getByRole("button", { name: "Investment", exact: true }).click();
   await expect(page.locator("article")).toContainText("500,000,000");
@@ -71,7 +71,7 @@ test("research tabs and date-scoped investment", async ({ page }) => {
 test("commitments exclude undisclosed values and honour dates", async ({
   page,
 }) => {
-  await page.goto("/?view=Analytics&date=2026-12-20");
+  await page.goto("/?country=CA&view=Analytics&date=2026-12-20");
   await expect(page.locator(".finance")).toContainText("645,000,000", {
     timeout: 15000,
   });
@@ -82,7 +82,7 @@ test("commitments exclude undisclosed values and honour dates", async ({
 });
 
 test("contractor coverage and unknowns are distinct", async ({ page }) => {
-  await page.goto("/?view=Management&date=2026-12-20");
+  await page.goto("/?country=CA&view=Management&date=2026-12-20");
   const management = page.locator("article");
   await expect(management).toContainText("Contractor evidence · 14 of 82");
   await expect(management).toContainText(
@@ -101,7 +101,7 @@ test("tray persistence, Toronto drill-down and shared addresses", async ({
   page,
 }) => {
   test.setTimeout(60000);
-  await page.goto("/?date=2026-12-20");
+  await page.goto("/?country=CA&date=2026-12-20");
   await page.getByTitle("Hide navigation").click();
   await page.getByTitle("Hide results").click();
   await page.reload();
@@ -141,7 +141,7 @@ test("zooming out stays in the Canada and US region", async ({ page }) => {
   await page.route("https://tiles.openfreemap.org/**", (route) =>
     route.abort(),
   );
-  await page.goto("/?date=2026-12-20");
+  await page.goto("/?country=CA&date=2026-12-20");
   const group = page.locator('.pin[data-projects~="TOR1"]');
   await expect(group).toHaveAttribute("data-caption", "Toronto");
   const zoomOut = page.locator(".maplibregl-ctrl-zoom-out");
@@ -170,7 +170,7 @@ test("compact overview keeps both eastern city labels clear of adjacent pins", a
   await page.route("https://tiles.openfreemap.org/**", (route) =>
     route.abort(),
   );
-  await page.goto("/?date=2026-12-20");
+  await page.goto("/?country=CA&date=2026-12-20");
   await page.getByTitle("Hide results").click();
   await page.mouse.move(0, 0);
   await expect(page.locator(".warning")).toBeVisible();
@@ -202,7 +202,7 @@ test("regional drill-down labels every visible site and cluster across markets",
 }) => {
   test.setTimeout(60000);
   await page.setViewportSize({ width: 885, height: 589 });
-  await page.goto("/?date=2026-12-20");
+  await page.goto("/?country=CA&date=2026-12-20");
   await page.getByTitle("Hide results").click();
   for (const [id, style] of [
     ["MTL1", "positron"],
@@ -255,4 +255,31 @@ test("regional drill-down labels every visible site and cluster across markets",
     await page.getByTitle("Fit Canada").click();
     await expect(page.locator(".pin.local-label")).toHaveCount(0);
   }
+});
+
+test("country selection, state scope and US profile", async ({page}) => {
+  await page.goto("/?date=2026-12-20");
+  const count = page.locator(".directory h2 span");
+  await expect(count).toHaveText("177");
+  await page.getByRole("group", {name:"Country"}).getByText("United States").click();
+  await expect(count).toHaveText("95");
+  await expect(page).toHaveURL(/country=US/);
+  await expect(page.getByTitle("Fit United States")).toBeVisible();
+  const state = page.getByLabel("State or province");
+  await expect(state).toContainText("Texas");
+  await expect(state).not.toContainText("Ontario");
+  await expect(page.locator(".pin").first()).toBeVisible();
+  await page.screenshot({path:"test-results/us.png"});
+  await state.selectOption("New Jersey");
+  await page.locator(".directory .row").filter({hasText:"Equinix NY6"}).click();
+  await expect(page.locator(".profile")).toContainText("United States");
+});
+
+test("analytics separates US dollars from Canadian dollars", async ({page}) => {
+  await page.goto("/?view=Analytics&date=2026-12-20");
+  const panel = page.locator(".finance");
+  await expect(panel).toContainText("645,000,000", {timeout:15000});
+  await page.getByLabel("Commitment currency").selectOption("USD");
+  await expect(panel).toContainText("6,057,000,000");
+  await expect(panel).not.toContainText("645,000,000");
 });

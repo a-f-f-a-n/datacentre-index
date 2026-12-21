@@ -106,6 +106,7 @@ function App() {
     return () => clearTimeout(timer);
   }, [playing, loading, date, speed]);
   const [q, search] = useState(params.get("q") || ""),
+    [country, setCountry] = useState(params.get("country") || ""),
     [region, filter] = useState(params.get("region") || ""),
     [status, setStatus] = useState(params.get("status") || "");
   const [light, toggle] = useState(localStorage.theme === "light"),
@@ -145,7 +146,7 @@ function App() {
   const box = viewport && view === "Map" ? bounds : "";
   useEffect(
     () => turn(0),
-    [date, q, company, region, status, sort, exclude, actual, box],
+    [date, q, company, country, region, status, sort, exclude, actual, box],
   );
   const select = useCallback((p: Project) => {
     location.hash = p.id;
@@ -163,6 +164,7 @@ function App() {
         new URLSearchParams({
           date,
           q,
+          country,
           region,
           status,
           view,
@@ -173,7 +175,7 @@ function App() {
         location.hash,
     );
     localStorage.theme = light ? "light" : "dark";
-  }, [date, q, region, status, view, light, company, exclude, actual]);
+  }, [date, q, country, region, status, view, light, company, exclude, actual]);
   useEffect(() => {
     const controller = new AbortController();
     const query = new URLSearchParams({
@@ -181,6 +183,7 @@ function App() {
       as_of: date,
       q: q.trim(),
       company,
+      country,
       region,
       status,
       sort,
@@ -230,6 +233,7 @@ function App() {
     date,
     q,
     company,
+    country,
     region,
     status,
     sort,
@@ -299,7 +303,7 @@ function App() {
           <div>
             <b>{p.name}</b>
             <small>
-              {place(p)} · {p.region}
+              {place(p)} · {p.region} · {p.country}
             </small>
           </div>
           <small>{p.last_reported_status}</small>
@@ -379,6 +383,8 @@ function App() {
             <div className="filters">
               <button
                 onClick={() => {
+                  setCountry("");
+                  restrict(false);
                   filter("");
                   setStatus("");
                   search("");
@@ -388,12 +394,21 @@ function App() {
               >
                 Reset
               </button>
+              <div className="countries" role="group" aria-label="Country">
+                {[["","All"],["CA","Canada"],["US","United States"]].map(([value,label])=>(
+                  <button key={value} aria-pressed={country===value} onClick={()=>{
+                    if(value===country)return;
+                    setCountry(value);filter("");pick("");omit(false);restrict(false);turn(0);
+                    if(code)location.hash="";
+                  }}>{label}</button>
+                ))}
+              </div>
               <select
-                aria-label="Province"
+                aria-label="State or province"
                 value={region}
                 onChange={(e) => filter(e.target.value)}
               >
-                <option value="">All provinces</option>
+                <option value="">{country==="US"?"All states":country==="CA"?"All provinces":"State / province"}</option>
                 {(snapshot?.regions || []).map((r) => (
                   <option key={r}>{r}</option>
                 ))}
@@ -444,7 +459,7 @@ function App() {
                   onChange={(e) => order(e.target.value as typeof sort)}
                 >
                   <option value="name">Project name</option>
-                  <option value="region">Province</option>
+                  <option value="region">State / province</option>
                   <option value="last_reported_status">Status</option>
                 </select>
                 <button
@@ -524,7 +539,7 @@ function App() {
             ) : view === "Relationships" ? (
               <Graph rows={results} edges={edges} select={select} />
             ) : view === "Map" ? (
-              <Atlas
+              <Atlas key={country} country={country}
                 bounds={setBounds}
                 zoomTo={onZoom}
                 drill={() => restrict(true)}
@@ -567,7 +582,7 @@ function App() {
                         <ExternalLink />
                       </a>
                     )}
-                    {place(detail)} · {detail.region}
+                    {place(detail)} · {detail.region} · {detail.country}
                     <small>{detail.accuracy}</small>
                   </div>
                 </div>

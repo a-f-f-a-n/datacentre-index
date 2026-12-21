@@ -7,7 +7,7 @@ import sqlalchemy as sa
 from fastapi import FastAPI, Depends, HTTPException, Query
 from sqlalchemy.orm import Session
 from app.db import session
-from app.current import projects as p, locations as loc, claims as c, links, sources, partners, events, statuses, capacity
+from app.current import regions, projects as p, locations as loc, claims as c, links, sources, partners, events, statuses, capacity
 
 app = FastAPI(title="Datacentre Index", version="0.1")
 app.include_router(router)
@@ -32,13 +32,13 @@ def catalogue(as_of: date, actual: bool = False, cursor: bool = False):
     permitted = sa.select(1).select_from(verified).where(c.c.project == p.c.id, cutoff)
     if cursor:
         permitted = permitted.offset(0)  # Keep PostgreSQL on indexed per-project probes for small pages.
-    return sa.select(p.c.id, p.c.name, loc.c.region, loc.c.metro, loc.c.city, loc.c.accuracy, loc.c.latitude, loc.c.longitude,
-                     latest.scalar_subquery().label("last_reported_status")).select_from(p.join(loc)).where(
+    return sa.select(p.c.id, p.c.name, regions.c.country, loc.c.region, loc.c.metro, loc.c.city, loc.c.accuracy, loc.c.latitude, loc.c.longitude,
+                     latest.scalar_subquery().label("last_reported_status")).select_from(p.join(loc).join(regions)).where(
         sa.exists(permitted))
 
 
 @app.get("/projects")
-def listing(q: str = "", region: str | None = None, as_of: date = date.max,
+def listing(country: str = "", q: str = "", region: str | None = None, as_of: date = date.max,
             after: str | None = None, actual: bool = False, bbox: str | None = None, limit: int = Query(25, ge=1, le=100), offset: int = Query(0, ge=0),
             db: Session = Depends(session)):
     stmt = catalogue(as_of, actual, after is not None)
@@ -56,15 +56,18 @@ def listing(q: str = "", region: str | None = None, as_of: date = date.max,
         inside = [key for key, area in areas.items()
                   if west <= area["longitude"] <= east and south <= area["latitude"] <= north]
         stmt = stmt.where(sa.or_(sa.and_(p.c.id.not_in(list(areas)), base), p.c.id.in_(inside)))
+    if country:
+        stmt = stmt.where(regions.c.country == country)
     if region:
         stmt = stmt.where(loc.c.region == region)
     if q.strip():
         term = q.strip()
+        match_country = {"united states":"US","usa":"US","canada":"CA"}.get(term.casefold())
         matches = sa.select(c.c.project).select_from(verified.join(partners)).where(
             visible(as_of), partners.c.company.icontains(term, autoescape=True))
         near = [key for key, area in areas.items()
                 if term.casefold() in (area.get("street", "") + " " + area["city"]).casefold()]
-        stmt = stmt.where(sa.or_(p.c.id.in_(near), p.c.id.in_(matches), *[
+        stmt = stmt.where(sa.or_(regions.c.country == match_country, p.c.id.in_(near), p.c.id.in_(matches), *[
             col.icontains(term, autoescape=True) for col in (p.c.name, loc.c.region, loc.c.city, loc.c.metro)]))
     if after is not None:
         page = db.execute(stmt.where(p.c.id > after).order_by(p.c.id).limit(limit+1)).mappings().all()

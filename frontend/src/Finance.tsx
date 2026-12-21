@@ -19,10 +19,10 @@ export default function Finance({rows,reports,totals}:{rows:Project[],reports:Re
   const first=history.at(-1)!,last=history[0]
   return [{...p,original:first.amount!,firstSource:first.url,latest:last.amount!,url:last.url,change:Number(last.amount)-Number(first.amount),date:last.known_by}]
  })
- const csv=[['ID','Province','Currency','First','Latest','Change','Known by','Source'],...items.map(p=>[p.id,p.region,currency,p.original,p.latest,p.change,p.date,p.url])]
+ const csv=[['ID','State / province','Currency','First','Latest','Change','Known by','Source'],...items.map(p=>[p.id,p.region,currency,p.original,p.latest,p.change,p.date,p.url])]
  .map(row=>row.map(x=>'"'+String(x).replaceAll('"','""')+'"').join(',')).join('\r\n')
  return <details open className="finance"><summary>Project commitments · {currency}</summary>
- {currencies.length>1&&<select value={currency} onChange={e=>set(e.target.value)}>{currencies.map(c=><option key={c}>{c}</option>)}</select>}
+ {currencies.length>1&&<select aria-label="Commitment currency" value={currency} onChange={e=>set(e.target.value)}>{currencies.map(c=><option key={c}>{c}</option>)}</select>}
  {!stats?<small>No comparable disclosures</small>:<>
  <small>All pages · {stats.count} of {stats.matched} filtered projects with comparable disclosures · {stats.revised} revised</small>
  <small>{stats.matched-stats.count-stats.conflicts.length} without comparable figures · {stats.other_scope} with other scopes or bounds</small>
@@ -30,7 +30,7 @@ export default function Finance({rows,reports,totals}:{rows:Project[],reports:Re
  {stats.count>0&&<>
  <div className="metrics">{Object.entries({'Latest total':stats.latest,'First disclosed total':stats.first,'Net revisions':stats.change,'Median':stats.median}).map(([key,value])=><div key={key}><small>{key}</small><b>{format(value)}</b></div>)}</div>
  <h2>Share of disclosed commitments</h2>
- <select aria-label="Financial breakdown" value={dimension} onChange={e=>group(e.target.value)}>{Object.keys(stats.groups).map(k=><option key={k}>{k}</option>)}</select>
+ <select aria-label="Financial breakdown" value={dimension} onChange={e=>group(e.target.value)}>{Object.keys(stats.groups).map(k=><option key={k} value={k}>{k==="Province"?"State / province":k}</option>)}</select>
  {Object.entries(stats.groups[dimension]||{}).map(([name,r])=><div key={name}><small>{name} · {r.count} projects · {format(r.amount)} {Number(stats.latest)?' · '+(100*Number(r.amount)/Number(stats.latest)).toFixed(1)+'%':''}</small><progress value={Number(r.amount)} max={Number(stats.latest)||1}/></div>)}
  <a download="financial-groups.csv" href={'data:text/csv;charset=utf-8,'+encodeURIComponent([[dimension,'Currency','Projects','Latest total'],...Object.entries(stats.groups[dimension]||{}).map(([k,v])=>[k,currency,v.count,v.amount])].map(row=>row.join(',')).join('\n'))}>Export full breakdown</a></>}</>}
  <h2>Current page · evidence</h2>
