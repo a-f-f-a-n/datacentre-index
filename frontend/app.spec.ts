@@ -290,3 +290,20 @@ test("analytics and company portfolios include later pages",async({page})=>{
   await page.getByRole("button",{name:"Companies",exact:true}).click();
   await expect(page.locator("article")).toContainText("Flexential · 42 projects");
 });
+
+test("keyboard resize, approximate search and profile focus",async({page})=>{
+  await page.goto("/?date=2026-12-20&view=Developments");
+  const bar=page.getByRole("separator",{name:"Results width"});
+  await bar.press("ArrowRight");
+  await page.reload();
+  await expect(bar).toHaveAttribute("aria-valuenow","332");
+  await page.keyboard.press("/");
+  await expect(page.getByLabel("Global search")).toBeFocused();
+  await page.keyboard.type("Equniix");
+  await expect(page.getByText("Showing similar spellings")).toBeVisible();
+  const row=page.locator(".directory .row").first();
+  await row.press("Enter");
+  await expect(page.locator(".profile")).toBeFocused();
+  await page.keyboard.press("Escape");
+  await expect(row).toBeFocused();
+});

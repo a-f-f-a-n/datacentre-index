@@ -127,3 +127,6 @@ Drag a desktop divider or use arrow keys. Double-click restores defaults. List d
 
 ## Phase 26 — Index search terms and combine catalogue filters
 Search folds accents and suggests single-edit matches for alphabetic queries when exact results are empty. Combine regions, companies, reported MW, project currency and amount, and evidence dates. Saved map views include camera coordinates.
+
+## Phase 27 — Improve mobile controls and keyboard navigation
+Wider touch controls, focus indicators, profile focus restoration, accessible navigation and reduced CSS motion. Keyboard tests cover resizing, search and returning to the list.

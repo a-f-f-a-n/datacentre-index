@@ -135,7 +135,7 @@ function App() {
         if (location.hash) location.hash = "";
         else show(false);
       }
-      if (e.key === "/" && !(e.target instanceof HTMLInputElement)) {
+      if (e.key === "/" && !e.ctrlKey && !e.metaKey && !(e.target instanceof HTMLElement && e.target.closest("input,textarea,select,[contenteditable]"))) {
         e.preventDefault();
         document.querySelector<HTMLInputElement>("header input")?.focus();
       }
@@ -146,6 +146,18 @@ function App() {
   const [view, open] = useState(params.get("view") || "Map");
   const [code, choose] = useState(location.hash.slice(1)),
     [detail, setDetail] = useState<Detail>();
+  const profile=useRef<HTMLElement>(null);
+  const opener=useRef<HTMLElement|null>(null);
+  useEffect(()=>{
+    if(code){
+      if(!opener.current && document.activeElement instanceof HTMLElement)opener.current=document.activeElement;
+      profile.current?.focus({preventScroll:true});
+    }else if(opener.current){
+      const target=opener.current.isConnected?opener.current:document.querySelector<HTMLElement>("header input");
+      target?.focus({preventScroll:true});
+      opener.current=null;
+    }
+  },[code]);
   const camera=useRef(params.get("camera")||"");
   const mapReady = useRef(false);
   const onZoom = useCallback((value: number) => {
@@ -394,10 +406,10 @@ function App() {
           />
         )}
         {side && (
-          <aside className="directory">
+          <aside aria-label="Development results" className="directory">
             <h2>
-              Developments <span>{total}</span>
-              <button title="Close results" onClick={() => show(false)}>
+              Developments <span aria-live="polite" aria-atomic="true">{total}</span>
+              <button aria-label="Close results" title="Close results" onClick={() => show(false)}>
                 <X />
               </button>
             </h2>
@@ -606,10 +618,10 @@ function App() {
         </article>
         {code && <Divider panel="profile" />}
         {code && (
-          <aside className="profile">
+          <aside aria-label="Development profile" tabIndex={-1} ref={profile} className="profile">
             <h2>
               Development · {code}
-              <button title="Close" onClick={() => (location.hash = "")}>
+              <button aria-label="Close" title="Close" onClick={() => (location.hash = "")}>
                 <X />
               </button>
             </h2>
@@ -695,6 +707,7 @@ function App() {
           <option value="true">Event date first</option>
         </select>
         <input
+          aria-label="Catalogue date"
           type="date"
           max={today}
           value={date}

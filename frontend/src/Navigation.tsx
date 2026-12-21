@@ -42,10 +42,11 @@ export function Navigation({
     Management: Database,
   };
   return (
-    <nav className={compact ? "compact" : ""}>
+    <nav aria-label="Workspace" className={compact ? "compact" : ""}>
       {Object.entries(items).map(([name, Icon]) => (
         <button
           key={name}
+          aria-current={view===name?"page":undefined}
           aria-label={name}
           title={name}
           className={view === name ? "active" : ""}
