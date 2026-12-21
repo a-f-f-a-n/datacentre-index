@@ -1201,3 +1201,19 @@ main[data-density="compact"] .row {
 }
 
 .atlas.moving .pin[data-caption]::before,.atlas.moving .leader{visibility:hidden}
+
+.maptools button[aria-pressed=true] {background:#245ab4;color:white}
+.status-key summary {cursor:pointer;padding:7px;background:var(--panel);border:1px solid var(--line-strong);font-size:12px}
+.status-key > div {position:absolute;right:0;top:38px;background:var(--panel);border:1px solid var(--line-strong);padding:10px;max-height:44vh;overflow:auto}
+.status-key div div {display:flex;align-items:center;gap:8px;font-size:12px;padding:4px;white-space:nowrap}
+.status-key i {width:10px;height:10px;border-radius:50%;outline:1px solid #fff8}
+.status-key b {margin-left:auto}
+.pin[data-status] span {white-space:normal;width:max-content;max-width:min(230px,55vw);line-height:1.4}
+
+.maptools .status-key {margin:0;padding:0;border:none}
+.maptools .status-key summary {margin:0;height:32px;box-sizing:border-box}
+@media(max-width:480px){
+  .maptools {gap:3px;left:5px}
+  .maptools button,.maptools label {padding:0 5px}
+  .maptools label svg {display:none}
+}

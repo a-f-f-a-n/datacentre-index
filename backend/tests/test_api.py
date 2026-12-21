@@ -457,3 +457,15 @@ def test_area_references(api):
     assert areas["US-DLR-ACC4"]["accuracy"] == "ZIP area reference"
     assert api.get("/explore?q=44480%20Hastings").json()["total"] >= 1
     assert fingerprint("Data Centre Inc", "company") == fingerprint("Data Center", "company")
+
+
+@pytest.mark.parametrize("size",[662,3500])
+def test_cluster_status_totals(size):
+    from app.explore import bins
+    rows = [dict(name="Test", metro="City", id=str(i), longitude=-123+i/100,
+                 latitude=46, last_reported_status="Operational" if i%2 else "Unknown")
+            for i in range(size)]
+    pins = bins(rows, 15)
+    assert len(pins)<=320
+    assert all(sum(p["status_counts"].values()) == p["weight"] for p in pins)
+    assert sum(p["status_counts"]["Operational"] for p in pins)==size//2

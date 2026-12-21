@@ -89,7 +89,8 @@ def bins(rows, zoom):
         for members in sites.values():
             metros = Counter(r["metro"] for r in members)
             anchor = min(members,key=lambda r:(-metros[r["metro"]],r["id"]))
-            pin = dict(anchor, weight=len(members))
+            pin = dict(anchor, weight=len(members), status_counts=Counter(
+                r.get("last_reported_status") or "Unknown" for r in members))
             if len(members)>1:
                 xs,ys=zip(*[(r["longitude"],r["latitude"]) for r in members])
                 pin["extent"]=[min(xs),min(ys),max(xs),max(ys)]
@@ -107,22 +108,23 @@ def bins(rows, zoom):
             continue
         cell = (floor(x/width),floor(y/width))
         if cell not in groups:
-            groups[cell] = dict(row,weight=1,extent=[x,y,x,y])
+            groups[cell] = dict(row,weight=1,extent=[x,y,x,y],status_counts=Counter([row.get("last_reported_status") or "Unknown"]))
         else:
-            merge_cell(groups[cell], 1, (x,y,x,y))
+            merge_cell(groups[cell], 1, (x,y,x,y), [row.get("last_reported_status") or "Unknown"])
     while len(groups)>320:
         parents = {}
         for (x,y),marker in groups.items():
             key = (x//2,y//2)
             if key in parents:
-                merge_cell(parents[key],marker["weight"],marker["extent"])
+                merge_cell(parents[key],marker["weight"],marker["extent"],marker["status_counts"])
             else:
                 parents[key] = marker
         groups = parents
     return list(groups.values())
 
 
-def merge_cell(marker, weight, extent):
+def merge_cell(marker, weight, extent, counts):
+    marker["status_counts"].update(counts)
     marker["weight"] += weight
     a,b,c,d = marker["extent"]
     x,y,u,v = extent

@@ -403,3 +403,18 @@ test("combined overview names weighted clusters without external tiles",async({p
     })).toEqual([]);
   }
 });
+
+test("status map preserves mixed groups and the layer preference",async({page})=>{
+  await page.setViewportSize({width:885,height:589});
+  await page.goto("/");
+  await page.getByTitle("Color by status").click();
+  await expect(page.locator('.pin[data-status="Mixed"]').first()).toHaveAttribute("aria-label",/Unknown/);
+  await page.locator(".status-key summary").click();
+  await expect(page.locator(".status-key")).toContainText("Operational");
+  await page.waitForTimeout(900);
+  await page.screenshot({path:"test-results/status.png"});
+  await page.reload();
+  await expect(page.getByTitle("Color by status")).toHaveAttribute("aria-pressed","true");
+  await page.getByTitle("Color by status").click();
+  await expect(page.locator(".pin[data-status]")).toHaveCount(0);
+});

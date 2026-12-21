@@ -211,7 +211,7 @@ function labelMarkers(m: Map, markers: Marker[]) {
           cy > height - 16 ||
           (cx + w > width - 48 && cy > height - 52) ||
           (cx - w < 345 && cy > height - 71 && warning) ||
-          (cx - w < 160 && cy < 53) ||
+          (cx - w < 280 && cy < 53) ||
           (cx + w > width - 48 && cy < 120) ||
           pins.some(
             (p) => Math.abs(p.x - cx) < w + 11 && Math.abs(p.y - cy) < 21,
@@ -251,6 +251,20 @@ function labelMarkers(m: Map, markers: Marker[]) {
     used.push(slot);
   }
 }
+const colors: Record<string,string> = {
+  Operational:"#007452","Partially operational":"#006977",Completed:"#245ab4",
+  "Under construction":"#a34608","In development":"#79409c",
+  Announced:"#a62460",Proposed:"#806404",Unknown:"#586577",Mixed:"#172238",
+};
+function breakdown(items:Project[]){
+  const totals:Record<string,number>={};
+  for(const p of items){
+    const counts=p.status_counts ?? {[p.last_reported_status || "Unknown"]:p.weight || 1};
+    for(const [status,n] of Object.entries(counts)) totals[status]=(totals[status]||0)+n;
+  }
+  return Object.entries(totals).sort((a,b)=>b[1]-a[1]);
+}
+
 function groups(m: Map, rows: Project[]) {
   const clusters: { pos: Position; items: Project[]; box: LngLatBounds }[] = [];
   const zoom = m.getZoom();
@@ -311,6 +325,7 @@ export function Atlas({
   const activeExtent=useRef(extent);
   const container = useRef<HTMLDivElement>(null),
     map = useRef<Map | null>(null);
+  const [colored,color]=useState(()=>readString("status-layer")==="on");
   const storedStyle = readString("basemap");
   const hasStoredStyle = BASEMAPS.includes(storedStyle);
   const manualStyle = useRef(hasStoredStyle);
@@ -499,10 +514,18 @@ export function Atlas({
         el.style.minWidth = count > 99 ? "29px" : "";
         el.textContent = count === 1 ? "" : String(count);
         const city = groupName(items);
+        const parts=colored ? breakdown(items) : [];
+        if(colored){
+          const kind=parts.length===1?parts[0][0]:"Mixed";
+          el.dataset.status=kind;
+          el.style.backgroundColor=colors[kind] || colors.Unknown;
+          el.style.color="white";
+        }
         const summary =
           city +
           " · " +
-          (count === 1 ? items[0].name : count + " developments");
+          (count === 1 ? items[0].name : count + " developments") +
+          (colored ? " | "+parts.map(([s,n])=>s+" "+n).join(", ") : "");
         const aggregate = items.some(p => (p.weight || 1)>1 && !p.members);
         const members=items.flatMap(p=>p.members || [{id:p.id,name:p.name,address:p.street || place(p)}]);
         const tooltip = document.createElement("span");
@@ -587,7 +610,7 @@ export function Atlas({
       markers.forEach((marker) => marker.remove());
       popup.remove();
     };
-  }, [rows, select, selected?.id]);
+  }, [rows, select, selected?.id, colored]);
   return (
     <>
       <div
@@ -619,6 +642,15 @@ export function Atlas({
             <option value="dark">Dark</option>
           </select>
         </label>
+        <button aria-pressed={colored} title="Color by status" onClick={()=>{
+          writeString("status-layer",colored?"off":"on");
+          color(!colored);
+        }}>Status</button>
+        {colored && <details className="status-key"><summary>Key</summary>
+          <div>{breakdown(rows).map(([s,n])=><div key={s}>
+            <i style={{background:colors[s]}}/>{s}<b>{n}</b>
+          </div>)}<div><i style={{background:colors.Mixed}}/>Mixed cluster</div></div>
+        </details>}
       </div>
       {failed && (
         <small className="warning">
