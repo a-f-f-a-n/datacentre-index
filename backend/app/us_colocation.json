@@ -1,0 +1,2101 @@
+{
+  "sources": {
+    "usa-fx": {
+      "url": "https://www.flexential.com/data-centers",
+      "publisher": "Flexential",
+      "title": "Colocation directory",
+      "kind": "Operator directory"
+    },
+    "usa-cs": {
+      "url": "https://www.coresite.com/data-centers/locations",
+      "publisher": "CoreSite",
+      "title": "US data centre directory",
+      "kind": "Operator directory"
+    },
+    "usa-cx": {
+      "url": "https://cologix.com/data-centers/",
+      "publisher": "Cologix",
+      "title": "Facility directory",
+      "kind": "Operator directory"
+    },
+    "usa-cx20": {
+      "url": "https://cologix.com/data-centers/dallas/dal3/",
+      "publisher": "Cologix",
+      "title": "DAL3 facility profile",
+      "kind": "Operator directory"
+    },
+    "usa-cx30": {
+      "url": "https://cologix.com/data-centers/minneapolis/min1/",
+      "publisher": "Cologix",
+      "title": "MIN1 facility profile",
+      "kind": "Operator directory"
+    },
+    "usa-cx32": {
+      "url": "https://cologix.com/data-centers/minneapolis/min3/",
+      "publisher": "Cologix",
+      "title": "MIN3 facility profile",
+      "kind": "Operator directory"
+    },
+    "usa-cx34": {
+      "url": "https://cologix.com/data-centers/minneapolis/min5/",
+      "publisher": "Cologix",
+      "title": "MIN5 capacity disclosures",
+      "kind": "Operator directory"
+    },
+    "usa-lak": {
+      "url": "https://cologix.com/data-centers/lakeland/lak1/",
+      "publisher": "Cologix",
+      "title": "LAK1 facility profile",
+      "kind": "Operator directory"
+    },
+    "usa-metagc": {
+      "url": "https://datacenters.atmeta.com/2021/12/meta-announces-new-expansion-to-altoona-campus-new-hardhat-in-hand-graduates/",
+      "publisher": "Meta",
+      "title": "Altoona campus expansion",
+      "kind": "Announcement",
+      "published": "2021-12-14"
+    },
+    "usa-beaver": {
+      "url": "https://datacenters.atmeta.com/2025/11/hello-beaver-dam/",
+      "publisher": "Meta",
+      "title": "Hello, Beaver Dam!",
+      "kind": "Announcement",
+      "published": "2025-11-12"
+    },
+    "usa-fort": {
+      "url": "https://fortisconstruction.com/project/meta-prineville-campus/",
+      "publisher": "Fortis Construction",
+      "title": "Prineville campus project",
+      "kind": "Contractor portfolio"
+    },
+    "usa-jd": {
+      "url": "https://jedunn.com/projects/meta-temple-data-center/",
+      "publisher": "JE Dunn Construction",
+      "title": "Temple campus project",
+      "kind": "Contractor portfolio"
+    },
+    "usa-dp": {
+      "url": "https://www.databank.com/resources/press-releases/databank-secures-2-0b-of-construction-financing-for-first-three-data-centers-on-new-south-dallas-campus/",
+      "publisher": "DataBank",
+      "title": "Red Oak construction financing",
+      "kind": "Announcement",
+      "published": "2026-04-21"
+    },
+    "usa-flh": {
+      "url": "https://www.flexential.com/resources/press-release/flexential-acquires-prime-property-hillsboro-plans-new-data-center",
+      "publisher": "Flexential",
+      "title": "Hillsboro expansion",
+      "kind": "Announcement",
+      "published": "2025-09-04"
+    },
+    "usa-flt": {
+      "url": "https://www.flexential.com/resources/press-release/flexential-build-new-dallas-area-data-center-campus-110-acres",
+      "publisher": "Flexential",
+      "title": "Dallas area expansion",
+      "kind": "Announcement",
+      "published": "2026-07-28"
+    },
+    "usa-ny3": {
+      "url": "https://www.coresite.com/news/coresite-launches-ny3-data-center-expanding-ai-optimized-capacity-in-the-new-york-metro-area",
+      "publisher": "CoreSite",
+      "title": "NY3 completion in Secaucus",
+      "kind": "Announcement",
+      "published": "2025-09-25"
+    },
+    "usa-sv9": {
+      "url": "https://www.coresite.com/news/coresite-expands-silicon-valley-campus-with-completion-of-228000-square-foot-ai-ready-data-center",
+      "publisher": "CoreSite",
+      "title": "SV9 completion in Santa Clara",
+      "kind": "Announcement",
+      "published": "2025-07-30"
+    }
+  },
+  "locations": {
+    "US-1304000": {
+      "city": "Atlanta",
+      "state": "Georgia",
+      "latitude": 33.762909,
+      "longitude": -84.422675,
+      "accuracy": "City"
+    },
+    "US-1349756": {
+      "city": "Marietta",
+      "state": "Georgia",
+      "latitude": 33.953561,
+      "longitude": -84.542463,
+      "accuracy": "City"
+    },
+    "US-1714000": {
+      "city": "Chicago",
+      "state": "Illinois",
+      "latitude": 41.837045,
+      "longitude": -87.684939,
+      "accuracy": "City"
+    },
+    "US-0820000": {
+      "city": "Denver",
+      "state": "Colorado",
+      "latitude": 39.76185,
+      "longitude": -104.881105,
+      "accuracy": "City"
+    },
+    "US-0644000": {
+      "city": "Los Angeles",
+      "state": "California",
+      "latitude": 34.019394,
+      "longitude": -118.410825,
+      "accuracy": "City"
+    },
+    "US-1245000": {
+      "city": "Miami",
+      "state": "Florida",
+      "latitude": 25.775163,
+      "longitude": -80.208615,
+      "accuracy": "City"
+    },
+    "US-1217935": {
+      "city": "Doral",
+      "state": "Florida",
+      "latitude": 25.815956,
+      "longitude": -80.357556,
+      "accuracy": "City"
+    },
+    "US-3651000": {
+      "city": "New York",
+      "state": "New York",
+      "latitude": 40.662712,
+      "longitude": -73.938677,
+      "accuracy": "City"
+    },
+    "US-5166672": {
+      "city": "Reston",
+      "state": "Virginia",
+      "latitude": 38.949762,
+      "longitude": -77.346244,
+      "accuracy": "City"
+    },
+    "US-1253000": {
+      "city": "Orlando",
+      "state": "Florida",
+      "latitude": 28.472818,
+      "longitude": -81.320242,
+      "accuracy": "City"
+    },
+    "US-0668000": {
+      "city": "San Jose",
+      "state": "California",
+      "latitude": 37.296011,
+      "longitude": -121.814552,
+      "accuracy": "City"
+    },
+    "US-0647766": {
+      "city": "Milpitas",
+      "state": "California",
+      "latitude": 37.433136,
+      "longitude": -121.890934,
+      "accuracy": "City"
+    },
+    "US-1150000": {
+      "city": "Washington",
+      "state": "District of Columbia",
+      "latitude": 38.904243,
+      "longitude": -77.016524,
+      "accuracy": "City"
+    },
+    "US-2562535": {
+      "city": "Somerville",
+      "state": "Massachusetts",
+      "latitude": 42.390445,
+      "longitude": -71.101033,
+      "accuracy": "City"
+    },
+    "US-1301696": {
+      "city": "Alpharetta",
+      "state": "Georgia",
+      "latitude": 34.070866,
+      "longitude": -84.27265,
+      "accuracy": "City"
+    },
+    "US-1323900": {
+      "city": "Douglasville",
+      "state": "Georgia",
+      "latitude": 33.73678,
+      "longitude": -84.701074,
+      "accuracy": "City"
+    },
+    "US-1355776": {
+      "city": "Norcross",
+      "state": "Georgia",
+      "latitude": 33.937394,
+      "longitude": -84.205634,
+      "accuracy": "City"
+    },
+    "US-3712000": {
+      "city": "Charlotte",
+      "state": "North Carolina",
+      "latitude": 35.209045,
+      "longitude": -80.83099,
+      "accuracy": "City"
+    },
+    "US-3915000": {
+      "city": "Cincinnati",
+      "state": "Ohio",
+      "latitude": 39.140183,
+      "longitude": -84.505829,
+      "accuracy": "City"
+    },
+    "US-4858016": {
+      "city": "Plano",
+      "state": "Texas",
+      "latitude": 33.050769,
+      "longitude": -96.747944,
+      "accuracy": "City"
+    },
+    "US-4861796": {
+      "city": "Richardson",
+      "state": "Texas",
+      "latitude": 32.972291,
+      "longitude": -96.708069,
+      "accuracy": "City"
+    },
+    "US-4871756": {
+      "city": "Talty",
+      "state": "Texas",
+      "latitude": 32.694439,
+      "longitude": -96.400763,
+      "accuracy": "City"
+    },
+    "US-0804000": {
+      "city": "Aurora",
+      "state": "Colorado",
+      "latitude": 39.709537,
+      "longitude": -104.720509,
+      "accuracy": "City"
+    },
+    "US-0812815": {
+      "city": "Centennial",
+      "state": "Colorado",
+      "latitude": 39.590856,
+      "longitude": -104.863754,
+      "accuracy": "City"
+    },
+    "US-0824785": {
+      "city": "Englewood",
+      "state": "Colorado",
+      "latitude": 39.646979,
+      "longitude": -104.994465,
+      "accuracy": "City"
+    },
+    "US-0857630": {
+      "city": "Parker",
+      "state": "Colorado",
+      "latitude": 39.505946,
+      "longitude": -104.775828,
+      "accuracy": "City"
+    },
+    "US-1224000": {
+      "city": "Fort Lauderdale",
+      "state": "Florida",
+      "latitude": 26.141227,
+      "longitude": -80.146731,
+      "accuracy": "City"
+    },
+    "US-1235000": {
+      "city": "Jacksonville",
+      "state": "Florida",
+      "latitude": 30.336864,
+      "longitude": -81.661603,
+      "accuracy": "City"
+    },
+    "US-3240000": {
+      "city": "Las Vegas",
+      "state": "Nevada",
+      "latitude": 36.233499,
+      "longitude": -115.264037,
+      "accuracy": "City"
+    },
+    "US-2148006": {
+      "city": "Louisville",
+      "state": "Kentucky",
+      "latitude": 38.165376,
+      "longitude": -85.647377,
+      "accuracy": "City"
+    },
+    "US-2710972": {
+      "city": "Chaska",
+      "state": "Minnesota",
+      "latitude": 44.816365,
+      "longitude": -93.610023,
+      "accuracy": "City"
+    },
+    "US-4708280": {
+      "city": "Brentwood",
+      "state": "Tennessee",
+      "latitude": 35.993904,
+      "longitude": -86.770834,
+      "accuracy": "City"
+    },
+    "US-4727740": {
+      "city": "Franklin",
+      "state": "Tennessee",
+      "latitude": 35.914025,
+      "longitude": -86.852161,
+      "accuracy": "City"
+    },
+    "US-1271000": {
+      "city": "Tampa",
+      "state": "Florida",
+      "latitude": 27.970086,
+      "longitude": -82.479673,
+      "accuracy": "City"
+    },
+    "US-4215192": {
+      "city": "Collegeville",
+      "state": "Pennsylvania",
+      "latitude": 40.186865,
+      "longitude": -75.457519,
+      "accuracy": "City"
+    },
+    "US-4134100": {
+      "city": "Hillsboro",
+      "state": "Oregon",
+      "latitude": 45.526798,
+      "longitude": -122.935395,
+      "accuracy": "City"
+    },
+    "US-3755000": {
+      "city": "Raleigh",
+      "state": "North Carolina",
+      "latitude": 35.831868,
+      "longitude": -78.641042,
+      "accuracy": "City"
+    },
+    "US-5167000": {
+      "city": "Richmond",
+      "state": "Virginia",
+      "latitude": 37.531399,
+      "longitude": -77.476009,
+      "accuracy": "City"
+    },
+    "US-4967000": {
+      "city": "Salt Lake City",
+      "state": "Utah",
+      "latitude": 40.776928,
+      "longitude": -111.930991,
+      "accuracy": "City"
+    },
+    "US-4950150": {
+      "city": "Millcreek",
+      "state": "Utah",
+      "latitude": 40.689017,
+      "longitude": -111.829559,
+      "accuracy": "City"
+    },
+    "US-3939340": {
+      "city": "Johnstown",
+      "state": "Ohio",
+      "latitude": 40.149143,
+      "longitude": -82.686943,
+      "accuracy": "City"
+    },
+    "US-1921000": {
+      "city": "Des Moines",
+      "state": "Iowa",
+      "latitude": 41.57259,
+      "longitude": -93.610243,
+      "accuracy": "City"
+    },
+    "US-1911755": {
+      "city": "Cedar Falls",
+      "state": "Iowa",
+      "latitude": 42.51907,
+      "longitude": -92.454009,
+      "accuracy": "City"
+    },
+    "US-1238250": {
+      "city": "Lakeland",
+      "state": "Florida",
+      "latitude": 28.055496,
+      "longitude": -81.954772,
+      "accuracy": "City"
+    },
+    "US-2743000": {
+      "city": "Minneapolis",
+      "state": "Minnesota",
+      "latitude": 44.963324,
+      "longitude": -93.26832,
+      "accuracy": "City"
+    },
+    "US-3402729550": {
+      "city": "Hanover Township",
+      "state": "New Jersey",
+      "latitude": 40.81995,
+      "longitude": -74.427986,
+      "accuracy": "Township"
+    },
+    "US-3402756460": {
+      "city": "Parsippany-Troy Hills Township",
+      "state": "New Jersey",
+      "latitude": 40.859636,
+      "longitude": -74.423348,
+      "accuracy": "Township"
+    }
+  },
+  "projects": {
+    "US-CORESITE-AT1": {
+      "name": "CoreSite AT1",
+      "location": "US-1304000",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists AT1 in Atlanta, Georgia."
+        }
+      ]
+    },
+    "US-CORESITE-AT2": {
+      "name": "CoreSite AT2",
+      "location": "US-1349756",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists AT2 in Marietta, Georgia."
+        }
+      ]
+    },
+    "US-CORESITE-CH1": {
+      "name": "CoreSite CH1",
+      "location": "US-1714000",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists CH1 in Chicago, Illinois."
+        }
+      ]
+    },
+    "US-CORESITE-CH2": {
+      "name": "CoreSite CH2",
+      "location": "US-1714000",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists CH2 in Chicago, Illinois."
+        }
+      ]
+    },
+    "US-CORESITE-DE1": {
+      "name": "CoreSite DE1",
+      "location": "US-0820000",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists DE1 in Denver, Colorado."
+        }
+      ]
+    },
+    "US-CORESITE-DE2": {
+      "name": "CoreSite DE2",
+      "location": "US-0820000",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists DE2 in Denver, Colorado."
+        }
+      ]
+    },
+    "US-CORESITE-DE3": {
+      "name": "CoreSite DE3",
+      "location": "US-0820000",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists DE3 in Denver, Colorado."
+        }
+      ]
+    },
+    "US-CORESITE-LA1": {
+      "name": "CoreSite LA1",
+      "location": "US-0644000",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists LA1 in Los Angeles, California."
+        }
+      ]
+    },
+    "US-CORESITE-LA2": {
+      "name": "CoreSite LA2",
+      "location": "US-0644000",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists LA2 in Los Angeles, California."
+        }
+      ]
+    },
+    "US-CORESITE-LA3": {
+      "name": "CoreSite LA3",
+      "location": "US-0644000",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists LA3 in Los Angeles, California."
+        }
+      ]
+    },
+    "US-CORESITE-MI1": {
+      "name": "CoreSite MI1",
+      "location": "US-1245000",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists MI1 in Miami, Florida."
+        }
+      ]
+    },
+    "US-CORESITE-MI2": {
+      "name": "CoreSite MI2",
+      "location": "US-1217935",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists MI2 in Doral, Florida."
+        }
+      ]
+    },
+    "US-CORESITE-NY1": {
+      "name": "CoreSite NY1",
+      "location": "US-3651000",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists NY1 in New York, New York."
+        }
+      ]
+    },
+    "US-CORESITE-NY2": {
+      "name": "CoreSite NY2",
+      "location": "US-3466570",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists NY2 in Secaucus, New Jersey."
+        }
+      ]
+    },
+    "US-CORESITE-NY3": {
+      "name": "CoreSite NY3",
+      "location": "US-3466570",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists NY3 in Secaucus, New Jersey."
+        },
+        {
+          "source": "usa-ny3",
+          "summary": "CoreSite announced completion of NY3, adding over 138,000 square feet at the Secaucus campus shared with NY2.",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "event": "Construction completion"
+        }
+      ]
+    },
+    "US-CORESITE-VA1": {
+      "name": "CoreSite VA1",
+      "location": "US-5166672",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists VA1 in Reston, Virginia."
+        }
+      ]
+    },
+    "US-CORESITE-VA2": {
+      "name": "CoreSite VA2",
+      "location": "US-5166672",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists VA2 in Reston, Virginia."
+        }
+      ]
+    },
+    "US-CORESITE-VA3": {
+      "name": "CoreSite VA3",
+      "location": "US-5166672",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists VA3 in Reston, Virginia."
+        }
+      ]
+    },
+    "US-CORESITE-OR1": {
+      "name": "CoreSite OR1",
+      "location": "US-1253000",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists OR1 in Orlando, Florida."
+        }
+      ]
+    },
+    "US-CORESITE-SV1": {
+      "name": "CoreSite SV1",
+      "location": "US-0668000",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists SV1 in San Jose, California."
+        }
+      ]
+    },
+    "US-CORESITE-SV2": {
+      "name": "CoreSite SV2",
+      "location": "US-0647766",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists SV2 in Milpitas, California."
+        }
+      ]
+    },
+    "US-CORESITE-SV4": {
+      "name": "CoreSite SV4",
+      "location": "US-0669084",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists SV4 in Santa Clara, California."
+        }
+      ]
+    },
+    "US-CORESITE-SV7": {
+      "name": "CoreSite SV7",
+      "location": "US-0669084",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists SV7 in Santa Clara, California."
+        }
+      ]
+    },
+    "US-CORESITE-SV8": {
+      "name": "CoreSite SV8",
+      "location": "US-0669084",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists SV8 in Santa Clara, California."
+        }
+      ]
+    },
+    "US-CORESITE-SV9": {
+      "name": "CoreSite SV9",
+      "location": "US-0669084",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists SV9 in Santa Clara, California."
+        },
+        {
+          "source": "usa-sv9",
+          "summary": "CoreSite reported completion of SV9 in Santa Clara, adding over 228,000 square feet.",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "event": "Construction completion"
+        }
+      ]
+    },
+    "US-CORESITE-DC1": {
+      "name": "CoreSite DC1",
+      "location": "US-1150000",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists DC1 in Washington, District of Columbia."
+        }
+      ]
+    },
+    "US-CORESITE-DC2": {
+      "name": "CoreSite DC2",
+      "location": "US-1150000",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists DC2 in Washington, District of Columbia."
+        }
+      ]
+    },
+    "US-CORESITE-BO1": {
+      "name": "CoreSite BO1",
+      "location": "US-2562535",
+      "entries": [
+        {
+          "source": "usa-cs",
+          "roles": {
+            "Operator": "CoreSite"
+          },
+          "summary": "CoreSite lists BO1 in Somerville, Massachusetts."
+        }
+      ]
+    },
+    "US-FLEXENTIAL-ATLANTA-ALPHARETTA": {
+      "name": "Flexential Atlanta - Alpharetta",
+      "location": "US-1301696",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 6 MW for its Atlanta - Alpharetta facility. The map uses a market reference point in Georgia.",
+          "power": [
+            6,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-ATLANTA-DOUGLASVILLE-1": {
+      "name": "Flexential Atlanta - Douglasville 1",
+      "location": "US-1323900",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 22.5 MW for its Atlanta - Douglasville 1 facility. The map uses a market reference point in Georgia.",
+          "power": [
+            22.5,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-ATLANTA-DOUGLASVILLE-2": {
+      "name": "Flexential Atlanta - Douglasville 2",
+      "location": "US-1323900",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 36 MW for its Atlanta - Douglasville 2 facility. The map uses a market reference point in Georgia.",
+          "power": [
+            36,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-ATLANTA-NORCROSS-1": {
+      "name": "Flexential Atlanta - Norcross 1",
+      "location": "US-1355776",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 1.8 MW for its Atlanta - Norcross 1 facility. The map uses a market reference point in Georgia.",
+          "power": [
+            1.8,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-ATLANTA-NORCROSS-2": {
+      "name": "Flexential Atlanta - Norcross 2",
+      "location": "US-1355776",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 4.5 MW for its Atlanta - Norcross 2 facility. The map uses a market reference point in Georgia.",
+          "power": [
+            4.5,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-CHARLOTTE-NORTH": {
+      "name": "Flexential Charlotte - North",
+      "location": "US-3712000",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 3.3 MW for its Charlotte - North facility. The map uses a market reference point in North Carolina.",
+          "power": [
+            3.3,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-CHARLOTTE-SOUTH": {
+      "name": "Flexential Charlotte - South",
+      "location": "US-3712000",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 2.36 MW for its Charlotte - South facility. The map uses a market reference point in North Carolina.",
+          "power": [
+            2.36,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-CINCINNATI": {
+      "name": "Flexential Cincinnati",
+      "location": "US-3915000",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 3.8 MW for its Cincinnati facility. The map uses a market reference point in Ohio.",
+          "power": [
+            3.8,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-DALLAS-DOWNTOWN-DALLAS": {
+      "name": "Flexential Dallas - Downtown Dallas",
+      "location": "US-4819000",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 6.66 MW for its Dallas - Downtown Dallas facility. The map uses a market reference point in Texas.",
+          "power": [
+            6.66,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-DALLAS-PLANO": {
+      "name": "Flexential Dallas - Plano",
+      "location": "US-4858016",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 18 MW for its Dallas - Plano facility. The map uses a market reference point in Texas.",
+          "power": [
+            18,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-DALLAS-RICHARDSON": {
+      "name": "Flexential Dallas - Richardson",
+      "location": "US-4861796",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 3.75 MW for its Dallas - Richardson facility. The map uses a market reference point in Texas.",
+          "power": [
+            3.75,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-DALLAS-TALTY-1": {
+      "name": "Flexential Dallas-Talty 1",
+      "location": "US-4871756",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 36 MW for its Dallas-Talty 1 facility. The map uses a market reference point in Texas.",
+          "power": [
+            36,
+            "Unspecified",
+            "Facility"
+          ]
+        },
+        {
+          "source": "usa-flt",
+          "summary": "Flexential announced a 110-acre property purchase in Kaufman County with 36 MW secured for the first phase at Talty.",
+          "roles": {
+            "Developer": "Flexential"
+          },
+          "event": "Project announcement",
+          "status": "Announced"
+        }
+      ]
+    },
+    "US-FLEXENTIAL-DENVER-AURORA": {
+      "name": "Flexential Denver - Aurora",
+      "location": "US-0804000",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 6.75 MW for its Denver - Aurora facility. The map uses a market reference point in Colorado.",
+          "power": [
+            6.75,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-DENVER-CENTENNIAL": {
+      "name": "Flexential Denver - Centennial",
+      "location": "US-0812815",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 1.6 MW for its Denver - Centennial facility. The map uses a market reference point in Colorado.",
+          "power": [
+            1.6,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-DENVER-ENGLEWOOD": {
+      "name": "Flexential Denver - Englewood",
+      "location": "US-0824785",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 18 MW for its Denver - Englewood facility. The map uses a market reference point in Colorado.",
+          "power": [
+            18,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-DENVER-PARKER": {
+      "name": "Flexential Denver - Parker",
+      "location": "US-0857630",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 22.5 MW for its Denver - Parker facility. The map uses a market reference point in Colorado.",
+          "power": [
+            22.5,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-FORT-LAUDERDALE-FLORIDA": {
+      "name": "Flexential Fort Lauderdale, Florida",
+      "location": "US-1224000",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 3.15 MW for its Fort Lauderdale, Florida facility. The map uses a market reference point in Florida.",
+          "power": [
+            3.15,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-JACKSONVILLE-FLORIDA": {
+      "name": "Flexential Jacksonville, Florida",
+      "location": "US-1235000",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 1.39 MW for its Jacksonville, Florida facility. The map uses a market reference point in Florida.",
+          "power": [
+            1.39,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-LAS-VEGAS-DOWNTOWN": {
+      "name": "Flexential Las Vegas - Downtown",
+      "location": "US-3240000",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 1.37 MW for its Las Vegas - Downtown facility. The map uses a market reference point in Nevada.",
+          "power": [
+            1.37,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-LAS-VEGAS-NORTH": {
+      "name": "Flexential Las Vegas - North",
+      "location": "US-3240000",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 9 MW for its Las Vegas - North facility. The map uses a market reference point in Nevada.",
+          "power": [
+            9,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-LOUISVILLE-DOWNTOWN": {
+      "name": "Flexential Louisville - Downtown",
+      "location": "US-2148006",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 3.09 MW for its Louisville - Downtown facility. The map uses a market reference point in Kentucky.",
+          "power": [
+            3.09,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-LOUISVILLE-EAST": {
+      "name": "Flexential Louisville - East",
+      "location": "US-2148006",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 1.46 MW for its Louisville - East facility. The map uses a market reference point in Kentucky.",
+          "power": [
+            1.46,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-MINNEAPOLIS-CHASKA": {
+      "name": "Flexential Minneapolis - Chaska",
+      "location": "US-2710972",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 9 MW for its Minneapolis - Chaska facility. The map uses a market reference point in Minnesota.",
+          "power": [
+            9,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-NASHVILLE-BRENTWOOD": {
+      "name": "Flexential Nashville - Brentwood",
+      "location": "US-4708280",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 1.49 MW for its Nashville - Brentwood facility. The map uses a market reference point in Tennessee.",
+          "power": [
+            1.49,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-NASHVILLE-COOL-SPRINGS": {
+      "name": "Flexential Nashville - Cool Springs",
+      "location": "US-4727740",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 8 MW for its Nashville - Cool Springs facility. The map uses a market reference point in Tennessee.",
+          "power": [
+            8,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-NASHVILLE-FRANKLIN": {
+      "name": "Flexential Nashville - Franklin",
+      "location": "US-4727740",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 6 MW for its Nashville - Franklin facility. The map uses a market reference point in Tennessee.",
+          "power": [
+            6,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-NORTH-TAMPA-FLORIDA": {
+      "name": "Flexential North Tampa, Florida",
+      "location": "US-1271000",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 3 MW for its North Tampa, Florida facility. The map uses a market reference point in Florida.",
+          "power": [
+            3,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-PHILADELPHIA-COLLEGEVILLE": {
+      "name": "Flexential Philadelphia - Collegeville",
+      "location": "US-4215192",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 7.2 MW for its Philadelphia - Collegeville facility. The map uses a market reference point in Pennsylvania.",
+          "power": [
+            7.2,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-PHOENIX-ARIZONA-DEER-VALLEY": {
+      "name": "Flexential Phoenix, Arizona - Deer Valley",
+      "location": "US-0455000",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 5.02 MW for its Phoenix, Arizona - Deer Valley facility. The map uses a market reference point in Arizona.",
+          "power": [
+            5.02,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-PORTLAND-HILLSBORO-1": {
+      "name": "Flexential Portland - Hillsboro 1",
+      "location": "US-4134100",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 5.3 MW for its Portland - Hillsboro 1 facility. The map uses a market reference point in Oregon.",
+          "power": [
+            5.3,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-PORTLAND-HILLSBORO-2": {
+      "name": "Flexential Portland - Hillsboro 2",
+      "location": "US-4134100",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 18 MW for its Portland - Hillsboro 2 facility. The map uses a market reference point in Oregon.",
+          "power": [
+            18,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-PORTLAND-HILLSBORO-3": {
+      "name": "Flexential Portland - Hillsboro 3",
+      "location": "US-4134100",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 36 MW for its Portland - Hillsboro 3 facility. The map uses a market reference point in Oregon.",
+          "power": [
+            36,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-PORTLAND-HILLSBORO-4": {
+      "name": "Flexential Portland - Hillsboro 4",
+      "location": "US-4134100",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 18 MW for its Portland - Hillsboro 4 facility. The map uses a market reference point in Oregon.",
+          "power": [
+            18,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-PORTLAND-HILLSBORO-5": {
+      "name": "Flexential Portland - Hillsboro 5",
+      "location": "US-4134100",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 36 MW for its Portland - Hillsboro 5 facility. The map uses a market reference point in Oregon.",
+          "power": [
+            36,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-PORTLAND-HILLSBORO-6": {
+      "name": "Flexential Portland - Hillsboro 6",
+      "location": "US-4134100",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 27 MW for its Portland - Hillsboro 6 facility. The map uses a market reference point in Oregon.",
+          "power": [
+            27,
+            "Unspecified",
+            "Facility"
+          ]
+        },
+        {
+          "source": "usa-flh",
+          "summary": "Flexential acquired land for a sixth Hillsboro facility with 27 MW planned.",
+          "roles": {
+            "Developer": "Flexential"
+          },
+          "event": "Project announcement",
+          "status": "Announced"
+        }
+      ]
+    },
+    "US-FLEXENTIAL-RALEIGH": {
+      "name": "Flexential Raleigh",
+      "location": "US-3755000",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 4.31 MW for its Raleigh facility. The map uses a market reference point in North Carolina.",
+          "power": [
+            4.31,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-RICHMOND": {
+      "name": "Flexential Richmond",
+      "location": "US-5167000",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 2.8 MW for its Richmond facility. The map uses a market reference point in Virginia.",
+          "power": [
+            2.8,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-SALT-LAKE-CITY-DOWNTOWN": {
+      "name": "Flexential Salt Lake City - Downtown",
+      "location": "US-4967000",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 2.65 MW for its Salt Lake City - Downtown facility. The map uses a market reference point in Utah.",
+          "power": [
+            2.65,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-SALT-LAKE-CITY-FAIR-PARK": {
+      "name": "Flexential Salt Lake City - Fair Park",
+      "location": "US-4967000",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 0.49 MW for its Salt Lake City - Fair Park facility. The map uses a market reference point in Utah.",
+          "power": [
+            0.49,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-SALT-LAKE-CITY-MILLCREEK": {
+      "name": "Flexential Salt Lake City - Millcreek",
+      "location": "US-4950150",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 1.92 MW for its Salt Lake City - Millcreek facility. The map uses a market reference point in Utah.",
+          "power": [
+            1.92,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-SALT-LAKE-CITY-SOUTH-VALLEY": {
+      "name": "Flexential Salt Lake City - South Valley",
+      "location": "US-4967000",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 1.2 MW for its Salt Lake City - South Valley facility. The map uses a market reference point in Utah.",
+          "power": [
+            1.2,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-FLEXENTIAL-WEST-TAMPA-FLORIDA": {
+      "name": "Flexential West Tampa, Florida",
+      "location": "US-1271000",
+      "entries": [
+        {
+          "source": "usa-fx",
+          "roles": {
+            "Operator": "Flexential"
+          },
+          "summary": "Flexential lists 1.81 MW for its West Tampa, Florida facility. The map uses a market reference point in Florida.",
+          "power": [
+            1.81,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-COLOGIX-ASH1": {
+      "name": "Cologix ASH1",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "usa-cx",
+          "roles": {
+            "Operator": "Cologix"
+          },
+          "summary": "Cologix lists ASH1 in Ashburn, Virginia.",
+          "power": [
+            120,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-COLOGIX-ASH2": {
+      "name": "Cologix ASH2",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "usa-cx",
+          "roles": {
+            "Operator": "Cologix"
+          },
+          "summary": "Cologix lists ASH2 in Ashburn, Virginia.",
+          "power": [
+            64,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-COLOGIX-COL1": {
+      "name": "Cologix COL1",
+      "location": "US-3918000",
+      "entries": [
+        {
+          "source": "usa-cx",
+          "roles": {
+            "Operator": "Cologix"
+          },
+          "summary": "Cologix lists COL1 in Columbus, Ohio.",
+          "power": [
+            0.6,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-COLOGIX-COL2": {
+      "name": "Cologix COL2",
+      "location": "US-3918000",
+      "entries": [
+        {
+          "source": "usa-cx",
+          "roles": {
+            "Operator": "Cologix"
+          },
+          "summary": "Cologix lists COL2 in Columbus, Ohio.",
+          "power": [
+            1.3,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-COLOGIX-COL3": {
+      "name": "Cologix COL3",
+      "location": "US-3918000",
+      "entries": [
+        {
+          "source": "usa-cx",
+          "roles": {
+            "Operator": "Cologix"
+          },
+          "summary": "Cologix lists COL3 in Columbus, Ohio.",
+          "power": [
+            12,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-COLOGIX-COL4": {
+      "name": "Cologix COL4",
+      "location": "US-3918000",
+      "entries": [
+        {
+          "source": "usa-cx",
+          "roles": {
+            "Operator": "Cologix"
+          },
+          "summary": "Cologix lists COL4 in Columbus, Ohio.",
+          "power": [
+            49.9,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-COLOGIX-COL5": {
+      "name": "Cologix COL5",
+      "location": "US-3918000",
+      "entries": [
+        {
+          "source": "usa-cx",
+          "roles": {
+            "Operator": "Cologix"
+          },
+          "summary": "Cologix lists COL5 in Columbus, Ohio.",
+          "power": [
+            25,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-COLOGIX-COL7": {
+      "name": "Cologix COL7",
+      "location": "US-3939340",
+      "entries": [
+        {
+          "source": "usa-cx",
+          "roles": {
+            "Operator": "Cologix"
+          },
+          "summary": "Cologix lists COL7 in Johnstown, Ohio.",
+          "power": [
+            50,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-COLOGIX-COL8": {
+      "name": "Cologix COL8",
+      "location": "US-3939340",
+      "entries": [
+        {
+          "source": "usa-cx",
+          "roles": {
+            "Operator": "Cologix"
+          },
+          "summary": "Cologix lists COL8 in Johnstown, Ohio.",
+          "power": [
+            21,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-COLOGIX-DAL1": {
+      "name": "Cologix DAL1",
+      "location": "US-4819000",
+      "entries": [
+        {
+          "source": "usa-cx",
+          "roles": {
+            "Operator": "Cologix"
+          },
+          "summary": "Cologix lists DAL1 in Dallas, Texas.",
+          "power": [
+            2,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-COLOGIX-DAL2": {
+      "name": "Cologix DAL2",
+      "location": "US-4819000",
+      "entries": [
+        {
+          "source": "usa-cx",
+          "roles": {
+            "Operator": "Cologix"
+          },
+          "summary": "Cologix lists DAL2 in Dallas, Texas.",
+          "power": [
+            1.6,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-COLOGIX-DAL3": {
+      "name": "Cologix DAL3",
+      "location": "US-4819000",
+      "entries": [
+        {
+          "source": "usa-cx20",
+          "roles": {
+            "Operator": "Cologix"
+          },
+          "summary": "Cologix lists DAL3 in Dallas, Texas.",
+          "power": [
+            2.25,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-COLOGIX-DSM1": {
+      "name": "Cologix DSM1",
+      "location": "US-1921000",
+      "entries": [
+        {
+          "source": "usa-cx",
+          "roles": {
+            "Operator": "Cologix"
+          },
+          "summary": "Cologix lists DSM1 in Des Moines, Iowa.",
+          "power": [
+            0.6,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-COLOGIX-DSM2": {
+      "name": "Cologix DSM2",
+      "location": "US-1911755",
+      "entries": [
+        {
+          "source": "usa-cx",
+          "roles": {
+            "Operator": "Cologix"
+          },
+          "summary": "Cologix lists DSM2 in Cedar Falls, Iowa. Cologix markets the facility under Des Moines.",
+          "power": [
+            2,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-COLOGIX-JAX1": {
+      "name": "Cologix JAX1",
+      "location": "US-1235000",
+      "entries": [
+        {
+          "source": "usa-cx",
+          "roles": {
+            "Operator": "Cologix"
+          },
+          "summary": "Cologix lists JAX1 in Jacksonville, Florida.",
+          "power": [
+            0.74,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-COLOGIX-JAX2": {
+      "name": "Cologix JAX2",
+      "location": "US-1235000",
+      "entries": [
+        {
+          "source": "usa-cx",
+          "roles": {
+            "Operator": "Cologix"
+          },
+          "summary": "Cologix lists JAX2 in Jacksonville, Florida.",
+          "power": [
+            3,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-COLOGIX-LAK1": {
+      "name": "Cologix LAK1",
+      "location": "US-1238250",
+      "entries": [
+        {
+          "source": "usa-lak",
+          "roles": {
+            "Operator": "Cologix"
+          },
+          "summary": "Cologix lists LAK1 in Lakeland, Florida.",
+          "power": [
+            6.375,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-COLOGIX-MIN1": {
+      "name": "Cologix MIN1",
+      "location": "US-2743000",
+      "entries": [
+        {
+          "source": "usa-cx30",
+          "roles": {
+            "Operator": "Cologix"
+          },
+          "summary": "Cologix lists MIN1 in Minneapolis, Minnesota.",
+          "power": [
+            0.31,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-COLOGIX-MIN2": {
+      "name": "Cologix MIN2",
+      "location": "US-2743000",
+      "entries": [
+        {
+          "source": "usa-cx",
+          "roles": {
+            "Operator": "Cologix"
+          },
+          "summary": "Cologix lists MIN2 in Minneapolis, Minnesota."
+        }
+      ]
+    },
+    "US-COLOGIX-MIN3": {
+      "name": "Cologix MIN3",
+      "location": "US-2743000",
+      "entries": [
+        {
+          "source": "usa-cx32",
+          "roles": {
+            "Operator": "Cologix"
+          },
+          "summary": "Cologix lists MIN3 in Minneapolis, Minnesota.",
+          "power": [
+            1.995,
+            "Unspecified",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "US-COLOGIX-MIN4": {
+      "name": "Cologix MIN4",
+      "location": "US-2743000",
+      "entries": [
+        {
+          "source": "usa-cx",
+          "roles": {
+            "Operator": "Cologix"
+          },
+          "summary": "Cologix lists MIN4 in Minneapolis, Minnesota."
+        }
+      ]
+    },
+    "US-COLOGIX-MIN5": {
+      "name": "Cologix MIN5",
+      "location": "US-2743000",
+      "entries": [
+        {
+          "source": "usa-cx34",
+          "roles": {
+            "Operator": "Cologix"
+          },
+          "summary": "Cologix lists MIN5 in Minneapolis, Minnesota. The operator page gives both 1.5 MW and 1.995 MW. Capacity is excluded pending clarification."
+        }
+      ]
+    },
+    "US-COLOGIX-NNJ2": {
+      "name": "Cologix NNJ2",
+      "location": "US-3402729550",
+      "entries": [
+        {
+          "source": "usa-cx",
+          "roles": {
+            "Operator": "Cologix"
+          },
+          "summary": "Cologix lists NNJ2 in Hanover Township, New Jersey. The operator uses the Cedar Knolls postal locality."
+        }
+      ]
+    },
+    "US-COLOGIX-NNJ4": {
+      "name": "Cologix NNJ4",
+      "location": "US-3402729550",
+      "entries": [
+        {
+          "source": "usa-cx",
+          "roles": {
+            "Operator": "Cologix"
+          },
+          "summary": "Cologix lists NNJ4 in Hanover Township, New Jersey. The operator uses the Cedar Knolls postal locality."
+        }
+      ]
+    },
+    "US-COLOGIX-NNJ3": {
+      "name": "Cologix NNJ3",
+      "location": "US-3402756460",
+      "entries": [
+        {
+          "source": "usa-cx",
+          "roles": {
+            "Operator": "Cologix"
+          },
+          "summary": "Cologix lists NNJ3 in Parsippany-Troy Hills Township, New Jersey."
+        }
+      ]
+    },
+    "US-DATABANK-RED-OAK-CAMPUS": {
+      "name": "DataBank Red Oak campus",
+      "location": "US-4861196",
+      "entries": [
+        {
+          "source": "usa-dp",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank secured a USD 2 billion construction loan covering DFW9, DFW10 and DFW11. The three leased facilities represent 180 MW of a planned 480 MW campus.",
+          "event": "Construction financing",
+          "power": [
+            180,
+            "Unspecified",
+            "First three buildings"
+          ],
+          "investment": [
+            2000000000,
+            "Construction loan"
+          ]
+        }
+      ]
+    },
+    "US-META-IA-ALTOONA": {
+      "entries": [
+        {
+          "source": "usa-metagc",
+          "summary": "Meta announced a campus expansion in Altoona and identified Turner as general contractor.",
+          "roles": {
+            "Developer": "Meta Platforms Inc.",
+            "General contractor": "Turner Construction Company"
+          },
+          "event": "Expansion announcement"
+        }
+      ]
+    },
+    "US-META-WI-BEAVER-DAM": {
+      "entries": [
+        {
+          "source": "usa-beaver",
+          "summary": "Meta announced a USD 1 billion campus in Beaver Dam and identified Mortenson as general contractor.",
+          "roles": {
+            "Developer": "Meta Platforms Inc.",
+            "General contractor": "Mortenson Construction"
+          },
+          "event": "Project announcement",
+          "investment": [
+            1000000000,
+            "Project"
+          ]
+        }
+      ]
+    },
+    "US-META-TX-TEMPLE": {
+      "entries": [
+        {
+          "source": "usa-jd",
+          "summary": "JE Dunn reports that work began in April 2022 on a three-building campus totalling 152 MW.",
+          "roles": {
+            "Construction contractor": "JE Dunn Construction"
+          },
+          "power": [
+            152,
+            "Unspecified",
+            "Campus"
+          ]
+        }
+      ]
+    },
+    "US-META-OR-PRINEVILLE": {
+      "entries": [
+        {
+          "source": "usa-fort",
+          "summary": "Fortis describes more than a decade of work at Prineville and names AlfaTech as architect.",
+          "roles": {
+            "Construction contractor": "Fortis Construction",
+            "Architect": "AlfaTech"
+          }
+        }
+      ]
+    }
+  }
+}

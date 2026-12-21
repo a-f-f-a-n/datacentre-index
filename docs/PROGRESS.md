@@ -106,3 +106,6 @@ M3 and West Georgia have separate municipal reference points. Allied reports doc
 
 ## United States coverage
 Run python -m app.seed from backend and restart the API. Choose United States to explore 95 listings in 31 states. Map points use Census reference locations. Directory entries may cover multiple buildings. Analytics keeps USD and CAD separate.
+
+## US colocation expansion
+The US catalogue now includes 191 entries across 36 states and Washington, D.C. Review operator evidence for individual capacity scopes. Reference map points can represent multiple facilities. Fractional MW values support repeat imports.

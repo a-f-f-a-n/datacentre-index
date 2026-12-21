@@ -7,8 +7,13 @@ from app.canada import add_records
 
 
 def extend(add):
-    data = json.loads(Path(__file__).with_suffix(".json").read_text(encoding="utf8"))
     add(s.countries, "US", name="United States")
+    for filename in ("us.json", "us_colocation.json"):
+        data = json.loads(Path(__file__).with_name(filename).read_text(encoding="utf8"))
+        add_catalogue(add, data)
+
+
+def add_catalogue(add, data):
     for state in sorted({loc["state"] for loc in data["locations"].values()}):
         add(s.regions, state, country="US", name=state)
     for key, loc in data["locations"].items():

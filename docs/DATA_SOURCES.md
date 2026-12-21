@@ -46,3 +46,11 @@ The December 20, 2026 collection covers 95 entries across 31 states. The [Meta](
 The [2025 Census Gazetteer](https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2025.html) supplies reference points for places, counties and county subdivisions. Location IDs preserve the GEOID after the US prefix. Points are approximate and may be shared. Check the linked operator evidence for the geographic scope.
 
 Google’s Lowcountry regional listing overlaps county entries and is omitted. The [Stargate announcement](https://openai.com/index/five-new-stargate-sites/) supplies additional evidence for the corresponding Vantage projects in Wisconsin and Texas. Only comparable project amounts enter the USD total. Minimum commitments, estimates, ceilings and wider program figures remain separate. CAD and USD have independent totals.
+
+### U.S. colocation expansion
+
+The next review adds 96 entries, bringing the U.S. collection to 191 across 36 states and Washington, D.C. The [Flexential directory](https://www.flexential.com/data-centers) contributes 42 entries, [CoreSite](https://www.coresite.com/data-centers/locations) 28 and [Cologix](https://cologix.com/data-centers/) 25. The remaining entry groups three financed DataBank buildings at Red Oak into a single development. The USD 2 billion loan stays outside project investment totals.
+
+Facility identifiers distinguish services and buildings even where operators share a campus. Map markers use Census city, township or county reference points and may cover several addresses. For example, Cologix groups DSM2 under Des Moines but identifies Cedar Falls as the locality. The Flexential labels use market geography. Capacity figures describe published ratings, which may include planned capacity. Fair Park is converted from 490 kW to 0.49 MW. MIN5 has inconsistent capacity figures on the operator page, so it contributes no MW.
+
+Dated releases establish the timing of NY3, SV9, Hillsboro 6 and Talty. Contractor and owner reports add evidence for Temple, Prineville, Beaver Dam and Altoona. A contractor portfolio without a publication date enters the timeline on its review date.

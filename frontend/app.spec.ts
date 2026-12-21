@@ -260,9 +260,9 @@ test("regional drill-down labels every visible site and cluster across markets",
 test("country selection, state scope and US profile", async ({page}) => {
   await page.goto("/?date=2026-12-20");
   const count = page.locator(".directory h2 span");
-  await expect(count).toHaveText("177");
+  await expect(count).toHaveText("273");
   await page.getByRole("group", {name:"Country"}).getByText("United States").click();
-  await expect(count).toHaveText("95");
+  await expect(count).toHaveText("191");
   await expect(page).toHaveURL(/country=US/);
   await expect(page.getByTitle("Fit United States")).toBeVisible();
   const state = page.getByLabel("State or province");
@@ -280,6 +280,6 @@ test("analytics separates US dollars from Canadian dollars", async ({page}) => {
   const panel = page.locator(".finance");
   await expect(panel).toContainText("645,000,000", {timeout:15000});
   await page.getByLabel("Commitment currency").selectOption("USD");
-  await expect(panel).toContainText("6,057,000,000");
+  await expect(panel).toContainText("7,057,000,000");
   await expect(panel).not.toContainText("645,000,000");
 });

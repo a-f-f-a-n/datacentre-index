@@ -24,7 +24,7 @@ def api(tmp_path_factory):
 
 
 def test_search_and_reseed(api):
-    assert api.get("/projects").json()["total"] == 177
+    assert api.get("/projects").json()["total"] == 273
     result = api.get("/projects?region=Ontario&q=Equinix&limit=2").json()
     assert result["total"] == 6 and len(result["items"]) == 2
     assert api.get("/projects?limit=101").status_code == 422
@@ -153,7 +153,7 @@ def test_reviewed_merge(api, monkeypatch):
     profile=api.get("/projects/mirror").json()
     assert profile["id"]=="TR2"
     assert next(h for h in profile["history"] if h["id"]=="mirror-fact")["companies"][0]["name"]=="Symtech"
-    assert api.get("/projects").json()["total"]==177
+    assert api.get("/projects").json()["total"]==273
 
 
 def test_explorer_scope(api):
@@ -233,19 +233,33 @@ def test_vancouver_sites_and_historical_scope(api):
 
 def test_us_country_scope(api):
     for endpoint in ("/projects", "/explore"):
-        assert api.get(endpoint, params={"country":"US"}).json()["total"] == 95
+        assert api.get(endpoint, params={"country":"US"}).json()["total"] == 191
         assert api.get(endpoint, params={"country":"CA"}).json()["total"] == 82
         assert api.get(endpoint, params={"country":"US","region":"Ontario"}).json()["total"] == 0
-        assert api.get(endpoint, params={"q":"USA"}).json()["total"] == 95
+        assert api.get(endpoint, params={"q":"USA"}).json()["total"] == 191
     both = api.get("/explore?financial=true").json()
-    assert len(both["markers"]) == both["total"] == 177
+    assert len(both["markers"]) == both["total"] == 273
     assert set(both["finance"]) == {"CAD","USD"}
-    assert float(both["finance"]["USD"]["latest"]) == 6057000000
+    assert float(both["finance"]["USD"]["latest"]) == 7057000000
     us = api.get("/explore?country=US&financial=true").json()
-    assert len(us["regions"]) == 31 and "Ontario" not in us["regions"]
+    assert len(us["regions"]) == 37 and "Ontario" not in us["regions"]
     assert set(us["finance"]) == {"USD"}
     assert all(p["country"] == "US" and -125 < p["longitude"] < -66
-               and 24 < p["latitude"] < 50 for p in us["items"])
+               and 24 < p["latitude"] < 50 for p in us["markers"])
     assert api.get("/projects/US-NY6").json()["region"] == "New Jersey"
     assert api.get("/projects/US-LANCASTER?as_of=2025-07-14").status_code == 404
     assert api.get("/projects/US-LANCASTER?as_of=2025-07-15").json()["country"] == "US"
+
+
+def test_us_colocation_evidence(api):
+    us = api.get("/explore?country=US").json()
+    second = api.get("/explore?country=US&page=1").json()
+    assert len(second["items"]) == 91
+    assert {p["id"] for p in us["items"] + second["items"]} == {p["id"] for p in us["markers"]}
+    assert api.get("/projects/US-COLOGIX-DSM2").json()["city"] == "Cedar Falls"
+    assert api.get("/projects/US-COLOGIX-MIN5").json()["history"][0]["mw"] is None
+    assert float(api.get("/projects/US-FLEXENTIAL-SALT-LAKE-CITY-FAIR-PARK").json()["history"][0]["mw"]) == 0.49
+    assert api.get("/projects/US-CORESITE-NY3?as_of=2025-09-24").status_code == 404
+    assert api.get("/projects/US-CORESITE-NY3?as_of=2025-09-25").status_code == 200
+    temple = api.get("/projects/US-META-TX-TEMPLE").json()
+    assert any(float(e["mw"] or 0) == 152 for e in temple["history"])

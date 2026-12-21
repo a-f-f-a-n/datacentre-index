@@ -1,5 +1,6 @@
 """Reviewed Canadian sites and additional evidence for existing projects."""
 from datetime import date
+from decimal import Decimal
 import json
 from pathlib import Path
 
@@ -49,7 +50,7 @@ def add_records(add, catalogue, currency):
                     add(s.partners, f"{key}-{role}-{name}", claim=key, company=name, role=role)
             if "power" in entry:
                 mw, basis, scope = entry["power"]
-                add(s.capacity, key, claim=key, mw=mw, basis=basis, scope=scope)
+                add(s.capacity, key, claim=key, mw=Decimal(str(mw)), basis=basis, scope=scope)
             if "estimate" in entry:
                 estimate, precision = entry["estimate"]
                 add(s.completion_estimates, key, claim=key, estimate=estimate, precision=precision)
