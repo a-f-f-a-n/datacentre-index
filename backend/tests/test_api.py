@@ -439,3 +439,12 @@ def test_coincident_markers_preserve_member_ids():
     assert len(markers)==3
     assert {r["id"] for m in markers for r in m["members"]}=={p["id"] for p in projects}
 
+
+def test_operator_status_dates(api):
+    for code in ["US-CORESITE-CH1","CA-IREN-CANAL-FLATS","US-GOOGLE-NE-LINCOLN","US-META-ID-KUNA"]:
+        p=api.get("/projects/"+code).json()
+        assert p["last_reported_status"]=="Operational"
+        assert any(e["kind"]=="Operating status confirmation" for e in p["history"])
+    assert api.get("/projects/US-GOOGLE-NE-LINCOLN?as_of=2026-12-20").json()["last_reported_status"]=="Unknown"
+    assert api.get("/projects/US-META-ID-KUNA?as_of=2026-09-02").status_code==404
+    assert api.get("/projects/US-META-ID-KUNA?as_of=2026-09-03").json()["last_reported_status"]=="Operational"

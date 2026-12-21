@@ -45,7 +45,7 @@ def catalogue(as_of: date, actual: bool = False, cursor: bool = False):
     if cursor:
         permitted = permitted.offset(0)  # Keep PostgreSQL on indexed per-project probes for small pages.
     return sa.select(p.c.id, p.c.name, regions.c.country, loc.c.region, loc.c.metro, loc.c.city, loc.c.accuracy, loc.c.latitude, loc.c.longitude,
-                     latest.scalar_subquery().label("last_reported_status")).select_from(p.join(loc).join(regions)).where(
+                     sa.func.coalesce(latest.scalar_subquery(),"Unknown").label("last_reported_status")).select_from(p.join(loc).join(regions)).where(
         sa.exists(permitted))
 
 

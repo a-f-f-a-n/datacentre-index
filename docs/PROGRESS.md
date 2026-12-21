@@ -146,3 +146,7 @@ Chromium checks cover all 14 workspace views at desktop and mobile widths, offli
 ## Phase 30 — Audit responsive research views and isolate construction milestones
 
 1. Open Map and pan. Captions now pause during movement to avoid stale collisions. 2. Open Construction. Exclude unrelated directory and proposal records. 3. Check every navigation destination for loading errors and horizontal overflow at 1280, 885 and 390 pixels. These checks do not certify accessibility.
+
+## Phase 31 — Verify operating status against operator disclosures
+
+44 previously unknown sites now have operator evidence. Profiles link to the reported status and distinguish publication and observation dates. Unknown status is consistent across list and profile APIs.

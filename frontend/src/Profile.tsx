@@ -3,6 +3,7 @@ import type {Detail} from './data'
 export function Profile({p}:{p:Detail}){
  const [tab,set]=useState('Overview'),[kind,filter]=useState('')
  const history=p.history.filter(e=>(!kind||e.kind===kind)&&(tab!=='News'||e.published))
+ const statusSource=p.history.filter(e=>e.status===p.last_reported_status && e.status!=="Unknown").at(-1)
  const starts=p.history.filter(e=>e.kind==='Construction commencement'&&e.event_date)
  const finishes=p.history.filter(e=>e.kind==='Construction completion'&&e.event_date)
  const interval=starts.length===1&&finishes.length===1&&starts[0].event_date!<finishes[0].event_date!
@@ -17,6 +18,7 @@ export function Profile({p}:{p:Detail}){
  <small>{p.country==="US"?"United States":"Canada"} · {new Set(p.history.map(e=>e.url)).size} supporting sources</small>
  {p.history.filter(e=>e.mw!=null).map(e=><a href={e.url} key={e.id+e.url} target="_blank" rel="noreferrer">{Number(e.mw)} MW · {e.basis} · {e.scope} ↗</a>)}
  {!p.history.some(e=>e.mw!=null)&&<small>Capacity unknown</small>}
+ {statusSource?<a href={statusSource.url} target="_blank" rel="noreferrer">Status evidence · {statusSource.publisher} · {statusSource.published?"Published":"Observed"} {statusSource.known_by} ↗</a>:<p>Operating status unverified. A facility listing alone does not confirm operation.</p>}
  <p>{p.history.at(-1)?.summary}</p></>}
  {['Timeline','Construction'].includes(tab)&&<>
  <select aria-label="Milestone type" value={kind} onChange={e=>filter(e.target.value)}><option value="">All milestones</option>{[...new Set(p.history.map(e=>e.kind).filter(Boolean))].map(k=><option key={k!}>{k}</option>)}</select>
