@@ -100,3 +100,6 @@ At regional zoom, individual pins show project names without hovering. City name
 
 ## Canadian catalogue expansion
 Run python -m app.seed from backend and restart the API. The catalogue now covers 82 developments across eight provinces. Playback begins in 2005. Estimates, mixed contracts and strict lower bounds are excluded from comparable investment totals. See docs/DATA_SOURCES.md for the evidence rules.
+
+## Vancouver site review
+M3 and West Georgia have separate municipal reference points. Allied reports document the earlier site proposals. West Georgia power commitments are recorded as utility supply. Refresh the seed and restart the API to load the updated references.

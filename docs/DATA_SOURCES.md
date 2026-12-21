@@ -25,7 +25,7 @@ Each entry in [addresses.json](../backend/app/addresses.json) includes a public 
 
 ## Canadian expansion reviewed December 20, 2026
 
-The [Canadian evidence file](../backend/app/canada.json) adds 37 projects and 64 evidence entries across 46 publications, directories and registry records. The expanded catalogue has 82 development records. This counts separately documented operator projects, campus developments and facilities. It is not a count of distinct physical buildings. Addresses are not unique identifiers.
+The [Canadian evidence file](../backend/app/canada.json) adds 37 projects and 66 evidence entries across 48 publications, directories and registry records. The expanded catalogue has 82 development records. This counts separately documented operator projects, campus developments and facilities. It is not a count of distinct physical buildings. Addresses are not unique identifiers.
 
 - IBM and federal releases identify the Barrie hosting agreement as work in an existing facility. The Borden expansion is also part of the original record. Keep the IBM construction packages separate by contractor and date.
 - For the Alberta entries use the geometry of the registry project rather than the nearby power plant. Hold the separate Beacon Heartland entry for review against Meta Sturgeon. Do not allocate combined budgets across locations, use generator output as IT capacity or count a power plant as another site.
@@ -34,3 +34,7 @@ The [Canadian evidence file](../backend/app/canada.json) adds 37 projects and 64
 - Undated material uses the review date for availability. Registry schedules and portfolio completion years are not publication dates. Status is the most recent explicit evidence, which can be historical.
 - Four additional reference points use public PeeringDB facility listings linked from addresses.json. Locations labelled Directory geocode indicate the listing coordinates rounded to five decimal places.
 - Run python -m app.seed from backend to import. The database transaction checks existing IDs. Restart the API after changing location reference files.
+
+### Vancouver geocoding
+
+Contains information licensed under the [Open Government Licence – Vancouver](https://opendata.vancouver.ca/pages/licence/). Consult [Property addresses](https://opendata.vancouver.ca/explore/dataset/property-addresses/) for civic number and standardized street pairs. The four existing street midpoints replaced were 555 W Hastings, 1050 W Pender, 2828 Natal and 175 W Cordova. Five parcel points match 111 E 5th Avenue. Use their approximate centre for M3. The [Issued building permits](https://opendata.vancouver.ca/explore/dataset/issued-building-permits/) point for BP-2021-04972 identifies 150 W Georgia. This earlier permit only establishes location. It does not demonstrate approval or construction of the later AI proposal. Allied and TELUS supply the development evidence.

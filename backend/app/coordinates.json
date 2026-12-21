@@ -1,4 +1,6 @@
 {
+  "111 East 5th Avenue Vancouver BC": [-123.10217, 49.26669, "Municipal parcel estimate"],
+  "150 West Georgia Street Vancouver BC": [-123.11215, 49.27873, "Municipal address point"],
   "55 East 7th Avenue Vancouver BC": [
     -123.10374,
     49.2649,
@@ -86,24 +88,24 @@
     "Address estimate"
   ],
   "555 West Hastings Street Vancouver BC": [
-    -123.11667,
-    49.28706,
-    "Street midpoint"
+    -123.11189,
+    49.28468,
+    "Municipal parcel estimate"
   ],
   "1050 West Pender Street Vancouver BC": [
-    -123.11716,
-    49.2861,
-    "Street midpoint"
+    -123.11962,
+    49.28688,
+    "Municipal parcel estimate"
   ],
   "2828 Natal Street Vancouver BC": [
-    -123.03029,
-    49.25937,
-    "Street midpoint"
+    -123.02974,
+    49.25941,
+    "Municipal parcel estimate"
   ],
   "175 West Cordova Street Vancouver BC": [
-    -123.11106,
-    49.2848,
-    "Street midpoint"
+    -123.10871,
+    49.28354,
+    "Municipal parcel estimate"
   ],
   "45 Parliament Street Toronto ON": [
     -79.36272,

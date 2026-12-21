@@ -216,3 +216,16 @@ def test_canadian_expansion(api):
     fit = next(r for r in history if r["event_date"] == "2016-09-29")
     assert fit["known_by"] == "2016-10-11"
     assert {"name":"Claybar Group Limited","role":"Fit-out contractor"} in fit["companies"]
+
+
+def test_vancouver_sites_and_historical_scope(api):
+    m3 = api.get("/projects/TEL-M3").json()
+    georgia = api.get("/projects/TEL-WG").json()
+    assert m3["longitude"] != georgia["longitude"]
+    assert m3["street"] == "111 East 5th Avenue"
+    assert georgia["street"] == "150 West Georgia Street"
+    early = api.get("/projects/TEL-WG?as_of=2026-02-10").json()
+    assert early["last_reported_status"] == "Proposed"
+    assert early["history"][0]["basis"] == "Utility supply"
+    assert georgia["last_reported_status"] == "Announced"
+    assert not georgia["investments"]

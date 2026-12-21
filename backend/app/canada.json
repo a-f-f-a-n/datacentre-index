@@ -1,5 +1,19 @@
 {
   "sources": {
+    "allied-m3": {
+      "publisher": "Allied Properties REIT",
+      "title": "Allied Provides Development Update",
+      "url": "https://www.globenewswire.com/news-release/2025/08/18/3134919/0/en/Allied-Provides-Development-Update.html",
+      "kind": "Press release",
+      "published": "2025-08-18"
+    },
+    "allied-georgia": {
+      "publisher": "Allied Properties REIT",
+      "title": "Allied Reports Q4 and Full-Year Results; Announces Leadership Update and Equity Financing",
+      "url": "https://www.globenewswire.com/news-release/2026/02/10/3235753/0/en/Allied-Reports-Q4-and-Full-Year-Results-Announces-Leadership-Update-and-Equity-Financing.html",
+      "kind": "Financial results",
+      "published": "2026-02-10"
+    },
     "est-tor": {
       "publisher": "eStruxture",
       "title": "eStruxture data centres in the Toronto market",
@@ -1158,6 +1172,14 @@
       "location": "Vancouver",
       "entries": [
         {
+          "source": "allied-m3",
+          "summary": "Allied identified M3 as a Mount Pleasant office building with potential for a data centre. This predates the TELUS announcement.",
+          "event": "Site potential identified",
+          "roles": {
+            "Co-owner": "Westbank"
+          }
+        },
+        {
           "source": "telus-west",
           "summary": "TELUS and Westbank identified M3 Mount Pleasant in Vancouver with service targeted for 2026. The announced BC power allocation covers several projects.",
           "roles": {
@@ -1176,6 +1198,22 @@
       "name": "TELUS 150 West Georgia",
       "location": "Vancouver",
       "entries": [
+        {
+          "source": "allied-georgia",
+          "summary": "Allied reported the change from offices to a proposed ten-storey AI facility and extended its loan to Westbank. The 39 MW commitment concerns electricity supply, not IT load.",
+          "event": "Change of use proposal",
+          "status": "Proposed",
+          "roles": {
+            "Lender": "Allied Properties REIT",
+            "Borrower": "Westbank",
+            "Power supplier": "BC Hydro"
+          },
+          "power": [
+            39,
+            "Utility supply",
+            "Committed"
+          ]
+        },
         {
           "source": "telus-west",
           "summary": "TELUS and Westbank identified 150 West Georgia in Vancouver with service targeted for 2029. The announced BC power allocation covers several projects.",
