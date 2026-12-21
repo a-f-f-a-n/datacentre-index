@@ -142,3 +142,7 @@ Run python stress_catalogue.py in backend for the isolated synthetic API benchma
 Map pins keep city captions when the API groups records. Shared coordinates offer a project chooser. The map prioritizes high-count markets and reserves space for country names. Related lists use the profile date and market within the same region across directory pages. Suggestions use filtered catalogue data before pagination. On large catalogues the server bounds the suggestion response, then updates candidates as the user narrows the query.
 
 Chromium checks cover all 14 workspace views at desktop and mobile widths, offline map labels, later-page suggestions and market links. Mobile development rows and timeline links now wrap.
+
+## Phase 30 — Audit responsive research views and isolate construction milestones
+
+1. Open Map and pan. Captions now pause during movement to avoid stale collisions. 2. Open Construction. Exclude unrelated directory and proposal records. 3. Check every navigation destination for loading errors and horizontal overflow at 1280, 885 and 390 pixels. These checks do not certify accessibility.

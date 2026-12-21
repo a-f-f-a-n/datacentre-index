@@ -36,7 +36,7 @@ export default function Research({view,rows,edges,date,select}:{view:string,rows
  }
  const options=<><option value="">Choose company</option>{firms.map(c=><option key={c}>{c}</option>)}</>
  const link=(code:string)=><button key={code} onClick={()=>select(projects.get(code)!)}>{projects.get(code)?.name} ↗</button>
- const feed=filtered.filter(r=>view==='Investment'?r.amount!=null:view==='Construction'?!!r.kind:true)
+ const feed=filtered.filter(r=>view==='Investment'?r.amount!=null:view==='Construction'?(/construction|groundbreak|fit.out|contractor appointment/i.test(r.kind||'')||r.status==='Under construction'||r.status==='Completed'):true)
  return <div className="sheet"><h1>{view}</h1>{error&&'Unable to load evidence.'}
  {(view==='Companies'||view==='Contractors')?<>
  <h2>Compare involvement</h2><select aria-label="First company" value={a} onChange={e=>first(e.target.value)}>{options}</select>
@@ -56,7 +56,7 @@ export default function Research({view,rows,edges,date,select}:{view:string,rows
  <label><input type="search" aria-label="Search sources and milestones" placeholder="Search sources and milestones" value={term} onChange={e=>search(e.target.value)}/></label>
  {view==='News'||view==='Sources'?[...groups.values()].filter(([r])=>view==='Sources'||r.published).map(g=><div className="event" key={g[0].url}><small>{g[0].publisher} · {g[0].published||'Observed '+g[0].known_by}</small>
  <a href={g[0].url} target="_blank" rel="noreferrer">{g[0].title} ↗</a><details><summary>Linked projects</summary>{[...new Set(g.map(r=>r.project))].map(link)}</details></div>):
- <><h2>{view==='Investment'?'Original currencies · no conversion':'Evidence in reverse observation order'}</h2>
+ <><h2>{view==='Investment'?'Original currencies · no conversion':view==='Construction'?'Construction milestones and reported building activity':'Evidence in reverse observation order'}</h2>
  {!feed.length&&'No matching disclosures.'}{feed.map(r=><div className="event" key={r.id+r.url}>
  <small>{r.known_by} · {r.kind||'Portfolio report'}</small>{link(r.project)}
  <p>{r.summary}</p>{r.amount!=null&&<b>{r.scope?.includes("lower bound")?"More than ":""}{r.currency} {Number(r.amount).toLocaleString()} · {r.scope}</b>}

@@ -571,11 +571,18 @@ export function Atlas({
     m.on("idle", label);
     m.on("moveend", draw);
     m.on("click", dismiss);
+    const moving=()=>m.getContainer().classList.add("moving");
+    const settled=()=>m.getContainer().classList.remove("moving");
+    m.on("movestart", moving);
+    m.on("moveend", settled);
     m.on("movestart", dismiss);
     return () => {
       m.off("idle", label);
       m.off("moveend", draw);
       m.off("click", dismiss);
+      m.off("movestart", moving);
+      m.off("moveend", settled);
+      settled();
       m.off("movestart", dismiss);
       markers.forEach((marker) => marker.remove());
       popup.remove();
