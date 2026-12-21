@@ -541,3 +541,10 @@ main[data-density=compact] .row {padding-block:6px;font-size:12px}
 .row:hover, .row:focus-visible {background:color-mix(in srgb,var(--accent) 9%,transparent)}
 .loading-lines {height:126px;background:repeating-linear-gradient(transparent 0 15px,var(--line) 15px 25px,transparent 25px 42px);opacity:.6}
 
+
+.chips,.ranges {grid-column:1/-1;display:flex;gap:5px;flex-wrap:wrap}
+.chips button{background:var(--line);padding:4px 7px;border-radius:4px;overflow-wrap:anywhere}
+.ranges input{width:calc(50% - 3px);min-width:0;border:1px solid var(--line);background:var(--bg);color:inherit;padding:6px;border-radius:4px}
+.ranges small,.ranges input[type=date]{width:100%}
+.ranges small{margin-top:6px}
+

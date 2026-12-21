@@ -9,6 +9,8 @@ import sqlalchemy as sa
 from sqlalchemy.orm import Session
 from app.areas import locate
 from app.db import session
+from app.search import fold, Catalogue
+from app.current import investments, capacity
 from app.finance import financials
 from app.current import regions, projects as p, locations as loc, claims as c, links, sources, partners, statuses, companies
 
@@ -42,8 +44,11 @@ def build(db, day, actual):
         item = locate(row)
         terms = [row.id, row.name, row.region, row.metro, row.city or "",
                  item["city"] or "", item.get("street", ""), "United States USA" if row.country == "US" else "Canada"]
-        result.append((item, " ".join(terms).casefold()))
-    return result
+        result.append((item, fold(" ".join(terms))))
+    firms = db.execute(sa.select(c.c.project,partners.c.company)
+        .select_from(partners.join(c).join(links).join(sources))
+        .where(sources.c.published<=day,c.c.verification.in_(["Confirmed","Corroborated"])).distinct())
+    return Catalogue(result,firms)
 
 
 def snapshot(db, day, actual):
@@ -94,6 +99,9 @@ def merge_cell(marker, weight, extent):
 def explore(country:str="", financial:bool=False, as_of:date=date.max, actual:bool=False, q:str="", region:str="", status:str="",
             company:str="", exclude:bool=False, bbox:str="", zoom:int=Query(4,ge=0,le=20),
             sort:Literal["name","region","last_reported_status"]="name",
+            min_mw:float|None=Query(None,ge=0),max_mw:float|None=Query(None,ge=0),
+            min_cost:float|None=Query(None,ge=0),max_cost:float|None=Query(None,ge=0),
+            currency:Literal["CAD","USD"]="USD", since:date|None=None,
             research_page:int|None=Query(None,ge=0), page:int=Query(0,ge=0), db:Session=Depends(session)):
     limits=None
     if bbox:
@@ -104,36 +112,64 @@ def explore(country:str="", financial:bool=False, as_of:date=date.max, actual:bo
             limits=(w,s,e,n)
         except ValueError:
             raise HTTPException(422,"Invalid map extent")
-    index=snapshot(db,as_of,actual)
-    term=q.strip().casefold()
-    def projects_for(predicate):
+    catalogue=snapshot(db,as_of,actual)
+    index=catalogue.rows
+    term=fold(q.strip())
+    selected=set(region.split("|")) if region else set()
+    by_company=set().union(*(catalogue.firms.get(name,set()) for name in company.split("|")))
+    by_name=set()
+    if term:
+        for name,ids in catalogue.firms.items():
+            if term in fold(name):
+                by_name.update(ids)
+    def matching(table, *criteria):
         return set(db.scalars(sa.select(c.c.project).select_from(
-            partners.join(c).join(links).join(sources).join(companies,partners.c.company==companies.c.id)
-        ).where(sources.c.published<=as_of,c.c.verification.in_(["Confirmed","Corroborated"]),predicate)))
-    by_company=projects_for(partners.c.company==company) if company else set()
-    by_name=projects_for(sa.or_(companies.c.name.icontains(term,autoescape=True),
-        companies.c.id.icontains(term,autoescape=True))) if term else set()
+            table.join(c).join(links).join(sources)).where(
+            sources.c.published<=as_of,c.c.verification.in_(["Confirmed","Corroborated"]),*criteria)))
+    constraints=[]
+    for table,column,low,high,conditions in [
+        (capacity,capacity.c.mw,min_mw,max_mw,[]),
+        (investments,investments.c.amount,min_cost,max_cost,
+         [investments.c.currency==currency,investments.c.scope=="Project"])]:
+        if low is not None or high is not None:
+            if low is not None:
+                conditions.append(column>=low)
+            if high is not None:
+                conditions.append(column<=high)
+            constraints.append(matching(table,*conditions))
+    if since:
+        constraints.append(set(db.scalars(sa.select(c.c.project).select_from(c.join(links).join(sources)).where(
+            sources.c.published.between(since,as_of),c.c.verification.in_(["Confirmed","Corroborated"])))))
+    fuzzy=[]
     result=[]
     for row,text in index:
         if country and row["country"] != country:
             continue
-        if region and row["region"]!=region or status and row["last_reported_status"]!=status:
+        if selected and row["region"] not in selected or status and row["last_reported_status"]!=status:
             continue
         if company and (row["id"] in by_company)==exclude:
             continue
-        if term and term not in text and row["id"] not in by_name:
+        if any(row["id"] not in ids for ids in constraints):
             continue
         if limits and (row["longitude"] is None or row["latitude"] is None or
             not (w<=row["longitude"]<=e and s<=row["latitude"]<=n)):
             continue
+        if term and term not in text and row["id"] not in by_name:
+            if term.isalpha() and 4<=len(term)<=40:
+                fuzzy.append(row)
+            continue
         result.append(row)
+    approximate=False
+    if not result and fuzzy:
+        candidates=catalogue.approximate(term)
+        result=[r for r in fuzzy if r["id"] in candidates]
+        approximate=bool(result)
     if sort!="name":
         result.sort(key=lambda row:row[sort])
     if research_page is not None:
         return result[research_page*1000:(research_page+1)*1000]
     batch=result[page*100:page*100+100]
-    names = db.scalars(sa.select(partners.c.company).select_from(partners.join(c).join(links).join(sources)).where(
-        sources.c.published <= as_of, c.c.verification.in_(["Confirmed","Corroborated"])).distinct().order_by(partners.c.company)).all()
-    return {"companies":names, "finance":financials(db,result,as_of) if financial else {}, "total":len(result),"items":batch,"markers":bins(result,zoom) if len(result)>320 else result,
+    names = sorted(catalogue.firms)
+    return {"approximate":approximate,"companies":names, "finance":financials(db,result,as_of) if financial else {}, "total":len(result),"items":batch,"markers":bins(result,zoom) if len(result)>320 else result,
             "regions":sorted({r["region"] for r,_ in index if not country or r["country"]==country}),
             "statuses":sorted({r["last_reported_status"] for r,_ in index})}

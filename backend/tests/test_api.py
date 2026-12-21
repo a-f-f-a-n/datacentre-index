@@ -263,3 +263,18 @@ def test_us_colocation_evidence(api):
     assert api.get("/projects/US-CORESITE-NY3?as_of=2025-09-25").status_code == 200
     temple = api.get("/projects/US-META-TX-TEMPLE").json()
     assert any(float(e["mw"] or 0) == 152 for e in temple["history"])
+
+def test_search_fallback_and_combined_filters(api):
+    def explore(**params):
+        return api.get("/explore",params=params).json()
+    typo=explore(q="Equniix")
+    assert typo["approximate"] and typo["total"]==explore(q="Equinix")["total"]
+    assert not explore(q="TOR4")["approximate"]
+    assert explore(q="Montréal")["total"]==explore(q="Montreal")["total"]
+    multi=explore(region="Ontario|Alberta",company="Equinix|Cologix")
+    assert {p["region"] for p in multi["items"]}=={"Ontario","Alberta"}
+    assert explore(min_mw=0.49,max_mw=0.49)["total"]>=1
+    assert explore(min_cost=1e9,max_cost=1e9,currency="USD")["total"]>=1
+    assert explore(since="2026-12-21",as_of="2026-12-20")["total"]==0
+    assert len(explore(research_page=0))==273
+

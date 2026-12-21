@@ -263,6 +263,7 @@ function groups(m: Map, rows: Project[]) {
   return clusters;
 }
 export function Atlas({
+  camera,
   country,
   rows,
   select,
@@ -271,6 +272,7 @@ export function Atlas({
   drill,
   selected,
 }: {
+  camera:{current:string};
   country:string;
   selected?: Project;
   zoomTo: (n: number) => void;
@@ -300,7 +302,12 @@ export function Atlas({
       style: offline,
     });
     map.current = m;
+    const [lng,lat,zoom,bearing,pitch]=camera.current.split(",").map(Number);
+    if([lng,lat,zoom,bearing,pitch].every(Number.isFinite) && lng>=-170 && lng<=-51 && lat>=23 && lat<=84 && zoom>=0 && zoom<=18 && pitch>=0 && pitch<=60){
+      m.jumpTo({center:[lng,lat],zoom,bearing,pitch});
+    }
     function report(event?: unknown) {
+      camera.current=[...m.getCenter().toArray(),m.getZoom(),m.getBearing(),m.getPitch()].join(",");
       const b = m.getBounds();
       if (event) zoomTo(Math.max(0, Math.floor(m.getZoom())));
       bounds(

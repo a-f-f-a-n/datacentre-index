@@ -124,3 +124,6 @@ Full matching projects feed research and analytics. Evidence reads use ordered b
 
 ## Phase 25 — Add resizable panels and compact results
 Drag a desktop divider or use arrow keys. Double-click restores defaults. List density and panel widths persist locally.
+
+## Phase 26 — Index search terms and combine catalogue filters
+Search folds accents and suggests single-edit matches for alphabetic queries when exact results are empty. Combine regions, companies, reported MW, project currency and amount, and evidence dates. Saved map views include camera coordinates.

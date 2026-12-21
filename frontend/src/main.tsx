@@ -39,6 +39,7 @@ const Analytics = lazy(() => import("./Analytics"));
 const Graph = lazy(() => import("./Graph"));
 const Atlas = lazy(() => import("./Atlas").then((m) => ({ default: m.Atlas })));
 type Snapshot = {
+  approximate:boolean;
   companies: string[];
   finance: import("./Finance").Totals;
   total: number;
@@ -95,7 +96,7 @@ function App() {
   const [company, pick] = useState(params.get("company") || ""),
     [exclude, omit] = useState(params.get("exclude") === "true");
   const [sort, order] = useState<"name" | "region" | "last_reported_status">(
-    "name",
+    params.get("sort")==="region"?"region":params.get("sort")==="last_reported_status"?"last_reported_status":"name",
   );
   const [playing, play] = useState(false);
   const year = Number(date.slice(0, 4)),
@@ -110,6 +111,11 @@ function App() {
     const timer = setTimeout(() => jump(year + 1), speed);
     return () => clearTimeout(timer);
   }, [playing, loading, date, speed]);
+  const [ranges,setRanges]=useState<Record<string,string>>(()=>Object.fromEntries(
+    ["min_mw","max_mw","min_cost","max_cost","currency","since"].flatMap(k=>params.get(k)?[[k,params.get(k)!]]:[])));
+  const changeRange=(k:string,v:string)=>setRanges(old=>{
+    const next={...old};if(v)next[k]=v;else delete next[k];return next;
+  });
   const [q, search] = useState(params.get("q") || ""),
     [country, setCountry] = useState(params.get("country") || ""),
     [region, filter] = useState(params.get("region") || ""),
@@ -140,6 +146,7 @@ function App() {
   const [view, open] = useState(params.get("view") || "Map");
   const [code, choose] = useState(location.hash.slice(1)),
     [detail, setDetail] = useState<Detail>();
+  const camera=useRef(params.get("camera")||"");
   const mapReady = useRef(false);
   const onZoom = useCallback((value: number) => {
     if (mapReady.current) zoomTo(value);
@@ -153,7 +160,7 @@ function App() {
   const box = viewport && view === "Map" ? bounds : "";
   useEffect(
     () => turn(0),
-    [date, q, company, country, region, status, sort, exclude, actual, box],
+    [date, q, company, country, region, status, sort, exclude, actual, box, ranges],
   );
   const select = useCallback((p: Project) => {
     location.hash = p.id;
@@ -169,6 +176,8 @@ function App() {
       "",
       "?" +
         new URLSearchParams({
+          ...ranges,
+          sort,
           date,
           q,
           country,
@@ -182,10 +191,11 @@ function App() {
         location.hash,
     );
     localStorage.theme = light ? "light" : "dark";
-  }, [date, q, country, region, status, view, light, company, exclude, actual]);
+  }, [date, q, country, region, status, view, light, company, exclude, actual, ranges, sort]);
   useEffect(() => {
     const controller = new AbortController();
     const query = new URLSearchParams({
+      ...ranges,
       financial: String(financial),
       as_of: date,
       q: q.trim(),
@@ -240,6 +250,7 @@ function App() {
     actual,
     box,
     mapZoom,
+    ranges,
     page,
     financial,
     needsLinks,
@@ -393,6 +404,7 @@ function App() {
             <div className="filters">
               <button
                 onClick={() => {
+                  setRanges({});
                   setCountry("");
                   restrict(false);
                   filter("");
@@ -408,14 +420,14 @@ function App() {
                 {[["","All"],["CA","Canada"],["US","United States"]].map(([value,label])=>(
                   <button key={value} aria-pressed={country===value} onClick={()=>{
                     if(value===country)return;
-                    setCountry(value);filter("");pick("");omit(false);restrict(false);turn(0);
+                    camera.current="";setCountry(value);filter("");pick("");omit(false);restrict(false);turn(0);
                     if(code)location.hash="";
                   }}>{label}</button>
                 ))}
               </div>
               <select
                 aria-label="State or province"
-                value={region}
+                value={region.includes("|")?"":region}
                 onChange={(e) => filter(e.target.value)}
               >
                 <option value="">{country==="US"?"All states":country==="CA"?"All provinces":"State / province"}</option>
@@ -443,6 +455,12 @@ function App() {
                   Search visible map
                 </label>
               )}
+              {(region||company||Object.keys(ranges).length>0||snapshot?.approximate)&&<div className="chips">
+                {snapshot?.approximate&&<small role="status">Showing similar spellings</small>}
+                {([ [region,filter],[company,pick] ] as const).map(([v,set])=>v.split("|").filter(Boolean).map(name=>
+                  <button key={v+name} onClick={()=>set(v.split("|").filter(n=>n!==name).join("|"))}>{v===company&&exclude?"Exclude ":""}{name} ×</button>))}
+                {Object.entries(ranges).map(([k,v])=><button key={k} onClick={()=>changeRange(k,"")}>{k.replace("_"," ")} {v} ×</button>)}
+              </div>}
               <details>
                 <summary>More filters & saved views</summary>
                 <select aria-label="List density" value={density} onChange={e=>{setDensity(e.target.value);localStorage.density=e.target.value}}>
@@ -450,7 +468,7 @@ function App() {
                 </select>
                 <select
                   aria-label="Company filter"
-                  value={company}
+                  value={company.includes("|")?"":company}
                   onChange={(e) => pick(e.target.value)}
                 >
                   <option value="">All companies</option>
@@ -458,6 +476,11 @@ function App() {
                     <option key={c}>{c}</option>
                   ))}
                 </select>
+                {([["region",region,filter,snapshot?.regions],["company",company,pick,snapshot?.companies]] as const).map(([key,value,set,options])=>
+                  value&&<select key={key} aria-label={"Add "+key} value="" onChange={e=>{if(e.target.value)set(value+"|"+e.target.value)}}>
+                    <option value="">+ Add {key}</option>
+                    {options?.filter(n=>!value.split("|").includes(n)).map(n=><option key={n}>{n}</option>)}
+                  </select>)}
                 <label>
                   <input
                     type="checkbox"
@@ -466,6 +489,15 @@ function App() {
                   />
                   Exclude company
                 </label>
+                <div className="ranges">
+                  <small>Any reported capacity · MW</small>
+                  {["min_mw","max_mw"].map(k=><input key={k} type="number" min="0" step="any" placeholder={k.startsWith("min")?"Minimum":"Maximum"} aria-label={k.replace("_"," ")} value={ranges[k]||""} onChange={e=>changeRange(k,e.target.value)}/>)}
+                  <small>Reported project investment</small>
+                  <select aria-label="Investment currency" value={ranges.currency||"USD"} onChange={e=>changeRange("currency",e.target.value)}><option>USD</option><option>CAD</option></select>
+                  {["min_cost","max_cost"].map(k=><input key={k} type="number" min="0" step="any" placeholder={k.startsWith("min")?"Minimum":"Maximum"} aria-label={k.replace("_"," ")} value={ranges[k]||""} onChange={e=>changeRange(k,e.target.value)}/>)}
+                  <small>Evidence available since</small>
+                  <input type="date" aria-label="Evidence since" max={date} value={ranges.since||""} onChange={e=>changeRange("since",e.target.value)}/>
+                </div>
                 <select
                   aria-label="Order by"
                   value={sort}
@@ -477,7 +509,9 @@ function App() {
                 </select>
                 <button
                   onClick={() => {
-                    const next = [...new Set([...saved, location.search])];
+                    const settings=new URLSearchParams(location.search);
+                    if(view==="Map"&&camera.current)settings.set("camera",camera.current);
+                    const next = [...new Set([...saved, "?"+settings])];
                     save(next);
                     localStorage.views = JSON.stringify(next);
                   }}
@@ -554,7 +588,7 @@ function App() {
             ) : view === "Relationships" ? (
               <Graph rows={rows} edges={edges} select={select} />
             ) : view === "Map" ? (
-              <Atlas country={country}
+              <Atlas camera={camera} country={country}
                 bounds={setBounds}
                 zoomTo={onZoom}
                 drill={() => restrict(true)}
