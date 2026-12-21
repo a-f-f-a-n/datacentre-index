@@ -60,22 +60,34 @@ def snapshot(db, day, actual):
 def bins(rows, zoom):
     # Never invent a facility coordinate. Each tile uses a representative record.
     width = 360/(2**zoom*8)
-    while True:
-        groups = {}
-        for row in rows:
-            x,y = row["longitude"],row["latitude"]
-            if x is None or y is None:
-                continue
-            cell = (floor(x/width),floor(y/width))
-            if cell not in groups:
-                groups[cell] = dict(row,weight=0,extent=[x,y,x,y])
-            marker=groups[cell]
-            marker["weight"]+=1
-            a,b,d,e=marker["extent"]
-            marker["extent"]=[min(a,x),min(b,y),max(d,x),max(e,y)]
-        if len(groups)<=320:
-            return list(groups.values())
-        width*=2
+    # Merge child cells into parents without rescanning the original records.
+    groups = {}
+    for row in rows:
+        x,y = row["longitude"],row["latitude"]
+        if x is None or y is None:
+            continue
+        cell = (floor(x/width),floor(y/width))
+        if cell not in groups:
+            groups[cell] = dict(row,weight=1,extent=[x,y,x,y])
+        else:
+            merge_cell(groups[cell], 1, (x,y,x,y))
+    while len(groups)>320:
+        parents = {}
+        for (x,y),marker in groups.items():
+            key = (x//2,y//2)
+            if key in parents:
+                merge_cell(parents[key],marker["weight"],marker["extent"])
+            else:
+                parents[key] = marker
+        groups = parents
+    return list(groups.values())
+
+
+def merge_cell(marker, weight, extent):
+    marker["weight"] += weight
+    a,b,c,d = marker["extent"]
+    x,y,u,v = extent
+    marker["extent"] = [min(a,x),min(b,y),max(c,u),max(d,v)]
 
 
 @router.get("/explore")

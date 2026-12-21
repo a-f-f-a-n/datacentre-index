@@ -231,15 +231,29 @@ function groups(m: Map, rows: Project[]) {
   const clusters: { pos: Position; items: Project[]; box: LngLatBounds }[] = [];
   const zoom = m.getZoom();
   // Dense US markets need room for names at continental scale.
+  // One cell per maximum search radius. The first matching anchor wins,
+  // preserving stable labels even across a grid boundary.
+  const cells = new globalThis.Map<string,{x:number;y:number;index:number}[]>();
   const usGap = zoom < 5 ? 48 : zoom < 6 ? 36 : 24;
   for (const p of rows) {
     const pos = position(p);
     if (!pos) continue;
     const screen = m.project(pos);
     const gap = p.country === "US" ? usGap : zoom < 6 ? 19 : 24;
-    let group = clusters.find((g) => m.project(g.pos).dist(screen) < gap);
+    const x=Math.floor(screen.x/usGap), y=Math.floor(screen.y/usGap);
+    let first=clusters.length;
+    for(let i=x-1;i<=x+1;i++)for(let j=y-1;j<=y+1;j++){
+      for(const a of cells.get(i+","+j) || []){
+        if(a.index<first && (screen.x-a.x)**2+(screen.y-a.y)**2 < gap**2)first=a.index;
+      }
+    }
+    let group = clusters[first];
     if (!group) {
       group = { pos, items: [], box: new LngLatBounds(pos, pos) };
+      const cell=x+","+y;
+      const anchors=cells.get(cell) || [];
+      anchors.push({x:screen.x,y:screen.y,index:first});
+      cells.set(cell,anchors);
       clusters.push(group);
     }
     group.items.push(p);
@@ -266,6 +280,7 @@ export function Atlas({
   select: (p: Project) => void;
 }) {
   const extent=country==="US"?unitedStates:country==="CA"?canada:northAmerica;
+  const activeExtent=useRef(extent);
   const container = useRef<HTMLDivElement>(null),
     map = useRef<Map | null>(null);
   const [style, change] = useState(localStorage.basemap || "liberty");
@@ -301,9 +316,9 @@ export function Atlas({
     );
     const observer = new ResizeObserver(() => {
       const overview =
-        m.getZoom() < 4.1 && Math.abs(m.getCenter().lng - extent.getCenter().lng) < 1;
+        m.getZoom() < 4.1 && Math.abs(m.getCenter().lng - activeExtent.current.getCenter().lng) < 1;
       m.resize();
-      if (overview) m.fitBounds(extent, { padding: 32, duration: 0 });
+      if (overview) m.fitBounds(activeExtent.current, { padding: 32, duration: 0 });
     });
     observer.observe(container.current!);
     return () => {
@@ -311,6 +326,13 @@ export function Atlas({
       m.remove();
     };
   }, []);
+  useEffect(() => {
+    if(activeExtent.current!==extent){
+      activeExtent.current=extent;
+      previous.current=null;
+      map.current!.fitBounds(extent,{padding:32,duration:0});
+    }
+  },[extent]);
   useEffect(() => {
     const m = map.current!,
       controller = new AbortController();
@@ -381,9 +403,23 @@ export function Atlas({
       offset: 14,
       maxWidth: "285px",
     });
+    let lastZoom=-1;
+    let retained=new globalThis.Map<string,Marker>();
     function draw() {
-      markers.forEach((marker) => marker.remove());
+      const z=m.getZoom();
+      if(z===lastZoom && !m.getPitch() && !m.getBearing()){
+        labelMarkers(m,markers);
+        return;
+      }
+      lastZoom=m.getPitch() || m.getBearing() ? -1 : z;
+      const next=new globalThis.Map<string,Marker>();
       markers = groups(m, rows).map(({ pos, items, box }) => {
+        const key=JSON.stringify([z<6,...items.map(p=>p.id)]);
+        const existing=retained.get(key);
+        if(existing){
+          next.set(key,existing);
+          return existing;
+        }
         const el = document.createElement("button");
         const count = items.reduce((n, p) => n + (p.weight || 1), 0);
         el.className =
@@ -407,14 +443,12 @@ export function Atlas({
         if (!aggregate) el.dataset.city = city;
         if (count === 1) el.dataset.site = items[0].name;
         el.dataset.projects = items.map((p) => p.id).join(" ");
-        const screen = m.project(pos);
-        if (screen.x < 120) tooltip.className = "align-left";
-        else if (screen.x > m.getContainer().clientWidth - 120)
-          tooltip.className = "align-right";
-        if (screen.y < 60) {
-          tooltip.style.top = "calc(100% + 7px)";
-          tooltip.style.bottom = "auto";
-        }
+        el.onpointerenter=el.onfocus=()=>{
+          const screen=m.project(pos);
+          tooltip.className=screen.x<120?"align-left":screen.x>m.getContainer().clientWidth-120?"align-right":"";
+          tooltip.style.top=screen.y<60?"calc(100% + 7px)":"";
+          tooltip.style.bottom=screen.y<60?"auto":"";
+        };
         el.append(tooltip);
         function choose() {
           const menu = document.createElement("div");
@@ -452,8 +486,12 @@ export function Atlas({
           });
           if (count > items.length) drill();
         };
-        return new Marker({ element: el }).setLngLat(pos).addTo(m);
+        const marker=new Marker({ element: el }).setLngLat(pos).addTo(m);
+        next.set(key,marker);
+        return marker;
       });
+      retained.forEach((marker,key)=>{if(!next.has(key))marker.remove()});
+      retained=next;
       labelMarkers(m, markers);
     }
     const label = () => labelMarkers(m, markers);

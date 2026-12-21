@@ -115,3 +115,6 @@ Run node benchmark.cjs from frontend against Vite. Local Chromium at 885 × 589 
 
 ## Phase 22 — Cache recent catalogue responses and isolate relationship failures
 Bounded 30 second LRU with 24 entries. The same benchmark made 3 catalogue requests and zero relationship requests. Repeated searches took 79 and 75 ms. Cold queries still vary.
+
+## Phase 23 — Reuse map pins and index screen neighbours
+A grid lookup checks nearby anchors in original order. Panning preserves markers and country changes reuse the map. Server bins merge weighted children into parents while retaining bounds.

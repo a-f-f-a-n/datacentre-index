@@ -543,7 +543,7 @@ function App() {
             ) : view === "Relationships" ? (
               <Graph rows={results} edges={edges} select={select} />
             ) : view === "Map" ? (
-              <Atlas key={country} country={country}
+              <Atlas country={country}
                 bounds={setBounds}
                 zoomTo={onZoom}
                 drill={() => restrict(true)}
