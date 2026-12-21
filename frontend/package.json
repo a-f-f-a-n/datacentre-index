@@ -5,6 +5,7 @@
   "scripts": {
     "test": "playwright test",
     "dev": "vite",
+    "typecheck": "tsc --noEmit",
     "build": "tsc && vite build"
   },
   "keywords": [],

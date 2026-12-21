@@ -1,5 +1,6 @@
 """Bounded map responses. One short-lived index per recent knowledge date."""
 from datetime import date
+from itertools import islice
 from math import floor
 from threading import RLock
 from time import monotonic
@@ -12,7 +13,7 @@ from app.db import session
 from app.search import fold, Catalogue
 from app.current import investments, capacity
 from app.finance import financials
-from app.current import regions, projects as p, locations as loc, claims as c, links, sources, partners, statuses, companies
+from app.current import regions, projects as p, locations as loc, claims as c, links, sources, partners, statuses
 
 router = APIRouter()
 _lock = RLock()
@@ -115,11 +116,29 @@ def explore(country:str="", financial:bool=False, as_of:date=date.max, actual:bo
             limits=(w,s,e,n)
         except ValueError:
             raise HTTPException(422,"Invalid map extent")
+    if (
+        (min_mw is not None and max_mw is not None and min_mw > max_mw)
+        or (min_cost is not None and max_cost is not None and min_cost > max_cost)
+        or (since is not None and since > as_of)
+    ):
+        if research_page is not None:
+            return []
+        return {
+            "company_lookup": False,
+            "approximate": False,
+            "companies": [],
+            "finance": {},
+            "total": 0,
+            "items": [],
+            "markers": [],
+            "regions": [],
+            "statuses": [],
+        }
     catalogue=snapshot(db,as_of,actual)
     index=catalogue.rows
     term=fold(q.strip())
     selected=set(region.split("|")) if region else set()
-    by_company=set().union(*(catalogue.firms.get(name,set()) for name in company.split("|")))
+    by_company=set().union(*(catalogue.firms.get(name,set()) for name in company.split("|"))) if company else set()
     by_name=set()
     if term:
         for name,ids in catalogue.firms.items():
@@ -146,7 +165,11 @@ def explore(country:str="", financial:bool=False, as_of:date=date.max, actual:bo
     fuzzy=[]
     direct = not (country or selected or status or company or constraints or limits or term or sort!="name")
     result=catalogue.projects if direct else []
-    candidates = catalogue.window(w,e) if limits else index
+    if limits:
+        w,s,e,n=limits
+        candidates = catalogue.window(w,e)
+    else:
+        candidates = index
     for row,text in (() if direct else candidates):
         if country and row["country"] != country:
             continue
@@ -178,16 +201,18 @@ def explore(country:str="", financial:bool=False, as_of:date=date.max, actual:bo
     limited = len(names)>250
     if limited:
         # Global search doubles as company lookup for large directories.
-        from itertools import islice
         choices = (name for name in names if term in catalogue.labels[name])
-        names = sorted(set(islice(choices,250)) | (set(company.split("|")) & catalogue.firms.keys()))
+        selected_companies = set(company.split("|")) if company else set()
+        names = sorted(set(islice(choices,250)) | (selected_companies & catalogue.firms.keys()))
     markers=result
     if len(result)>320:
         if direct:
             # Only 21 valid zoom keys per immutable date snapshot.
-            markers=catalogue.tiles.get(zoom)
-            if markers is None:
-                markers=catalogue.tiles.setdefault(zoom,bins(result,zoom))
+            with _lock:
+                markers=catalogue.tiles.get(zoom)
+                if markers is None:
+                    markers=bins(result,zoom)
+                    catalogue.tiles[zoom]=markers
         else:
             markers=bins(result,zoom)
     return {"company_lookup":limited,"approximate":approximate,"companies":names, "finance":financials(db,result,as_of) if financial else {}, "total":len(result),"items":batch,"markers":markers,

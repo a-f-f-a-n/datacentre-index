@@ -61,7 +61,7 @@ def merge(body: Merge, db=Depends(session)):
     log = s.metadata.tables[body.kind+"_merges"]
     if old == new:
         raise HTTPException(422,"Choose distinct records")
-    if db.bind.dialect.name == "sqlite":
+    if db.get_bind().dialect.name == "sqlite":
         db.execute(sa.text("BEGIN IMMEDIATE"))
     rows = db.execute(sa.select(table).where(table.c.id.in_([old,new])).order_by(
         table.c.id).with_for_update()).mappings().all()

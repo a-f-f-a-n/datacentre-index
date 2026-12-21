@@ -2,9 +2,10 @@ import {useEffect,useState} from 'react'
 import type {Report} from './Research'
 import {evidence} from './batches'
 import type {Edge,Project} from './data'
+import {readStringList,writeStringList} from './storage'
 
 export default function Watch({rows,edges,date,watch,toggle}:{rows:Project[],edges:Edge[],date:string,watch:string[],toggle:(key:string)=>void}){
- const [reports,set]=useState<Report[]>([]),[read,mark]=useState<string[]>(JSON.parse(localStorage.read||'[]'))
+ const [reports,set]=useState<Report[]>([]),[read,mark]=useState<string[]>(()=>readStringList('read'))
  const [error,fail]=useState(false)
  const choices=[...new Set([...rows.flatMap(p=>['Market · '+p.metro,(p.country==='US'?'State · ':'Province · ')+p.region]),...edges.map(e=>'Company · '+e.company)])].sort()
  useEffect(()=>{
@@ -21,7 +22,7 @@ export default function Watch({rows,edges,date,watch,toggle}:{rows:Project[],edg
  return <div className="sheet"><h1>Watchlist</h1>
  <select value="" aria-label="Follow company or market" onChange={e=>toggle(e.target.value)}><option value="">Follow a company, market, state or province</option>{choices.filter(v=>!watch.includes(v)).map(v=><option key={v}>{v}</option>)}</select>
  <div className="tabs">{watch.map(w=><button key={w} onClick={()=>toggle(w)}>{w} ×</button>)}</div>
- <h2>{unread.length} unread reports <button onClick={()=>{const next=[...new Set([...read,...feed.map(r=>r.id)])];mark(next);localStorage.read=JSON.stringify(next)}}>Mark all read</button></h2>
+ <h2>{unread.length} unread reports <button onClick={()=>{const next=[...new Set([...read,...feed.map(r=>r.id)])];mark(next);writeStringList('read',next)}}>Mark all read</button></h2>
  {error?'Could not load evidence.':!feed.length?'No matching reports. Follow a development from its profile.':null}
  {feed.map(r=><div key={r.id+r.url} className="event">
  <button onClick={()=>location.hash=r.project}>{!read.includes(r.id)&&<span>●</span>}{r.project} · {r.publisher}</button>

@@ -19,7 +19,7 @@ trap 'kill "$api" 2>/dev/null || true' EXIT
 cd "$root/frontend"
 for i in {1..60}; do
   kill -0 "$api" || exit 1
-  if curl --max-time 2 --noproxy "*" -fsS "http://127.0.0.1:$API_PORT/docs" -o /dev/null 2>/dev/null; then
+  if curl --max-time 2 --noproxy "*" -fsS "http://127.0.0.1:$API_PORT/health" -o /dev/null 2>/dev/null; then
     node node_modules/vite/bin/vite.js --host 127.0.0.1 --port "${WEB_PORT:-5173}" --strictPort
     exit
   fi

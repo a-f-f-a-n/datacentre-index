@@ -55,8 +55,11 @@ def extract(html: str, names: list[str]):
 
 
 def fetch(url, client, headers):
+    parts = urlsplit(url)
+    if parts.scheme != "https" or not parts.netloc:
+        raise ValueError("HTTPS URL required")
     robots = RobotFileParser()
-    response = client.get("https://" + urlsplit(url).netloc + "/robots.txt")
+    response = client.get(f"https://{parts.netloc}/robots.txt")
     response.raise_for_status()
     robots.parse(response.text.splitlines())
     if not robots.can_fetch(AGENT, url):

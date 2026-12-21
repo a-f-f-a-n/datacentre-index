@@ -1,0 +1,393 @@
+{
+  "locations": {
+    "US-GN-ND-ELLENDALE": {
+      "state": "North Dakota",
+      "city": "Ellendale",
+      "accuracy": "City",
+      "latitude": 46.00275,
+      "longitude": -98.52705
+    },
+    "US-GN-ND-FARGO": {
+      "state": "North Dakota",
+      "city": "Fargo",
+      "accuracy": "Metro",
+      "latitude": 46.87719,
+      "longitude": -96.7898
+    },
+    "US-GN-IN-RENSSELAER": {
+      "state": "Indiana",
+      "city": "Rensselaer",
+      "accuracy": "County",
+      "latitude": 40.9367,
+      "longitude": -87.15086
+    },
+    "US-GN-NC-HAMLET": {
+      "state": "North Carolina",
+      "city": "Hamlet",
+      "accuracy": "City",
+      "latitude": 34.88488,
+      "longitude": -79.69422
+    },
+    "US-GN-LA-SHREVEPORT": {
+      "state": "Louisiana",
+      "city": "Shreveport",
+      "accuracy": "Metro",
+      "latitude": 32.52515,
+      "longitude": -93.75018
+    },
+    "US-GN-PA-LEVITTOWN": {
+      "state": "Pennsylvania",
+      "city": "Levittown",
+      "accuracy": "Township",
+      "latitude": 40.15511,
+      "longitude": -74.82877
+    },
+    "US-GN-GA-JACKSON": {
+      "state": "Georgia",
+      "city": "Jackson",
+      "accuracy": "County",
+      "latitude": 33.29457,
+      "longitude": -83.96602
+    },
+    "US-GN-TX-WHARTON": {
+      "state": "Texas",
+      "city": "Wharton",
+      "accuracy": "County",
+      "latitude": 29.31164,
+      "longitude": -96.10274
+    }
+  },
+  "sources": {
+    "apld-pf2-rfs": {
+      "title": "Applied Digital Achieves Initial 25 MW Ready for Service in Harwood, North Dakota",
+      "publisher": "Applied Digital",
+      "url": "https://ir.applieddigital.com/news-events/press-releases/detail/166/applied-digital-achieves-initial-25-mw-ready-for-service-in",
+      "kind": "Press release",
+      "published": "2026-11-24"
+    },
+    "apld-pf2-announce": {
+      "title": "Applied Digital to Break Ground on $3 Billion Polaris Forge 2 Campus in September 2025",
+      "publisher": "Applied Digital",
+      "url": "https://ir.applieddigital.com/news-events/press-releases/detail/127/applied-digital-to-break-ground-on-3-billion-polaris-forge",
+      "kind": "Press release",
+      "published": "2025-08-18"
+    },
+    "aws-locations-2026": {
+      "title": "Amazon Data Centers Locations & News",
+      "publisher": "Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/amazon-data-centers-locations-news",
+      "kind": "Press release",
+      "published": "2026-12-14"
+    },
+    "aws-nc-2025": {
+      "title": "AWS Plans to Invest $10 Billion in North Carolina to Expand AI and Cloud Infrastructure",
+      "publisher": "Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/aws-investment-north-carolina-ai-cloud-infrastructure",
+      "kind": "Press release",
+      "published": "2025-06-04"
+    },
+    "aws-la-2026": {
+      "title": "Amazon Plans to Invest in Northwest Louisiana Data Centers",
+      "publisher": "Amazon",
+      "url": "https://www.aboutamazon.com/news/company-news/amazon-data-center-louisiana-new-jobs",
+      "kind": "Press release",
+      "published": "2026-08-18"
+    },
+    "aws-pa-2025": {
+      "title": "Amazon Plans to Invest $20 Billion in Pennsylvania to Expand Cloud and AI Infrastructure",
+      "publisher": "Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/amazon-pennsylvania-investment-cloud-infrastructure-ai-innovation",
+      "kind": "Press release",
+      "published": "2025-06-09"
+    },
+    "aws-ga-2025": {
+      "title": "AWS Plans to Invest $11 Billion in Georgia to Expand Cloud and AI Infrastructure",
+      "publisher": "Amazon",
+      "url": "https://www.aboutamazon.com/news/aws/aws-investment-georgia-ai-cloud-infrastructure",
+      "kind": "Press release",
+      "published": "2025-01-07"
+    },
+    "ms-cheyenne-2026": {
+      "title": "Microsoft Announces Intent to Expand Datacenter Operations in Cheyenne, Wyoming",
+      "publisher": "Microsoft",
+      "url": "https://news.microsoft.com/source/2026/04/14/microsoft-announces-intent-to-expand-datacenter-operations-in-cheyenne-accelerating-innovation-and-economic-growth/",
+      "kind": "Press release",
+      "published": "2026-04-14"
+    },
+    "crusoe-abilene-live": {
+      "title": "Crusoe Announces Flagship Abilene Data Center is Live",
+      "publisher": "Crusoe",
+      "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-flagship-abilene-data-center-is-live",
+      "kind": "Press release",
+      "published": "2025-09-30"
+    },
+    "ms-fairwater-2026": {
+      "title": "Inside the AI Datacenter: How Microsoft and NVIDIA Engineer for Scale",
+      "publisher": "Microsoft",
+      "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+      "kind": "Press release",
+      "published": "2026-12-17"
+    }
+  },
+  "projects": {
+    "US-APLD-ELLENDALE": {
+      "name": "Applied Digital Polaris Forge 1",
+      "location": "US-GN-ND-ELLENDALE",
+      "entries": [
+        {
+          "source": "apld-pf2-rfs",
+          "date": "2026-11-24",
+          "status": "Operational",
+          "roles": {
+            "Developer": "Applied Digital",
+            "Operator": "Applied Digital"
+          },
+          "power": [
+            250,
+            "IT load",
+            "Reported facility capacity"
+          ],
+          "summary": "Applied Digital reported delivering 250 MW of operational critical IT load at Polaris Forge 1 in Ellendale, North Dakota."
+        }
+      ]
+    },
+    "US-APLD-HARWOOD": {
+      "name": "Applied Digital Polaris Forge 2",
+      "location": "US-GN-ND-FARGO",
+      "entries": [
+        {
+          "source": "apld-pf2-announce",
+          "date": "2025-08-18",
+          "status": "Announced",
+          "roles": {
+            "Developer": "Applied Digital",
+            "Utility": [
+              "Cass County Electric Cooperative",
+              "Minnkota Power Cooperative"
+            ]
+          },
+          "power": [
+            280,
+            "Unspecified",
+            "Planned"
+          ],
+          "investment": [
+            3000000000,
+            "Project"
+          ],
+          "estimate": [
+            "2027",
+            "year"
+          ],
+          "summary": "Applied Digital announced a USD 3 billion, 280 MW AI Factory campus near Harwood, North Dakota on 900+ acres, targeting full capacity in early 2027."
+        },
+        {
+          "source": "apld-pf2-rfs",
+          "date": "2026-11-24",
+          "status": "Operational",
+          "roles": {
+            "Operator": "Applied Digital"
+          },
+          "summary": "Applied Digital completed base-build commissioning for the first 75 MW of its initial 150 MW building and achieved initial 25 MW Ready for Service at Polaris Forge 2 in Harwood, North Dakota."
+        }
+      ]
+    },
+    "US-AWS-WHEATFIELD": {
+      "name": "AWS Wheatfield campus",
+      "location": "US-GN-IN-RENSSELAER",
+      "entries": [
+        {
+          "source": "aws-locations-2026",
+          "date": "2026-12-14",
+          "status": "Under construction",
+          "roles": {
+            "Owner": "Amazon Web Services",
+            "Construction partner": "Ryan Companies",
+            "Utility": "NIPSCO"
+          },
+          "investment": [
+            7000000000,
+            "Project"
+          ],
+          "summary": "AWS broke ground on a USD 7 billion, 304-acre data center campus in Wheatfield, Jasper County, Indiana with Ryan Companies and NIPSCO."
+        }
+      ]
+    },
+    "US-AWS-RICHMOND-NC": {
+      "name": "AWS Richmond County campus",
+      "location": "US-GN-NC-HAMLET",
+      "entries": [
+        {
+          "source": "aws-nc-2025",
+          "date": "2025-06-04",
+          "status": "Announced",
+          "roles": {
+            "Developer": "Amazon Web Services"
+          },
+          "investment": [
+            10000000000,
+            "Project"
+          ],
+          "summary": "AWS announced plans to invest USD 10 billion to expand cloud and AI data center infrastructure in Richmond County, North Carolina."
+        },
+        {
+          "source": "aws-locations-2026",
+          "date": "2025-10-30",
+          "status": "Under construction",
+          "roles": {
+            "Developer": "Amazon Web Services"
+          },
+          "summary": "AWS confirmed breaking ground on the Richmond County, North Carolina data center campus on October 30, 2025."
+        }
+      ]
+    },
+    "US-AWS-NW-LOUISIANA": {
+      "name": "AWS Northwest Louisiana campuses",
+      "location": "US-GN-LA-SHREVEPORT",
+      "entries": [
+        {
+          "source": "aws-la-2026",
+          "date": "2026-08-18",
+          "status": "Announced",
+          "roles": {
+            "Tenant": "Amazon Web Services",
+            "Developer": "STACK Infrastructure",
+            "Utility": "Southwestern Electric Power Company"
+          },
+          "investment": [
+            18000000000,
+            "Multi-campus state commitment"
+          ],
+          "summary": "AWS expanded its planned Northwest Louisiana commitment across Caddo Parish, Bossier Parish, and Shreveport from USD 12 billion to USD 18 billion, developed and owned by STACK Infrastructure with power from SWEPCO."
+        }
+      ]
+    },
+    "US-AWS-PA-SALEM": {
+      "name": "AWS Salem Township campus",
+      "location": "US-GN-PA-BERWICK",
+      "entries": [
+        {
+          "source": "aws-pa-2025",
+          "date": "2025-06-09",
+          "status": "Announced",
+          "roles": {
+            "Developer": "Amazon Web Services",
+            "Utility": "PPL Electric Utilities"
+          },
+          "investment": [
+            20000000000,
+            "Multi-campus state commitment"
+          ],
+          "summary": "AWS announced a campus in Salem Township, Pennsylvania adjacent to the Susquehanna nuclear station as part of its commitment of at least USD 20 billion across Pennsylvania."
+        }
+      ]
+    },
+    "US-AWS-PA-FALLS": {
+      "name": "AWS Falls Township campus",
+      "location": "US-GN-PA-LEVITTOWN",
+      "entries": [
+        {
+          "source": "aws-pa-2025",
+          "date": "2025-06-09",
+          "status": "Announced",
+          "roles": {
+            "Developer": "Amazon Web Services"
+          },
+          "summary": "AWS announced a campus in Falls Township, Bucks County, Pennsylvania as part of its multi-campus Pennsylvania commitment (financial commitment recorded once on Salem Township)."
+        }
+      ]
+    },
+    "US-AWS-GA-BUTTS": {
+      "name": "AWS Butts County campus",
+      "location": "US-GN-GA-JACKSON",
+      "entries": [
+        {
+          "source": "aws-ga-2025",
+          "date": "2025-01-07",
+          "status": "Announced",
+          "roles": {
+            "Developer": "Amazon Web Services"
+          },
+          "investment": [
+            11000000000,
+            "Multi-campus state commitment"
+          ],
+          "summary": "AWS announced a campus in Butts County, Georgia as part of its commitment of at least USD 11 billion in Georgia cloud and AI data center infrastructure."
+        }
+      ]
+    },
+    "US-AWS-GA-DOUGLAS": {
+      "name": "AWS Douglas County campus",
+      "location": "US-13097",
+      "entries": [
+        {
+          "source": "aws-ga-2025",
+          "date": "2025-01-07",
+          "status": "Announced",
+          "roles": {
+            "Developer": "Amazon Web Services"
+          },
+          "summary": "AWS announced a campus in Douglas County, Georgia as part of its multi-campus Georgia commitment (financial commitment recorded once on Butts County)."
+        }
+      ]
+    },
+    "US-AWS-BOLING-TX": {
+      "name": "AWS Boling campus",
+      "location": "US-GN-TX-WHARTON",
+      "entries": [
+        {
+          "source": "aws-locations-2026",
+          "date": "2026-12-14",
+          "status": "Announced",
+          "roles": {
+            "Developer": "Amazon Web Services"
+          },
+          "summary": "AWS announced a planned data center campus outside Boling in Wharton County, Texas."
+        }
+      ]
+    },
+    "US-MS-CHEYENNE-EXP": {
+      "name": "Microsoft Cheyenne expansion",
+      "location": "US-5613900",
+      "entries": [
+        {
+          "source": "ms-cheyenne-2026",
+          "date": "2026-04-14",
+          "status": "Proposed",
+          "roles": {
+            "Developer": "Microsoft",
+            "Utility": "Black Hills Energy"
+          },
+          "summary": "Microsoft announced its intent to purchase approximately 3,200 acres in Cheyenne, Wyoming for datacenter expansion under the Large Power Contract Service tariff with Black Hills Energy."
+        }
+      ]
+    },
+    "US-ABILENE": {
+      "entries": [
+        {
+          "source": "crusoe-abilene-live",
+          "date": "2025-09-30",
+          "status": "Operational",
+          "roles": {
+            "Developer": "Crusoe",
+            "Cloud provider": "Oracle"
+          },
+          "summary": "Crusoe announced that the first phase of Stargate's flagship Abilene, Texas data center campus is live on Oracle Cloud Infrastructure."
+        }
+      ]
+    },
+    "US-FAIRWATER": {
+      "entries": [
+        {
+          "source": "ms-fairwater-2026",
+          "date": "2026-12-17",
+          "status": "Operational",
+          "roles": {
+            "Operator": "Microsoft"
+          },
+          "summary": "Microsoft confirmed its Fairwater AI datacenter is operating in Wisconsin."
+        }
+      ]
+    }
+  }
+}

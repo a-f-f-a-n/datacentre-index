@@ -1,5 +1,8 @@
 import {cached, read} from "./cache";
 import {Divider} from "./Divider";
+import {ErrorBoundary} from "./ErrorBoundary";
+import {readString, readStringList, writeString, writeStringList} from "./storage";
+import {TimelineFooter} from "./TimelineFooter";
 import Watch from "./Watch";
 import { Profile } from "./Profile";
 import { Navigation } from "./Navigation";
@@ -16,9 +19,6 @@ import {
 import { createRoot } from "react-dom/client";
 import {
   Menu,
-  Server,
-  Play,
-  Pause,
   Search,
   Sun,
   Moon,
@@ -52,19 +52,25 @@ type Snapshot = {
 
 const params = new URLSearchParams(location.search);
 const today = new Date().toISOString().slice(0, 10);
+function decodeHash(): string {
+  const raw = location.hash.slice(1);
+  try {
+    return decodeURIComponent(raw);
+  } catch {
+    return raw;
+  }
+}
 function App() {
-  const [density,setDensity]=useState(localStorage.density || "comfortable");
+  const [density,setDensity]=useState(() => readString("density", "comfortable"));
   const [rows, setRows] = useState<Project[]>([]),
     [error, fail] = useState(""),
     [loading, busy] = useState(true);
-  const [watch, follow] = useState<string[]>(
-    JSON.parse(localStorage.watch || "[]"),
-  );
+  const [watch, follow] = useState<string[]>(() => readStringList("watch"));
   function changeWatch(id: string) {
     const next = watch.includes(id)
       ? watch.filter((v) => v !== id)
       : [...watch, id];
-    localStorage.watch = JSON.stringify(next);
+    writeStringList("watch", next);
     follow(next);
   }
   useEffect(() => {
@@ -72,7 +78,7 @@ function App() {
     fetch("/api/redirects")
       .then((r) => r.json())
       .then(({ project, company }) => {
-        const old = JSON.parse(localStorage.watch || "[]") as string[];
+        const old = readStringList("watch");
         const next = [
           ...new Set(
             old.map((w) =>
@@ -82,7 +88,7 @@ function App() {
             ),
           ),
         ];
-        localStorage.watch = JSON.stringify(next);
+        writeStringList("watch", next);
         follow(next);
       })
       .catch(() => {});
@@ -93,7 +99,9 @@ function App() {
     [viewport, restrict] = useState(false);
   const [actual, reconstruct] = useState(params.get("mode") === "actual");
   const [speed, pace] = useState(1200),
-    [saved, save] = useState<string[]>(JSON.parse(localStorage.views || "[]"));
+    [saved, save] = useState<string[]>(() =>
+      readStringList("views").filter((v) => v.startsWith("?")),
+    );
   const [company, pick] = useState(params.get("company") || ""),
     [exclude, omit] = useState(params.get("exclude") === "true");
   const [sort, order] = useState<"name" | "region" | "last_reported_status">(
@@ -134,14 +142,14 @@ function App() {
     [country, setCountry] = useState(params.get("country") || ""),
     [region, filter] = useState(params.get("region") || ""),
     [status, setStatus] = useState(params.get("status") || "");
-  const [light, toggle] = useState(localStorage.theme === "light"),
+  const [light, toggle] = useState(() => readString("theme") === "light"),
     [side, show] = useState(
-      innerWidth > 800 && localStorage.results !== "false",
+      () => innerWidth > 800 && readString("results") !== "false",
     );
-  const [navigation, nav] = useState(localStorage.navigation !== "false");
+  const [navigation, nav] = useState(() => readString("navigation") !== "false");
   useEffect(() => {
-    localStorage.navigation = String(navigation);
-    if (innerWidth > 800) localStorage.results = String(side);
+    writeString("navigation", String(navigation));
+    if (innerWidth > 800) writeString("results", String(side));
   }, [navigation, side]);
   useEffect(() => {
     function keys(e: KeyboardEvent) {
@@ -158,8 +166,9 @@ function App() {
     return () => window.removeEventListener("keydown", keys);
   }, []);
   const [view, open] = useState(params.get("view") || "Map");
-  const [code, choose] = useState(location.hash.slice(1)),
-    [detail, setDetail] = useState<Detail>();
+  const [code, choose] = useState(() => decodeHash()),
+    [detail, setDetail] = useState<Detail>(),
+    [detailState, setDetailState] = useState<"idle" | "loading" | "ready" | "missing" | "error">("idle");
   const profile=useRef<HTMLElement>(null);
   const opener=useRef<HTMLElement|null>(null);
   useEffect(()=>{
@@ -192,7 +201,7 @@ function App() {
     location.hash = p.id;
   }, []);
   useEffect(() => {
-    const change = () => choose(location.hash.slice(1));
+    const change = () => choose(decodeHash());
     window.addEventListener("hashchange", change);
     return () => window.removeEventListener("hashchange", change);
   }, []);
@@ -216,7 +225,7 @@ function App() {
         }) +
         location.hash,
     );
-    localStorage.theme = light ? "light" : "dark";
+    writeString("theme", light ? "light" : "dark");
   }, [date, q, country, region, status, view, light, company, exclude, actual, ranges, sort]);
   useEffect(() => {
     const controller = new AbortController();
@@ -294,19 +303,35 @@ function App() {
   },[needsLinks,date,rows]);
   useEffect(() => {
     setDetail(undefined);
-    if (!code) return;
+    if (!code) {
+      setDetailState("idle");
+      return;
+    }
+    setDetailState("loading");
     const controller = new AbortController();
     fetch("/api/projects/" + encodeURIComponent(code) + "?as_of=" + date, {
       signal: controller.signal,
     })
-      .then((r) => (r.ok ? r.json() : null))
-      .then(setDetail)
-      .catch(() => {});
+      .then(async (r) => {
+        if (controller.signal.aborted) return;
+        if (r.ok) {
+          const data = (await r.json()) as Detail;
+          if (!controller.signal.aborted) {
+            setDetail(data);
+            setDetailState("ready");
+          }
+        } else if (r.status === 404) {
+          setDetailState("missing");
+        } else {
+          setDetailState("error");
+        }
+      })
+      .catch(() => {
+        if (!controller.signal.aborted) setDetailState("error");
+      });
     return () => controller.abort();
   }, [code, date]);
-  const [recent, remember] = useState<string[]>(
-    JSON.parse(localStorage.recent || "[]"),
-  );
+  const [recent, remember] = useState<string[]>(() => readStringList("recent"));
   const suggestions = useMemo(
     () => [
       ...new Set([
@@ -354,7 +379,7 @@ function App() {
               {place(p)} · {p.region} · {p.country}
             </small>
           </div>
-          <small>{p.last_reported_status}</small>
+          <small className="status-tag">{p.last_reported_status}</small>
           <ArrowUpRight />
         </button>
       ))}
@@ -371,8 +396,16 @@ function App() {
           <Menu />
         </button>
         <strong>
-          <Server />
-          Datacentre Index
+          <span className="brand-mark" aria-hidden="true">
+            <i />
+            <i />
+            <i />
+            <i />
+            <i />
+            <i />
+          </span>
+          <span className="brand-name">Datacentre Index</span>
+          <span className="brand-sub">North America</span>
         </strong>
         <button
           title={side ? "Hide results" : "Show results"}
@@ -391,7 +424,7 @@ function App() {
               if (e.key === "Enter" && q.trim()) {
                 const next = [...new Set([q, ...recent])].slice(0, 8);
                 remember(next);
-                localStorage.recent = JSON.stringify(next);
+                writeStringList("recent", next);
                 if (total === 1 && results.length === 1) select(results[0]);
               }
             }}
@@ -490,7 +523,7 @@ function App() {
               </div>}
               <details>
                 <summary>More filters & saved views</summary>
-                <select aria-label="List density" value={density} onChange={e=>{setDensity(e.target.value);localStorage.density=e.target.value}}>
+                <select aria-label="List density" value={density} onChange={e=>{setDensity(e.target.value);writeString("density",e.target.value)}}>
                   <option value="comfortable">Comfortable rows</option><option value="compact">Compact rows</option>
                 </select>
                 {snapshot?.company_lookup && <small>Showing up to 250 companies. Use global search to narrow the list.</small>}
@@ -541,7 +574,7 @@ function App() {
                     if(view==="Map"&&camera.current)settings.set("camera",camera.current);
                     const next = [...new Set([...saved, "?"+settings])];
                     save(next);
-                    localStorage.views = JSON.stringify(next);
+                    writeStringList("views", next);
                   }}
                 >
                   Save view
@@ -555,7 +588,7 @@ function App() {
                       onClick={() => {
                         const next = saved.filter((s) => s !== url);
                         save(next);
-                        localStorage.views = JSON.stringify(next);
+                        writeStringList("views", next);
                       }}
                     >
                       Remove
@@ -577,60 +610,64 @@ function App() {
             </div>
           )}
           {linkError && <div role="alert">Company links unavailable. Project data is still available.</div>}
-          <Suspense fallback="Loading…">
-            {[
-              "Companies",
-              "Contractors",
-              "Sources",
-              "News",
-              "Timeline",
-              "Construction",
-              "Investment",
-              "Overview",
-            ].includes(view) ? (
-              <Research
-                key={view}
-                view={view}
-                date={date}
-                rows={rows}
-                edges={edges}
-                select={select}
-              />
-            ) : view === "Management" ? (
-              <Management rows={rows} edges={edges} />
-            ) : view === "Watchlist" ? (
-              <Watch
-                rows={rows}
-                edges={edges}
-                date={date}
-                watch={watch}
-                toggle={changeWatch}
-              />
-            ) : view === "Analytics" ? (
-              <Analytics
-                totals={snapshot?.finance || {}}
-                date={date}
-                edges={edges}
-                rows={rows}
-              />
-            ) : view === "Relationships" ? (
-              <Graph rows={rows} edges={edges} select={select} />
-            ) : view === "Map" ? (
-              <Atlas camera={camera} country={country}
-                bounds={setBounds}
-                zoomTo={onZoom}
-                drill={() => restrict(true)}
-                rows={snapshot?.markers || []}
-                selected={detail || undefined}
-                select={select}
-              />
-            ) : (
-              <div className="sheet">
-                <h1>Developments</h1>
-                {list}
-              </div>
-            )}
-          </Suspense>
+          <ErrorBoundary key={view}>
+            <Suspense fallback="Loading…">
+              {[
+                "Companies",
+                "Contractors",
+                "Sources",
+                "News",
+                "Timeline",
+                "Construction",
+                "Investment",
+                "Overview",
+              ].includes(view) ? (
+                <Research
+                  key={view}
+                  view={view}
+                  date={date}
+                  rows={rows}
+                  edges={edges}
+                  select={select}
+                />
+              ) : view === "Management" ? (
+                <Management rows={rows} edges={edges} />
+              ) : view === "Watchlist" ? (
+                <Watch
+                  rows={rows}
+                  edges={edges}
+                  date={date}
+                  watch={watch}
+                  toggle={changeWatch}
+                />
+              ) : view === "Analytics" ? (
+                <Analytics
+                  totals={snapshot?.finance || {}}
+                  date={date}
+                  edges={edges}
+                  rows={rows}
+                  light={light}
+                />
+              ) : view === "Relationships" ? (
+                <Graph rows={rows} edges={edges} select={select} light={light} />
+              ) : view === "Map" ? (
+                <Atlas camera={camera} country={country}
+                  bounds={setBounds}
+                  zoomTo={onZoom}
+                  drill={() => restrict(true)}
+                  rows={snapshot?.markers || []}
+                  selected={detail || undefined}
+                  select={select}
+                  light={light}
+                />
+              ) : (
+                <div className="sheet">
+                  <h1>Developments</h1>
+                  {list}
+                </div>
+              )}
+            </Suspense>
+          </ErrorBoundary>
         </article>
         {code && <Divider panel="profile" />}
         {code && (
@@ -641,11 +678,18 @@ function App() {
                 <X />
               </button>
             </h2>
-            {detail ? (
+            {detailState === "loading" ? (
+              <p role="status">Loading profile…</p>
+            ) : detailState === "error" ? (
+              <p role="alert">Could not load profile.</p>
+            ) : detailState === "ready" && detail ? (
               <>
                 <h1>{detail.name}</h1>
-                <button onClick={() => changeWatch(code)}>
-                  {watch.includes(code) ? "Unfollow" : "Follow development"}
+                <button
+                  className={"follow-btn" + (watch.includes(detail.id) ? " following" : "")}
+                  onClick={() => changeWatch(detail.id)}
+                >
+                  {watch.includes(detail.id) ? "Unfollow" : "Follow development"}
                 </button>
                 <div className="location">
                   <MapPin />
@@ -675,61 +719,24 @@ function App() {
           </aside>
         )}
       </section>
-      <footer>
-        <button
-          aria-label={playing ? "Pause" : "Play"}
-          onClick={() => {
-            if (year >= end) jump(2005);
-            play(!playing);
-          }}
-        >
-          {playing ? <Pause /> : <Play />}
-        </button>
-        <div className="years">
-          <input
-            aria-label="Knowledge year"
-            type="range"
-            min="2005"
-            max={end}
-            value={year}
-            onChange={(e) => {
-              play(false);
-              jump(+e.target.value);
-            }}
-          />
-          <div>
-            {[2005, 2010, 2015, 2020, end].map((y) => (
-              <button key={y} onClick={() => {play(false);jump(y)}}>
-                {y}
-              </button>
-            ))}
-          </div>
-        </div>{" "}
-        <select
-          aria-label="Playback speed"
-          value={speed}
-          onChange={(e) => pace(+e.target.value)}
-        >
-          <option value="2400">0.5×</option>
-          <option value="1200">1×</option>
-          <option value="600">2×</option>
-        </select>
-        <select
-          aria-label="Status clock"
-          value={String(actual)}
-          onChange={(e) => reconstruct(e.target.value === "true")}
-        >
-          <option value="false">Known by</option>
-          <option value="true">Event date first</option>
-        </select>
-        <input
-          aria-label="Catalogue date"
-          type="date"
-          max={today}
-          value={date}
-          onChange={(e) => {play(false);setDate(e.target.value || today)}}
-        />
-      </footer>
+      <TimelineFooter
+        playing={playing}
+        year={year}
+        end={end}
+        speed={speed}
+        actual={actual}
+        date={date}
+        today={today}
+        onTogglePlay={() => {
+          if (year >= end) jump(2005);
+          play(!playing);
+        }}
+        onJump={jump}
+        onPause={() => play(false)}
+        onSpeed={pace}
+        onActual={reconstruct}
+        onDate={setDate}
+      />
     </main>
   );
 }

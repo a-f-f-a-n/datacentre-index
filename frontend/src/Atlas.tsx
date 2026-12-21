@@ -13,35 +13,43 @@ import "maplibre-gl/dist/maplibre-gl.css";
 import { feature } from "topojson-client";
 import world from "./north.json";
 import { place, points, type Project } from "./data";
+import { readString, writeString } from "./storage";
 
 const canada = new LngLatBounds([-128, 40], [-61, 56]);
 const unitedStates = new LngLatBounds([-125, 26], [-72, 49]);
 const northAmerica = new LngLatBounds([-128, 26], [-61, 57]);
-const offline: StyleSpecification = {
-  version: 8,
-  sources: {
-    land: {
-      type: "geojson",
-      data: feature(world as any, world.objects.countries as any),
-      attribution: "Natural Earth · GeoNames CC BY 4.0",
+const BASEMAPS = ["liberty", "positron", "dark"];
+function offlineStyle(light: boolean): StyleSpecification {
+  return {
+    version: 8,
+    sources: {
+      land: {
+        type: "geojson",
+        data: feature(world as any, world.objects.countries as any),
+        attribution: "Natural Earth · GeoNames CC BY 4.0",
+      },
     },
-  },
-  layers: [
-    { id: "sea", type: "background", paint: { "background-color": "#c1dbe5" } },
-    {
-      id: "land",
-      source: "land",
-      type: "fill",
-      paint: { "fill-color": "#eeede6" },
-    },
-    {
-      id: "border",
-      source: "land",
-      type: "line",
-      paint: { "line-color": "#9aabb3" },
-    },
-  ],
-};
+    layers: [
+      {
+        id: "sea",
+        type: "background",
+        paint: { "background-color": light ? "#dce3ea" : "#0d0e11" },
+      },
+      {
+        id: "land",
+        source: "land",
+        type: "fill",
+        paint: { "fill-color": light ? "#efece5" : "#181a20" },
+      },
+      {
+        id: "border",
+        source: "land",
+        type: "line",
+        paint: { "line-color": light ? "#b8b3a7" : "#30343e" },
+      },
+    ],
+  };
+}
 type Position = [number, number];
 function position(p: Project): Position {
   return p.longitude != null && p.latitude != null
@@ -271,6 +279,7 @@ export function Atlas({
   zoomTo,
   drill,
   selected,
+  light = false,
 }: {
   camera:{current:string};
   country:string;
@@ -280,14 +289,25 @@ export function Atlas({
   bounds: (v: string) => void;
   rows: Project[];
   select: (p: Project) => void;
+  light?: boolean;
 }) {
   const extent=country==="US"?unitedStates:country==="CA"?canada:northAmerica;
   const activeExtent=useRef(extent);
   const container = useRef<HTMLDivElement>(null),
     map = useRef<Map | null>(null);
-  const [style, change] = useState(localStorage.basemap || "liberty");
+  const storedStyle = readString("basemap");
+  const hasStoredStyle = BASEMAPS.includes(storedStyle);
+  const manualStyle = useRef(hasStoredStyle);
+  const lightRef = useRef(light);
+  lightRef.current = light;
+  const [style, change] = useState(() =>
+    hasStoredStyle ? storedStyle : light ? "positron" : "dark",
+  );
   const previous = useRef<{ center: Position; zoom: number } | null>(null);
   const [failed, warn] = useState(false);
+  useEffect(() => {
+    if (!manualStyle.current) change(light ? "positron" : "dark");
+  }, [light]);
   useEffect(() => {
     const m = new Map({
       container: container.current!,
@@ -299,7 +319,7 @@ export function Atlas({
       ],
       bounds: extent,
       fitBoundsOptions: { padding: 32 },
-      style: offline,
+      style: offlineStyle(light),
     });
     map.current = m;
     const [lng,lat,zoom,bearing,pitch]=camera.current.split(",").map(Number);
@@ -343,7 +363,6 @@ export function Atlas({
   useEffect(() => {
     const m = map.current!,
       controller = new AbortController();
-    localStorage.basemap = style;
     warn(false);
     fetch("https://tiles.openfreemap.org/styles/" + style, {
       signal: controller.signal,
@@ -380,11 +399,16 @@ export function Atlas({
       .catch(() => {
         if (!controller.signal.aborted) {
           warn(true);
-          m.setStyle(offline, { diff: false });
+          m.setStyle(offlineStyle(lightRef.current), { diff: false });
         }
       });
     return () => controller.abort();
   }, [style]);
+  useEffect(() => {
+    if (failed && map.current) {
+      map.current.setStyle(offlineStyle(light), { diff: false });
+    }
+  }, [light, failed]);
   useEffect(() => {
     const m = map.current!;
     if (selected && position(selected)) {
@@ -519,7 +543,11 @@ export function Atlas({
   }, [rows, select, selected?.id]);
   return (
     <>
-      <div className="atlas" ref={container} />
+      <div
+        className="atlas"
+        data-basemap={failed ? (light ? "offline-light" : "offline-dark") : style}
+        ref={container}
+      />
       <div className="maptools">
         <button
           title={country==="US"?"Fit United States":country==="CA"?"Fit Canada":"Fit North America"}
@@ -532,7 +560,12 @@ export function Atlas({
           <select
             aria-label="Map style"
             value={style}
-            onChange={(e) => change(e.target.value)}
+            onChange={(e) => {
+              const next = e.target.value;
+              manualStyle.current = true;
+              writeString("basemap", next);
+              change(next);
+            }}
           >
             <option value="liberty">Streets</option>
             <option value="positron">Light</option>

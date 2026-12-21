@@ -53,9 +53,17 @@ def summarize(projects, disclosures):
 
 
 def financials(db, rows, day):
+    if not rows:
+        return {}
+    conditions = [
+        claims.c.verification.in_(["Confirmed", "Corroborated"]),
+        sources.c.published <= day,
+    ]
+    if len(rows) <= 500:
+        conditions.append(claims.c.project.in_([r["id"] for r in rows]))
     stmt = sa.select(claims.c.project, investments.c.amount, investments.c.currency,
-        investments.c.scope,sa.func.min(sources.c.published).label("known_by")
+        investments.c.scope, sa.func.min(sources.c.published).label("known_by")
     ).select_from(investments.join(claims).join(links).join(sources)).where(
-        claims.c.verification.in_(["Confirmed","Corroborated"]),sources.c.published<=day
-    ).group_by(investments.c.id,claims.c.project,investments.c.amount,investments.c.currency,investments.c.scope)
-    return summarize(rows,db.execute(stmt).mappings())
+        *conditions
+    ).group_by(investments.c.id, claims.c.project, investments.c.amount, investments.c.currency, investments.c.scope)
+    return summarize(rows, db.execute(stmt).mappings())

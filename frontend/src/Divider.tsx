@@ -1,15 +1,16 @@
 import {useLayoutEffect,useRef,useState} from 'react'
+import {readString,writeString} from './storage'
 
 export function Divider({panel}:{panel:"directory"|"profile"}){
  const left=panel==="directory", direction=left?1:-1
  const min=left?285:310, max=left?490:550, initial=left?316:400
  const key=panel+"Width"
  const clamp=(n:number)=>Math.round(Math.max(min,Math.min(max,n)))
- const [width,set]=useState(()=>clamp(Number(localStorage.getItem(key))||initial))
+ const [width,set]=useState(()=>clamp(Number(readString(key))||initial))
  const origin=useRef(0)
  useLayoutEffect(()=>{
   document.documentElement.style.setProperty("--"+key,width+"px")
-  localStorage.setItem(key,String(width))
+  writeString(key,String(width))
  },[width,key])
  return <div className={"divider "+panel+"-divider"} role="separator" tabIndex={0}
    aria-label={left?"Results width":"Profile width"} aria-orientation="vertical"

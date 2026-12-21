@@ -19,6 +19,12 @@ def extend(add):
         add(s.locations, name, region=province, city=name, metro=name, accuracy="City")
 
     add_records(add, catalogue, "CAD")
+    expansion = json.loads(Path(__file__).with_name("canada_expansion.json").read_text(encoding="utf8"))
+    for key, loc in expansion.get("locations", {}).items():
+        add(s.regions, loc["province"], country="CA", name=loc["province"])
+        add(s.locations, key, region=loc["province"], city=loc["city"], metro=loc.get("metro", loc["city"]),
+            accuracy=loc["accuracy"], latitude=loc["latitude"], longitude=loc["longitude"])
+    add_records(add, expansion, "CAD")
 
 
 def add_records(add, catalogue, currency):
@@ -40,7 +46,8 @@ def add_records(add, catalogue, currency):
             add(s.claims, key, project=code, summary=entry["summary"], verification="Confirmed",
                 event_date=date.fromisoformat(entry["date"]) if "date" in entry else None)
             add(s.links, key, claim=key, source=source)
-            add(s.events, key, claim=key, kind=entry.get("event", catalogue["sources"][source]["kind"]))
+            event_kind = entry["event"] if "event" in entry else catalogue["sources"][source]["kind"]
+            add(s.events, key, claim=key, kind=event_kind)
             if "status" in entry:
                 add(s.statuses, key, claim=key, status=entry["status"])
             for role, names in entry["roles"].items():

@@ -8,7 +8,7 @@ from app.canada import add_records
 
 def extend(add):
     add(s.countries, "US", name="United States")
-    for filename in ("us.json", "us_colocation.json"):
+    for filename in ("us.json", "us_colocation.json", "us_operators.json", "us_hyperscale.json"):
         data = json.loads(Path(__file__).with_name(filename).read_text(encoding="utf8"))
         add_catalogue(add, data)
 

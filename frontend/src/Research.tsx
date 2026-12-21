@@ -1,4 +1,4 @@
-import {useEffect,useState} from 'react'
+import {useEffect,useMemo,useState} from 'react'
 import {evidence} from './batches'
 import type {Project,Edge} from './data'
 export type Report={project:string,summary:string,known_by:string,published:string|null,url:string,title:string,publisher:string,kind:string|null,event_date:string|null,capacity_scope:string|null,mw:number|null,basis:string|null,amount:number|null,currency:string|null,scope:string|null,status:string|null,id:string}
@@ -12,16 +12,19 @@ export default function Research({view,rows,edges,date,select}:{view:string,rows
   evidence<Report>('/api/reports?as_of='+date,rows,abort.signal).then(load).catch(()=>{if(!abort.signal.aborted)fail(true)})
   return ()=>abort.abort()
  },[date,rows])
- const projects=new Map(rows.map(p=>[p.id,p]))
- const links=edges.filter(e=>projects.has(e.project))
- const firms=[...new Set(links.filter(e=>view!=='Contractors'||/contractor|engineering|construction manager/i.test(e.role)).map(e=>e.company))].sort()
- const byFirm=new Map<string,Edge[]>(),byProject=new Map<string,Edge[]>()
- for(const link of links){
-  if(!byFirm.has(link.company))byFirm.set(link.company,[])
-  if(!byProject.has(link.project))byProject.set(link.project,[])
-  byFirm.get(link.company)!.push(link)
-  byProject.get(link.project)!.push(link)
- }
+ const {projects,firms,byFirm,byProject}=useMemo(()=>{
+  const projects=new Map(rows.map(p=>[p.id,p]))
+  const links=edges.filter(e=>projects.has(e.project))
+  const firms=[...new Set(links.filter(e=>view!=='Contractors'||/contractor|engineering|construction manager/i.test(e.role)).map(e=>e.company))].sort()
+  const byFirm=new Map<string,Edge[]>(),byProject=new Map<string,Edge[]>()
+  for(const link of links){
+   if(!byFirm.has(link.company))byFirm.set(link.company,[])
+   if(!byProject.has(link.project))byProject.set(link.project,[])
+   byFirm.get(link.company)!.push(link)
+   byProject.get(link.project)!.push(link)
+  }
+  return {projects,firms,byFirm,byProject}
+ },[rows,edges,view])
  const portfolio=(company:string)=>new Set(byFirm.get(company)?.map(e=>e.project))
  const selected=reports.filter(r=>projects.has(r.project))
  const filtered=selected.filter(r=>[r.publisher,r.title,r.summary,r.kind,r.project].join(' ').toLowerCase().includes(term.toLowerCase()))
@@ -48,9 +51,9 @@ export default function Research({view,rows,edges,date,select}:{view:string,rows
  </>:view==='Overview'?<>
  <p>Matching development records with evidence available by {date}.</p>
  <div className="metrics">{Object.entries({'Developments':rows.length,'Reported operational':rows.filter(p=>p.last_reported_status==='Operational').length,'Unknown status':rows.filter(p=>p.last_reported_status==='Unknown').length,'Companies':firms.length,'Sources':groups.size,'Capacity disclosures':new Set(selected.filter(r=>r.mw!=null).map(r=>r.project)).size}).map(([k,v])=><div key={k}><small>{k}</small><b>{v}</b></div>)}</div>
- <h2>Latest dated publications</h2>{[...groups.values()].filter(g=>g[0].published).slice(0,5).map(([r])=><a key={r.url} href={r.url}>{r.published} · {r.title} ↗</a>)}
+ <h2>Latest dated publications</h2>{[...groups.values()].filter(g=>g[0].published).slice(0,5).map(([r])=><a key={r.url} href={r.url} target="_blank" rel="noreferrer">{r.published} · {r.title} ↗</a>)}
  </>:<>
- <label><input type="search" placeholder="Search sources and milestones" value={term} onChange={e=>search(e.target.value)}/></label>
+ <label><input type="search" aria-label="Search sources and milestones" placeholder="Search sources and milestones" value={term} onChange={e=>search(e.target.value)}/></label>
  {view==='News'||view==='Sources'?[...groups.values()].filter(([r])=>view==='Sources'||r.published).map(g=><div className="event" key={g[0].url}><small>{g[0].publisher} · {g[0].published||'Observed '+g[0].known_by}</small>
  <a href={g[0].url} target="_blank" rel="noreferrer">{g[0].title} ↗</a><details><summary>Linked projects</summary>{[...new Set(g.map(r=>r.project))].map(link)}</details></div>):
  <><h2>{view==='Investment'?'Original currencies · no conversion':'Evidence in reverse observation order'}</h2>

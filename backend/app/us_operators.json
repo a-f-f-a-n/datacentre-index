@@ -1,0 +1,6420 @@
+{
+  "locations": {
+    "US-GN-CA-OAKLAND": {
+      "state": "California",
+      "city": "Oakland",
+      "accuracy": "City",
+      "latitude": 37.80437,
+      "longitude": -122.2708
+    },
+    "US-GN-CA-SAN-FRANCISCO": {
+      "state": "California",
+      "city": "San Francisco",
+      "accuracy": "City",
+      "latitude": 37.77493,
+      "longitude": -122.41942
+    },
+    "US-GN-TX-CARROLLTON": {
+      "state": "Texas",
+      "city": "Carrollton",
+      "accuracy": "City",
+      "latitude": 32.95373,
+      "longitude": -96.89028
+    },
+    "US-GN-TX-LEWISVILLE": {
+      "state": "Texas",
+      "city": "Lewisville",
+      "accuracy": "City",
+      "latitude": 33.04623,
+      "longitude": -96.99417
+    },
+    "US-GN-IL-FRANKLIN-PARK": {
+      "state": "Illinois",
+      "city": "Franklin Park",
+      "accuracy": "City",
+      "latitude": 41.93531,
+      "longitude": -87.86562
+    },
+    "US-GN-IL-NORTHLAKE": {
+      "state": "Illinois",
+      "city": "Northlake",
+      "accuracy": "City",
+      "latitude": 41.91725,
+      "longitude": -87.89562
+    },
+    "US-GN-NJ-PISCATAWAY": {
+      "state": "New Jersey",
+      "city": "Piscataway",
+      "accuracy": "City",
+      "latitude": 40.49927,
+      "longitude": -74.39904
+    },
+    "US-GN-NJ-CLIFTON": {
+      "state": "New Jersey",
+      "city": "Clifton",
+      "accuracy": "City",
+      "latitude": 40.85843,
+      "longitude": -74.16376
+    },
+    "US-GN-GA-FOREST-PARK": {
+      "state": "Georgia",
+      "city": "Forest Park",
+      "accuracy": "City",
+      "latitude": 33.62205,
+      "longitude": -84.36909
+    },
+    "US-GN-CA-BURBANK": {
+      "state": "California",
+      "city": "Burbank",
+      "accuracy": "City",
+      "latitude": 34.18084,
+      "longitude": -118.30897
+    },
+    "US-GN-CA-EL-SEGUNDO": {
+      "state": "California",
+      "city": "El Segundo",
+      "accuracy": "City",
+      "latitude": 33.91918,
+      "longitude": -118.41647
+    },
+    "US-GN-AZ-CHANDLER": {
+      "state": "Arizona",
+      "city": "Chandler",
+      "accuracy": "City",
+      "latitude": 33.30616,
+      "longitude": -111.84125
+    },
+    "US-GN-MA-NEEDHAM": {
+      "state": "Massachusetts",
+      "city": "Needham",
+      "accuracy": "City",
+      "latitude": 42.28343,
+      "longitude": -71.23283
+    },
+    "US-GN-TX-AUSTIN": {
+      "state": "Texas",
+      "city": "Austin",
+      "accuracy": "City",
+      "latitude": 30.26715,
+      "longitude": -97.74306
+    },
+    "US-GN-TX-HOUSTON": {
+      "state": "Texas",
+      "city": "Houston",
+      "accuracy": "City",
+      "latitude": 29.76328,
+      "longitude": -95.36327
+    },
+    "US-GN-WA-SEATTLE": {
+      "state": "Washington",
+      "city": "Seattle",
+      "accuracy": "City",
+      "latitude": 47.60621,
+      "longitude": -122.33207
+    },
+    "US-GN-VA-MANASSAS": {
+      "state": "Virginia",
+      "city": "Manassas",
+      "accuracy": "City",
+      "latitude": 38.75095,
+      "longitude": -77.47527
+    },
+    "US-GN-NJ-NEWARK": {
+      "state": "New Jersey",
+      "city": "Newark",
+      "accuracy": "City",
+      "latitude": 40.73566,
+      "longitude": -74.17237
+    },
+    "US-GN-NJ-NORTH-BERGEN": {
+      "state": "New Jersey",
+      "city": "North Bergen",
+      "accuracy": "City",
+      "latitude": 40.80427,
+      "longitude": -74.01208
+    },
+    "US-GN-NJ-CARTERET": {
+      "state": "New Jersey",
+      "city": "Carteret",
+      "accuracy": "City",
+      "latitude": 40.57733,
+      "longitude": -74.2282
+    },
+    "US-GN-NY-ELMSFORD": {
+      "state": "New York",
+      "city": "Elmsford",
+      "accuracy": "City",
+      "latitude": 41.0551,
+      "longitude": -73.82013
+    },
+    "US-GN-TX-IRVING": {
+      "state": "Texas",
+      "city": "Irving",
+      "accuracy": "City",
+      "latitude": 32.81402,
+      "longitude": -96.94889
+    },
+    "US-GN-VA-CULPEPER": {
+      "state": "Virginia",
+      "city": "Culpeper",
+      "accuracy": "City",
+      "latitude": 38.47318,
+      "longitude": -77.99666
+    },
+    "US-GN-FL-BOCA-RATON": {
+      "state": "Florida",
+      "city": "Boca Raton",
+      "accuracy": "City",
+      "latitude": 26.35869,
+      "longitude": -80.0831
+    },
+    "US-GN-WA-KENT": {
+      "state": "Washington",
+      "city": "Kent",
+      "accuracy": "City",
+      "latitude": 47.38093,
+      "longitude": -122.23484
+    },
+    "US-GN-MA-BILLERICA": {
+      "state": "Massachusetts",
+      "city": "Billerica",
+      "accuracy": "City",
+      "latitude": 42.55843,
+      "longitude": -71.26895
+    },
+    "US-GN-PA-PHILADELPHIA": {
+      "state": "Pennsylvania",
+      "city": "Philadelphia",
+      "accuracy": "City",
+      "latitude": 39.95238,
+      "longitude": -75.16362
+    },
+    "US-GN-VA-MCLEAN": {
+      "state": "Virginia",
+      "city": "McLean",
+      "accuracy": "City",
+      "latitude": 38.93428,
+      "longitude": -77.17748
+    },
+    "US-GN-UT-BLUFFDALE": {
+      "state": "Utah",
+      "city": "Bluffdale",
+      "accuracy": "City",
+      "latitude": 40.48967,
+      "longitude": -111.93882
+    },
+    "US-GN-CO-WESTMINSTER": {
+      "state": "Colorado",
+      "city": "Westminster",
+      "accuracy": "City",
+      "latitude": 39.83665,
+      "longitude": -105.0372
+    },
+    "US-GN-MN-EDINA": {
+      "state": "Minnesota",
+      "city": "Edina",
+      "accuracy": "City",
+      "latitude": 44.88969,
+      "longitude": -93.34995
+    },
+    "US-GN-MN-EAGAN": {
+      "state": "Minnesota",
+      "city": "Eagan",
+      "accuracy": "City",
+      "latitude": 44.80413,
+      "longitude": -93.16689
+    },
+    "US-GN-MN-BROOKLYN-PARK": {
+      "state": "Minnesota",
+      "city": "Brooklyn Park",
+      "accuracy": "City",
+      "latitude": 45.09413,
+      "longitude": -93.35634
+    },
+    "US-GN-IL-MOUNT-PROSPECT": {
+      "state": "Illinois",
+      "city": "Mount Prospect",
+      "accuracy": "City",
+      "latitude": 42.06642,
+      "longitude": -87.93729
+    },
+    "US-GN-IL-OAK-BROOK": {
+      "state": "Illinois",
+      "city": "Oak Brook",
+      "accuracy": "City",
+      "latitude": 41.83281,
+      "longitude": -87.92895
+    },
+    "US-GN-NY-ORANGEBURG": {
+      "state": "New York",
+      "city": "Orangeburg",
+      "accuracy": "City",
+      "latitude": 41.04649,
+      "longitude": -73.94958
+    },
+    "US-GN-WA-TUKWILA": {
+      "state": "Washington",
+      "city": "Tukwila",
+      "accuracy": "City",
+      "latitude": 47.47399,
+      "longitude": -122.26096
+    },
+    "US-GN-KS-OVERLAND-PARK": {
+      "state": "Kansas",
+      "city": "Overland Park",
+      "accuracy": "City",
+      "latitude": 38.98223,
+      "longitude": -94.67079
+    },
+    "US-GN-KS-LENEXA": {
+      "state": "Kansas",
+      "city": "Lenexa",
+      "accuracy": "City",
+      "latitude": 38.95362,
+      "longitude": -94.73357
+    },
+    "US-GN-PA-PITTSBURGH": {
+      "state": "Pennsylvania",
+      "city": "Pittsburgh",
+      "accuracy": "City",
+      "latitude": 40.44062,
+      "longitude": -79.99589
+    },
+    "US-GN-IN-INDIANAPOLIS": {
+      "state": "Indiana",
+      "city": "Indianapolis",
+      "accuracy": "City",
+      "latitude": 39.76838,
+      "longitude": -86.15804
+    },
+    "US-GN-CA-IRVINE": {
+      "state": "California",
+      "city": "Irvine",
+      "accuracy": "City",
+      "latitude": 33.66946,
+      "longitude": -117.82311
+    },
+    "US-GN-MA-BOSTON": {
+      "state": "Massachusetts",
+      "city": "Boston",
+      "accuracy": "City",
+      "latitude": 42.35843,
+      "longitude": -71.05977
+    },
+    "US-GN-OH-CLEVELAND": {
+      "state": "Ohio",
+      "city": "Cleveland",
+      "accuracy": "City",
+      "latitude": 41.4995,
+      "longitude": -81.69541
+    },
+    "US-GN-TN-MEMPHIS": {
+      "state": "Tennessee",
+      "city": "Memphis",
+      "accuracy": "City",
+      "latitude": 35.14953,
+      "longitude": -90.04898
+    },
+    "US-GN-CA-SAN-DIEGO": {
+      "state": "California",
+      "city": "San Diego",
+      "accuracy": "City",
+      "latitude": 32.71571,
+      "longitude": -117.16472
+    },
+    "US-GN-TX-WACO": {
+      "state": "Texas",
+      "city": "Waco",
+      "accuracy": "City",
+      "latitude": 31.54933,
+      "longitude": -97.14667
+    },
+    "US-GN-VA-SANDSTON": {
+      "state": "Virginia",
+      "city": "Sandston",
+      "accuracy": "City",
+      "latitude": 37.52348,
+      "longitude": -77.31581
+    },
+    "US-GN-GA-AUGUSTA": {
+      "state": "Georgia",
+      "city": "Augusta",
+      "accuracy": "City",
+      "latitude": 33.47097,
+      "longitude": -81.97484
+    },
+    "US-GN-GA-BLAKELY": {
+      "state": "Georgia",
+      "city": "Blakely",
+      "accuracy": "City",
+      "latitude": 31.37768,
+      "longitude": -84.93409
+    },
+    "US-GN-GA-FAYETTEVILLE": {
+      "state": "Georgia",
+      "city": "Fayetteville",
+      "accuracy": "City",
+      "latitude": 33.44873,
+      "longitude": -84.45493
+    },
+    "US-GN-GA-SUWANEE": {
+      "state": "Georgia",
+      "city": "Suwanee",
+      "accuracy": "City",
+      "latitude": 34.05149,
+      "longitude": -84.0713
+    },
+    "US-GN-AL-BESSEMER": {
+      "state": "Alabama",
+      "city": "Bessemer",
+      "accuracy": "City",
+      "latitude": 33.40178,
+      "longitude": -86.95444
+    },
+    "US-GN-IA-CLINTON": {
+      "state": "Iowa",
+      "city": "Clinton",
+      "accuracy": "City",
+      "latitude": 41.84447,
+      "longitude": -90.18874
+    },
+    "US-GN-CO-COLORADO-SPRINGS": {
+      "state": "Colorado",
+      "city": "Colorado Springs",
+      "accuracy": "City",
+      "latitude": 38.83388,
+      "longitude": -104.82136
+    },
+    "US-GN-NJ-HIGHTSTOWN": {
+      "state": "New Jersey",
+      "city": "Hightstown",
+      "accuracy": "Township",
+      "latitude": 40.26955,
+      "longitude": -74.52321
+    },
+    "US-GN-TX-MEMPHIS": {
+      "state": "Texas",
+      "city": "Memphis",
+      "accuracy": "County",
+      "latitude": 34.72478,
+      "longitude": -100.53401
+    },
+    "US-GN-TX-BIG-SPRING": {
+      "state": "Texas",
+      "city": "Big Spring",
+      "accuracy": "County",
+      "latitude": 32.2504,
+      "longitude": -101.47874
+    },
+    "US-GN-TX-LANCASTER": {
+      "state": "Texas",
+      "city": "Lancaster",
+      "accuracy": "Metro",
+      "latitude": 32.59208,
+      "longitude": -96.75611
+    },
+    "US-GN-OH-VAN-WERT": {
+      "state": "Ohio",
+      "city": "Van Wert",
+      "accuracy": "City",
+      "latitude": 40.86949,
+      "longitude": -84.58412
+    },
+    "US-GN-AZ-GLENDALE": {
+      "state": "Arizona",
+      "city": "Glendale",
+      "accuracy": "City",
+      "latitude": 33.53865,
+      "longitude": -112.18599
+    },
+    "US-GN-AZ-AVONDALE": {
+      "state": "Arizona",
+      "city": "Avondale",
+      "accuracy": "City",
+      "latitude": 33.4356,
+      "longitude": -112.3496
+    },
+    "US-GN-CA-SACRAMENTO": {
+      "state": "California",
+      "city": "Sacramento",
+      "accuracy": "City",
+      "latitude": 38.58157,
+      "longitude": -121.4944
+    },
+    "US-GN-PA-BERWICK": {
+      "state": "Pennsylvania",
+      "city": "Berwick",
+      "accuracy": "Township",
+      "latitude": 41.05453,
+      "longitude": -76.23327
+    },
+    "US-GN-SC-ROCK-HILL": {
+      "state": "South Carolina",
+      "city": "Rock Hill",
+      "accuracy": "County",
+      "latitude": 34.92487,
+      "longitude": -81.02508
+    },
+    "US-GN-AR-LITTLE-ROCK": {
+      "state": "Arkansas",
+      "city": "Little Rock",
+      "accuracy": "City",
+      "latitude": 34.74648,
+      "longitude": -92.28959
+    },
+    "US-GN-CT-WATERBURY": {
+      "state": "Connecticut",
+      "city": "Waterbury",
+      "accuracy": "City",
+      "latitude": 41.55815,
+      "longitude": -73.0515
+    },
+    "US-GN-MD-BALTIMORE": {
+      "state": "Maryland",
+      "city": "Baltimore",
+      "accuracy": "City",
+      "latitude": 39.29038,
+      "longitude": -76.61219
+    },
+    "US-GN-MA-ANDOVER": {
+      "state": "Massachusetts",
+      "city": "Andover",
+      "accuracy": "City",
+      "latitude": 42.65843,
+      "longitude": -71.137
+    },
+    "US-GN-MA-MARLBOROUGH": {
+      "state": "Massachusetts",
+      "city": "Marlborough",
+      "accuracy": "City",
+      "latitude": 42.34593,
+      "longitude": -71.55229
+    },
+    "US-GN-MO-ST-LOUIS": {
+      "state": "Missouri",
+      "city": "St. Louis",
+      "accuracy": "City",
+      "latitude": 38.62727,
+      "longitude": -90.19789
+    },
+    "US-GN-NE-BELLEVUE": {
+      "state": "Nebraska",
+      "city": "Bellevue",
+      "accuracy": "City",
+      "latitude": 41.13667,
+      "longitude": -95.89084
+    },
+    "US-GN-NY-VALHALLA": {
+      "state": "New York",
+      "city": "Valhalla",
+      "accuracy": "City",
+      "latitude": 41.07482,
+      "longitude": -73.77513
+    },
+    "US-GN-NC-DURHAM": {
+      "state": "North Carolina",
+      "city": "Durham",
+      "accuracy": "City",
+      "latitude": 35.99403,
+      "longitude": -78.89862
+    },
+    "US-GN-OK-OKLAHOMA-CITY": {
+      "state": "Oklahoma",
+      "city": "Oklahoma City",
+      "accuracy": "City",
+      "latitude": 35.46756,
+      "longitude": -97.51643
+    },
+    "US-GN-PA-ALLENTOWN": {
+      "state": "Pennsylvania",
+      "city": "Allentown",
+      "accuracy": "City",
+      "latitude": 40.60843,
+      "longitude": -75.49018
+    },
+    "US-GN-PA-BETHLEHEM": {
+      "state": "Pennsylvania",
+      "city": "Bethlehem",
+      "accuracy": "City",
+      "latitude": 40.62593,
+      "longitude": -75.37046
+    },
+    "US-GN-PA-KING-OF-PRUSSIA": {
+      "state": "Pennsylvania",
+      "city": "King of Prussia",
+      "accuracy": "City",
+      "latitude": 40.08927,
+      "longitude": -75.39602
+    },
+    "US-GN-SD-SIOUX-FALLS": {
+      "state": "South Dakota",
+      "city": "Sioux Falls",
+      "accuracy": "City",
+      "latitude": 43.54369,
+      "longitude": -96.72796
+    },
+    "US-GN-TN-NASHVILLE": {
+      "state": "Tennessee",
+      "city": "Nashville",
+      "accuracy": "City",
+      "latitude": 36.16589,
+      "longitude": -86.78444
+    },
+    "US-GN-TX-ALLEN": {
+      "state": "Texas",
+      "city": "Allen",
+      "accuracy": "City",
+      "latitude": 33.10317,
+      "longitude": -96.67055
+    },
+    "US-GN-WA-SPOKANE": {
+      "state": "Washington",
+      "city": "Spokane",
+      "accuracy": "City",
+      "latitude": 47.65966,
+      "longitude": -117.42908
+    },
+    "US-GN-WI-MILWAUKEE": {
+      "state": "Wisconsin",
+      "city": "Milwaukee",
+      "accuracy": "City",
+      "latitude": 43.0389,
+      "longitude": -87.90647
+    },
+    "US-GN-NM-ALBUQUERQUE": {
+      "state": "New Mexico",
+      "city": "Albuquerque",
+      "accuracy": "City",
+      "latitude": 35.08449,
+      "longitude": -106.65114
+    },
+    "US-GN-NY-LOCKPORT": {
+      "state": "New York",
+      "city": "Lockport",
+      "accuracy": "City",
+      "latitude": 43.17061,
+      "longitude": -78.69031
+    },
+    "US-GN-NY-BUFFALO": {
+      "state": "New York",
+      "city": "Buffalo",
+      "accuracy": "City",
+      "latitude": 42.88645,
+      "longitude": -78.87837
+    },
+    "US-GN-CO-GREENWOOD-VILLAGE": {
+      "state": "Colorado",
+      "city": "Greenwood Village",
+      "accuracy": "City",
+      "latitude": 39.61721,
+      "longitude": -104.95081
+    },
+    "US-GN-VA-HERNDON": {
+      "state": "Virginia",
+      "city": "Herndon",
+      "accuracy": "City",
+      "latitude": 38.96955,
+      "longitude": -77.3861
+    },
+    "US-GN-MN-SAINT-PAUL": {
+      "state": "Minnesota",
+      "city": "Saint Paul",
+      "accuracy": "City",
+      "latitude": 44.94441,
+      "longitude": -93.09327
+    },
+    "US-GN-OR-PORTLAND": {
+      "state": "Oregon",
+      "city": "Portland",
+      "accuracy": "City",
+      "latitude": 45.52345,
+      "longitude": -122.67621
+    },
+    "US-GN-CA-SAN-LUIS-OBISPO": {
+      "state": "California",
+      "city": "San Luis Obispo",
+      "accuracy": "City",
+      "latitude": 35.28275,
+      "longitude": -120.65962
+    },
+    "US-GN-CA-SUNNYVALE": {
+      "state": "California",
+      "city": "Sunnyvale",
+      "accuracy": "City",
+      "latitude": 37.36883,
+      "longitude": -122.03635
+    },
+    "US-GN-VA-CHANTILLY": {
+      "state": "Virginia",
+      "city": "Chantilly",
+      "accuracy": "City",
+      "latitude": 38.89428,
+      "longitude": -77.4311
+    },
+    "US-GN-GA-LITHIA-SPRINGS": {
+      "state": "Georgia",
+      "city": "Lithia Springs",
+      "accuracy": "City",
+      "latitude": 33.794,
+      "longitude": -84.66049
+    },
+    "US-GN-OH-COSHOCTON": {
+      "state": "Ohio",
+      "city": "Coshocton",
+      "accuracy": "Metro",
+      "latitude": 40.27202,
+      "longitude": -81.85958
+    },
+    "US-GN-TX-MANSFIELD": {
+      "state": "Texas",
+      "city": "Mansfield",
+      "accuracy": "City",
+      "latitude": 32.56319,
+      "longitude": -97.14168
+    },
+    "US-GN-MD-FREDERICK": {
+      "state": "Maryland",
+      "city": "Frederick",
+      "accuracy": "City",
+      "latitude": 39.41427,
+      "longitude": -77.41054
+    },
+    "US-GN-TX-ABERNATHY": {
+      "state": "Texas",
+      "city": "Abernathy",
+      "accuracy": "City",
+      "latitude": 33.8323,
+      "longitude": -101.84295
+    },
+    "US-GN-OH-SANDUSKY": {
+      "state": "Ohio",
+      "city": "Sandusky",
+      "accuracy": "City",
+      "latitude": 41.44894,
+      "longitude": -82.70796
+    },
+    "US-GN-AZ-SURPRISE": {
+      "state": "Arizona",
+      "city": "Surprise",
+      "accuracy": "Metro",
+      "latitude": 33.63059,
+      "longitude": -112.33322
+    },
+    "US-GN-UT-WEST-JORDAN": {
+      "state": "Utah",
+      "city": "West Jordan",
+      "accuracy": "City",
+      "latitude": 40.60967,
+      "longitude": -111.9391
+    },
+    "US-GN-UT-WEST-VALLEY-CITY": {
+      "state": "Utah",
+      "city": "West Valley City",
+      "accuracy": "City",
+      "latitude": 40.69161,
+      "longitude": -112.00105
+    },
+    "US-GN-TX-SWEETWATER": {
+      "state": "Texas",
+      "city": "Sweetwater",
+      "accuracy": "City",
+      "latitude": 32.47095,
+      "longitude": -100.40594
+    }
+  },
+  "sources": {
+    "us-dlr-northern-virginia": {
+      "title": "Northern Virginia Data Centers & Colocation",
+      "publisher": "Digital Realty",
+      "url": "https://www.digitalrealty.com/data-centers/americas/northern-virginia",
+      "kind": "Operator directory"
+    },
+    "us-dlr-silicon-valley": {
+      "title": "Silicon Valley Data Center & Colocation",
+      "publisher": "Digital Realty",
+      "url": "https://www.digitalrealty.com/data-centers/americas/silicon-valley",
+      "kind": "Operator directory"
+    },
+    "us-dlr-dallas": {
+      "title": "Dallas Data Center & Colocation",
+      "publisher": "Digital Realty",
+      "url": "https://www.digitalrealty.com/data-centers/americas/dallas",
+      "kind": "Operator directory"
+    },
+    "us-dlr-chicago": {
+      "title": "Chicago Data Center & Colocation",
+      "publisher": "Digital Realty",
+      "url": "https://www.digitalrealty.com/data-centers/americas/chicago",
+      "kind": "Operator directory"
+    },
+    "us-dlr-new-york": {
+      "title": "New York and New Jersey Data Center & Colocation",
+      "publisher": "Digital Realty",
+      "url": "https://www.digitalrealty.com/data-centers/americas/new-york",
+      "kind": "Operator directory"
+    },
+    "us-dlr-atlanta": {
+      "title": "Atlanta Data Center & Colocation",
+      "publisher": "Digital Realty",
+      "url": "https://www.digitalrealty.com/data-centers/americas/atlanta",
+      "kind": "Operator directory"
+    },
+    "us-dlr-los-angeles": {
+      "title": "Los Angeles Data Center & Colocation",
+      "publisher": "Digital Realty",
+      "url": "https://www.digitalrealty.com/data-centers/americas/los-angeles",
+      "kind": "Operator directory"
+    },
+    "us-dlr-phoenix": {
+      "title": "Phoenix Data Center & Colocation",
+      "publisher": "Digital Realty",
+      "url": "https://www.digitalrealty.com/data-centers/americas/phoenix",
+      "kind": "Operator directory"
+    },
+    "us-dlr-portland": {
+      "title": "Portland Data Center & Colocation",
+      "publisher": "Digital Realty",
+      "url": "https://www.digitalrealty.com/data-centers/americas/portland",
+      "kind": "Operator directory"
+    },
+    "us-dlr-boston": {
+      "title": "Boston Data Center & Colocation",
+      "publisher": "Digital Realty",
+      "url": "https://www.digitalrealty.com/data-centers/americas/boston",
+      "kind": "Operator directory"
+    },
+    "us-dlr-austin": {
+      "title": "Austin Data Center & Colocation",
+      "publisher": "Digital Realty",
+      "url": "https://www.digitalrealty.com/data-centers/americas/austin",
+      "kind": "Operator directory"
+    },
+    "us-dlr-charlotte": {
+      "title": "Charlotte Data Center & Colocation",
+      "publisher": "Digital Realty",
+      "url": "https://www.digitalrealty.com/data-centers/americas/charlotte",
+      "kind": "Operator directory"
+    },
+    "us-dlr-houston": {
+      "title": "Houston Data Center & Colocation",
+      "publisher": "Digital Realty",
+      "url": "https://www.digitalrealty.com/data-centers/americas/houston",
+      "kind": "Operator directory"
+    },
+    "us-dlr-miami": {
+      "title": "Miami Data Center & Colocation",
+      "publisher": "Digital Realty",
+      "url": "https://www.digitalrealty.com/data-centers/americas/miami",
+      "kind": "Operator directory"
+    },
+    "us-dlr-seattle": {
+      "title": "Seattle Data Center & Colocation",
+      "publisher": "Digital Realty",
+      "url": "https://www.digitalrealty.com/data-centers/americas/seattle",
+      "kind": "Operator directory"
+    },
+    "us-eqx-washington-dc": {
+      "title": "Washington D.C. Data Centers",
+      "publisher": "Equinix",
+      "url": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/washington-dc-data-centers",
+      "kind": "Operator directory"
+    },
+    "us-eqx-silicon-valley": {
+      "title": "Silicon Valley Data Centers",
+      "publisher": "Equinix",
+      "url": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/silicon-valley-data-centers",
+      "kind": "Operator directory"
+    },
+    "us-eqx-new-york": {
+      "title": "New York Data Centers",
+      "publisher": "Equinix",
+      "url": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/new-york-data-centers",
+      "kind": "Operator directory"
+    },
+    "us-eqx-dallas": {
+      "title": "Dallas Data Centers",
+      "publisher": "Equinix",
+      "url": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/dallas-data-centers",
+      "kind": "Operator directory"
+    },
+    "us-eqx-chicago": {
+      "title": "Chicago Data Centers",
+      "publisher": "Equinix",
+      "url": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/chicago-data-centers",
+      "kind": "Operator directory"
+    },
+    "us-eqx-culpeper": {
+      "title": "Culpeper Data Centers",
+      "publisher": "Equinix",
+      "url": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/culpeper-data-centers",
+      "kind": "Operator directory"
+    },
+    "us-eqx-los-angeles": {
+      "title": "Los Angeles Data Centers",
+      "publisher": "Equinix",
+      "url": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/los-angeles-data-centers",
+      "kind": "Operator directory"
+    },
+    "us-eqx-miami": {
+      "title": "Miami Data Centers",
+      "publisher": "Equinix",
+      "url": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/miami-data-centers",
+      "kind": "Operator directory"
+    },
+    "us-eqx-seattle": {
+      "title": "Seattle Data Centers",
+      "publisher": "Equinix",
+      "url": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/seattle-data-centers",
+      "kind": "Operator directory"
+    },
+    "us-eqx-atlanta": {
+      "title": "Atlanta Data Centers",
+      "publisher": "Equinix",
+      "url": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/atlanta-data-centers",
+      "kind": "Operator directory"
+    },
+    "us-eqx-denver": {
+      "title": "Denver Data Centers",
+      "publisher": "Equinix",
+      "url": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/denver-data-centers",
+      "kind": "Operator directory"
+    },
+    "us-eqx-boston": {
+      "title": "Boston Data Centers",
+      "publisher": "Equinix",
+      "url": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/boston-data-centers",
+      "kind": "Operator directory"
+    },
+    "us-eqx-houston": {
+      "title": "Houston Data Centers",
+      "publisher": "Equinix",
+      "url": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/houston-data-centers",
+      "kind": "Operator directory"
+    },
+    "us-eqx-philadelphia": {
+      "title": "Philadelphia Data Centers",
+      "publisher": "Equinix",
+      "url": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/philadelphia-data-centers",
+      "kind": "Operator directory"
+    },
+    "us-dbk-dallas": {
+      "title": "Dallas Data Centers",
+      "publisher": "DataBank",
+      "url": "https://www.databank.com/data-centers/dallas/",
+      "kind": "Operator directory"
+    },
+    "us-dbk-northern-virginia": {
+      "title": "Northern Virginia Data Centers",
+      "publisher": "DataBank",
+      "url": "https://www.databank.com/data-centers/northern-virginia/",
+      "kind": "Operator directory"
+    },
+    "us-dbk-salt-lake-city": {
+      "title": "Salt Lake City Data Centers",
+      "publisher": "DataBank",
+      "url": "https://www.databank.com/data-centers/salt-lake-city/",
+      "kind": "Operator directory"
+    },
+    "us-dbk-atlanta": {
+      "title": "Atlanta Data Centers",
+      "publisher": "DataBank",
+      "url": "https://www.databank.com/data-centers/atlanta/",
+      "kind": "Operator directory"
+    },
+    "us-dbk-denver": {
+      "title": "Denver Data Centers",
+      "publisher": "DataBank",
+      "url": "https://www.databank.com/data-centers/denver/",
+      "kind": "Operator directory"
+    },
+    "us-dbk-minneapolis": {
+      "title": "Minneapolis Data Centers",
+      "publisher": "DataBank",
+      "url": "https://www.databank.com/data-centers/minneapolis/",
+      "kind": "Operator directory"
+    },
+    "us-dbk-chicago": {
+      "title": "Chicago Data Centers",
+      "publisher": "DataBank",
+      "url": "https://www.databank.com/data-centers/chicago/",
+      "kind": "Operator directory"
+    },
+    "us-dbk-new-york-city": {
+      "title": "New York City Data Centers",
+      "publisher": "DataBank",
+      "url": "https://www.databank.com/data-centers/new-york-city/",
+      "kind": "Operator directory"
+    },
+    "us-dbk-houston": {
+      "title": "Houston Data Centers",
+      "publisher": "DataBank",
+      "url": "https://www.databank.com/data-centers/houston/",
+      "kind": "Operator directory"
+    },
+    "us-dbk-new-jersey": {
+      "title": "New Jersey Data Centers",
+      "publisher": "DataBank",
+      "url": "https://www.databank.com/data-centers/new-jersey/",
+      "kind": "Operator directory"
+    },
+    "us-dbk-seattle": {
+      "title": "Seattle Data Centers",
+      "publisher": "DataBank",
+      "url": "https://www.databank.com/data-centers/seattle/",
+      "kind": "Operator directory"
+    },
+    "us-dbk-kansas-city": {
+      "title": "Kansas City Data Centers",
+      "publisher": "DataBank",
+      "url": "https://www.databank.com/data-centers/kansas-city/",
+      "kind": "Operator directory"
+    },
+    "us-dbk-pittsburgh": {
+      "title": "Pittsburgh Data Centers",
+      "publisher": "DataBank",
+      "url": "https://www.databank.com/data-centers/pittsburgh/",
+      "kind": "Operator directory"
+    },
+    "us-dbk-indianapolis": {
+      "title": "Indianapolis Data Centers",
+      "publisher": "DataBank",
+      "url": "https://www.databank.com/data-centers/indianapolis/",
+      "kind": "Operator directory"
+    },
+    "us-dbk-irvine": {
+      "title": "Irvine Data Centers",
+      "publisher": "DataBank",
+      "url": "https://www.databank.com/data-centers/irvine/",
+      "kind": "Operator directory"
+    },
+    "us-dbk-los-angeles": {
+      "title": "Los Angeles Data Centers",
+      "publisher": "DataBank",
+      "url": "https://www.databank.com/data-centers/los-angeles/",
+      "kind": "Operator directory"
+    },
+    "us-dbk-silicon-valley": {
+      "title": "Silicon Valley Data Centers",
+      "publisher": "DataBank",
+      "url": "https://www.databank.com/data-centers/silicon-valley/",
+      "kind": "Operator directory"
+    },
+    "us-dbk-boston": {
+      "title": "Boston Data Centers",
+      "publisher": "DataBank",
+      "url": "https://www.databank.com/data-centers/boston/",
+      "kind": "Operator directory"
+    },
+    "us-dbk-cleveland": {
+      "title": "Cleveland Data Centers",
+      "publisher": "DataBank",
+      "url": "https://www.databank.com/data-centers/cleveland/",
+      "kind": "Operator directory"
+    },
+    "us-dbk-memphis": {
+      "title": "Memphis Data Centers",
+      "publisher": "DataBank",
+      "url": "https://www.databank.com/data-centers/memphis/",
+      "kind": "Operator directory"
+    },
+    "us-dbk-miami": {
+      "title": "Miami Data Centers",
+      "publisher": "DataBank",
+      "url": "https://www.databank.com/data-centers/miami/",
+      "kind": "Operator directory"
+    },
+    "us-dbk-philadelphia": {
+      "title": "Philadelphia Data Centers",
+      "publisher": "DataBank",
+      "url": "https://www.databank.com/data-centers/philadelphia/",
+      "kind": "Operator directory"
+    },
+    "us-dbk-las-vegas": {
+      "title": "Las Vegas Data Centers",
+      "publisher": "DataBank",
+      "url": "https://www.databank.com/data-centers/las-vegas/",
+      "kind": "Operator directory"
+    },
+    "us-dbk-austin": {
+      "title": "Austin Data Centers",
+      "publisher": "DataBank",
+      "url": "https://www.databank.com/data-centers/austin/",
+      "kind": "Operator directory"
+    },
+    "us-dbk-san-diego": {
+      "title": "San Diego Data Centers",
+      "publisher": "DataBank",
+      "url": "https://www.databank.com/data-centers/san-diego/",
+      "kind": "Operator directory"
+    },
+    "us-dbk-waco": {
+      "title": "Waco Data Centers & Colocation",
+      "publisher": "DataBank",
+      "url": "https://www.databank.com/data-centers/waco/waco-700-austin-avenue/",
+      "kind": "Operator directory"
+    },
+    "us-qts-dir": {
+      "title": "QTS Data Center Locations",
+      "publisher": "QTS Data Centers",
+      "url": "https://www.qtsdatacenters.com/data-centers",
+      "kind": "Operator directory"
+    },
+    "us-tp-dir": {
+      "title": "TierPoint Data Center Locations",
+      "publisher": "TierPoint",
+      "url": "https://www.tierpoint.com/data-centers/",
+      "kind": "Operator directory"
+    },
+    "us-h5-dir": {
+      "title": "H5 Data Centers Locations",
+      "publisher": "H5 Data Centers",
+      "url": "https://h5datacenters.com/data-centers.html",
+      "kind": "Operator directory"
+    },
+    "us-aln-dir": {
+      "title": "Aligned Data Centers Locations",
+      "publisher": "Aligned Data Centers",
+      "url": "https://www.aligneddc.com/locations/",
+      "kind": "Operator directory"
+    },
+    "us-exp-dir": {
+      "title": "Expedient Data Centers",
+      "publisher": "Expedient",
+      "url": "https://expedient.com/data-centers/",
+      "kind": "Operator directory"
+    }
+  },
+  "projects": {
+    "US-DLR-ACC4": {
+      "name": "Digital Realty ACC4",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-dlr-northern-virginia",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists ACC4 at 44480 Hastings Drive, Ashburn, VA 20147 (347,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-ACC5": {
+      "name": "Digital Realty ACC5",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-dlr-northern-virginia",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists ACC5 at 44521 Hastings Drive, Ashburn, VA 20147 (360,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-ACC6": {
+      "name": "Digital Realty ACC6",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-dlr-northern-virginia",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists ACC6 at 44461 Chilum Place, Ashburn, VA 20147 (262,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-ACC7": {
+      "name": "Digital Realty ACC7",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-dlr-northern-virginia",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists ACC7 at 21625 Gresham Drive, Ashburn, VA 20147 (446,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-IAD12": {
+      "name": "Digital Realty IAD12",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-dlr-northern-virginia",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists IAD12 at 43881 Devin Shafron Drive (Bldg B), Ashburn, VA 20147 (149,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-IAD14": {
+      "name": "Digital Realty IAD14",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-dlr-northern-virginia",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists IAD14 at 43791 Devin Shafron Drive (Bldg D), Ashburn, VA 20147 (135,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-IAD24": {
+      "name": "Digital Realty IAD24",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-dlr-northern-virginia",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists IAD24 at 43830 Devin Shafron Drive (Bldg F), Ashburn, VA 20147 (103,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-IAD35": {
+      "name": "Digital Realty IAD35",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-dlr-northern-virginia",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists IAD35 at 43940 Digital Loudoun Plaza (Bldg G), Ashburn, VA 20147 (392,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-IAD36": {
+      "name": "Digital Realty IAD36",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-dlr-northern-virginia",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists IAD36 at 43780 Digital Loudoun Plaza (Bldg H), Ashburn, VA (189,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-IAD37": {
+      "name": "Digital Realty IAD37",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-dlr-northern-virginia",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists IAD37 at 44060 Digital Loudoun Plaza (Bldg K), Ashburn, VA 20147 (280,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-IAD38": {
+      "name": "Digital Realty IAD38",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-dlr-northern-virginia",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists IAD38 at 44100 Digital Loudoun Plaza (Bldg J), Ashburn, VA 20147 (166,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-IAD39": {
+      "name": "Digital Realty IAD39",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-dlr-northern-virginia",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists IAD39 at 44274 Round Table Plaza (Bldg L), Ashburn, VA 20147 (1,013,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-IAD40": {
+      "name": "Digital Realty IAD40",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-dlr-northern-virginia",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists IAD40 at 44372 Round Table Plaza (Bldg M), Ashburn, VA 20147 (223,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-IAD44": {
+      "name": "Digital Realty IAD44",
+      "location": "US-5175376",
+      "entries": [
+        {
+          "source": "us-dlr-northern-virginia",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists IAD44 at 43704 Efficiency Drive, Sterling, VA 20166 (648,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-VA3": {
+      "name": "Digital Realty VA3",
+      "location": "US-5166672",
+      "entries": [
+        {
+          "source": "us-dlr-northern-virginia",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists VA3 at 1780 Business Center Drive, Reston, VA 20190 (256,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-OAK10": {
+      "name": "Digital Realty OAK10",
+      "location": "US-GN-CA-OAKLAND",
+      "entries": [
+        {
+          "source": "us-dlr-silicon-valley",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists OAK10 at 720 2nd Street, Oakland, CA 94607 (122,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-SC1": {
+      "name": "Digital Realty SC1",
+      "location": "US-0669084",
+      "entries": [
+        {
+          "source": "us-dlr-silicon-valley",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists SC1 at 2220 De La Cruz Boulevard, Santa Clara, CA 95050 (471,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-SFO10": {
+      "name": "Digital Realty SFO10",
+      "location": "US-GN-CA-SAN-FRANCISCO",
+      "entries": [
+        {
+          "source": "us-dlr-silicon-valley",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists SFO10 at 200 Paul Avenue, San Francisco, CA 94124 (495,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-SFO12": {
+      "name": "Digital Realty SFO12",
+      "location": "US-GN-CA-SAN-FRANCISCO",
+      "entries": [
+        {
+          "source": "us-dlr-silicon-valley",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists SFO12 at 365 Main Street, San Francisco, CA 94105 (227,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-SJC10": {
+      "name": "Digital Realty SJC10",
+      "location": "US-0669084",
+      "entries": [
+        {
+          "source": "us-dlr-silicon-valley",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists SJC10 at 1100 Space Park Drive, Santa Clara, CA 95054 (163,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-SJC11": {
+      "name": "Digital Realty SJC11",
+      "location": "US-0669084",
+      "entries": [
+        {
+          "source": "us-dlr-silicon-valley",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists SJC11 at 3011 Lafayette Street, Santa Clara, CA 95054 (91,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-SJC14": {
+      "name": "Digital Realty SJC14",
+      "location": "US-0669084",
+      "entries": [
+        {
+          "source": "us-dlr-silicon-valley",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists SJC14 at 1500 Space Park Drive, Santa Clara, CA 95054 (51,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-SJC15": {
+      "name": "Digital Realty SJC15",
+      "location": "US-0669084",
+      "entries": [
+        {
+          "source": "us-dlr-silicon-valley",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists SJC15 at 1201 Comstock Street, Santa Clara, CA 95054 (24,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-SJC16": {
+      "name": "Digital Realty SJC16",
+      "location": "US-0669084",
+      "entries": [
+        {
+          "source": "us-dlr-silicon-valley",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists SJC16 at 1525 Comstock Street, Santa Clara, CA 95054 (42,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-SJC29": {
+      "name": "Digital Realty SJC29",
+      "location": "US-0669084",
+      "entries": [
+        {
+          "source": "us-dlr-silicon-valley",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists SJC29 at 1725 Comstock Street, Santa Clara, CA 95054 (39,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-SJC30": {
+      "name": "Digital Realty SJC30",
+      "location": "US-0669084",
+      "entries": [
+        {
+          "source": "us-dlr-silicon-valley",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists SJC30 at 3105 Alfred Street, Santa Clara, CA 95054 (13,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-SJC31": {
+      "name": "Digital Realty SJC31",
+      "location": "US-0669084",
+      "entries": [
+        {
+          "source": "us-dlr-silicon-valley",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists SJC31 at 2805 Lafayette Street, Santa Clara, CA 95050 (146,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-SJC34": {
+      "name": "Digital Realty SJC34",
+      "location": "US-0669084",
+      "entries": [
+        {
+          "source": "us-dlr-silicon-valley",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists SJC34 at 2820 Northwestern Parkway, Santa Clara, CA 95051 (37,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-SJC35": {
+      "name": "Digital Realty SJC35",
+      "location": "US-0669084",
+      "entries": [
+        {
+          "source": "us-dlr-silicon-valley",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists SJC35 at 3205 Alfred Street, Santa Clara, CA 95054 (65,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-SJC37": {
+      "name": "Digital Realty SJC37",
+      "location": "US-0669084",
+      "entries": [
+        {
+          "source": "us-dlr-silicon-valley",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists SJC37 at 641 Walsh Ave, Santa Clara, CA 95050 (399,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-DFW10": {
+      "name": "Digital Realty DFW10",
+      "location": "US-4819000",
+      "entries": [
+        {
+          "source": "us-dlr-dallas",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists DFW10 at 2323 Bryan Street, Dallas, TX 75201 (387,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-DFW11": {
+      "name": "Digital Realty DFW11",
+      "location": "US-GN-TX-CARROLLTON",
+      "entries": [
+        {
+          "source": "us-dlr-dallas",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists DFW11 at 4025 Midway Rd, Carrollton, TX 75007 (99,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-DFW12": {
+      "name": "Digital Realty DFW12",
+      "location": "US-GN-TX-CARROLLTON",
+      "entries": [
+        {
+          "source": "us-dlr-dallas",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists DFW12 at 2440 Marsh Lane, Carrollton, TX 75006 (139,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-DFW16": {
+      "name": "Digital Realty DFW16",
+      "location": "US-4861796",
+      "entries": [
+        {
+          "source": "us-dlr-dallas",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists DFW16 at 1232 Alma Road, Richardson, TX 75081 (106,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-DFW17": {
+      "name": "Digital Realty DFW17",
+      "location": "US-4861796",
+      "entries": [
+        {
+          "source": "us-dlr-dallas",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists DFW17 at 900 Quality Way, Richardson, TX 75081 (115,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-DFW18": {
+      "name": "Digital Realty DFW18",
+      "location": "US-4861796",
+      "entries": [
+        {
+          "source": "us-dlr-dallas",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists DFW18 at 1210 Integrity Drive, Richardson, TX 75081 (464,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-DFW25": {
+      "name": "Digital Realty DFW25",
+      "location": "US-4861796",
+      "entries": [
+        {
+          "source": "us-dlr-dallas",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists DFW25 at 1215 Integrity Drive, Richardson, TX 75081 (118,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-DFW26": {
+      "name": "Digital Realty DFW26",
+      "location": "US-GN-TX-LEWISVILLE",
+      "entries": [
+        {
+          "source": "us-dlr-dallas",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists DFW26 at 2501 State Highway 121, Lewisville, TX 75056 (831,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-DFW28": {
+      "name": "Digital Realty DFW28",
+      "location": "US-4861796",
+      "entries": [
+        {
+          "source": "us-dlr-dallas",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists DFW28 at 850 E. Collins Boulevard, Richardson, TX 75081 (121,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-DFW29": {
+      "name": "Digital Realty DFW29",
+      "location": "US-4861796",
+      "entries": [
+        {
+          "source": "us-dlr-dallas",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists DFW29 at 950 E. Collins Boulevard, Richardson, TX 75081 (121,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-DFW35": {
+      "name": "Digital Realty DFW35",
+      "location": "US-4861796",
+      "entries": [
+        {
+          "source": "us-dlr-dallas",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists DFW35 at 907 Security Row, Richardson, TX 75081 (139,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-DFW36": {
+      "name": "Digital Realty DFW36",
+      "location": "US-4819000",
+      "entries": [
+        {
+          "source": "us-dlr-dallas",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists DFW36 at 8435 N. Stemmons Freeway, Dallas, TX 75247 (35,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-CH1": {
+      "name": "Digital Realty CH1",
+      "location": "US-1723256",
+      "entries": [
+        {
+          "source": "us-dlr-chicago",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists CH1 at 2200 Busse Road, Elk Grove Village, IL 60007 (485,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-CH2": {
+      "name": "Digital Realty CH2",
+      "location": "US-1723256",
+      "entries": [
+        {
+          "source": "us-dlr-chicago",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists CH2 at 2299 Busse Road, Elk Grove Village, IL 60007 (328,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-CH3": {
+      "name": "Digital Realty CH3",
+      "location": "US-1723256",
+      "entries": [
+        {
+          "source": "us-dlr-chicago",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists CH3 at 1400 East Devon Avenue, Elk Grove Village, IL (305,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-ORD10": {
+      "name": "Digital Realty ORD10",
+      "location": "US-1714000",
+      "entries": [
+        {
+          "source": "us-dlr-chicago",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists ORD10 at 350 East Cermak, Chicago, IL 60616 (1,005,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-ORD11": {
+      "name": "Digital Realty ORD11",
+      "location": "US-1714000",
+      "entries": [
+        {
+          "source": "us-dlr-chicago",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists ORD11 at 600 South Federal Street, Chicago, IL 60605 (146,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-ORD12": {
+      "name": "Digital Realty ORD12",
+      "location": "US-GN-IL-FRANKLIN-PARK",
+      "entries": [
+        {
+          "source": "us-dlr-chicago",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists ORD12 at 9333 Grand Avenue, Franklin Park, IL 60131 (110,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-ORD13": {
+      "name": "Digital Realty ORD13",
+      "location": "US-GN-IL-FRANKLIN-PARK",
+      "entries": [
+        {
+          "source": "us-dlr-chicago",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists ORD13 at 9355 Grand Avenue, Franklin Park, IL 60131 (224,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-ORD14": {
+      "name": "Digital Realty ORD14",
+      "location": "US-GN-IL-FRANKLIN-PARK",
+      "entries": [
+        {
+          "source": "us-dlr-chicago",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists ORD14 at 9377 Grand Avenue, Franklin Park, IL 60131 (130,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-ORD23": {
+      "name": "Digital Realty ORD23",
+      "location": "US-GN-IL-NORTHLAKE",
+      "entries": [
+        {
+          "source": "us-dlr-chicago",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists ORD23 at 505 North Railroad Avenue, Northlake, IL 60164 (186,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-EWR11": {
+      "name": "Digital Realty EWR11",
+      "location": "US-GN-NJ-PISCATAWAY",
+      "entries": [
+        {
+          "source": "us-dlr-new-york",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists EWR11 at 3 Corporate Place, Piscataway Township, NJ 08854 (207,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-EWR12": {
+      "name": "Digital Realty EWR12",
+      "location": "US-GN-NJ-PISCATAWAY",
+      "entries": [
+        {
+          "source": "us-dlr-new-york",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists EWR12 at 365 S. Randolphville Road, Piscataway Township, NJ 08854 (323,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-EWR20": {
+      "name": "Digital Realty EWR20",
+      "location": "US-GN-NJ-CLIFTON",
+      "entries": [
+        {
+          "source": "us-dlr-new-york",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists EWR20 at 100 Delawanna Avenue, Clifton, NJ 07014 (183,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-EWR21": {
+      "name": "Digital Realty EWR21",
+      "location": "US-GN-NJ-CLIFTON",
+      "entries": [
+        {
+          "source": "us-dlr-new-york",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists EWR21 at 2 Peekay Drive, Clifton, NJ 07014 (215,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-JFK10": {
+      "name": "Digital Realty JFK10",
+      "location": "US-3651000",
+      "entries": [
+        {
+          "source": "us-dlr-new-york",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists JFK10 at 111 8th Avenue, New York, NY 10011 (111,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-JFK12": {
+      "name": "Digital Realty JFK12",
+      "location": "US-3651000",
+      "entries": [
+        {
+          "source": "us-dlr-new-york",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists JFK12 at 60 Hudson Street, New York, NY 10013 (163,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-JFK13": {
+      "name": "Digital Realty JFK13",
+      "location": "US-3651000",
+      "entries": [
+        {
+          "source": "us-dlr-new-york",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists JFK13 at 32 Avenue of the Americas, New York, NY 10013 (132,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-ATL13": {
+      "name": "Digital Realty ATL13",
+      "location": "US-1304000",
+      "entries": [
+        {
+          "source": "us-dlr-atlanta",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists ATL13 at 56 Marietta Street, Atlanta, GA 30303 (84,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-ATL14": {
+      "name": "Digital Realty ATL14",
+      "location": "US-1304000",
+      "entries": [
+        {
+          "source": "us-dlr-atlanta",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists ATL14 at 250 Williams Street NW, Atlanta, GA 30303 (70,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-ATL15": {
+      "name": "Digital Realty ATL15",
+      "location": "US-GN-GA-FOREST-PARK",
+      "entries": [
+        {
+          "source": "us-dlr-atlanta",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists ATL15 at Fort Gillem, Forest Park, GA (1,600,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-ATL16": {
+      "name": "Digital Realty ATL16",
+      "location": "US-GN-GA-FOREST-PARK",
+      "entries": [
+        {
+          "source": "us-dlr-atlanta",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists ATL16 at Fort Gillem, Forest Park, GA (275,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-BUR10": {
+      "name": "Digital Realty BUR10",
+      "location": "US-GN-CA-BURBANK",
+      "entries": [
+        {
+          "source": "us-dlr-los-angeles",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists BUR10 at 3015 Winona Avenue, Burbank, CA 91504 (82,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-LAX10": {
+      "name": "Digital Realty LAX10",
+      "location": "US-0644000",
+      "entries": [
+        {
+          "source": "us-dlr-los-angeles",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists LAX10 at 600 West 7th Street, Los Angeles, CA 90017 (489,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-LAX11": {
+      "name": "Digital Realty LAX11",
+      "location": "US-GN-CA-EL-SEGUNDO",
+      "entries": [
+        {
+          "source": "us-dlr-los-angeles",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists LAX11 at 200 North Nash Street, El Segundo, CA 90245 (113,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-LAX12": {
+      "name": "Digital Realty LAX12",
+      "location": "US-GN-CA-EL-SEGUNDO",
+      "entries": [
+        {
+          "source": "us-dlr-los-angeles",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists LAX12 at 2260 East El Segundo Boulevard, El Segundo, CA 90245 (129,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-PHX10": {
+      "name": "Digital Realty PHX10",
+      "location": "US-0455000",
+      "entries": [
+        {
+          "source": "us-dlr-phoenix",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists PHX10 at 120 East Van Buren Street, Phoenix, AZ 85004 (275,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-PHX15": {
+      "name": "Digital Realty PHX15",
+      "location": "US-GN-AZ-CHANDLER",
+      "entries": [
+        {
+          "source": "us-dlr-phoenix",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists PHX15 at 2121 South Price Road, Chandler, AZ 85286 (508,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-PDX10": {
+      "name": "Digital Realty PDX10",
+      "location": "US-4134100",
+      "entries": [
+        {
+          "source": "us-dlr-portland",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists PDX10 at 3825 NW Aloclek Street, Hillsboro, OR 97124 (48,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-PDX12": {
+      "name": "Digital Realty PDX12",
+      "location": "US-4134100",
+      "entries": [
+        {
+          "source": "us-dlr-portland",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists PDX12 at 5870 NE Schaaf Street, Hillsboro, OR 97124 (546,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-BOS14": {
+      "name": "Digital Realty BOS14",
+      "location": "US-GN-MA-NEEDHAM",
+      "entries": [
+        {
+          "source": "us-dlr-boston",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists BOS14 at 128 First Avenue, Needham, MA 02494 (281,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-AUS11": {
+      "name": "Digital Realty AUS11",
+      "location": "US-GN-TX-AUSTIN",
+      "entries": [
+        {
+          "source": "us-dlr-austin",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists AUS11 at 7500 Metro Center Drive, Austin, TX 78744 (85,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-CLT10": {
+      "name": "Digital Realty CLT10",
+      "location": "US-3712000",
+      "entries": [
+        {
+          "source": "us-dlr-charlotte",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists CLT10 at 113 North Myers Street, Charlotte, NC 28202 (29,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-IAH10": {
+      "name": "Digital Realty IAH10",
+      "location": "US-GN-TX-HOUSTON",
+      "entries": [
+        {
+          "source": "us-dlr-houston",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists IAH10 at 12001 North Freeway, Houston, TX 77060 (205,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-MIA10": {
+      "name": "Digital Realty MIA10",
+      "location": "US-1245000",
+      "entries": [
+        {
+          "source": "us-dlr-miami",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists MIA10 at 36 NE 2nd Street, Miami, FL 33132 (150,000 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-DLR-SEA10": {
+      "name": "Digital Realty SEA10",
+      "location": "US-GN-WA-SEATTLE",
+      "entries": [
+        {
+          "source": "us-dlr-seattle",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists SEA10 at 2001 Sixth Avenue (Westin Building), Seattle, WA 98121 (412,500 sq ft) in its directory."
+        }
+      ]
+    },
+    "US-EQX-DC1": {
+      "name": "Equinix DC1",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-eqx-washington-dc",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists DC1 in Ashburn, Virginia in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-DC2": {
+      "name": "Equinix DC2",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-eqx-washington-dc",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists DC2 in Ashburn, Virginia in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-DC3": {
+      "name": "Equinix DC3",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-eqx-washington-dc",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists DC3 in Ashburn, Virginia in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-DC4": {
+      "name": "Equinix DC4",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-eqx-washington-dc",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists DC4 in Ashburn, Virginia in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-DC5": {
+      "name": "Equinix DC5",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-eqx-washington-dc",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists DC5 in Ashburn, Virginia in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-DC6": {
+      "name": "Equinix DC6",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-eqx-washington-dc",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists DC6 in Ashburn, Virginia in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-DC10": {
+      "name": "Equinix DC10",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-eqx-washington-dc",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists DC10 in Ashburn, Virginia in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-DC11": {
+      "name": "Equinix DC11",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-eqx-washington-dc",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists DC11 in Ashburn, Virginia in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-DC12": {
+      "name": "Equinix DC12",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-eqx-washington-dc",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists DC12 in Ashburn, Virginia in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-DC13": {
+      "name": "Equinix DC13",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-eqx-washington-dc",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists DC13 in Ashburn, Virginia in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-DC15": {
+      "name": "Equinix DC15",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-eqx-washington-dc",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists DC15 in Ashburn, Virginia in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-DC16": {
+      "name": "Equinix DC16",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-eqx-washington-dc",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists DC16 in Ashburn, Virginia in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-DC21": {
+      "name": "Equinix DC21",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-eqx-washington-dc",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists DC21 in Ashburn, Virginia in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-DC22": {
+      "name": "Equinix DC22",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-eqx-washington-dc",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists DC22 in Ashburn, Virginia in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-DC14": {
+      "name": "Equinix DC14",
+      "location": "US-GN-VA-MANASSAS",
+      "entries": [
+        {
+          "source": "us-eqx-washington-dc",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists DC14 in Manassas, Virginia in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-SV1": {
+      "name": "Equinix SV1",
+      "location": "US-0668000",
+      "entries": [
+        {
+          "source": "us-eqx-silicon-valley",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists SV1 in San Jose, California in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-SV2": {
+      "name": "Equinix SV2",
+      "location": "US-0668000",
+      "entries": [
+        {
+          "source": "us-eqx-silicon-valley",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists SV2 in San Jose, California in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-SV3": {
+      "name": "Equinix SV3",
+      "location": "US-0668000",
+      "entries": [
+        {
+          "source": "us-eqx-silicon-valley",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists SV3 in San Jose, California in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-SV4": {
+      "name": "Equinix SV4",
+      "location": "US-0668000",
+      "entries": [
+        {
+          "source": "us-eqx-silicon-valley",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists SV4 in San Jose, California in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-SV5": {
+      "name": "Equinix SV5",
+      "location": "US-0668000",
+      "entries": [
+        {
+          "source": "us-eqx-silicon-valley",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists SV5 in San Jose, California in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-SV8": {
+      "name": "Equinix SV8",
+      "location": "US-0668000",
+      "entries": [
+        {
+          "source": "us-eqx-silicon-valley",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists SV8 in San Jose, California in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-SV10": {
+      "name": "Equinix SV10",
+      "location": "US-0668000",
+      "entries": [
+        {
+          "source": "us-eqx-silicon-valley",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists SV10 in San Jose, California in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-SV11": {
+      "name": "Equinix SV11",
+      "location": "US-0668000",
+      "entries": [
+        {
+          "source": "us-eqx-silicon-valley",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists SV11 in San Jose, California in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-SV12X": {
+      "name": "Equinix SV12x",
+      "location": "US-0668000",
+      "entries": [
+        {
+          "source": "us-eqx-silicon-valley",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists SV12x in San Jose, California in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-SV14": {
+      "name": "Equinix SV14",
+      "location": "US-0668000",
+      "entries": [
+        {
+          "source": "us-eqx-silicon-valley",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists SV14 in San Jose, California in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-SV15": {
+      "name": "Equinix SV15",
+      "location": "US-0668000",
+      "entries": [
+        {
+          "source": "us-eqx-silicon-valley",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists SV15 in San Jose, California in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-SV18": {
+      "name": "Equinix SV18",
+      "location": "US-0668000",
+      "entries": [
+        {
+          "source": "us-eqx-silicon-valley",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists SV18 in San Jose, California in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-SV16": {
+      "name": "Equinix SV16",
+      "location": "US-0669084",
+      "entries": [
+        {
+          "source": "us-eqx-silicon-valley",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists SV16 in Santa Clara, California in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-NY1": {
+      "name": "Equinix NY1",
+      "location": "US-GN-NJ-NEWARK",
+      "entries": [
+        {
+          "source": "us-eqx-new-york",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists NY1 in Newark, New Jersey in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-NY2": {
+      "name": "Equinix NY2",
+      "location": "US-3466570",
+      "entries": [
+        {
+          "source": "us-eqx-new-york",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists NY2 in Secaucus, New Jersey in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-NY3": {
+      "name": "Equinix NY3",
+      "location": "US-3466570",
+      "entries": [
+        {
+          "source": "us-eqx-new-york",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists NY3 in Secaucus, New Jersey in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-NY4": {
+      "name": "Equinix NY4",
+      "location": "US-3466570",
+      "entries": [
+        {
+          "source": "us-eqx-new-york",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists NY4 in Secaucus, New Jersey in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-NY5": {
+      "name": "Equinix NY5",
+      "location": "US-3466570",
+      "entries": [
+        {
+          "source": "us-eqx-new-york",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists NY5 in Secaucus, New Jersey in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-NY7": {
+      "name": "Equinix NY7",
+      "location": "US-GN-NJ-NORTH-BERGEN",
+      "entries": [
+        {
+          "source": "us-eqx-new-york",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists NY7 in North Bergen, New Jersey in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-NY9": {
+      "name": "Equinix NY9",
+      "location": "US-3651000",
+      "entries": [
+        {
+          "source": "us-eqx-new-york",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists NY9 in New York, New York in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-NY11": {
+      "name": "Equinix NY11",
+      "location": "US-GN-NJ-CARTERET",
+      "entries": [
+        {
+          "source": "us-eqx-new-york",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists NY11 in Carteret, New Jersey in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-NY13": {
+      "name": "Equinix NY13",
+      "location": "US-GN-NY-ELMSFORD",
+      "entries": [
+        {
+          "source": "us-eqx-new-york",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists NY13 in Elmsford, New York in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-DA1": {
+      "name": "Equinix DA1",
+      "location": "US-4819000",
+      "entries": [
+        {
+          "source": "us-eqx-dallas",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists DA1 in Dallas, Texas in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-DA2": {
+      "name": "Equinix DA2",
+      "location": "US-4819000",
+      "entries": [
+        {
+          "source": "us-eqx-dallas",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists DA2 in Dallas, Texas in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-DA3": {
+      "name": "Equinix DA3",
+      "location": "US-4819000",
+      "entries": [
+        {
+          "source": "us-eqx-dallas",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists DA3 in Dallas, Texas in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-DA4": {
+      "name": "Equinix DA4",
+      "location": "US-4819000",
+      "entries": [
+        {
+          "source": "us-eqx-dallas",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists DA4 in Dallas, Texas in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-DA6": {
+      "name": "Equinix DA6",
+      "location": "US-4819000",
+      "entries": [
+        {
+          "source": "us-eqx-dallas",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists DA6 in Dallas, Texas in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-DA7": {
+      "name": "Equinix DA7",
+      "location": "US-4819000",
+      "entries": [
+        {
+          "source": "us-eqx-dallas",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists DA7 in Dallas, Texas in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-DA9": {
+      "name": "Equinix DA9",
+      "location": "US-GN-TX-IRVING",
+      "entries": [
+        {
+          "source": "us-eqx-dallas",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists DA9 in Irving, Texas in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-CH1": {
+      "name": "Equinix CH1",
+      "location": "US-1714000",
+      "entries": [
+        {
+          "source": "us-eqx-chicago",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists CH1 in Chicago, Illinois in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-CH2": {
+      "name": "Equinix CH2",
+      "location": "US-1714000",
+      "entries": [
+        {
+          "source": "us-eqx-chicago",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists CH2 in Chicago, Illinois in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-CH4": {
+      "name": "Equinix CH4",
+      "location": "US-1714000",
+      "entries": [
+        {
+          "source": "us-eqx-chicago",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists CH4 in Chicago, Illinois in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-CH3": {
+      "name": "Equinix CH3",
+      "location": "US-1723256",
+      "entries": [
+        {
+          "source": "us-eqx-chicago",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists CH3 in Elk Grove Village, Illinois in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-CH7": {
+      "name": "Equinix CH7",
+      "location": "US-1723256",
+      "entries": [
+        {
+          "source": "us-eqx-chicago",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists CH7 in Elk Grove Village, Illinois in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-CU1": {
+      "name": "Equinix CU1",
+      "location": "US-GN-VA-CULPEPER",
+      "entries": [
+        {
+          "source": "us-eqx-culpeper",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists CU1 in Culpeper, Virginia in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-CU2": {
+      "name": "Equinix CU2",
+      "location": "US-GN-VA-CULPEPER",
+      "entries": [
+        {
+          "source": "us-eqx-culpeper",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists CU2 in Culpeper, Virginia in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-CU3": {
+      "name": "Equinix CU3",
+      "location": "US-GN-VA-CULPEPER",
+      "entries": [
+        {
+          "source": "us-eqx-culpeper",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists CU3 in Culpeper, Virginia in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-CU4": {
+      "name": "Equinix CU4",
+      "location": "US-GN-VA-CULPEPER",
+      "entries": [
+        {
+          "source": "us-eqx-culpeper",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists CU4 in Culpeper, Virginia in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-LA1": {
+      "name": "Equinix LA1",
+      "location": "US-0644000",
+      "entries": [
+        {
+          "source": "us-eqx-los-angeles",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists LA1 in Los Angeles, California in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-LA3": {
+      "name": "Equinix LA3",
+      "location": "US-0644000",
+      "entries": [
+        {
+          "source": "us-eqx-los-angeles",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists LA3 in Los Angeles, California in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-LA4": {
+      "name": "Equinix LA4",
+      "location": "US-0644000",
+      "entries": [
+        {
+          "source": "us-eqx-los-angeles",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists LA4 in Los Angeles, California in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-LA7": {
+      "name": "Equinix LA7",
+      "location": "US-0644000",
+      "entries": [
+        {
+          "source": "us-eqx-los-angeles",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists LA7 in Los Angeles, California in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-MI1": {
+      "name": "Equinix MI1",
+      "location": "US-1245000",
+      "entries": [
+        {
+          "source": "us-eqx-miami",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists MI1 in Miami, Florida in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-MI2": {
+      "name": "Equinix MI2",
+      "location": "US-1245000",
+      "entries": [
+        {
+          "source": "us-eqx-miami",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists MI2 in Miami, Florida in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-MI3": {
+      "name": "Equinix MI3",
+      "location": "US-GN-FL-BOCA-RATON",
+      "entries": [
+        {
+          "source": "us-eqx-miami",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists MI3 in Boca Raton, Florida in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-MI6": {
+      "name": "Equinix MI6",
+      "location": "US-1217935",
+      "entries": [
+        {
+          "source": "us-eqx-miami",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists MI6 in Doral, Florida in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-SE2": {
+      "name": "Equinix SE2",
+      "location": "US-GN-WA-SEATTLE",
+      "entries": [
+        {
+          "source": "us-eqx-seattle",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists SE2 in Seattle, Washington in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-SE3": {
+      "name": "Equinix SE3",
+      "location": "US-GN-WA-SEATTLE",
+      "entries": [
+        {
+          "source": "us-eqx-seattle",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists SE3 in Seattle, Washington in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-SE4": {
+      "name": "Equinix SE4",
+      "location": "US-GN-WA-KENT",
+      "entries": [
+        {
+          "source": "us-eqx-seattle",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists SE4 in Kent, Washington in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-AT1": {
+      "name": "Equinix AT1",
+      "location": "US-1304000",
+      "entries": [
+        {
+          "source": "us-eqx-atlanta",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists AT1 in Atlanta, Georgia in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-AT4": {
+      "name": "Equinix AT4",
+      "location": "US-1304000",
+      "entries": [
+        {
+          "source": "us-eqx-atlanta",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists AT4 in Atlanta, Georgia in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-DE1": {
+      "name": "Equinix DE1",
+      "location": "US-0820000",
+      "entries": [
+        {
+          "source": "us-eqx-denver",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists DE1 in Denver, Colorado in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-DE2": {
+      "name": "Equinix DE2",
+      "location": "US-0824785",
+      "entries": [
+        {
+          "source": "us-eqx-denver",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists DE2 in Englewood, Colorado in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-BO2": {
+      "name": "Equinix BO2",
+      "location": "US-GN-MA-BILLERICA",
+      "entries": [
+        {
+          "source": "us-eqx-boston",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists BO2 in Billerica, Massachusetts in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-HO1": {
+      "name": "Equinix HO1",
+      "location": "US-GN-TX-HOUSTON",
+      "entries": [
+        {
+          "source": "us-eqx-houston",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists HO1 in Houston, Texas in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-EQX-PH1": {
+      "name": "Equinix PH1",
+      "location": "US-GN-PA-PHILADELPHIA",
+      "entries": [
+        {
+          "source": "us-eqx-philadelphia",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix lists PH1 in Philadelphia, Pennsylvania in its U.S. IBX directory."
+        }
+      ]
+    },
+    "US-DBK-DFW1": {
+      "name": "DataBank DFW1",
+      "location": "US-4819000",
+      "entries": [
+        {
+          "source": "us-dbk-dallas",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists DFW1 at 400 South Akard, Dallas, TX 75202 (145,250 IT sq ft) with 7 MW published critical IT load.",
+          "power": [
+            7,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-DFW2": {
+      "name": "DataBank DFW2",
+      "location": "US-4861796",
+      "entries": [
+        {
+          "source": "us-dbk-dallas",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists DFW2 at 904 Quality Way, Richardson, TX 75081 (41,310 IT sq ft) with 4.3 MW published critical IT load.",
+          "power": [
+            4.3,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-DFW3": {
+      "name": "DataBank DFW3",
+      "location": "US-4858016",
+      "entries": [
+        {
+          "source": "us-dbk-dallas",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists DFW3 at 8375 Dominion Pkwy, Plano, TX 75024 (72,230 IT sq ft) with 12 MW published critical IT load.",
+          "power": [
+            12,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-DFW4": {
+      "name": "DataBank DFW4",
+      "location": "US-4819000",
+      "entries": [
+        {
+          "source": "us-dbk-dallas",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists DFW4 at 1100 Empire Central Place, Dallas, TX 75247 (35,900 IT sq ft) with 4 MW published critical IT load.",
+          "power": [
+            4,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-DFW5": {
+      "name": "DataBank DFW5",
+      "location": "US-4819000",
+      "entries": [
+        {
+          "source": "us-dbk-dallas",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists DFW5 at 1950 North Stemmons Freeway, Suite #4006, Dallas, TX 75207 (17,320 IT sq ft) with 1.3 MW published critical IT load.",
+          "power": [
+            1.3,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-DFW6": {
+      "name": "DataBank DFW6",
+      "location": "US-4819000",
+      "entries": [
+        {
+          "source": "us-dbk-dallas",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists DFW6 at 8600 Harry Hines Boulevard, Suite #200, Dallas, TX 75207 (12,560 IT sq ft) with 0.675 MW published critical IT load.",
+          "power": [
+            0.675,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-DFW7": {
+      "name": "DataBank DFW7",
+      "location": "US-4819000",
+      "entries": [
+        {
+          "source": "us-dbk-dallas",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists DFW7 at 6606 LBJ Freeway, Suite #145, Dallas, TX 75240 (16,070 IT sq ft) with 0.94 MW published critical IT load.",
+          "power": [
+            0.94,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-DFW8": {
+      "name": "DataBank DFW8",
+      "location": "US-4858016",
+      "entries": [
+        {
+          "source": "us-dbk-dallas",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists DFW8 at 8375 Dominion Pkwy, Plano, TX 75024 (126,000 IT sq ft) with 40 MW published critical IT load.",
+          "power": [
+            40,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-IAD1": {
+      "name": "DataBank IAD1",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-dbk-northern-virginia",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists IAD1 at 21635 Red Rum Drive, Ashburn, VA 20147 (85,330 IT sq ft) with 9.9 MW published critical IT load.",
+          "power": [
+            9.9,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-IAD2": {
+      "name": "DataBank IAD2",
+      "location": "US-GN-VA-MCLEAN",
+      "entries": [
+        {
+          "source": "us-dbk-northern-virginia",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists IAD2 at 1764A Old Meadow Lane, McLean, VA 22102 (40,690 IT sq ft) with 3 MW published critical IT load.",
+          "power": [
+            3,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-IAD3": {
+      "name": "DataBank IAD3",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-dbk-northern-virginia",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists IAD3 at 21630 Red Rum Drive, Ashburn, VA 20147 (200,000 IT sq ft) with 40 MW published critical IT load.",
+          "power": [
+            40,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-IAD4": {
+      "name": "DataBank IAD4",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-dbk-northern-virginia",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists IAD4 at 21625 Red Rum Drive, Ashburn, VA 20147 (70,000 IT sq ft) with 20 MW published critical IT load.",
+          "power": [
+            20,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-IAD5": {
+      "name": "DataBank IAD5",
+      "location": "US-GN-VA-CULPEPER",
+      "entries": [
+        {
+          "source": "us-dbk-northern-virginia",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists IAD5 at 14601 Germanna Hwy, Culpeper, VA 22701 (229,932 IT sq ft) with 72 MW published critical IT load.",
+          "power": [
+            72,
+            "IT load",
+            "Published rating"
+          ],
+          "status": "Under construction"
+        }
+      ]
+    },
+    "US-DBK-IAD6": {
+      "name": "DataBank IAD6",
+      "location": "US-GN-VA-CULPEPER",
+      "entries": [
+        {
+          "source": "us-dbk-northern-virginia",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists IAD6 at 14601 Germanna Hwy, Culpeper, VA 22701 (383,220 IT sq ft) with 120 MW published critical IT load.",
+          "power": [
+            120,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-SLC1": {
+      "name": "DataBank SLC1",
+      "location": "US-4967000",
+      "entries": [
+        {
+          "source": "us-dbk-salt-lake-city",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists SLC1 at 179 E Social Hall Ave, Suite #200, Salt Lake City, UT 84111 (10,610 IT sq ft) with 0.5 MW published critical IT load.",
+          "power": [
+            0.5,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-SLC2": {
+      "name": "DataBank SLC2",
+      "location": "US-GN-UT-BLUFFDALE",
+      "entries": [
+        {
+          "source": "us-dbk-salt-lake-city",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists SLC2 at 14944 S Pony Express Rd, Bluffdale, UT 84065 (43,820 IT sq ft) with 3.25 MW published critical IT load.",
+          "power": [
+            3.25,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-SLC3": {
+      "name": "DataBank SLC3",
+      "location": "US-GN-UT-BLUFFDALE",
+      "entries": [
+        {
+          "source": "us-dbk-salt-lake-city",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists SLC3 at 14926 S Pony Express Rd, Bluffdale, UT 84065 (55,780 IT sq ft) with 7 MW published critical IT load.",
+          "power": [
+            7,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-SLC4": {
+      "name": "DataBank SLC4",
+      "location": "US-GN-UT-BLUFFDALE",
+      "entries": [
+        {
+          "source": "us-dbk-salt-lake-city",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists SLC4 at 14860 S Pony Express Rd, Bluffdale, UT 84065 (20,740 IT sq ft) with 3.67 MW published critical IT load.",
+          "power": [
+            3.67,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-SLC5": {
+      "name": "DataBank SLC5",
+      "location": "US-GN-UT-BLUFFDALE",
+      "entries": [
+        {
+          "source": "us-dbk-salt-lake-city",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists SLC5 at 14850 S Pony Express Rd, Bluffdale, UT 84065 (49,180 IT sq ft) with 10 MW published critical IT load.",
+          "power": [
+            10,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-SLC6": {
+      "name": "DataBank SLC6",
+      "location": "US-GN-UT-BLUFFDALE",
+      "entries": [
+        {
+          "source": "us-dbk-salt-lake-city",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists SLC6 at 14870 S Pony Express Road, Bluffdale, UT 84065 (88,250 IT sq ft) with 22 MW published critical IT load.",
+          "power": [
+            22,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-ATL1": {
+      "name": "DataBank ATL1",
+      "location": "US-1304000",
+      "entries": [
+        {
+          "source": "us-dbk-atlanta",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists ATL1 at 760 W Peachtree St NW, Atlanta, GA 30308 (38,260 IT sq ft) with 7.1 MW published critical IT load.",
+          "power": [
+            7.1,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-ATL2": {
+      "name": "DataBank ATL2",
+      "location": "US-1304000",
+      "entries": [
+        {
+          "source": "us-dbk-atlanta",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists ATL2 at 1100 White Street Southwest, Atlanta, GA 30310 (52,610 IT sq ft) with 4 MW published critical IT load.",
+          "power": [
+            4,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-ATL3": {
+      "name": "DataBank ATL3",
+      "location": "US-1304000",
+      "entries": [
+        {
+          "source": "us-dbk-atlanta",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists ATL3 at 1150 White Street Southwest, Atlanta, GA 30310 (47,490 IT sq ft) with 6 MW published critical IT load.",
+          "power": [
+            6,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-ATL4": {
+      "name": "DataBank ATL4",
+      "location": "US-1304000",
+      "entries": [
+        {
+          "source": "us-dbk-atlanta",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists ATL4 at 200 Selig Dr SW, Atlanta, GA 30336 (212,710 IT sq ft) with 40 MW published critical IT load.",
+          "power": [
+            40,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-ATL5": {
+      "name": "DataBank ATL5",
+      "location": "US-1304000",
+      "entries": [
+        {
+          "source": "us-dbk-atlanta",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists ATL5 at 4764 Bakers Ferry Rd. SW, South Fulton, GA 30336 (160,200 IT sq ft) with 48 MW published critical IT load.",
+          "power": [
+            48,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-ATL6": {
+      "name": "DataBank ATL6",
+      "location": "US-1304000",
+      "entries": [
+        {
+          "source": "us-dbk-atlanta",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists ATL6 at 4764 Bakers Ferry Rd. SW, South Fulton, GA 30336 (240,000 IT sq ft) with 72 MW published critical IT load.",
+          "power": [
+            72,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-DEN1": {
+      "name": "DataBank DEN1",
+      "location": "US-0824785",
+      "entries": [
+        {
+          "source": "us-dbk-denver",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists DEN1 at 393 Inverness Parkway, Englewood, CO 80112 (24,180 IT sq ft) with 2 MW published critical IT load.",
+          "power": [
+            2,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-DEN2": {
+      "name": "DataBank DEN2",
+      "location": "US-0812815",
+      "entries": [
+        {
+          "source": "us-dbk-denver",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists DEN2 at 6900 South Peoria Street, Centennial, CO 80112 (31,510 IT sq ft) with 4 MW published critical IT load.",
+          "power": [
+            4,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-DEN3": {
+      "name": "DataBank DEN3",
+      "location": "US-0820000",
+      "entries": [
+        {
+          "source": "us-dbk-denver",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists DEN3 at 1500 Champa Street, Denver, CO 80202 (16,100 IT sq ft) with 2 MW published critical IT load.",
+          "power": [
+            2,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-DEN4": {
+      "name": "DataBank DEN4",
+      "location": "US-GN-CO-WESTMINSTER",
+      "entries": [
+        {
+          "source": "us-dbk-denver",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists DEN4 at 7579 W. 103rd Avenue, Westminster, CO 80021 (9,890 IT sq ft) with 0.5 MW published critical IT load.",
+          "power": [
+            0.5,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-DEN5": {
+      "name": "DataBank DEN5",
+      "location": "US-0812815",
+      "entries": [
+        {
+          "source": "us-dbk-denver",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists DEN5 at 6961 S. Quentin Street, Centennial, CO 80112 (56,000 IT sq ft) with 16 MW published critical IT load.",
+          "power": [
+            16,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-MSP1": {
+      "name": "DataBank MSP1",
+      "location": "US-GN-MN-EDINA",
+      "entries": [
+        {
+          "source": "us-dbk-minneapolis",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists MSP1 at 7700 France Ave S, Edina, MN 55435 (26,240 IT sq ft) with 1.35 MW published critical IT load.",
+          "power": [
+            1.35,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-MSP2": {
+      "name": "DataBank MSP2",
+      "location": "US-GN-MN-EAGAN",
+      "entries": [
+        {
+          "source": "us-dbk-minneapolis",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists MSP2 at 3255 Neil Armstrong Blvd, Eagan, MN 55121 (48,860 IT sq ft) with 5 MW published critical IT load.",
+          "power": [
+            5,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-MSP3": {
+      "name": "DataBank MSP3",
+      "location": "US-GN-MN-BROOKLYN-PARK",
+      "entries": [
+        {
+          "source": "us-dbk-minneapolis",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists MSP3 at 8111 Oxbow Creek N, Brooklyn Park, MN 55445 (82,231 IT sq ft) with 9 MW published critical IT load.",
+          "power": [
+            9,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-MSP4": {
+      "name": "DataBank MSP4",
+      "location": "US-2743000",
+      "entries": [
+        {
+          "source": "us-dbk-minneapolis",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists MSP4 at 511 11th Avenue S, Minneapolis, MN 55415 (8,170 IT sq ft) with 0.779 MW published critical IT load.",
+          "power": [
+            0.779,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-ORD1": {
+      "name": "DataBank ORD1",
+      "location": "US-1714000",
+      "entries": [
+        {
+          "source": "us-dbk-chicago",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists ORD1 at 600 South Federal Street, Suites 150 & 142, Chicago, IL 60605 (10,130 IT sq ft) with 1 MW published critical IT load.",
+          "power": [
+            1,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-ORD2": {
+      "name": "DataBank ORD2",
+      "location": "US-1714000",
+      "entries": [
+        {
+          "source": "us-dbk-chicago",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists ORD2 at 840 S. Canal Street, Chicago, IL 60607 (11,470 IT sq ft) with 2 MW published critical IT load.",
+          "power": [
+            2,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-ORD3": {
+      "name": "DataBank ORD3",
+      "location": "US-GN-IL-MOUNT-PROSPECT",
+      "entries": [
+        {
+          "source": "us-dbk-chicago",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists ORD3 at 800 E. Business Center Drive, Mount Prospect, IL 60056 (28,950 IT sq ft) with 2.7 MW published critical IT load.",
+          "power": [
+            2.7,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-ORD4": {
+      "name": "DataBank ORD4",
+      "location": "US-GN-IL-OAK-BROOK",
+      "entries": [
+        {
+          "source": "us-dbk-chicago",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists ORD4 at 1808 Swift Drive, Suite B & C, Oak Brook, IL 60523 (77,510 IT sq ft) with 8.75 MW published critical IT load.",
+          "power": [
+            8.75,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-LGA1": {
+      "name": "DataBank LGA1",
+      "location": "US-3651000",
+      "entries": [
+        {
+          "source": "us-dbk-new-york-city",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists LGA1 at 60 Hudson Street, Suite #1903, New York, NY 10013 (23,940 IT sq ft) with 0.74 MW published critical IT load.",
+          "power": [
+            0.74,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-LGA2": {
+      "name": "DataBank LGA2",
+      "location": "US-3651000",
+      "entries": [
+        {
+          "source": "us-dbk-new-york-city",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists LGA2 at 111 Eighth Ave, Suite #311A, New York, NY 10011 (10,200 IT sq ft) with 0.68 MW published critical IT load.",
+          "power": [
+            0.68,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-LGA3": {
+      "name": "DataBank LGA3",
+      "location": "US-GN-NY-ORANGEBURG",
+      "entries": [
+        {
+          "source": "us-dbk-new-york-city",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists LGA3 at 2000 Corporate Dr., Orangeburg, NY 10962 (110,000 IT sq ft) with 20 MW published critical IT load.",
+          "power": [
+            20,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-LGA4": {
+      "name": "DataBank LGA4",
+      "location": "US-GN-NY-ORANGEBURG",
+      "entries": [
+        {
+          "source": "us-dbk-new-york-city",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists LGA4 at 2000 Corporate Dr., Orangeburg, NY 10962 (55,000 IT sq ft) with 10 MW published critical IT load.",
+          "power": [
+            10,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-HOU1": {
+      "name": "DataBank HOU1",
+      "location": "US-GN-TX-HOUSTON",
+      "entries": [
+        {
+          "source": "us-dbk-houston",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists HOU1 at 5150 Westway Park Blvd, Houston, TX 77041 (110,190 IT sq ft) with 15.6 MW published critical IT load.",
+          "power": [
+            15.6,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-HOU2": {
+      "name": "DataBank HOU2",
+      "location": "US-GN-TX-HOUSTON",
+      "entries": [
+        {
+          "source": "us-dbk-houston",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists HOU2 at 5170 Westway Park Blvd, Houston, TX 77041 (79,520 IT sq ft) with 9 MW published critical IT load.",
+          "power": [
+            9,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-HOU3": {
+      "name": "DataBank HOU3",
+      "location": "US-GN-TX-HOUSTON",
+      "entries": [
+        {
+          "source": "us-dbk-houston",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists HOU3 at 11003 Corporate Centre Dr., Houston, TX 77041 (41,860 IT sq ft) with 6.5 MW published critical IT load.",
+          "power": [
+            6.5,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-HOU5": {
+      "name": "DataBank HOU5",
+      "location": "US-GN-TX-HOUSTON",
+      "entries": [
+        {
+          "source": "us-dbk-houston",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists HOU5 at 4201 Southwest Freeway, Houston, TX 77027 (64,400 IT sq ft) with 5.25 MW published critical IT load.",
+          "power": [
+            5.25,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-EWR1": {
+      "name": "DataBank EWR1",
+      "location": "US-GN-NJ-NEWARK",
+      "entries": [
+        {
+          "source": "us-dbk-new-jersey",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists EWR1 at 165 Halsey Street, Suite #500, Newark, NJ 07102 (34,360 IT sq ft) with 1.7 MW published critical IT load.",
+          "power": [
+            1.7,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-EWR2": {
+      "name": "DataBank EWR2",
+      "location": "US-GN-NJ-PISCATAWAY",
+      "entries": [
+        {
+          "source": "us-dbk-new-jersey",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists EWR2 at 25 Corporate Place South, Piscataway, NJ 08854 (22,590 IT sq ft) with 3 MW published critical IT load.",
+          "power": [
+            3,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-SEA1": {
+      "name": "DataBank SEA1",
+      "location": "US-GN-WA-SEATTLE",
+      "entries": [
+        {
+          "source": "us-dbk-seattle",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists SEA1 at 2001 6th Ave 12th Floor, Suite #12500, Seattle, WA 98109 (4,050 IT sq ft) with 0.21 MW published critical IT load.",
+          "power": [
+            0.21,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-SEA2": {
+      "name": "DataBank SEA2",
+      "location": "US-GN-WA-TUKWILA",
+      "entries": [
+        {
+          "source": "us-dbk-seattle",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists SEA2 at 3311 South 120th Place, Suite #120, Tukwila, WA 98168 (28,240 IT sq ft) with 3 MW published critical IT load.",
+          "power": [
+            3,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-MCI2": {
+      "name": "DataBank MCI2",
+      "location": "US-GN-KS-OVERLAND-PARK",
+      "entries": [
+        {
+          "source": "us-dbk-kansas-city",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists MCI2 at 10605 W. 84th Terrace, Overland Park, KS 66214 (11,510 IT sq ft) with 2 MW published critical IT load.",
+          "power": [
+            2,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-MCI3": {
+      "name": "DataBank MCI3",
+      "location": "US-GN-KS-LENEXA",
+      "entries": [
+        {
+          "source": "us-dbk-kansas-city",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists MCI3 at 11200 Lakeview Ave, Lenexa, KS 66219 (69,762 IT sq ft) with 12.75 MW published critical IT load.",
+          "power": [
+            12.75,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-PIT1": {
+      "name": "DataBank PIT1",
+      "location": "US-GN-PA-PITTSBURGH",
+      "entries": [
+        {
+          "source": "us-dbk-pittsburgh",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists PIT1 at 100 S Commons #126, Pittsburgh, PA 15212 (30,760 IT sq ft) with 1.9 MW published critical IT load.",
+          "power": [
+            1.9,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-PIT2": {
+      "name": "DataBank PIT2",
+      "location": "US-GN-PA-PITTSBURGH",
+      "entries": [
+        {
+          "source": "us-dbk-pittsburgh",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists PIT2 at 35 Summit Park Dr, Pittsburgh, PA 15275 (47,100 IT sq ft) with 5 MW published critical IT load.",
+          "power": [
+            5,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-IND1": {
+      "name": "DataBank IND1",
+      "location": "US-GN-IN-INDIANAPOLIS",
+      "entries": [
+        {
+          "source": "us-dbk-indianapolis",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists IND1 at 731 West Henry Street, Indianapolis, IN 46225 (16,950 IT sq ft) with 2.1 MW published critical IT load.",
+          "power": [
+            2.1,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-IND2": {
+      "name": "DataBank IND2",
+      "location": "US-GN-IN-INDIANAPOLIS",
+      "entries": [
+        {
+          "source": "us-dbk-indianapolis",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists IND2 at 650 West Henry Street, Indianapolis, IN 46225 (31,080 IT sq ft) with 3.75 MW published critical IT load.",
+          "power": [
+            3.75,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-SNA1": {
+      "name": "DataBank SNA1",
+      "location": "US-GN-CA-IRVINE",
+      "entries": [
+        {
+          "source": "us-dbk-irvine",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists SNA1 at 17222 Von Karman Avenue, Irvine, CA 92614 (36,720 IT sq ft) with 2.64 MW published critical IT load.",
+          "power": [
+            2.64,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-SNA2": {
+      "name": "DataBank SNA2",
+      "location": "US-GN-CA-IRVINE",
+      "entries": [
+        {
+          "source": "us-dbk-irvine",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists SNA2 at 17400 Von Karman Avenue, Irvine, CA 92614 (53,150 IT sq ft) with 8 MW published critical IT load.",
+          "power": [
+            8,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-LAX1": {
+      "name": "DataBank LAX1",
+      "location": "US-0644000",
+      "entries": [
+        {
+          "source": "us-dbk-los-angeles",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists LAX1 at 624 South Grand Avenue, Suite #2900, Los Angeles, CA 90017 (18,480 IT sq ft) with 2 MW published critical IT load.",
+          "power": [
+            2,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-LAX2": {
+      "name": "DataBank LAX2",
+      "location": "US-0644000",
+      "entries": [
+        {
+          "source": "us-dbk-los-angeles",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists LAX2 at 3094 E. Vernon Avenue, Vernon, CA 90058 (140,417 IT sq ft) with 32 MW published critical IT load.",
+          "power": [
+            32,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-SFO1": {
+      "name": "DataBank SFO1",
+      "location": "US-0669084",
+      "entries": [
+        {
+          "source": "us-dbk-silicon-valley",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists SFO1 at 5101 Lafayette Street, Santa Clara, CA 95054 (16,680 IT sq ft) with 3 MW published critical IT load.",
+          "power": [
+            3,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-BOS1": {
+      "name": "DataBank BOS1",
+      "location": "US-GN-MA-BOSTON",
+      "entries": [
+        {
+          "source": "us-dbk-boston",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists BOS1 at 1 Summer Street, Suite #704, Boston, MA 02110 (7,760 IT sq ft) with 0.5 MW published critical IT load.",
+          "power": [
+            0.5,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-CLE1": {
+      "name": "DataBank CLE1",
+      "location": "US-GN-OH-CLEVELAND",
+      "entries": [
+        {
+          "source": "us-dbk-cleveland",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists CLE1 at 1255 Euclid Ave, Suite #200, Cleveland, OH 44115 (7,440 IT sq ft) with 0.4 MW published critical IT load.",
+          "power": [
+            0.4,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-MEM1": {
+      "name": "DataBank MEM1",
+      "location": "US-GN-TN-MEMPHIS",
+      "entries": [
+        {
+          "source": "us-dbk-memphis",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists MEM1 at 7620 Appling Center Drive, Memphis, TN 38133 (7,090 IT sq ft) with 0.45 MW published critical IT load.",
+          "power": [
+            0.45,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-MIA1": {
+      "name": "DataBank MIA1",
+      "location": "US-1245000",
+      "entries": [
+        {
+          "source": "us-dbk-miami",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists MIA1 at 36 Northeast 2nd Street, Suite #700, Miami, FL 33132 (11,030 IT sq ft) with 1.6 MW published critical IT load.",
+          "power": [
+            1.6,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-PHL1": {
+      "name": "DataBank PHL1",
+      "location": "US-GN-PA-PHILADELPHIA",
+      "entries": [
+        {
+          "source": "us-dbk-philadelphia",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists PHL1 at 401 North Broad Street, Suite #240, Philadelphia, PA 19108 (7,760 IT sq ft) with 0.34 MW published critical IT load.",
+          "power": [
+            0.34,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-LAS1": {
+      "name": "DataBank LAS1",
+      "location": "US-3240000",
+      "entries": [
+        {
+          "source": "us-dbk-las-vegas",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists LAS1 at 7185 Pollock Drive, Las Vegas, NV 89119 (57,364 IT sq ft) with 3.35 MW published critical IT load.",
+          "power": [
+            3.35,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-AUS1": {
+      "name": "DataBank AUS1",
+      "location": "US-GN-TX-AUSTIN",
+      "entries": [
+        {
+          "source": "us-dbk-austin",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists AUS1 at 7218 McNeil Dr, Suite #300, Austin, TX 78729 (7,870 IT sq ft) with 0.405 MW published critical IT load.",
+          "power": [
+            0.405,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DBK-SAN1": {
+      "name": "DataBank SAN1",
+      "location": "US-GN-CA-SAN-DIEGO",
+      "entries": [
+        {
+          "source": "us-dbk-san-diego",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists SAN1 at 12270 World Trade Drive, Suite #100, San Diego, CA 92128 (55,239 IT sq ft). Published IT load figures on the directory page conflict, so MW is omitted."
+        }
+      ]
+    },
+    "US-DBK-ACT1": {
+      "name": "DataBank ACT1",
+      "location": "US-GN-TX-WACO",
+      "entries": [
+        {
+          "source": "us-dbk-waco",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank lists ACT1 at 700 Austin Avenue, Waco, TX 76701 with 0.8 MW published critical IT load.",
+          "power": [
+            0.8,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-DATABANK-RED-OAK-CAMPUS": {
+      "entries": [
+        {
+          "source": "us-dbk-dallas",
+          "roles": {
+            "Operator": "DataBank"
+          },
+          "summary": "DataBank's Dallas directory lists four Red Oak buildings (DFW9, DFW10, DFW11, and DFW12) on Batchler Rd., each 200,000 IT sq ft with 60 MW critical IT load (240 MW combined).",
+          "power": [
+            240,
+            "IT load",
+            "Published campus total"
+          ]
+        }
+      ]
+    },
+    "US-QTS-ASHBURN-1": {
+      "name": "QTS Ashburn 1",
+      "location": "US-5175376",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Ashburn 1 (Sterling, Virginia) in its directory."
+        }
+      ]
+    },
+    "US-QTS-ASHBURN-2": {
+      "name": "QTS Ashburn 2",
+      "location": "US-5175376",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Ashburn 2 (Sterling, Virginia) in its directory."
+        }
+      ]
+    },
+    "US-QTS-ASHBURN-3": {
+      "name": "QTS Ashburn 3",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Ashburn 3 (Ashburn, Virginia) in its directory (25 acres) with at least 80 MW published capacity.",
+          "power": [
+            80,
+            "Unspecified",
+            "Published minimum capacity"
+          ]
+        }
+      ]
+    },
+    "US-QTS-ASHBURN-MORAN": {
+      "name": "QTS Ashburn Moran",
+      "location": "US-5175376",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Ashburn Moran (Sterling, Virginia) in its directory (3 acres) with at least 4 MW published capacity.",
+          "power": [
+            4,
+            "Unspecified",
+            "Published minimum capacity"
+          ]
+        }
+      ]
+    },
+    "US-QTS-MANASSAS-1": {
+      "name": "QTS Manassas 1",
+      "location": "US-GN-VA-MANASSAS",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Manassas 1 (Manassas, Virginia) in its directory (105 acres) with at least 190 MW published capacity.",
+          "power": [
+            190,
+            "Unspecified",
+            "Published minimum capacity"
+          ]
+        }
+      ]
+    },
+    "US-QTS-RICHMOND-1": {
+      "name": "QTS Richmond 1",
+      "location": "US-GN-VA-SANDSTON",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Richmond 1 (Sandston, Virginia) in its directory (100 acres) with at least 240 MW published capacity.",
+          "power": [
+            240,
+            "Unspecified",
+            "Published minimum capacity"
+          ]
+        }
+      ]
+    },
+    "US-QTS-RICHMOND-2": {
+      "name": "QTS Richmond 2",
+      "location": "US-GN-VA-SANDSTON",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Richmond 2 (Sandston, Virginia) in its directory (In development).",
+          "status": "Announced"
+        }
+      ]
+    },
+    "US-QTS-RICHMOND-3": {
+      "name": "QTS Richmond 3",
+      "location": "US-GN-VA-SANDSTON",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Richmond 3 (Sandston, Virginia) in its directory (In development).",
+          "status": "Announced"
+        }
+      ]
+    },
+    "US-QTS-RICHMOND-5": {
+      "name": "QTS Richmond 5",
+      "location": "US-GN-VA-SANDSTON",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Richmond 5 (Sandston, Virginia) in its directory (In development).",
+          "status": "Announced"
+        }
+      ]
+    },
+    "US-QTS-ATLANTA-1": {
+      "name": "QTS Atlanta 1",
+      "location": "US-1304000",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Atlanta 1 (Atlanta, Georgia) in its directory (99 acres) with at least 278 MW published capacity.",
+          "power": [
+            278,
+            "Unspecified",
+            "Published minimum capacity"
+          ]
+        }
+      ]
+    },
+    "US-QTS-AUGUSTA": {
+      "name": "QTS Augusta",
+      "location": "US-GN-GA-AUGUSTA",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Augusta (Augusta, Georgia) in its directory (In development).",
+          "status": "Announced"
+        }
+      ]
+    },
+    "US-QTS-BLAKELY": {
+      "name": "QTS Blakely",
+      "location": "US-GN-GA-BLAKELY",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Blakely (Blakely, Georgia) in its directory (In development).",
+          "status": "Announced"
+        }
+      ]
+    },
+    "US-QTS-FAYETTEVILLE": {
+      "name": "QTS Fayetteville",
+      "location": "US-GN-GA-FAYETTEVILLE",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Fayetteville (Fayetteville, Georgia) in its directory (In development).",
+          "status": "Announced"
+        }
+      ]
+    },
+    "US-QTS-SUWANEE-1": {
+      "name": "QTS Suwanee 1",
+      "location": "US-GN-GA-SUWANEE",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Suwanee 1 (Suwanee, Georgia) in its directory (53 acres) with at least 50 MW published capacity.",
+          "power": [
+            50,
+            "Unspecified",
+            "Published minimum capacity"
+          ]
+        }
+      ]
+    },
+    "US-QTS-BESSEMER": {
+      "name": "QTS Bessemer",
+      "location": "US-GN-AL-BESSEMER",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Bessemer (Bessemer, Alabama) in its directory (In development).",
+          "status": "Announced"
+        }
+      ]
+    },
+    "US-QTS-CEDAR-RAPIDS": {
+      "name": "QTS Cedar Rapids",
+      "location": "US-1912000",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Cedar Rapids (Cedar Rapids, Iowa) in its directory (In development).",
+          "status": "Announced"
+        }
+      ]
+    },
+    "US-QTS-CLINTON": {
+      "name": "QTS Clinton",
+      "location": "US-GN-IA-CLINTON",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Clinton (Clinton, Iowa) in its directory (In consideration).",
+          "status": "Proposed"
+        }
+      ]
+    },
+    "US-QTS-CHICAGO": {
+      "name": "QTS Chicago",
+      "location": "US-1714000",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Chicago (Chicago, Illinois) in its directory (30 acres) with at least 95 MW published capacity.",
+          "power": [
+            95,
+            "Unspecified",
+            "Published minimum capacity"
+          ]
+        }
+      ]
+    },
+    "US-QTS-COLORADO-SPRINGS": {
+      "name": "QTS Colorado Springs",
+      "location": "US-GN-CO-COLORADO-SPRINGS",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Colorado Springs (Colorado Springs, Colorado) in its directory (21 acres) with at least 14 MW published capacity.",
+          "power": [
+            14,
+            "Unspecified",
+            "Published minimum capacity"
+          ]
+        }
+      ]
+    },
+    "US-QTS-DENVER": {
+      "name": "QTS Denver",
+      "location": "US-0804000",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Denver (Aurora, Colorado) in its directory (65 acres) with at least 160 MW published capacity.",
+          "power": [
+            160,
+            "Unspecified",
+            "Published minimum capacity"
+          ]
+        }
+      ]
+    },
+    "US-QTS-EAGLE-MOUNTAIN": {
+      "name": "QTS Eagle Mountain",
+      "location": "US-4920810",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Eagle Mountain (Eagle Mountain, Utah) in its directory (In development).",
+          "status": "Announced"
+        }
+      ]
+    },
+    "US-QTS-EAST-WINDSOR": {
+      "name": "QTS East Windsor",
+      "location": "US-GN-NJ-HIGHTSTOWN",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists East Windsor (East Windsor, New Jersey) in its directory (52 acres) with at least 70 MW published capacity.",
+          "power": [
+            70,
+            "Unspecified",
+            "Published minimum capacity"
+          ]
+        }
+      ]
+    },
+    "US-QTS-PISCATAWAY": {
+      "name": "QTS Piscataway",
+      "location": "US-GN-NJ-PISCATAWAY",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Piscataway (Piscataway, New Jersey) in its directory (38 acres) with at least 65 MW published capacity.",
+          "power": [
+            65,
+            "Unspecified",
+            "Published minimum capacity"
+          ]
+        }
+      ]
+    },
+    "US-QTS-FORT-WORTH": {
+      "name": "QTS Fort Worth",
+      "location": "US-4827000",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Fort Worth (Fort Worth, Texas) in its directory (52 acres) with at least 70 MW published capacity.",
+          "power": [
+            70,
+            "Unspecified",
+            "Published minimum capacity"
+          ]
+        }
+      ]
+    },
+    "US-QTS-HALL-COUNTY": {
+      "name": "QTS Hall County",
+      "location": "US-GN-TX-MEMPHIS",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Hall County (Hall County, Texas) in its directory (In development).",
+          "status": "Announced"
+        }
+      ]
+    },
+    "US-QTS-HOWARD-COUNTY": {
+      "name": "QTS Howard County",
+      "location": "US-GN-TX-BIG-SPRING",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Howard County (Howard County, Texas) in its directory (In consideration).",
+          "status": "Proposed"
+        }
+      ]
+    },
+    "US-QTS-IRVING": {
+      "name": "QTS Irving",
+      "location": "US-GN-TX-IRVING",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Irving (Irving, Texas) in its directory (56 acres) with at least 165 MW published capacity.",
+          "power": [
+            165,
+            "Unspecified",
+            "Published minimum capacity"
+          ]
+        }
+      ]
+    },
+    "US-QTS-SAN-ANTONIO": {
+      "name": "QTS San Antonio",
+      "location": "US-4865000",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists San Antonio (San Antonio, Texas) in its directory (32 acres) with at least 90 MW published capacity.",
+          "power": [
+            90,
+            "Unspecified",
+            "Published minimum capacity"
+          ]
+        }
+      ]
+    },
+    "US-QTS-SOUTH-DALLAS": {
+      "name": "QTS South Dallas",
+      "location": "US-GN-TX-LANCASTER",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists South Dallas (Wilmer, Texas) in its directory (In development).",
+          "status": "Announced"
+        }
+      ]
+    },
+    "US-QTS-HILLSBORO-1": {
+      "name": "QTS Hillsboro 1",
+      "location": "US-4134100",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Hillsboro 1 (Hillsboro, Oregon) in its directory (25 acres) with at least 20 MW published capacity.",
+          "power": [
+            20,
+            "Unspecified",
+            "Published minimum capacity"
+          ]
+        }
+      ]
+    },
+    "US-QTS-HILLSBORO-2": {
+      "name": "QTS Hillsboro 2",
+      "location": "US-4134100",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Hillsboro 2 (Hillsboro, Oregon) in its directory (51 acres) with at least 180 MW published capacity.",
+          "power": [
+            180,
+            "Unspecified",
+            "Published minimum capacity"
+          ]
+        }
+      ]
+    },
+    "US-QTS-HILLSBORO-3": {
+      "name": "QTS Hillsboro 3",
+      "location": "US-4134100",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Hillsboro 3 (Hillsboro, Oregon) in its directory (In development).",
+          "status": "Announced"
+        }
+      ]
+    },
+    "US-QTS-MIAMI": {
+      "name": "QTS Miami",
+      "location": "US-1245000",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Miami (Miami, Florida) in its directory (1 acre) with 2 MW published capacity.",
+          "power": [
+            2,
+            "Unspecified",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-QTS-NEW-ALBANY-1": {
+      "name": "QTS New Albany 1",
+      "location": "US-3953970",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists New Albany 1 (New Albany, Ohio) in its directory (In development).",
+          "status": "Announced"
+        }
+      ]
+    },
+    "US-QTS-NEW-ALBANY-2": {
+      "name": "QTS New Albany 2",
+      "location": "US-3953970",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists New Albany 2 (New Albany, Ohio) in its directory (In development).",
+          "status": "Announced"
+        }
+      ]
+    },
+    "US-QTS-VAN-WERT": {
+      "name": "QTS Van Wert",
+      "location": "US-GN-OH-VAN-WERT",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Van Wert (Van Wert, Ohio) in its directory (In development).",
+          "status": "Announced"
+        }
+      ]
+    },
+    "US-QTS-PHOENIX-2": {
+      "name": "QTS Phoenix 2",
+      "location": "US-0455000",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Phoenix 2 (Phoenix, Arizona) in its directory (In development).",
+          "status": "Announced"
+        }
+      ]
+    },
+    "US-QTS-PHOENIX-3": {
+      "name": "QTS Phoenix 3",
+      "location": "US-GN-AZ-GLENDALE",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Phoenix 3 (Glendale, Arizona) in its directory (In development).",
+          "status": "Announced"
+        }
+      ]
+    },
+    "US-QTS-PHOENIX-4": {
+      "name": "QTS Phoenix 4",
+      "location": "US-GN-AZ-AVONDALE",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Phoenix 4 (Avondale, Arizona) in its directory (In development).",
+          "status": "Announced"
+        }
+      ]
+    },
+    "US-QTS-SACRAMENTO": {
+      "name": "QTS Sacramento",
+      "location": "US-GN-CA-SACRAMENTO",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Sacramento (Sacramento, California) in its directory (7 acres) with 4 MW published capacity.",
+          "power": [
+            4,
+            "Unspecified",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-QTS-SANTA-CLARA": {
+      "name": "QTS Santa Clara",
+      "location": "US-0669084",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Santa Clara (Santa Clara, California) in its directory (4 acres) with 7.5 MW published capacity.",
+          "power": [
+            7.5,
+            "Unspecified",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-QTS-SALEM-TOWNSHIP": {
+      "name": "QTS Salem Township",
+      "location": "US-GN-PA-BERWICK",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists Salem Township (Salem Township, Pennsylvania) in its directory (In consideration).",
+          "status": "Proposed"
+        }
+      ]
+    },
+    "US-QTS-YORK-COUNTY": {
+      "name": "QTS York County",
+      "location": "US-GN-SC-ROCK-HILL",
+      "entries": [
+        {
+          "source": "us-qts-dir",
+          "roles": {
+            "Operator": "QTS Data Centers"
+          },
+          "summary": "QTS Data Centers lists York County (York County, South Carolina) in its directory (In development).",
+          "status": "Announced"
+        }
+      ]
+    },
+    "US-TP-LITTLE-ROCK": {
+      "name": "TierPoint Little Rock",
+      "location": "US-GN-AR-LITTLE-ROCK",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Little Rock (Little Rock, Arkansas) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-WATERBURY": {
+      "name": "TierPoint Waterbury",
+      "location": "US-GN-CT-WATERBURY",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Waterbury (Waterbury, Connecticut) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-JACKSONVILLE": {
+      "name": "TierPoint Jacksonville",
+      "location": "US-1235000",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Jacksonville (Jacksonville, Florida) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-CHICAGO-POLK": {
+      "name": "TierPoint Chicago Polk",
+      "location": "US-1714000",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Chicago Polk (Chicago, Illinois) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-CHICAGO-WEST": {
+      "name": "TierPoint Chicago West",
+      "location": "US-1714000",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Chicago West (Chicago, Illinois) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-KANSAS-CITY-LENEXA": {
+      "name": "TierPoint Kansas City Lenexa",
+      "location": "US-GN-KS-LENEXA",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Kansas City Lenexa (Lenexa, Kansas) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-BALTIMORE": {
+      "name": "TierPoint Baltimore",
+      "location": "US-GN-MD-BALTIMORE",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Baltimore (Baltimore, Maryland) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-BALTIMORE-BWI": {
+      "name": "TierPoint Baltimore BWI",
+      "location": "US-GN-MD-BALTIMORE",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Baltimore BWI (Baltimore, Maryland) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-BOSTON-ANDOVER": {
+      "name": "TierPoint Boston Andover",
+      "location": "US-GN-MA-ANDOVER",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Boston Andover (Andover, Massachusetts) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-BOSTON-MARLBOROUGH": {
+      "name": "TierPoint Boston Marlborough",
+      "location": "US-GN-MA-MARLBOROUGH",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Boston Marlborough (Marlborough, Massachusetts) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-ST-LOUIS-MILLPARK": {
+      "name": "TierPoint St. Louis Millpark",
+      "location": "US-GN-MO-ST-LOUIS",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists St. Louis Millpark (St. Louis, Missouri) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-ST-LOUIS-OLIVE": {
+      "name": "TierPoint St. Louis Olive",
+      "location": "US-GN-MO-ST-LOUIS",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists St. Louis Olive (St. Louis, Missouri) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-ST-LOUIS-LOCUST": {
+      "name": "TierPoint St. Louis Locust",
+      "location": "US-GN-MO-ST-LOUIS",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists St. Louis Locust (St. Louis, Missouri) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-OMAHA-BELLEVUE": {
+      "name": "TierPoint Omaha Bellevue",
+      "location": "US-GN-NE-BELLEVUE",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Omaha Bellevue (Bellevue, Nebraska) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-OMAHA-MIDLANDS": {
+      "name": "TierPoint Omaha Midlands",
+      "location": "US-3137000",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Omaha Midlands (Omaha, Nebraska) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-NEW-YORK-HAWTHORNE": {
+      "name": "TierPoint New York Hawthorne",
+      "location": "US-GN-NY-VALHALLA",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists New York Hawthorne (Hawthorne, New York) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-CHARLOTTE-NORTH-MYERS": {
+      "name": "TierPoint Charlotte North Myers",
+      "location": "US-3712000",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Charlotte North Myers (Charlotte, North Carolina) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-CHARLOTTE-CENTER-PARK": {
+      "name": "TierPoint Charlotte Center Park",
+      "location": "US-3712000",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Charlotte Center Park (Charlotte, North Carolina) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-RALEIGH": {
+      "name": "TierPoint Raleigh",
+      "location": "US-3755000",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Raleigh (Raleigh, North Carolina) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-RALEIGH-RTP": {
+      "name": "TierPoint Raleigh RTP",
+      "location": "US-GN-NC-DURHAM",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Raleigh RTP (Durham, North Carolina) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-OKLAHOMA-CITY": {
+      "name": "TierPoint Oklahoma City",
+      "location": "US-GN-OK-OKLAHOMA-CITY",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Oklahoma City (Oklahoma City, Oklahoma) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-TULSA-ARCHER": {
+      "name": "TierPoint Tulsa Archer",
+      "location": "US-4075000",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Tulsa Archer (Tulsa, Oklahoma) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-TULSA-STATE-FARM": {
+      "name": "TierPoint Tulsa State Farm",
+      "location": "US-4075000",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Tulsa State Farm (Tulsa, Oklahoma) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-TEKPARK-CAMPUS": {
+      "name": "TierPoint TekPark Campus",
+      "location": "US-GN-PA-ALLENTOWN",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists TekPark Campus (Allentown, Pennsylvania) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-ALLENTOWN": {
+      "name": "TierPoint Allentown",
+      "location": "US-GN-PA-ALLENTOWN",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Allentown (Allentown, Pennsylvania) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-BETHLEHEM": {
+      "name": "TierPoint Bethlehem",
+      "location": "US-GN-PA-BETHLEHEM",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Bethlehem (Bethlehem, Pennsylvania) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-LEHIGH-VALLEY": {
+      "name": "TierPoint Lehigh Valley",
+      "location": "US-GN-PA-ALLENTOWN",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Lehigh Valley (Allentown, Pennsylvania) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-PHILADELPHIA": {
+      "name": "TierPoint Philadelphia",
+      "location": "US-GN-PA-PHILADELPHIA",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Philadelphia (Philadelphia, Pennsylvania) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-VALLEY-FORGE": {
+      "name": "TierPoint Valley Forge",
+      "location": "US-GN-PA-KING-OF-PRUSSIA",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Valley Forge (King of Prussia, Pennsylvania) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-SIOUX-FALLS-EAST": {
+      "name": "TierPoint Sioux Falls East",
+      "location": "US-GN-SD-SIOUX-FALLS",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Sioux Falls East (Sioux Falls, South Dakota) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-SIOUX-FALLS-WEST": {
+      "name": "TierPoint Sioux Falls West",
+      "location": "US-GN-SD-SIOUX-FALLS",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Sioux Falls West (Sioux Falls, South Dakota) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-NASHVILLE": {
+      "name": "TierPoint Nashville",
+      "location": "US-GN-TN-NASHVILLE",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Nashville (Nashville, Tennessee) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-DALLAS": {
+      "name": "TierPoint Dallas",
+      "location": "US-4819000",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Dallas (Dallas, Texas) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-DALLAS-ALLEN": {
+      "name": "TierPoint Dallas Allen",
+      "location": "US-GN-TX-ALLEN",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Dallas Allen (Allen, Texas) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-DALLAS-FORT-WORTH": {
+      "name": "TierPoint Dallas Fort Worth",
+      "location": "US-4827000",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Dallas Fort Worth (Fort Worth, Texas) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-SEATTLE": {
+      "name": "TierPoint Seattle",
+      "location": "US-GN-WA-SEATTLE",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Seattle (Seattle, Washington) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-SPOKANE": {
+      "name": "TierPoint Spokane",
+      "location": "US-GN-WA-SPOKANE",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Spokane (Spokane, Washington) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-TP-MILWAUKEE": {
+      "name": "TierPoint Milwaukee",
+      "location": "US-GN-WI-MILWAUKEE",
+      "entries": [
+        {
+          "source": "us-tp-dir",
+          "roles": {
+            "Operator": "TierPoint"
+          },
+          "summary": "TierPoint lists Milwaukee (Milwaukee, Wisconsin) in its U.S. data center directory."
+        }
+      ]
+    },
+    "US-H5-ALBUQUERQUE": {
+      "name": "H5 Data Centers Albuquerque",
+      "location": "US-GN-NM-ALBUQUERQUE",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Albuquerque at 505 Marquette Ave NW, Albuquerque, NM 87102 in its directory."
+        }
+      ]
+    },
+    "US-H5-ASHBURN": {
+      "name": "H5 Data Centers Ashburn",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Ashburn at 21800 Beaumeade Circle, Ashburn, VA 20147 in its directory."
+        }
+      ]
+    },
+    "US-H5-ATLANTA": {
+      "name": "H5 Data Centers Atlanta",
+      "location": "US-1304000",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Atlanta at 345 Courtland Street NE, Atlanta, GA 30308 in its directory."
+        }
+      ]
+    },
+    "US-H5-BUFFALO-I": {
+      "name": "H5 Data Centers Buffalo I",
+      "location": "US-GN-NY-LOCKPORT",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Buffalo I at 5319 Enterprise Dr., Lockport, NY 14094 in its directory."
+        }
+      ]
+    },
+    "US-H5-BUFFALO-II": {
+      "name": "H5 Data Centers Buffalo II",
+      "location": "US-GN-NY-LOCKPORT",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Buffalo II at 5319 Enterprise Dr., Lockport, NY 14094 in its directory."
+        }
+      ]
+    },
+    "US-H5-BUFFALO-III": {
+      "name": "H5 Data Centers Buffalo III",
+      "location": "US-GN-NY-BUFFALO",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Buffalo III at 350 Main Street, Buffalo, NY 14202 in its directory."
+        }
+      ]
+    },
+    "US-H5-CHARLOTTE": {
+      "name": "H5 Data Centers Charlotte",
+      "location": "US-3712000",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Charlotte at 10105 David Taylor Drive, Charlotte, NC 28262 in its directory."
+        }
+      ]
+    },
+    "US-H5-CHICAGO": {
+      "name": "H5 Data Centers Chicago",
+      "location": "US-1714000",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Chicago at 1951 W. Hastings St., Chicago, IL 60608 in its directory."
+        }
+      ]
+    },
+    "US-H5-CINCINNATI-I": {
+      "name": "H5 Data Centers Cincinnati I",
+      "location": "US-3915000",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Cincinnati I at 360 Gest Street, Cincinnati, OH 45203 in its directory."
+        }
+      ]
+    },
+    "US-H5-CINCINNATI-II": {
+      "name": "H5 Data Centers Cincinnati II",
+      "location": "US-3915000",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Cincinnati II at 925 Dalton Avenue, Cincinnati, OH 45203 in its directory."
+        }
+      ]
+    },
+    "US-H5-CLEVELAND": {
+      "name": "H5 Data Centers Cleveland",
+      "location": "US-GN-OH-CLEVELAND",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Cleveland at 1625 Rockwell Avenue, Cleveland, OH 44114 in its directory."
+        }
+      ]
+    },
+    "US-H5-DENVER": {
+      "name": "H5 Data Centers Denver",
+      "location": "US-GN-CO-GREENWOOD-VILLAGE",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Denver at 5350 South Valentia Way, Greenwood Village, CO 80111 in its directory."
+        }
+      ]
+    },
+    "US-H5-HERNDON": {
+      "name": "H5 Data Centers Herndon",
+      "location": "US-GN-VA-HERNDON",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Herndon at 470 Springpark Pl, Herndon, VA 20170 in its directory."
+        }
+      ]
+    },
+    "US-H5-MINNEAPOLIS": {
+      "name": "H5 Data Centers Minneapolis",
+      "location": "US-GN-MN-SAINT-PAUL",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Minneapolis at 1125 Energy Park Dr., Suite 100, St. Paul, MN 55108 in its directory."
+        }
+      ]
+    },
+    "US-H5-NASHVILLE": {
+      "name": "H5 Data Centers Nashville",
+      "location": "US-GN-TN-NASHVILLE",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Nashville at 211 Commerce St., Suite 700, Nashville, TN 37201 in its directory."
+        }
+      ]
+    },
+    "US-H5-NEW-JERSEY": {
+      "name": "H5 Data Centers New Jersey",
+      "location": "US-3466570",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists New Jersey at 200B Meadowlands Parkway, Secaucus, NJ 07094 in its directory."
+        }
+      ]
+    },
+    "US-H5-NEW-YORK": {
+      "name": "H5 Data Centers New York",
+      "location": "US-3651000",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists New York at 325 Hudson St., New York, NY 10013 in its directory."
+        }
+      ]
+    },
+    "US-H5-OMAHA": {
+      "name": "H5 Data Centers Omaha",
+      "location": "US-3137000",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Omaha at 10917 Harry Watanabe Pkwy, Omaha, NE 68128 in its directory."
+        }
+      ]
+    },
+    "US-H5-PHILADELPHIA": {
+      "name": "H5 Data Centers Philadelphia",
+      "location": "US-GN-PA-PHILADELPHIA",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Philadelphia at 1500 Spring Garden St., Suite 520, Philadelphia, PA 19130 in its directory."
+        }
+      ]
+    },
+    "US-H5-PHOENIX": {
+      "name": "H5 Data Centers Phoenix",
+      "location": "US-GN-AZ-CHANDLER",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Phoenix at 2600 W Germann Rd, Chandler, AZ 85286 in its directory."
+        }
+      ]
+    },
+    "US-H5-PITTSBURGH": {
+      "name": "H5 Data Centers Pittsburgh",
+      "location": "US-GN-PA-PITTSBURGH",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Pittsburgh at 2202 Liberty Ave., Pittsburgh, PA 15222 in its directory."
+        }
+      ]
+    },
+    "US-H5-PORTLAND": {
+      "name": "H5 Data Centers Portland",
+      "location": "US-GN-OR-PORTLAND",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Portland at 1233 NW 12th Avenue, Suite 201, Portland, OR 97209 in its directory."
+        }
+      ]
+    },
+    "US-H5-QUINCY": {
+      "name": "H5 Data Centers Quincy",
+      "location": "US-5357115",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Quincy at 1711 M Street NE, Quincy, WA 98848 in its directory."
+        }
+      ]
+    },
+    "US-H5-QUINCY-II": {
+      "name": "H5 Data Centers Quincy II",
+      "location": "US-5357115",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Quincy II at 1305 Intermodal Way NE, Quincy, WA 98848 in its directory."
+        }
+      ]
+    },
+    "US-H5-QUINCY-III": {
+      "name": "H5 Data Centers Quincy III",
+      "location": "US-5357115",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Quincy III at 1500 M Street NE, Quincy, WA 98848 in its directory."
+        }
+      ]
+    },
+    "US-H5-SAN-LUIS-OBISPO": {
+      "name": "H5 Data Centers San Luis Obispo",
+      "location": "US-GN-CA-SAN-LUIS-OBISPO",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists San Luis Obispo at 3610 Sacramento Drive, San Luis Obispo, CA 93401 in its directory."
+        }
+      ]
+    },
+    "US-H5-SAN-ANTONIO": {
+      "name": "H5 Data Centers San Antonio",
+      "location": "US-4865000",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists San Antonio at 100 Taylor St., San Antonio, TX 78205 in its directory."
+        }
+      ]
+    },
+    "US-H5-SEATTLE": {
+      "name": "H5 Data Centers Seattle",
+      "location": "US-GN-WA-SEATTLE",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Seattle at 1000 Denny Way, Seattle, WA 98109 in its directory."
+        }
+      ]
+    },
+    "US-H5-SILICON-VALLEY": {
+      "name": "H5 Data Centers Silicon Valley",
+      "location": "US-GN-CA-SUNNYVALE",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Silicon Valley at 1360 Kifer Rd, Sunnyvale, CA 94086 in its directory."
+        }
+      ]
+    },
+    "US-H5-ST-LOUIS": {
+      "name": "H5 Data Centers St. Louis",
+      "location": "US-GN-MO-ST-LOUIS",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists St. Louis at 710 N. Tucker Blvd., Suite 610, St. Louis, MO 63101 in its directory."
+        }
+      ]
+    },
+    "US-H5-TAMPA": {
+      "name": "H5 Data Centers Tampa",
+      "location": "US-1271000",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Tampa at 655 North Franklin Street, Tampa, FL 33602 in its directory."
+        }
+      ]
+    },
+    "US-H5-VIRGINIA": {
+      "name": "H5 Data Centers Virginia",
+      "location": "US-GN-VA-CHANTILLY",
+      "entries": [
+        {
+          "source": "us-h5-dir",
+          "roles": {
+            "Operator": "H5 Data Centers"
+          },
+          "summary": "H5 Data Centers lists Virginia at 4050 Lafayette Center Dr, Chantilly, VA 20151 in its directory."
+        }
+      ]
+    },
+    "US-ALN-ATL-01": {
+      "name": "Aligned ATL-01",
+      "location": "US-GN-GA-LITHIA-SPRINGS",
+      "entries": [
+        {
+          "source": "us-aln-dir",
+          "roles": {
+            "Operator": "Aligned Data Centers"
+          },
+          "summary": "Aligned Data Centers lists ATL-01 at 1551 N River Rd., Lithia Springs, GA in its locations directory."
+        }
+      ]
+    },
+    "US-ALN-CMH-02": {
+      "name": "Aligned CMH-02",
+      "location": "US-GN-OH-COSHOCTON",
+      "entries": [
+        {
+          "source": "us-aln-dir",
+          "roles": {
+            "Operator": "Aligned Data Centers"
+          },
+          "summary": "Aligned Data Centers lists CMH-02 at 47201 County Rd 273, Conesville, OH in its locations directory."
+        }
+      ]
+    },
+    "US-ALN-DFW-01": {
+      "name": "Aligned DFW-01",
+      "location": "US-4858016",
+      "entries": [
+        {
+          "source": "us-aln-dir",
+          "roles": {
+            "Operator": "Aligned Data Centers"
+          },
+          "summary": "Aligned Data Centers lists DFW-01 at Plano, TX in its locations directory."
+        }
+      ]
+    },
+    "US-ALN-DFW-02": {
+      "name": "Aligned DFW-02",
+      "location": "US-4858016",
+      "entries": [
+        {
+          "source": "us-aln-dir",
+          "roles": {
+            "Operator": "Aligned Data Centers"
+          },
+          "summary": "Aligned Data Centers lists DFW-02 at 2800 Summit Ave, Plano, TX in its locations directory."
+        }
+      ]
+    },
+    "US-ALN-DFW-03": {
+      "name": "Aligned DFW-03",
+      "location": "US-GN-TX-MANSFIELD",
+      "entries": [
+        {
+          "source": "us-aln-dir",
+          "roles": {
+            "Operator": "Aligned Data Centers"
+          },
+          "summary": "Aligned Data Centers lists DFW-03 at 3801 Britton Rd, Mansfield, TX in its locations directory."
+        }
+      ]
+    },
+    "US-ALN-DFW-04": {
+      "name": "Aligned DFW-04",
+      "location": "US-4858016",
+      "entries": [
+        {
+          "source": "us-aln-dir",
+          "roles": {
+            "Operator": "Aligned Data Centers"
+          },
+          "summary": "Aligned Data Centers lists DFW-04 at 601 North Star Rd, Plano, TX in its locations directory."
+        }
+      ]
+    },
+    "US-ALN-IAD-01": {
+      "name": "Aligned IAD-01",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-aln-dir",
+          "roles": {
+            "Operator": "Aligned Data Centers"
+          },
+          "summary": "Aligned Data Centers lists IAD-01 at 21890 Uunet Dr, Ashburn, VA in its locations directory."
+        }
+      ]
+    },
+    "US-ALN-IAD-02": {
+      "name": "Aligned IAD-02",
+      "location": "US-5103320",
+      "entries": [
+        {
+          "source": "us-aln-dir",
+          "roles": {
+            "Operator": "Aligned Data Centers"
+          },
+          "summary": "Aligned Data Centers lists IAD-02 at 21821 Uunet Dr, Ashburn, VA in its locations directory."
+        }
+      ]
+    },
+    "US-ALN-IAD-03": {
+      "name": "Aligned IAD-03",
+      "location": "US-5175376",
+      "entries": [
+        {
+          "source": "us-aln-dir",
+          "roles": {
+            "Operator": "Aligned Data Centers"
+          },
+          "summary": "Aligned Data Centers lists IAD-03 at 22715 Relocation Dr, Sterling, VA in its locations directory."
+        }
+      ]
+    },
+    "US-ALN-IAD-04": {
+      "name": "Aligned IAD-04",
+      "location": "US-GN-MD-FREDERICK",
+      "entries": [
+        {
+          "source": "us-aln-dir",
+          "roles": {
+            "Operator": "Aligned Data Centers"
+          },
+          "summary": "Aligned Data Centers lists IAD-04 at 5601 Manor Woods Rd, Frederick, MD in its locations directory."
+        }
+      ]
+    },
+    "US-ALN-LBB-01": {
+      "name": "Aligned LBB-01",
+      "location": "US-GN-TX-ABERNATHY",
+      "entries": [
+        {
+          "source": "us-aln-dir",
+          "roles": {
+            "Operator": "Aligned Data Centers"
+          },
+          "summary": "Aligned Data Centers lists LBB-01 at 1498 County Road 315, Abernathy, TX in its locations directory."
+        }
+      ]
+    },
+    "US-ALN-NEO-01": {
+      "name": "Aligned NEO-01",
+      "location": "US-GN-OH-SANDUSKY",
+      "entries": [
+        {
+          "source": "us-aln-dir",
+          "roles": {
+            "Operator": "Aligned Data Centers"
+          },
+          "summary": "Aligned Data Centers lists NEO-01 at 2509 Hayes Ave, Sandusky, OH in its locations directory."
+        }
+      ]
+    },
+    "US-ALN-ORD-01": {
+      "name": "Aligned ORD-01",
+      "location": "US-GN-IL-NORTHLAKE",
+      "entries": [
+        {
+          "source": "us-aln-dir",
+          "roles": {
+            "Operator": "Aligned Data Centers"
+          },
+          "summary": "Aligned Data Centers lists ORD-01 at 505 Northwest Ave, Northlake, IL in its locations directory."
+        }
+      ]
+    },
+    "US-ALN-ORD-02": {
+      "name": "Aligned ORD-02",
+      "location": "US-GN-IL-NORTHLAKE",
+      "entries": [
+        {
+          "source": "us-aln-dir",
+          "roles": {
+            "Operator": "Aligned Data Centers"
+          },
+          "summary": "Aligned Data Centers lists ORD-02 at 501 Northwest Ave, Northlake, IL in its locations directory."
+        }
+      ]
+    },
+    "US-ALN-ORD-03": {
+      "name": "Aligned ORD-03",
+      "location": "US-1723256",
+      "entries": [
+        {
+          "source": "us-aln-dir",
+          "roles": {
+            "Operator": "Aligned Data Centers"
+          },
+          "summary": "Aligned Data Centers lists ORD-03 at 50 NW Point Blvd, Elk Grove Village, IL in its locations directory."
+        }
+      ]
+    },
+    "US-ALN-PDX-01": {
+      "name": "Aligned PDX-01",
+      "location": "US-4134100",
+      "entries": [
+        {
+          "source": "us-aln-dir",
+          "roles": {
+            "Operator": "Aligned Data Centers"
+          },
+          "summary": "Aligned Data Centers lists PDX-01 at NE 30th Ave & NE Evergreen Rd, Hillsboro, OR in its locations directory."
+        }
+      ]
+    },
+    "US-ALN-PHX-01-02-03": {
+      "name": "Aligned PHX-01/02/03",
+      "location": "US-0455000",
+      "entries": [
+        {
+          "source": "us-aln-dir",
+          "roles": {
+            "Operator": "Aligned Data Centers"
+          },
+          "summary": "Aligned Data Centers lists PHX-01/02/03 at 2500 W Union Hills Dr, Phoenix, AZ in its locations directory."
+        }
+      ]
+    },
+    "US-ALN-PHX-04": {
+      "name": "Aligned PHX-04",
+      "location": "US-GN-AZ-CHANDLER",
+      "entries": [
+        {
+          "source": "us-aln-dir",
+          "roles": {
+            "Operator": "Aligned Data Centers"
+          },
+          "summary": "Aligned Data Centers lists PHX-04 at 2501 S Price Rd, Chandler, AZ in its locations directory."
+        }
+      ]
+    },
+    "US-ALN-PHX-05": {
+      "name": "Aligned PHX-05",
+      "location": "US-0455000",
+      "entries": [
+        {
+          "source": "us-aln-dir",
+          "roles": {
+            "Operator": "Aligned Data Centers"
+          },
+          "summary": "Aligned Data Centers lists PHX-05 at 2500 W Union Hills Dr, Phoenix, AZ in its locations directory."
+        }
+      ]
+    },
+    "US-ALN-PHX-06": {
+      "name": "Aligned PHX-06",
+      "location": "US-GN-AZ-CHANDLER",
+      "entries": [
+        {
+          "source": "us-aln-dir",
+          "roles": {
+            "Operator": "Aligned Data Centers"
+          },
+          "summary": "Aligned Data Centers lists PHX-06 at 2955 West Innovation St, Chandler, AZ in its locations directory."
+        }
+      ]
+    },
+    "US-ALN-PHX-07": {
+      "name": "Aligned PHX-07",
+      "location": "US-GN-AZ-SURPRISE",
+      "entries": [
+        {
+          "source": "us-aln-dir",
+          "roles": {
+            "Operator": "Aligned Data Centers"
+          },
+          "summary": "Aligned Data Centers lists PHX-07 at 8907 N Reems Rd, Waddell, AZ in its locations directory."
+        }
+      ]
+    },
+    "US-ALN-SLC-01": {
+      "name": "Aligned SLC-01",
+      "location": "US-GN-UT-WEST-JORDAN",
+      "entries": [
+        {
+          "source": "us-aln-dir",
+          "roles": {
+            "Operator": "Aligned Data Centers"
+          },
+          "summary": "Aligned Data Centers lists SLC-01 at 3333 9000 S, West Jordan, UT in its locations directory."
+        }
+      ]
+    },
+    "US-ALN-SLC-02": {
+      "name": "Aligned SLC-02",
+      "location": "US-GN-UT-WEST-JORDAN",
+      "entries": [
+        {
+          "source": "us-aln-dir",
+          "roles": {
+            "Operator": "Aligned Data Centers"
+          },
+          "summary": "Aligned Data Centers lists SLC-02 at 3333 9000 S, West Jordan, UT in its locations directory."
+        }
+      ]
+    },
+    "US-ALN-SLC-03": {
+      "name": "Aligned SLC-03",
+      "location": "US-GN-UT-WEST-JORDAN",
+      "entries": [
+        {
+          "source": "us-aln-dir",
+          "roles": {
+            "Operator": "Aligned Data Centers"
+          },
+          "summary": "Aligned Data Centers lists SLC-03 at 3333 9000 S, West Jordan, UT in its locations directory."
+        }
+      ]
+    },
+    "US-ALN-SLC-04": {
+      "name": "Aligned SLC-04",
+      "location": "US-GN-UT-WEST-VALLEY-CITY",
+      "entries": [
+        {
+          "source": "us-aln-dir",
+          "roles": {
+            "Operator": "Aligned Data Centers"
+          },
+          "summary": "Aligned Data Centers lists SLC-04 at 6368 W Beagley Rd, West Valley City, UT in its locations directory."
+        }
+      ]
+    },
+    "US-EXP-PHOENIX": {
+      "name": "Expedient Phoenix",
+      "location": "US-0455000",
+      "entries": [
+        {
+          "source": "us-exp-dir",
+          "roles": {
+            "Operator": "Expedient"
+          },
+          "summary": "Expedient lists 1 data center in Phoenix, Arizona with 3.6 MW critical IT load.",
+          "power": [
+            3.6,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-EXP-MILWAUKEE": {
+      "name": "Expedient Milwaukee",
+      "location": "US-GN-WI-MILWAUKEE",
+      "entries": [
+        {
+          "source": "us-exp-dir",
+          "roles": {
+            "Operator": "Expedient"
+          },
+          "summary": "Expedient lists 1 data center in Milwaukee, Wisconsin with 1.6 MW critical IT load.",
+          "power": [
+            1.6,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-EXP-DENVER": {
+      "name": "Expedient Denver",
+      "location": "US-0820000",
+      "entries": [
+        {
+          "source": "us-exp-dir",
+          "roles": {
+            "Operator": "Expedient"
+          },
+          "summary": "Expedient lists 1 data center in Denver, Colorado with 1.6 MW critical IT load.",
+          "power": [
+            1.6,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-EXP-BOSTON": {
+      "name": "Expedient Boston",
+      "location": "US-GN-MA-BOSTON",
+      "entries": [
+        {
+          "source": "us-exp-dir",
+          "roles": {
+            "Operator": "Expedient"
+          },
+          "summary": "Expedient lists 1 data center in Boston, Massachusetts with 3.2 MW critical IT load.",
+          "power": [
+            3.2,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-EXP-INDIANAPOLIS": {
+      "name": "Expedient Indianapolis",
+      "location": "US-GN-IN-INDIANAPOLIS",
+      "entries": [
+        {
+          "source": "us-exp-dir",
+          "roles": {
+            "Operator": "Expedient"
+          },
+          "summary": "Expedient lists 1 data center in Indianapolis, Indiana with 4.4 MW critical IT load.",
+          "power": [
+            4.4,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-EXP-BALTIMORE": {
+      "name": "Expedient Baltimore",
+      "location": "US-GN-MD-BALTIMORE",
+      "entries": [
+        {
+          "source": "us-exp-dir",
+          "roles": {
+            "Operator": "Expedient"
+          },
+          "summary": "Expedient lists 1 data center in Baltimore, Maryland with 2.3 MW critical IT load.",
+          "power": [
+            2.3,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-EXP-MEMPHIS": {
+      "name": "Expedient Memphis",
+      "location": "US-GN-TN-MEMPHIS",
+      "entries": [
+        {
+          "source": "us-exp-dir",
+          "roles": {
+            "Operator": "Expedient"
+          },
+          "summary": "Expedient lists 1 data center in Memphis, Tennessee with 1.5 MW critical IT load.",
+          "power": [
+            1.5,
+            "IT load",
+            "Published rating"
+          ]
+        }
+      ]
+    },
+    "US-EXP-CLEVELAND": {
+      "name": "Expedient Cleveland",
+      "location": "US-GN-OH-CLEVELAND",
+      "entries": [
+        {
+          "source": "us-exp-dir",
+          "roles": {
+            "Operator": "Expedient"
+          },
+          "summary": "Expedient lists 2 data centers in Cleveland, Ohio with 4.7 MW critical IT load.",
+          "power": [
+            4.7,
+            "IT load",
+            "Published metro total"
+          ]
+        }
+      ]
+    },
+    "US-EXP-PITTSBURGH": {
+      "name": "Expedient Pittsburgh",
+      "location": "US-GN-PA-PITTSBURGH",
+      "entries": [
+        {
+          "source": "us-exp-dir",
+          "roles": {
+            "Operator": "Expedient"
+          },
+          "summary": "Expedient lists 2 data centers in Pittsburgh, Pennsylvania with 6.0 MW critical IT load.",
+          "power": [
+            6.0,
+            "IT load",
+            "Published metro total"
+          ]
+        }
+      ]
+    },
+    "US-EXP-COLUMBUS": {
+      "name": "Expedient Columbus",
+      "location": "US-3918000",
+      "entries": [
+        {
+          "source": "us-exp-dir",
+          "roles": {
+            "Operator": "Expedient"
+          },
+          "summary": "Expedient lists 3 data centers in Columbus, Ohio with 13.4 MW critical IT load.",
+          "power": [
+            13.4,
+            "IT load",
+            "Published metro total"
+          ]
+        }
+      ]
+    },
+    "US-IREN-SWEETWATER": {
+      "name": "IREN Sweetwater",
+      "location": "US-GN-TX-SWEETWATER",
+      "entries": [
+        {
+          "source": "iren-dir",
+          "event": "Operator directory",
+          "roles": {
+            "Operator": "IREN"
+          },
+          "status": "Under construction",
+          "summary": "IREN lists Sweetwater, Texas as under construction with 2,000 MW secured power across 2,200 acres.",
+          "power": [
+            2000,
+            "Unspecified",
+            "Planned"
+          ]
+        }
+      ]
+    },
+    "US-IREN-CHILDRESS": {
+      "name": "IREN Childress",
+      "location": "US-4814668",
+      "entries": [
+        {
+          "source": "iren-dir",
+          "event": "Operator directory",
+          "roles": {
+            "Operator": "IREN"
+          },
+          "summary": "IREN lists its Childress, Texas site with 750 MW across 576 acres.",
+          "power": [
+            750,
+            "Unspecified",
+            "Published rating"
+          ]
+        }
+      ]
+    }
+  }
+}

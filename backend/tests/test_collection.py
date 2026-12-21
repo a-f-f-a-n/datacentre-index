@@ -33,3 +33,11 @@ def test_pdf(tmp_path):
         doc.new_page().insert_text((40, 40), 'Test data centre 12 MW')
         doc.save(path)
     assert list(pdf_leads(path)) == [{'page': 1, 'measures': ['12 MW']}]
+
+
+def test_fetch_rejects_non_https():
+    with httpx.Client(transport=httpx.MockTransport(lambda _: httpx.Response(200))) as client:
+        for url in ("http://example.org/doc", "file:///etc/passwd", "https:///no-host"):
+            with pytest.raises(ValueError, match="HTTPS"):
+                fetch(url, client, {})
+

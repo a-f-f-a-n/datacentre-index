@@ -49,7 +49,7 @@ test("mobile list and profile", async ({ page }) => {
 
 test("research tabs and date-scoped investment", async ({ page }) => {
   await page.goto("/?country=CA&view=Overview&date=2026-12-20");
-  await expect(page.locator("article")).toContainText("82");
+  await expect(page.locator("article")).toContainText("92");
   await page.getByRole("button", { name: "Investment", exact: true }).click();
   await expect(page.locator("article")).toContainText("500,000,000");
   await page.locator("article").getByText("Vantage QC24").click();
@@ -84,9 +84,9 @@ test("commitments exclude undisclosed values and honour dates", async ({
 test("contractor coverage and unknowns are distinct", async ({ page }) => {
   await page.goto("/?country=CA&view=Management&date=2026-12-20");
   const management = page.locator("article");
-  await expect(management).toContainText("Contractor evidence · 14 of 82");
+  await expect(management).toContainText("Contractor evidence · 14 of 92");
   await expect(management).toContainText(
-    "2 with engineering only · 66 without either",
+    "2 with engineering only · 76 without either",
   );
   await management.getByText("Review documented scopes").click();
   await expect(management).toContainText(
@@ -260,9 +260,9 @@ test("regional drill-down labels every visible site and cluster across markets",
 test("country selection, state scope and US profile", async ({page}) => {
   await page.goto("/?date=2026-12-20");
   const count = page.locator(".directory h2 span");
-  await expect(count).toHaveText("273");
+  await expect(count).toHaveText("662");
   await page.getByRole("group", {name:"Country"}).getByText("United States").click();
-  await expect(count).toHaveText("191");
+  await expect(count).toHaveText("570");
   await expect(page).toHaveURL(/country=US/);
   await expect(page.getByTitle("Fit United States")).toBeVisible();
   const state = page.getByLabel("State or province");
@@ -280,13 +280,13 @@ test("analytics separates US dollars from Canadian dollars", async ({page}) => {
   const panel = page.locator(".finance");
   await expect(panel).toContainText("645,000,000", {timeout:15000});
   await page.getByLabel("Commitment currency").selectOption("USD");
-  await expect(panel).toContainText("7,057,000,000");
+  await expect(panel).toContainText("27,057,000,000");
   await expect(panel).not.toContainText("645,000,000");
 });
 
 test("analytics and company portfolios include later pages",async({page})=>{
   await page.goto("/?date=2026-12-20&view=Analytics");
-  await expect(page.locator("article")).toContainText("273 distinct");
+  await expect(page.locator("article")).toContainText("662 distinct");
   await page.getByRole("button",{name:"Companies",exact:true}).click();
   await expect(page.locator("article")).toContainText("Flexential · 42 projects");
 });
@@ -351,4 +351,23 @@ test("relationship failure leaves projects usable",async({page})=>{
  await page.goto("/?date=2026-12-20&view=Companies");
  await expect(page.getByRole("alert")).toContainText("Company links unavailable");
  await expect(page.locator(".directory .row")).toHaveCount(100);
+});
+
+test("recovers from corrupted localStorage and invalid basemap", async ({ page }) => {
+  await page.addInitScript(() => {
+    localStorage.setItem("watch", "{bad-json");
+    localStorage.setItem("views", '["javascript:alert(1)","not-a-query"]');
+    localStorage.setItem("recent", "42");
+    localStorage.setItem("read", "{bad");
+    localStorage.setItem("basemap", "invalid-style");
+  });
+  await page.route("https://tiles.openfreemap.org/**", (route) => route.abort());
+  const errors: string[] = [];
+  page.on("pageerror", (e) => errors.push(e.message));
+  await page.goto("/?date=2026-12-20");
+  await expect(page.locator(".pin").first()).toBeVisible({ timeout: 20000 });
+  await expect(page.getByLabel("Map style")).toHaveValue("dark");
+  await page.getByRole("button", { name: "Watchlist" }).click();
+  await expect(page.locator("article h1")).toHaveText("Watchlist");
+  expect(errors).toEqual([]);
 });

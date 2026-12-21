@@ -24,7 +24,7 @@ def api(tmp_path_factory):
 
 
 def test_search_and_reseed(api):
-    assert api.get("/projects").json()["total"] == 273
+    assert api.get("/projects").json()["total"] == 662
     result = api.get("/projects?region=Ontario&q=Equinix&limit=2").json()
     assert result["total"] == 6 and len(result["items"]) == 2
     assert api.get("/projects?limit=101").status_code == 422
@@ -42,7 +42,7 @@ def test_knowledge(api):
 
 
 def test_evidence(api):
-    for project in api.get("/explore").json()["markers"]:
+    for project in api.get("/explore?research_page=0").json():
         rows = api.get("/projects/" + project["id"]).json()["history"]
         assert rows and all(r["url"].startswith("https://") and r["summary"] for r in rows)
 
@@ -153,11 +153,11 @@ def test_reviewed_merge(api, monkeypatch):
     profile=api.get("/projects/mirror").json()
     assert profile["id"]=="TR2"
     assert next(h for h in profile["history"] if h["id"]=="mirror-fact")["companies"][0]["name"]=="Symtech"
-    assert api.get("/projects").json()["total"]==273
+    assert api.get("/projects").json()["total"]==662
 
 
 def test_explorer_scope(api):
-    assert api.get("/explore?country=CA").json()["total"]==82
+    assert api.get("/explore?country=CA").json()["total"]==92
     assert api.get("/explore?q=EllisDon").json()["total"]==4
     assert api.get("/explore?q=EllisDon&as_of=2022-01-01").json()["total"]==0
     assert api.get("/explore?region=Ontario&company=EllisDon").json()["total"]==2
@@ -178,7 +178,7 @@ def test_binning():
 def test_financials_not_page_bound(api):
     stats=api.get("/explore?page=1&financial=true").json()["finance"]["CAD"]
     assert stats["count"]==2 and float(stats["latest"])==645000000
-    assert stats["other_scope"]==4
+    assert stats["other_scope"]==7
     assert float(api.get("/explore?region=Quebec&financial=true").json()["finance"]["CAD"]["latest"])==500000000
     early = api.get("/explore?as_of=2024-01-01&financial=true").json()["finance"]["CAD"]
     assert early["other_scope"] == 2 and early["latest"] is None
@@ -233,16 +233,20 @@ def test_vancouver_sites_and_historical_scope(api):
 
 def test_us_country_scope(api):
     for endpoint in ("/projects", "/explore"):
-        assert api.get(endpoint, params={"country":"US"}).json()["total"] == 191
-        assert api.get(endpoint, params={"country":"CA"}).json()["total"] == 82
+        assert api.get(endpoint, params={"country":"US"}).json()["total"] == 570
+        assert api.get(endpoint, params={"country":"CA"}).json()["total"] == 92
         assert api.get(endpoint, params={"country":"US","region":"Ontario"}).json()["total"] == 0
-        assert api.get(endpoint, params={"q":"USA"}).json()["total"] == 191
+        assert api.get(endpoint, params={"q":"USA"}).json()["total"] == 570
     both = api.get("/explore?financial=true").json()
-    assert len(both["markers"]) == both["total"] == 273
+    assert both["total"] == 662
+    assert len(both["markers"]) <= 320
+    assert sum(m.get("weight", 1) for m in both["markers"]) == both["total"]
     assert set(both["finance"]) == {"CAD","USD"}
-    assert float(both["finance"]["USD"]["latest"]) == 7057000000
+    assert float(both["finance"]["USD"]["latest"]) == 27057000000
     us = api.get("/explore?country=US&financial=true").json()
-    assert len(us["regions"]) == 37 and "Ontario" not in us["regions"]
+    assert len(us["regions"]) == 42 and "Ontario" not in us["regions"]
+    for st in ("Connecticut", "Kansas", "Maryland", "North Dakota", "South Dakota"):
+        assert st in us["regions"]
     assert set(us["finance"]) == {"USD"}
     assert all(p["country"] == "US" and -125 < p["longitude"] < -66
                and 24 < p["latitude"] < 50 for p in us["markers"])
@@ -254,8 +258,9 @@ def test_us_country_scope(api):
 def test_us_colocation_evidence(api):
     us = api.get("/explore?country=US").json()
     second = api.get("/explore?country=US&page=1").json()
-    assert len(second["items"]) == 91
-    assert {p["id"] for p in us["items"] + second["items"]} == {p["id"] for p in us["markers"]}
+    assert us["total"] == 570 and len(second["items"]) == 100
+    assert sum(m.get("weight", 1) for m in us["markers"]) == us["total"]
+    assert len(api.get("/explore?country=US&research_page=0").json()) == 570
     assert api.get("/projects/US-COLOGIX-DSM2").json()["city"] == "Cedar Falls"
     assert api.get("/projects/US-COLOGIX-MIN5").json()["history"][0]["mw"] is None
     assert float(api.get("/projects/US-FLEXENTIAL-SALT-LAKE-CITY-FAIR-PARK").json()["history"][0]["mw"]) == 0.49
@@ -276,7 +281,7 @@ def test_search_fallback_and_combined_filters(api):
     assert explore(min_mw=0.49,max_mw=0.49)["total"]>=1
     assert explore(min_cost=1e9,max_cost=1e9,currency="USD")["total"]>=1
     assert explore(since="2026-12-21",as_of="2026-12-20")["total"]==0
-    assert len(explore(research_page=0))==273
+    assert len(explore(research_page=0))==662
 
 
 def test_grid_transition_and_geographic_index():
@@ -292,4 +297,123 @@ def test_grid_transition_and_geographic_index():
         assert sum(c["weight"] for c in cells)==size
         assert all(c["extent"][0]<=c["longitude"]<=c["extent"][2] for c in cells)
     assert "weight" not in rows[0]
+
+
+def test_health(api):
+    res = api.get("/health")
+    assert res.status_code == 200
+    assert res.json() == {"status": "ok"}
+
+
+def test_submission_source_and_company_edge_cases(api, monkeypatch):
+    from app import current as s
+    from app.db import engine
+
+    monkeypatch.setenv("ADMIN_TOKEN", "test-only")
+    headers = {"Authorization": "Bearer test-only"}
+    with engine.begin() as db:
+        db.execute(s.companies.insert().values(id="co-test-fixture", name="Test Reusable Corp"))
+
+    base = {
+        "project": "TR2",
+        "title": "Shared test source",
+        "url": "https://example.invalid/shared-source",
+        "publisher": "Fixture",
+        "published": "2024-03-01",
+        "summary": "First claim citing shared source",
+        "kind": "Note",
+    }
+    first = api.post("/admin/submissions", json=base, headers=headers)
+    assert first.status_code == 201
+
+    second = api.post(
+        "/admin/submissions",
+        json={**base, "summary": "Second claim citing same source", "company": "Test Reusable Corp", "role": "Consultant"},
+        headers=headers,
+    )
+    assert second.status_code == 201
+    with engine.connect() as db:
+        company_id = db.scalar(sa.select(s.partners.c.company).where(s.partners.c.claim == second.json()["id"]))
+    assert company_id == "co-test-fixture"
+
+    conflict = api.post(
+        "/admin/submissions",
+        json={**base, "summary": "Conflicting date claim", "published": "2024-03-02"},
+        headers=headers,
+    )
+    assert conflict.status_code == 409
+
+    undated = api.post(
+        "/admin/submissions",
+        json={
+            **base,
+            "url": "https://www.ellisdon.com/project/equinix-data-center-upgrade",
+            "summary": "Claim citing undated portfolio source",
+        },
+        headers=headers,
+    )
+    assert undated.status_code == 409
+
+
+def test_impossible_bounds_and_empty_ids(api):
+    for params in (
+        {"min_mw": 50, "max_mw": 10},
+        {"min_cost": 100, "max_cost": 10},
+        {"since": "2026-12-21", "as_of": "2026-12-20"},
+    ):
+        body = api.get("/explore", params=params).json()
+        assert body["total"] == 0
+        assert body["items"] == []
+        assert body["markers"] == []
+        assert api.get("/explore", params={**params, "research_page": 0}).json() == []
+
+    assert api.get("/relationships?ids=").json() == []
+    assert api.get("/reports?ids=").json() == []
+
+
+def test_north_american_expansion(api):
+    # New U.S. states return expected developments
+    assert api.get("/explore?region=Connecticut").json()["total"] == 1
+    assert api.get("/explore?region=Kansas").json()["total"] == 3
+    assert api.get("/explore?region=Maryland").json()["total"] == 4
+    assert api.get("/explore?region=North Dakota").json()["total"] == 2
+    assert api.get("/explore?region=South Dakota").json()["total"] == 2
+
+    # Dated hyperscale timeline gating
+    assert api.get("/projects/US-APLD-HARWOOD?as_of=2025-08-17").status_code == 404
+    pf2_early = api.get("/projects/US-APLD-HARWOOD?as_of=2025-08-18").json()
+    assert pf2_early["last_reported_status"] == "Announced"
+    assert float(pf2_early["history"][0]["mw"]) == 280
+    assert pf2_early["investments"][0]["scope"] == "Project"
+    assert float(pf2_early["investments"][0]["amount"]) == 3000000000
+    assert api.get("/projects/US-APLD-HARWOOD").json()["last_reported_status"] == "Operational"
+
+    wheatfield = api.get("/projects/US-AWS-WHEATFIELD").json()
+    assert float(wheatfield["investments"][0]["amount"]) == 7000000000
+    assert {c["name"] for c in wheatfield["history"][0]["companies"]} == {
+        "Amazon Web Services", "Ryan Companies", "NIPSCO",
+    }
+    richmond = api.get("/projects/US-AWS-RICHMOND-NC").json()
+    assert float(richmond["investments"][0]["amount"]) == 10000000000
+    assert richmond["last_reported_status"] == "Under construction"
+
+    # Major operator coverage
+    assert api.get("/explore?company=Digital Realty").json()["total"] == 79
+    assert api.get("/explore?company=QTS Data Centers").json()["total"] == 43
+    assert api.get("/explore?company=TierPoint").json()["total"] == 38
+    assert api.get("/explore?company=DataBank").json()["total"] == 72
+    assert api.get("/explore?company=H5 Data Centers").json()["total"] == 32
+    assert api.get("/explore?company=Aligned Data Centers").json()["total"] == 25
+    assert api.get("/explore?company=IREN").json()["total"] == 5
+
+    # Canadian additions and non-Project financial scopes
+    assert float(api.get("/projects/CA-STACK-TOR01").json()["history"][0]["mw"]) == 56
+    cam = api.get("/projects/CA-RELATED-CAMBRIDGE").json()
+    assert float(cam["history"][0]["mw"]) == 54
+    assert cam["investments"][0]["scope"] == "Construction loan"
+    mtl8 = api.get("/projects/MTL8").json()
+    assert any(h["status"] == "Operational" and float(h["mw"] or 0) == 21 for h in mtl8["history"])
+    assert any(i["scope"] == "Senior debt financing" and float(i["amount"]) == 240000000 for i in mtl8["investments"])
+    assert api.get("/projects/MTL8?as_of=2026-03-04").status_code == 404
+    assert api.get("/projects/MTL8?as_of=2026-03-05").json()["last_reported_status"] == "Operational"
 

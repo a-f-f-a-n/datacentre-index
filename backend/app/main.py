@@ -1,18 +1,30 @@
-from app.areas import locate, areas
-from app.admin import router
-from app.merging import aliases
-from app.revisions import revisions
 from datetime import date
 import sqlalchemy as sa
 from fastapi import FastAPI, Depends, HTTPException, Query
+from fastapi.middleware.gzip import GZipMiddleware
 from sqlalchemy.orm import Session
+from app.areas import locate, areas
+from app.admin import router
 from app.db import session
-from app.current import regions, projects as p, locations as loc, claims as c, links, sources, partners, events, statuses, capacity
+from app.explore import router as explorer
+from app.merging import aliases
+from app.revisions import revisions
+from app.current import (
+    regions,
+    projects as p,
+    locations as loc,
+    claims as c,
+    links,
+    sources,
+    partners,
+    events,
+    statuses,
+    capacity,
+    investments as inv,
+)
 
 app = FastAPI(title="Datacentre Index", version="0.1")
 app.include_router(router)
-from app.explore import router as explorer
-from fastapi.middleware.gzip import GZipMiddleware
 app.include_router(explorer)
 app.add_middleware(GZipMiddleware, minimum_size=1200, compresslevel=4)
 verified = c.join(links).join(sources)
@@ -37,6 +49,15 @@ def catalogue(as_of: date, actual: bool = False, cursor: bool = False):
         sa.exists(permitted))
 
 
+@app.get("/health")
+def health(db: Session = Depends(session)):
+    try:
+        db.execute(sa.text("SELECT 1"))
+    except sa.exc.SQLAlchemyError as exc:
+        raise HTTPException(503, "Database unavailable") from exc
+    return {"status": "ok"}
+
+
 @app.get("/projects")
 def listing(country: str = "", q: str = "", region: str | None = None, as_of: date = date.max,
             after: str | None = None, actual: bool = False, bbox: str | None = None, limit: int = Query(25, ge=1, le=100), offset: int = Query(0, ge=0),
@@ -49,7 +70,7 @@ def listing(country: str = "", q: str = "", region: str | None = None, as_of: da
                 raise ValueError()
         except ValueError:
             raise HTTPException(422, "Use west,south,east,north")
-        if db.bind.dialect.name == "postgresql":
+        if db.get_bind().dialect.name == "postgresql":
             base = (sa.text("locations.point && ST_MakeEnvelope(:w,:s,:e,:n,4326)").bindparams(w=west,s=south,e=east,n=north))
         else:
             base = sa.and_(loc.c.longitude.between(west,east), loc.c.latitude.between(south,north))
@@ -112,13 +133,15 @@ def relationships(ids: list[str] | None = Query(None), as_of: date = date.max, d
         partners.join(c).join(links).join(sources)
     ).where(visible(as_of)).distinct()
     if ids is not None:
-        stmt = stmt.where(c.c.project.in_(ids))
+        cleaned = [i for i in ids if i]
+        if not cleaned:
+            return []
+        stmt = stmt.where(c.c.project.in_(cleaned))
     return [dict(row) for row in db.execute(stmt).mappings()]
 
 
 @app.get("/reports")
 def reports(ids: list[str] | None = Query(None), as_of: date = date.max, db: Session = Depends(session)):
-    from app.current import investments as inv
     stmt = sa.select(c.c.id, c.c.project, c.c.summary, c.c.event_date,
                      sources.c.published.label("known_by"),
                      sa.case((sources.c.publication_known, sources.c.published)).label("published"),
@@ -128,5 +151,8 @@ def reports(ids: list[str] | None = Query(None), as_of: date = date.max, db: Ses
                      ).select_from(verified.outerjoin(events).outerjoin(statuses).outerjoin(capacity).outerjoin(inv)
                      ).where(visible(as_of), c.c.project.is_not(None)).order_by(sources.c.published.desc(), c.c.id)
     if ids is not None:
-        stmt = stmt.where(c.c.project.in_(ids))
+        cleaned = [i for i in ids if i]
+        if not cleaned:
+            return []
+        stmt = stmt.where(c.c.project.in_(cleaned))
     return [dict(row) for row in db.execute(stmt).mappings()]

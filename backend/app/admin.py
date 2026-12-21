@@ -1,8 +1,11 @@
+from datetime import date
+from hashlib import sha256
 import os
 from secrets import compare_digest
 from typing import Literal
 
 from fastapi import APIRouter, Depends, Header, HTTPException
+from pydantic import BaseModel, ConfigDict, Field, HttpUrl
 import sqlalchemy as sa
 from app import current as s
 from app.db import session
@@ -38,11 +41,6 @@ def decide(item: str, decision: Literal["reviewed", "rejected"], db=Depends(sess
     return {"state": decision}
 
 
-from datetime import date
-from hashlib import sha256
-from pydantic import BaseModel, ConfigDict, Field, HttpUrl
-
-
 class Submission(BaseModel):
     model_config = ConfigDict(str_strip_whitespace=True, extra="forbid")
     project: str = Field(pattern=r"^[A-Za-z0-9_-]{1,60}$")
@@ -75,32 +73,42 @@ def submit(body: Submission, db=Depends(session)):
     key = "manual-" + sha256(body.model_dump_json().encode()).hexdigest()
     if db.scalar(sa.select(s.claims.c.id).where(s.claims.c.id == key)):
         raise HTTPException(409, "Already recorded")
-    if not db.scalar(sa.select(s.projects.c.id).where(s.projects.c.id == body.project)):
-        if not body.name or not db.scalar(sa.select(s.locations.c.id).where(s.locations.c.id == body.location)):
-            raise HTTPException(422, "New projects require a name and existing market ID")
-        db.execute(s.projects.insert().values(id=body.project, name=body.name, location=body.location))
-    src = db.execute(sa.select(s.sources).where(s.sources.c.url == str(body.url))).first()
-    if not src:
-        db.execute(s.sources.insert().values(id=key, url=str(body.url), title=body.title,
-            publisher=body.publisher, published=body.published, retrieved=date.today(), kind="Public document"))
-    elif not src.publication_known or src.known_by != body.published:
-        raise HTTPException(409, "Source date conflicts with existing record")
-    db.execute(s.claims.insert().values(id=key, project=body.project, summary=body.summary,
-        event_date=body.event, verification="Unverified"))
-    db.execute(s.links.insert().values(id=key, claim=key, source=src.id if src else key))
-    db.execute(s.events.insert().values(id=key, claim=key, kind=body.kind))
-    if body.status:
-        db.execute(s.statuses.insert().values(id=key, claim=key, status=body.status))
-    if body.estimate:
-        precision = "quarter" if "Q" in body.estimate else "half-year" if "H" in body.estimate else "month" if "-" in body.estimate else "year"
-        db.execute(s.completion_estimates.insert().values(id=key, claim=key, estimate=body.estimate, precision=precision))
-    if body.company:
-        for table, value in [(s.companies,body.company),(s.roles,body.role)]:
-            if not db.scalar(sa.select(table.c.id).where(table.c.id == value)):
-                db.execute(table.insert().values(id=value,name=value))
-        db.execute(s.partners.insert().values(id=key,claim=key,company=body.company,role=body.role))
-    db.execute(s.review_queue.insert().values(id=key, claim=key, state="pending"))
-    db.commit()
+    try:
+        if not db.scalar(sa.select(s.projects.c.id).where(s.projects.c.id == body.project)):
+            if not body.name or not db.scalar(sa.select(s.locations.c.id).where(s.locations.c.id == body.location)):
+                raise HTTPException(422, "New projects require a name and existing market ID")
+            db.execute(s.projects.insert().values(id=body.project, name=body.name, location=body.location))
+        src = db.execute(sa.select(s.sources).where(s.sources.c.url == str(body.url))).mappings().first()
+        if not src:
+            db.execute(s.sources.insert().values(id=key, url=str(body.url), title=body.title,
+                publisher=body.publisher, published=body.published, retrieved=date.today(), kind="Public document"))
+        elif not src[s.sources.c.publication_known] or src[s.sources.c.published] != body.published:
+            raise HTTPException(409, "Source date conflicts with existing record")
+        db.execute(s.claims.insert().values(id=key, project=body.project, summary=body.summary,
+            event_date=body.event, verification="Unverified"))
+        db.execute(s.links.insert().values(id=key, claim=key, source=src[s.sources.c.id] if src else key))
+        db.execute(s.events.insert().values(id=key, claim=key, kind=body.kind))
+        if body.status:
+            db.execute(s.statuses.insert().values(id=key, claim=key, status=body.status))
+        if body.estimate:
+            precision = "quarter" if "Q" in body.estimate else "half-year" if "H" in body.estimate else "month" if "-" in body.estimate else "year"
+            db.execute(s.completion_estimates.insert().values(id=key, claim=key, estimate=body.estimate, precision=precision))
+        if body.company:
+            resolved = {}
+            for table, value in [(s.companies, body.company), (s.roles, body.role)]:
+                existing_id = db.scalar(sa.select(table.c.id).where(
+                    sa.or_(table.c.id == value, table.c.name == value)))
+                if existing_id is None:
+                    db.execute(table.insert().values(id=value, name=value))
+                    existing_id = value
+                resolved[table.name] = existing_id
+            db.execute(s.partners.insert().values(
+                id=key, claim=key, company=resolved["companies"], role=resolved["company_roles"]))
+        db.execute(s.review_queue.insert().values(id=key, claim=key, state="pending"))
+        db.commit()
+    except sa.exc.IntegrityError as exc:
+        db.rollback()
+        raise HTTPException(409, "Submission conflicts with an existing record") from exc
     return {"id":key}
 
 

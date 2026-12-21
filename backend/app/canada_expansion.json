@@ -1,0 +1,296 @@
+{
+  "locations": {
+    "Vaughan": {
+      "province": "Ontario",
+      "city": "Vaughan",
+      "metro": "Toronto",
+      "accuracy": "City",
+      "latitude": 43.8361,
+      "longitude": -79.49827
+    },
+    "Mackenzie": {
+      "province": "British Columbia",
+      "city": "Mackenzie",
+      "metro": "Mackenzie",
+      "accuracy": "City",
+      "latitude": 55.33637,
+      "longitude": -123.09374
+    },
+    "Prince George": {
+      "province": "British Columbia",
+      "city": "Prince George",
+      "metro": "Prince George",
+      "accuracy": "City",
+      "latitude": 53.9166,
+      "longitude": -122.75301
+    },
+    "East Kootenay": {
+      "province": "British Columbia",
+      "city": "Invermere",
+      "metro": "East Kootenay",
+      "accuracy": "Regional reference",
+      "latitude": 50.51666,
+      "longitude": -116.03538
+    }
+  },
+  "sources": {
+    "ca-dlr-toronto": {
+      "title": "Toronto Data Centers & Colocation",
+      "publisher": "Digital Realty",
+      "url": "https://www.digitalrealty.com/data-centers/americas/toronto",
+      "kind": "Operator directory"
+    },
+    "ca-stack-tor": {
+      "title": "Data Centers in Toronto, Canada",
+      "publisher": "STACK Infrastructure",
+      "url": "https://www.stackinfra.com/locations/americas/toronto/",
+      "kind": "Operator directory"
+    },
+    "ca-stack-cal": {
+      "title": "Data Centers in Calgary",
+      "publisher": "STACK Infrastructure",
+      "url": "https://www.stackinfra.com/locations/americas/calgary/",
+      "kind": "Operator directory"
+    },
+    "iren-dir": {
+      "title": "IREN AI Cloud Locations",
+      "publisher": "IREN",
+      "url": "https://iren.com/",
+      "kind": "Operator directory"
+    },
+    "ca-cpp-cambridge": {
+      "title": "CPP Investments Commits to $225 Million in Construction Financing for Ontario Data Centre",
+      "publisher": "CPP Investments",
+      "url": "https://www.cppinvestments.com/newsroom/cpp-investments-commits-to-225-million-in-construction-financing-for-ontario-data-centre/",
+      "kind": "Press release",
+      "published": "2025-07-31"
+    },
+    "ca-ms-canada-2025": {
+      "title": "Microsoft Deepens Its Commitment to Canada with Landmark $19B AI Investment",
+      "publisher": "Microsoft",
+      "url": "https://blogs.microsoft.com/on-the-issues/2025/12/09/microsoft-deepens-its-commitment-to-canada-with-landmark-19b-ai-investment/",
+      "kind": "Press release",
+      "published": "2025-12-09"
+    },
+    "ca-ontario-ms-2026": {
+      "title": "Ontario Welcomes Microsoft's AI Infrastructure Expansion",
+      "publisher": "Government of Ontario",
+      "url": "https://news.ontario.ca/en/release/1007259/ontario_welcomes_microsofts_ai_infrastructure_expansion",
+      "kind": "Press release",
+      "published": "2026-04-07"
+    },
+    "lacaisse-mtl8-2026": {
+      "title": "La Caisse invests CAD 240 million to advance Cologix's AI-ready MTL8 data centre in Montréal",
+      "publisher": "La Caisse",
+      "url": "https://www.lacaisse.com/en/news/pressreleases/caisse-invests-cad-240-million-advance-cologixs-ai-ready-mtl8-data-centre",
+      "kind": "Press release",
+      "published": "2026-03-05"
+    }
+  },
+  "projects": {
+    "CA-DLR-TOR1": {
+      "name": "Digital Realty TOR1",
+      "location": "Vaughan",
+      "entries": [
+        {
+          "source": "ca-dlr-toronto",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists TOR1 at 1 Century Place, Vaughan, Ontario (577,000 sq ft) in its Toronto directory."
+        }
+      ]
+    },
+    "CA-DLR-YYZ10": {
+      "name": "Digital Realty YYZ10",
+      "location": "Markham",
+      "entries": [
+        {
+          "source": "ca-dlr-toronto",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists YYZ10 at 371 Gough Road, Markham, Ontario (104,500 sq ft) in its Toronto directory."
+        }
+      ]
+    },
+    "CA-DLR-YYZ12": {
+      "name": "Digital Realty YYZ12",
+      "location": "Toronto",
+      "entries": [
+        {
+          "source": "ca-dlr-toronto",
+          "roles": {
+            "Operator": "Digital Realty"
+          },
+          "summary": "Digital Realty lists YYZ12 at 151 Front St, Toronto, Ontario (15,500 sq ft) in its Toronto directory."
+        }
+      ]
+    },
+    "CA-STACK-TOR01": {
+      "name": "STACK Infrastructure TOR01",
+      "location": "Toronto",
+      "entries": [
+        {
+          "source": "ca-stack-tor",
+          "roles": {
+            "Operator": "STACK Infrastructure"
+          },
+          "power": [
+            56,
+            "Unspecified",
+            "Published rating"
+          ],
+          "summary": "STACK Infrastructure lists its TOR01 Toronto campus at 56 MW across 19 acres, including 48 MW of expansion capacity."
+        }
+      ]
+    },
+    "CA-STACK-CAL": {
+      "name": "STACK Infrastructure Calgary",
+      "location": "Calgary",
+      "entries": [
+        {
+          "source": "ca-stack-cal",
+          "roles": {
+            "Operator": "STACK Infrastructure"
+          },
+          "summary": "STACK Infrastructure lists Calgary, Alberta in its Americas data centre locations directory."
+        }
+      ]
+    },
+    "CA-IREN-MACKENZIE": {
+      "name": "IREN Mackenzie",
+      "location": "Mackenzie",
+      "entries": [
+        {
+          "source": "iren-dir",
+          "roles": {
+            "Operator": "IREN"
+          },
+          "power": [
+            80,
+            "Unspecified",
+            "Published rating"
+          ],
+          "summary": "IREN lists its Mackenzie, British Columbia AI and HPC data centre at 80 MW on 11 acres."
+        }
+      ]
+    },
+    "CA-IREN-PRINCE-GEORGE": {
+      "name": "IREN Prince George",
+      "location": "Prince George",
+      "entries": [
+        {
+          "source": "iren-dir",
+          "roles": {
+            "Operator": "IREN"
+          },
+          "power": [
+            50,
+            "Unspecified",
+            "Published rating"
+          ],
+          "summary": "IREN lists its Prince George, British Columbia AI and HPC data centre at 50 MW on 12 acres."
+        }
+      ]
+    },
+    "CA-IREN-CANAL-FLATS": {
+      "name": "IREN Canal Flats",
+      "location": "East Kootenay",
+      "entries": [
+        {
+          "source": "iren-dir",
+          "roles": {
+            "Operator": "IREN"
+          },
+          "power": [
+            30,
+            "Unspecified",
+            "Published rating"
+          ],
+          "summary": "IREN lists its Canal Flats, British Columbia AI and HPC data centre at 30 MW on 10 acres (mapped to Invermere regional reference point)."
+        }
+      ]
+    },
+    "CA-RELATED-CAMBRIDGE": {
+      "name": "Related Digital Cambridge expansion",
+      "location": "Cambridge",
+      "entries": [
+        {
+          "source": "ca-cpp-cambridge",
+          "date": "2025-07-31",
+          "status": "Under construction",
+          "roles": {
+            "Developer": "Related Digital",
+            "Lender": [
+              "CPP Investments",
+              "Deutsche Bank"
+            ],
+            "Investor": "TowerBrook Capital Partners"
+          },
+          "power": [
+            54,
+            "Unspecified",
+            "Planned"
+          ],
+          "investment": [
+            225000000,
+            "Construction loan"
+          ],
+          "summary": "CPP Investments committed CAD 225 million in construction financing alongside Deutsche Bank for a 54 MW hyperscale data centre expansion in Cambridge, Ontario developed by Related Digital and TowerBrook Capital Partners."
+        }
+      ]
+    },
+    "CA-MS-VAUGHAN": {
+      "name": "Microsoft Azure Canada Central Vaughan expansion",
+      "location": "Vaughan",
+      "entries": [
+        {
+          "source": "ca-ms-canada-2025",
+          "date": "2025-12-09",
+          "status": "Announced",
+          "roles": {
+            "Developer": "Microsoft"
+          },
+          "investment": [
+            19000000000,
+            "Multi-year national commitment"
+          ],
+          "summary": "Microsoft announced a CAD 19 billion Canadian AI and cloud commitment (2023–2027), including more than CAD 7.5 billion over the next two years, expanding Azure Canada Central and Canada East."
+        },
+        {
+          "source": "ca-ontario-ms-2026",
+          "date": "2026-04-07",
+          "status": "Announced",
+          "roles": {
+            "Developer": "Microsoft"
+          },
+          "summary": "The Government of Ontario welcomed Microsoft's data centre expansion in Vaughan as part of its CAD 19 billion Canadian commitment, supporting 1,000 construction jobs and 250 permanent operational jobs."
+        }
+      ]
+    },
+    "MTL8": {
+      "entries": [
+        {
+          "source": "lacaisse-mtl8-2026",
+          "date": "2026-03-05",
+          "status": "Operational",
+          "roles": {
+            "Operator": "Cologix",
+            "Lender": "La Caisse"
+          },
+          "power": [
+            21,
+            "Unspecified",
+            "Reported facility capacity"
+          ],
+          "investment": [
+            240000000,
+            "Senior debt financing"
+          ],
+          "summary": "La Caisse concluded CAD 240 million in senior debt financing for Cologix's 21 MW hydroelectric-powered AI-ready LEED Gold MTL8 data centre in Technoparc Montréal, now in service."
+        }
+      ]
+    }
+  }
+}
