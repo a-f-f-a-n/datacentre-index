@@ -283,3 +283,10 @@ test("analytics separates US dollars from Canadian dollars", async ({page}) => {
   await expect(panel).toContainText("7,057,000,000");
   await expect(panel).not.toContainText("645,000,000");
 });
+
+test("analytics and company portfolios include later pages",async({page})=>{
+  await page.goto("/?date=2026-12-20&view=Analytics");
+  await expect(page.locator("article")).toContainText("273 distinct");
+  await page.getByRole("button",{name:"Companies",exact:true}).click();
+  await expect(page.locator("article")).toContainText("Flexential · 42 projects");
+});

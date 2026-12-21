@@ -5,7 +5,7 @@ import {BarChart} from 'echarts/charts'
 import {GridComponent,TooltipComponent,ToolboxComponent} from 'echarts/components'
 import {CanvasRenderer} from 'echarts/renderers'
 import type {Report} from './Research'
-import {scope} from './data'
+import {evidence} from './batches'
 import type {Project,Edge} from './data'
 use([BarChart,GridComponent,TooltipComponent,ToolboxComponent,CanvasRenderer])
 export default function Analytics({rows,date,edges,totals}:{totals:import("./Finance").Totals,rows:Project[],date:string,edges:Edge[]}){
@@ -17,7 +17,7 @@ export default function Analytics({rows,date,edges,totals}:{totals:import("./Fin
   const ctrl=new AbortController()
   load([]);fail(false)
   if(!rows.length)return
-  fetch('/api/reports?as_of='+date+scope(rows),{signal:ctrl.signal}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(load).catch(()=>{if(!ctrl.signal.aborted)fail(true)})
+  evidence<Report>('/api/reports?as_of='+date,rows,ctrl.signal).then(load).catch(()=>{if(!ctrl.signal.aborted)fail(true)})
   return ()=>ctrl.abort()
  },[date,rows])
  const unit=by==='usd'?'USD':'CAD'

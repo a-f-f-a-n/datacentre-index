@@ -1,6 +1,6 @@
 import {useEffect,useState} from 'react'
 import type {Report} from './Research'
-import {scope} from './data'
+import {evidence} from './batches'
 import type {Edge,Project} from './data'
 
 export default function Watch({rows,edges,date,watch,toggle}:{rows:Project[],edges:Edge[],date:string,watch:string[],toggle:(key:string)=>void}){
@@ -11,7 +11,7 @@ export default function Watch({rows,edges,date,watch,toggle}:{rows:Project[],edg
   const ctrl=new AbortController()
   set([]);fail(false)
   if(!rows.length)return
-  fetch('/api/reports?as_of='+date+scope(rows),{signal:ctrl.signal}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(set).catch(()=>{if(!ctrl.signal.aborted)fail(true)})
+  evidence<Report>('/api/reports?as_of='+date,rows,ctrl.signal).then(set).catch(()=>{if(!ctrl.signal.aborted)fail(true)})
   return ()=>ctrl.abort()
  },[date,rows])
  const ids=new Set(rows.filter(p=>watch.includes(p.id)||watch.includes('Market · '+p.metro)||watch.includes((p.country==='US'?'State · ':'Province · ')+p.region)).map(p=>p.id))

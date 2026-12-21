@@ -94,7 +94,7 @@ def merge_cell(marker, weight, extent):
 def explore(country:str="", financial:bool=False, as_of:date=date.max, actual:bool=False, q:str="", region:str="", status:str="",
             company:str="", exclude:bool=False, bbox:str="", zoom:int=Query(4,ge=0,le=20),
             sort:Literal["name","region","last_reported_status"]="name",
-            page:int=Query(0,ge=0), db:Session=Depends(session)):
+            research_page:int|None=Query(None,ge=0), page:int=Query(0,ge=0), db:Session=Depends(session)):
     limits=None
     if bbox:
         try:
@@ -129,6 +129,8 @@ def explore(country:str="", financial:bool=False, as_of:date=date.max, actual:bo
         result.append(row)
     if sort!="name":
         result.sort(key=lambda row:row[sort])
+    if research_page is not None:
+        return result[research_page*1000:(research_page+1)*1000]
     batch=result[page*100:page*100+100]
     names = db.scalars(sa.select(partners.c.company).select_from(partners.join(c).join(links).join(sources)).where(
         sources.c.published <= as_of, c.c.verification.in_(["Confirmed","Corroborated"])).distinct().order_by(partners.c.company)).all()

@@ -118,3 +118,6 @@ Bounded 30 second LRU with 24 entries. The same benchmark made 3 catalogue reque
 
 ## Phase 23 — Reuse map pins and index screen neighbours
 A grid lookup checks nearby anchors in original order. Panning preserves markers and country changes reuse the map. Server bins merge weighted children into parents while retaining bounds.
+
+## Phase 24 — Separate directory paging from research scope
+Full matching projects feed research and analytics. Evidence reads use ordered batches of 75 with three workers. Company and project indexes replace repeated portfolio scans.

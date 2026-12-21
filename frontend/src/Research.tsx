@@ -1,5 +1,5 @@
 import {useEffect,useState} from 'react'
-import {scope} from './data'
+import {evidence} from './batches'
 import type {Project,Edge} from './data'
 export type Report={project:string,summary:string,known_by:string,published:string|null,url:string,title:string,publisher:string,kind:string|null,event_date:string|null,capacity_scope:string|null,mw:number|null,basis:string|null,amount:number|null,currency:string|null,scope:string|null,status:string|null,id:string}
 export default function Research({view,rows,edges,date,select}:{view:string,rows:Project[],edges:Edge[],date:string,select:(p:Project)=>void}){
@@ -9,13 +9,20 @@ export default function Research({view,rows,edges,date,select}:{view:string,rows
   const abort=new AbortController()
   load([]);fail(false)
   if(!rows.length)return
-  fetch('/api/reports?as_of='+date+scope(rows),{signal:abort.signal}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(load).catch(()=>{if(!abort.signal.aborted)fail(true)})
+  evidence<Report>('/api/reports?as_of='+date,rows,abort.signal).then(load).catch(()=>{if(!abort.signal.aborted)fail(true)})
   return ()=>abort.abort()
  },[date,rows])
  const projects=new Map(rows.map(p=>[p.id,p]))
  const links=edges.filter(e=>projects.has(e.project))
  const firms=[...new Set(links.filter(e=>view!=='Contractors'||/contractor|engineering|construction manager/i.test(e.role)).map(e=>e.company))].sort()
- const portfolio=(company:string)=>new Set(links.filter(e=>e.company===company).map(e=>e.project))
+ const byFirm=new Map<string,Edge[]>(),byProject=new Map<string,Edge[]>()
+ for(const link of links){
+  if(!byFirm.has(link.company))byFirm.set(link.company,[])
+  if(!byProject.has(link.project))byProject.set(link.project,[])
+  byFirm.get(link.company)!.push(link)
+  byProject.get(link.project)!.push(link)
+ }
+ const portfolio=(company:string)=>new Set(byFirm.get(company)?.map(e=>e.project))
  const selected=reports.filter(r=>projects.has(r.project))
  const filtered=selected.filter(r=>[r.publisher,r.title,r.summary,r.kind,r.project].join(' ').toLowerCase().includes(term.toLowerCase()))
  const groups=new Map<string,Report[]>()
@@ -33,13 +40,13 @@ export default function Research({view,rows,edges,date,select}:{view:string,rows
  <select aria-label="Second company" value={b} onChange={e=>second(e.target.value)}>{options}</select>
  {a&&b&&a!==b&&<><h2>Shared developments · {[...portfolio(a)].filter(id=>portfolio(b).has(id)).length}</h2>{[...portfolio(a)].filter(id=>portfolio(b).has(id)).map(link)}</>}
  {firms.filter(f=>!a||f===a||f===b).map(f=>{
- const ids=portfolio(f),related=links.filter(e=>ids.has(e.project)&&e.company!==f)
+ const ids=portfolio(f),related=[...ids].flatMap(id=>byProject.get(id)||[]).filter(e=>e.company!==f)
  return <details key={f} open={!!a}><summary>{f} · {ids.size} projects</summary>
  <small>{[...new Set([...ids].map(id=>projects.get(id)?.region))].join(' · ')}</small>
  <p>Also involved across these projects: {[...new Set(related.map(e=>e.company))].join(', ')||'Unknown'}</p>
- {links.filter(e=>e.company===f).map(e=><div className="event" key={e.url+e.project+e.role}>{link(e.project)}<a href={e.url} target="_blank" rel="noreferrer">{e.known_by} · {e.role} ↗</a></div>)}</details>})}
+ {byFirm.get(f)?.map(e=><div className="event" key={e.url+e.project+e.role}>{link(e.project)}<a href={e.url} target="_blank" rel="noreferrer">{e.known_by} · {e.role} ↗</a></div>)}</details>})}
  </>:view==='Overview'?<>
- <p>Canadian facility records with evidence available by {date}.</p>
+ <p>Matching development records with evidence available by {date}.</p>
  <div className="metrics">{Object.entries({'Developments':rows.length,'Reported operational':rows.filter(p=>p.last_reported_status==='Operational').length,'Unknown status':rows.filter(p=>p.last_reported_status==='Unknown').length,'Companies':firms.length,'Sources':groups.size,'Capacity disclosures':new Set(selected.filter(r=>r.mw!=null).map(r=>r.project)).size}).map(([k,v])=><div key={k}><small>{k}</small><b>{v}</b></div>)}</div>
  <h2>Latest dated publications</h2>{[...groups.values()].filter(g=>g[0].published).slice(0,5).map(([r])=><a key={r.url} href={r.url}>{r.published} · {r.title} ↗</a>)}
  </>:<>

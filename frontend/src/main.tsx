@@ -27,7 +27,8 @@ import {
   ExternalLink,
   ArrowUpRight,
 } from "lucide-react";
-import { scope, place, type Edge, type Detail, type Project } from "./data";
+import {batches,evidence} from "./batches";
+import { place, type Edge, type Detail, type Project } from "./data";
 import "@fontsource-variable/inter";
 import "@fontsource/ibm-plex-mono/500.css";
 import "./style.css";
@@ -144,6 +145,7 @@ function App() {
   const [snapshot, setSnapshot] = useState<Snapshot>(),
     [page, turn] = useState(0),
     [zoom, zoomTo] = useState(4);
+  const needsLinks = !["Map","Developments"].includes(view);
   const financial = view === "Analytics" || view === "Investment";
   const mapZoom = (snapshot?.total ?? 0)>320 ? zoom : 4;
   const box = viewport && view === "Map" ? bounds : "";
@@ -206,7 +208,10 @@ function App() {
         if (signal.aborted) return;
         mapReady.current = true;
         setSnapshot(hit);
-        setRows(hit.items);
+        const all = hit.total<=320 ? hit.markers : needsLinks ?
+          await batches(hit.total ? Math.ceil(hit.total/1000) : 0, signal,
+            i=>read<Project[]>(url+"&research_page="+i,signal)) : hit.items;
+        if(!signal.aborted)setRows(all);
       } catch {
         if (!signal.aborted) {
           fail("Could not load catalogue. Check the API connection.");
@@ -235,14 +240,14 @@ function App() {
     mapZoom,
     page,
     financial,
+    needsLinks,
   ]);
-  const needsLinks = !["Map","Developments"].includes(view);
   const [linkError,setLinkError]=useState(false);
   useEffect(()=>{
     setEdges([]);setLinkError(false);
     if(!needsLinks || !rows.length)return;
     const controller=new AbortController();
-    read<Edge[]>("/api/relationships?as_of="+date+scope(rows),controller.signal)
+    evidence<Edge>("/api/relationships?as_of="+date,rows,controller.signal)
       .then(data=>{if(!controller.signal.aborted)setEdges(data)})
       .catch(()=>{if(!controller.signal.aborted)setLinkError(true)});
     return ()=>controller.abort();
@@ -272,7 +277,7 @@ function App() {
     ],
     [recent, rows, snapshot],
   );
-  const results = rows;
+  const results = snapshot?.items || [];
   const total = snapshot?.total ?? 0;
   const pager =
     total > 100 ? (
@@ -347,7 +352,7 @@ function App() {
                 const next = [...new Set([q, ...recent])].slice(0, 8);
                 remember(next);
                 localStorage.recent = JSON.stringify(next);
-                if (results.length === 1) select(results[0]);
+                if (total === 1 && results.length === 1) select(results[0]);
               }
             }}
             placeholder="Search projects, companies, cities…"
@@ -497,9 +502,9 @@ function App() {
           </aside>
         )}
         <article>
-          {total > 100 && view !== "Map" && (
+          {total > 100 && view === "Developments" && (
             <div className="scope">
-              Page-scoped results · {rows.length} of {total}
+              Directory page · {rows.length} of {total}
               {pager}
             </div>
           )}
@@ -519,15 +524,15 @@ function App() {
                 key={view}
                 view={view}
                 date={date}
-                rows={results}
+                rows={rows}
                 edges={edges}
                 select={select}
               />
             ) : view === "Management" ? (
-              <Management rows={results} edges={edges} />
+              <Management rows={rows} edges={edges} />
             ) : view === "Watchlist" ? (
               <Watch
-                rows={results}
+                rows={rows}
                 edges={edges}
                 date={date}
                 watch={watch}
@@ -538,10 +543,10 @@ function App() {
                 totals={snapshot?.finance || {}}
                 date={date}
                 edges={edges}
-                rows={results}
+                rows={rows}
               />
             ) : view === "Relationships" ? (
-              <Graph rows={results} edges={edges} select={select} />
+              <Graph rows={rows} edges={edges} select={select} />
             ) : view === "Map" ? (
               <Atlas country={country}
                 bounds={setBounds}
