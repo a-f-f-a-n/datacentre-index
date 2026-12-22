@@ -178,3 +178,20 @@ Reviewed 117 unknown and 328 likely operational records. Added 444 evidence entr
 ## Phase 38 — AI facilities and property roles
 
 Added six xAI properties and five other US developments. The catalogue now has 673 sites. Facility use filters cover 412 projects and show intended workloads separately from status. Profiles distinguish owners, tenants and cloud customers. The production build, 45 backend tests and 27 browser tests passed.
+
+## Phase 39 — Construction review
+
+Reviewed 46 developments and recorded 65 findings, including 27 schedule targets, 16 power observations and 26 financial figures. See [the construction review](construction-review.csv) for the 2026-12-22 snapshot. Each row lists the evidence gaps and the linked review sources in finding order. Older observations are also retained in the coverage columns. The project profile gives the history for each observation.
+
+| Evidence in the profile | Present | Missing |
+| --- | ---: | ---: |
+| Named construction firm, including trades | 31 | 15 |
+| Estimated completion or service target, including work packages | 22 | 24 |
+| Power or capacity | 28 | 18 |
+| Investment, financing or scoped cost | 26 | 20 |
+
+Five profiles have evidence in every category. Some scopes are partial. A job trailer permit documents work on site without proving a campus award. Forecasts can lapse without a later service announcement. Power observations include design limits. Financial figures overlap across phases, buildings, loans and acquisitions.
+
+## Phase 40 — Early Signals
+
+Added 13 dated public records with links, next checks, local bookmarks, search and CSV export. The register includes a conditional power plant approval in Alberta, a draft operating permit in Virginia and 11 registrations in Texas. It is maintained manually. Development counts are independent of these records. The map preserves unchanged marker arrays across repeated grid requests.

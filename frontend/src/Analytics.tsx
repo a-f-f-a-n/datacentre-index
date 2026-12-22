@@ -1,3 +1,4 @@
+import {deliveryRole} from "./buildRoles"
 import Finance from './Finance'
 import {useEffect,useRef,useState} from 'react'
 import {init,use} from 'echarts/core'
@@ -38,7 +39,7 @@ export default function Analytics({rows,date,edges,totals,light=false}:{totals:i
  }else if(by==='region'||by==='last_reported_status'){
   for(const p of rows)add(p.id,p[by]||'Unknown')
  }else if(by==='contractors'){
-  for(const edge of edges)if(ids.has(edge.project)&&/contractor|construction manager/i.test(edge.role))add(edge.project+'|'+edge.company,edge.company)
+  for(const edge of edges)if(ids.has(edge.project)&&deliveryRole.test(edge.role))add(edge.project+'|'+edge.company,edge.company)
  }else for(const r of reports){
   if(!ids.has(r.project))continue
 

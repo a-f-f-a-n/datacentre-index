@@ -539,3 +539,22 @@ def test_facility_uses_and_shared_campuses(api):
     assert "AI training" in api.get("/projects/US-META-LA-RICHLAND-PARISH").json()["uses"]
     assert len(find(use="AI training", q="Hyperion")) == 1
     assert not find(use="AI training", q="Hyperion", as_of="2024-01-01")
+
+
+def test_frontier_packages_do_not_imply_a_campus_delay(api):
+    path = "/projects/US-VANTAGE-TX-SHACKELFORD-COUNTY?as_of="
+    profile = api.get(path + "2026-12-22").json()
+    packages = [e for e in profile["estimates"] if e["package"]]
+    assert {e["estimate"] for e in packages} == {"2027-08", "2027-04", "2027-05", "2028-04"}
+    assert all("building" in e["summary"] for e in packages)
+    assert profile["revision_count"] == 0
+    assert profile["shift"] is None
+    early = api.get(path + "2026-06-28").json()
+    assert not any(e["package"] for e in early["estimates"])
+
+
+def test_qscale_building_budget_stays_in_cad(api):
+    profile = api.get("/projects/QS-Q01?as_of=2026-12-22").json()
+    budget = next(i for i in profile["investments"] if i["scope"] == "Building B construction")
+    assert budget["currency"] == "CAD"
+    assert float(budget["amount"]) == 700_000_000

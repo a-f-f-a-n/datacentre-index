@@ -267,6 +267,77 @@
       "title": "Texas Department of Licensing and Regulation / Vantage Frontier Shackelford",
       "kind": "Construction review",
       "published": "2026-06-29"
+    },
+    "construction39-g0": {
+      "url": "https://www.mansfieldtexas.gov/ArchiveCenter/ViewFile/Item/465",
+      "publisher": "City of Mansfield",
+      "title": "City of Mansfield / Aligned Mansfield Britton Road",
+      "kind": "Construction review"
+    },
+    "construction39-j3.1": {
+      "url": "https://www.mansfieldtexas.gov/ArchiveCenter/ViewFile/Item/555",
+      "publisher": "City of Mansfield",
+      "title": "City of Mansfield / Aligned Mansfield Britton Road",
+      "kind": "Construction review"
+    },
+    "construction39-j0": {
+      "url": "https://www.constructiondive.com/news/databank-data-centers-dallas-virginia-atlanta/730800/",
+      "publisher": "Construction Dive",
+      "title": "Construction Dive / DataBank IAD5 Culpeper",
+      "kind": "Construction review"
+    },
+    "construction39-g9.2": {
+      "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-look-inside-construction-databanks-110000558.html",
+      "publisher": "The Dallas Morning News",
+      "title": "The Dallas Morning News / Databank Red Oak DFW9",
+      "kind": "Construction review"
+    },
+    "construction39-j6.2": {
+      "url": "https://www.databank.com/resources/news/dallas-based-firm-lands-2-billion-construction-loan-for-data-center-campus/",
+      "publisher": "DataBank",
+      "title": "DataBank / Databank Red Oak DFW9",
+      "kind": "Construction review"
+    },
+    "construction39-g13": {
+      "url": "https://www.middletontownship.com/wp-content/uploads/2026/01/Meta-Middleton-Township-Letter-010726.pdf",
+      "publisher": "Meta",
+      "title": "Meta / Meta Bowling Green",
+      "kind": "Construction review",
+      "published": "2026-01-07"
+    },
+    "construction39-g14": {
+      "url": "https://www.investing.com/news/stock-market-news/meta-breaks-ground-on-over-1-billion-data-center-in-oklahomas-tulsa-4627498",
+      "publisher": "Reuters",
+      "title": "Reuters / Meta Tulsa",
+      "kind": "Construction review",
+      "published": "2026-04-21"
+    },
+    "construction39-j1": {
+      "url": "https://www.lordstown.com/wp-content/uploads/September-21-2026-1.pdf",
+      "publisher": "Village of Lordstown",
+      "title": "Village of Lordstown / Stargate Lordstown Softbank",
+      "kind": "Construction review",
+      "published": "2026-09-21"
+    },
+    "construction39-g18": {
+      "url": "https://www.tradelineinc.com/news/2026-1/vantage-breaks-ground-data-center-campus-texas",
+      "publisher": "Tradeline",
+      "title": "Tradeline / Vantage Frontier Shackelford",
+      "kind": "Construction review"
+    },
+    "construction39-l0": {
+      "url": "https://www.blackstone.com/news/press/related-digital-announces-financing-for-16-billion-oracle-data-center-project-in-saline-township-michigan/",
+      "publisher": "Blackstone",
+      "title": "Blackstone / Stargate Saline Michigan",
+      "kind": "Construction review",
+      "published": "2026-04-24"
+    },
+    "construction39-l1.1": {
+      "url": "https://www.insideindianabusiness.com/articles/meta-to-build-800m-data-center-add-100-jobs-at-river-ridge",
+      "publisher": "Inside INdiana Business",
+      "title": "Inside INdiana Business / Meta Jeffersonville",
+      "kind": "Construction review",
+      "published": "2024-01-25"
     }
   },
   "projects": {
@@ -322,6 +393,31 @@
             "Registered building estimate"
           ],
           "id": "US-ALN-DFW-03-construction39-t3",
+          "currency": "USD"
+        },
+        {
+          "source": "construction39-g0",
+          "summary": "Permit 24-003742 names Clune, Walker and Polk for DFW03 job trailers only. These appointments do not establish the main building contract.",
+          "roles": {
+            "Site contractor": "Clune Construction Company",
+            "Electrical contractor": "Walker Engineering",
+            "Plumbing contractor": "Polk Mechanical Co."
+          },
+          "verification": "Confirmed",
+          "id": "US-ALN-DFW-03-construction39-g0"
+        },
+        {
+          "source": "construction39-j3.1",
+          "summary": "The city lists Clune on retaining wall permit 26-000971. The $250,000 valuation covers sitework only.",
+          "roles": {
+            "Site contractor": "Clune Construction Company"
+          },
+          "verification": "Confirmed",
+          "investment": [
+            250000,
+            "Retaining wall permit"
+          ],
+          "id": "US-ALN-DFW-03-construction39-j3.1",
           "currency": "USD"
         }
       ]
@@ -547,6 +643,16 @@
           "id": "US-CW-NEST11-construction39-s17",
           "event": "Construction review",
           "currency": "USD"
+        },
+        {
+          "source": "ai-f3",
+          "summary": "Highland identifies itself as lead designer providing architecture and MEP engineering at the NEST. It names HITT among project participants without specifying its contract.",
+          "roles": {
+            "Project participant": "HITT Contracting Inc."
+          },
+          "verification": "Confirmed",
+          "id": "US-CW-NEST11-construction39-g7",
+          "event": "Construction review"
         }
       ]
     },
@@ -600,6 +706,30 @@
             "DFW11 fit-out estimate"
           ],
           "id": "US-DATABANK-RED-OAK-CAMPUS-construction39-m22",
+          "currency": "USD"
+        },
+        {
+          "source": "construction39-g9.2",
+          "summary": "The site visit identified two general contractors for phase one of the Red Oak campus. Their individual building assignments were unspecified.",
+          "roles": {
+            "General contractor": [
+              "Rogers-O'Brien Construction",
+              "Yates Construction"
+            ]
+          },
+          "verification": "Corroborated",
+          "id": "US-DATABANK-RED-OAK-CAMPUS-construction39-g9.2"
+        },
+        {
+          "source": "construction39-j6.2",
+          "summary": "The construction loan covers the first three leased buildings with a combined 180 MW. Financing overlaps the underlying build costs.",
+          "roles": {},
+          "verification": "Confirmed",
+          "investment": [
+            2000000000,
+            "First three buildings loan"
+          ],
+          "id": "US-DATABANK-RED-OAK-CAMPUS-construction39-j6.2",
           "currency": "USD"
         }
       ]
@@ -816,6 +946,15 @@
             "year"
           ],
           "id": "US-META-OK-TULSA-construction39-m11.1"
+        },
+        {
+          "source": "construction39-g14",
+          "summary": "Reuters names Fortis Construction as general contractor on the Tulsa project.",
+          "roles": {
+            "General contractor": "Fortis Construction"
+          },
+          "verification": "Corroborated",
+          "id": "US-META-OK-TULSA-construction39-g14"
         }
       ]
     },
@@ -862,6 +1001,24 @@
             "Campus plan"
           ],
           "id": "US-STARGATE-SALINE-construction39-u19"
+        },
+        {
+          "source": "construction39-l0",
+          "summary": "The $16 billion Saline campus secured equity from Related Digital and Blackstone-affiliated funds. PIMCO-managed funds and accounts anchored the debt. The amount describes project value, not debt principal.",
+          "roles": {
+            "Equity sponsor": [
+              "Related Digital",
+              "Blackstone-affiliated funds"
+            ],
+            "Debt investor": "PIMCO-managed funds and accounts"
+          },
+          "verification": "Confirmed",
+          "investment": [
+            16000000000,
+            "Financed campus value"
+          ],
+          "id": "US-STARGATE-SALINE-construction39-l0",
+          "currency": "USD"
         }
       ]
     },
@@ -938,6 +1095,15 @@
           ],
           "id": "US-VANTAGE-TX-SHACKELFORD-COUNTY-construction39-h4.1",
           "currency": "USD"
+        },
+        {
+          "source": "construction39-g18",
+          "summary": "Tradeline identifies Kiewit as the general contractor for the first Frontier delivery. Building registrations identify its design responsibilities separately.",
+          "roles": {
+            "General contractor": "Kiewit"
+          },
+          "verification": "Corroborated",
+          "id": "US-VANTAGE-TX-SHACKELFORD-COUNTY-construction39-g18"
         }
       ]
     },
@@ -1036,6 +1202,19 @@
           "roles": {},
           "verification": "Confirmed",
           "id": "US-DBK-IAD5-construction39-k9"
+        },
+        {
+          "source": "construction39-j0",
+          "summary": "The original Culpeper campus plan named AECOM Tishman as general contractor and targeted first service in Q1 2027. IAD5 is DataBank's first planned building.",
+          "roles": {
+            "General contractor": "AECOM Tishman"
+          },
+          "verification": "Corroborated",
+          "estimate": [
+            "2027-Q1",
+            "quarter"
+          ],
+          "id": "US-DBK-IAD5-construction39-j0"
         }
       ]
     },
@@ -1080,6 +1259,15 @@
           ],
           "id": "US-META-OH-BOWLING-GREEN-construction39-h1",
           "currency": "USD"
+        },
+        {
+          "source": "construction39-g13",
+          "summary": "Meta's letter to Middleton Township explicitly identifies JE Dunn as general contractor for Bowling Green.",
+          "roles": {
+            "General contractor": "JE Dunn Construction"
+          },
+          "verification": "Confirmed",
+          "id": "US-META-OH-BOWLING-GREEN-construction39-g13"
         }
       ]
     },
@@ -1120,6 +1308,17 @@
           ],
           "id": "US-META-IN-JEFFERSONVILLE-construction39-k2",
           "currency": "USD"
+        },
+        {
+          "source": "construction39-l1.1",
+          "summary": "The 2024 announcement targeted completion in 2026 at River Ridge. The forecast does not establish actual opening.",
+          "roles": {},
+          "verification": "Corroborated",
+          "estimate": [
+            "2026",
+            "year"
+          ],
+          "id": "US-META-IN-JEFFERSONVILLE-construction39-l1.1"
         }
       ]
     },
@@ -1191,6 +1390,15 @@
           ],
           "id": "US-LORDSTOWN-construction39-h2.1",
           "currency": "USD"
+        },
+        {
+          "source": "construction39-j1",
+          "summary": "SkyVault's representative identified Shimizu as general contractor during discussion of the proof-of-concept installation. The scope of any larger build remains unverified.",
+          "roles": {
+            "General contractor": "Shimizu"
+          },
+          "verification": "Confirmed",
+          "id": "US-LORDSTOWN-construction39-j1"
         }
       ]
     }
