@@ -9,6 +9,8 @@ for(const [width,height] of [[1280,800],[885,589],[390,844]]) {
   await page.goto("/?date=2026-12-20")
   if(width>800)await page.getByTitle("Hide results").click()
   await expect(page.locator(".pin[data-caption]").first()).toBeVisible({timeout:20000})
+  await page.waitForTimeout(1700)
+  await page.screenshot({path:"test-results/overview-"+width+".png"})
   const views=await page.locator("nav button[aria-label]").evaluateAll(nodes=>nodes.map(n=>n.getAttribute("aria-label")!))
   for(const name of views){
     if(name==="Map")continue

@@ -73,7 +73,6 @@ function groupName(items: Project[]) {
   if (ranked.length === 2 && ranked[0][1] === ranked[1][1]) {
     return ranked.map(([name]) => name).join(" / ");
   }
-  if (items.some((p) => p.country === "US")) return ranked[0][0] + " +";
   return ranked[0][0];
 }
 
@@ -163,9 +162,9 @@ function labelMarkers(m: Map, markers: Marker[]) {
     if (overview) {
       const compact = city.replace(/ County\b/g, " Co.").replace(/ Township\b/g, " Twp.");
       names.add(compact);
-      if (compact.includes(" / ")) names.add(compact.split(" / ")[0] + " +");
+      if (compact.includes(" / ")) names.add(compact.split(" / ")[0]);
     }
-    if (site && id && !id.startsWith("US-")) names.add(id);
+    if (!overview && site && id && !id.startsWith("US-")) names.add(id);
     const candidates = (extended = false) => [...names].flatMap((text) => {
       if (!text) return [];
       const w =
@@ -183,6 +182,7 @@ function labelMarkers(m: Map, markers: Marker[]) {
         [w, -23],
         [-w, 23],
         [w, 23],
+        ...[-16,16,-27,27].flatMap(dx=>[[dx,23],[dx,-23]]),
         [0, 43],
         [0, -43],
         [w + 13, 23],
@@ -221,17 +221,68 @@ function labelMarkers(m: Map, markers: Marker[]) {
         return [{ text, x: cx, y: cy, w, dx, dy }];
       });
     });
-    return [{ el, options: candidates(), candidates }];
+    // Measure distance to the edge of the label. A long name can still
+    // sit close to a marker when placed to its right or left.
+    const preferred = names.values().next().value;
+    const options = candidates().map(s=>({...s,cost:
+      Math.hypot(Math.max(0, Math.abs(s.dx)-s.w), Math.max(0, Math.abs(s.dy)-9))
+      + (s.text === preferred ? 0 : overview ? 9 : 32)
+      + (s.dx && s.dy ? 4 : 0)
+    })).sort((a,b)=>a.cost-b.cost);
+    return [{ el, x, y, options, candidates, nearby:options.filter(s=>s.cost<27).length }];
   });
-  labels.sort((a, b) => a.options.length - b.options.length);
-  for (const { el, options, candidates } of labels) {
-    const available = (s: (typeof options)[number]) =>
-        !used.some(
-          (p) => Math.abs(p.x - s.x) < p.w + s.w && Math.abs(p.y - s.y) < 20,
-        );
-    const slot = options.find(available) ?? candidates(true).filter(available)
-      .sort((a,b) => Math.hypot(a.dx,a.dy) - Math.hypot(b.dx,b.dy))[0];
-    if (!slot) continue;
+  labels.sort((a, b) => a.nearby - b.nearby || a.options.length - b.options.length);
+  type Label = typeof labels[number];
+  type Slot = ReturnType<Label["candidates"]>[number];
+  // Sample long leaders and reject crossings in either direction before
+  // accepting a distant label. Keep the denser fallback for narrow screens.
+  function leaders(s:Slot) {
+    const dx=Math.sign(s.dx)*Math.max(0,Math.abs(s.dx)-s.w);
+    const dy=Math.sign(s.dy)*Math.max(0,Math.abs(s.dy)-9);
+    const length=Math.hypot(dx,dy);
+    const path:{x:number;y:number}[]=[];
+    if(length>20)for(let i=9;i<length;i+=5)
+      path.push({x:s.x-s.dx+dx*i/length,y:s.y-s.dy+dy*i/length});
+    return path;
+  }
+  function layout(order:Label[]) {
+    const occupied=used.slice();
+    const lines:{x:number;y:number}[]=[];
+    const placed:{el:HTMLElement;slot:Slot}[]=[];
+    let cost=0;
+    for(const {el,options,candidates} of order){
+      const available=(s:Slot)=>!occupied.some(p=>Math.abs(p.x-s.x)<p.w+s.w && Math.abs(p.y-s.y)<20);
+      const clear=(s:Slot)=>!lines.some(p=>Math.abs(p.x-s.x)<s.w && Math.abs(p.y-s.y)<9) &&
+        !leaders(s).some(p=>pins.some(q=>Math.abs(p.x-q.x)<8 && Math.abs(p.y-q.y)<8 && Math.hypot(q.x-(s.x-s.dx),q.y-(s.y-s.dy))>1) ||
+          occupied.some(q=>Math.abs(p.x-q.x)<q.w && Math.abs(p.y-q.y)<9) ||
+          lines.some(q=>Math.abs(p.x-q.x)<4 && Math.abs(p.y-q.y)<4));
+      const choice=options.find(s=>available(s)&&clear(s));
+      const slot=choice ?? options.find(available);
+      if(!slot){cost+=10000;continue}
+      cost+=slot.cost**2+(choice?0:2500);
+      occupied.push(slot);
+      lines.push(...leaders(slot));
+      placed.push({el,slot});
+    }
+    return {cost,placed,occupied};
+  }
+  let best=layout(labels);
+  if(overview && labels.length<=65){
+    for(const ordered of [[...labels].sort((a,b)=>a.y-b.y),[...labels].sort((a,b)=>b.y-a.y)]){
+      const trial=layout(ordered);
+      if(trial.cost<best.cost)best=trial;
+    }
+  }
+  if(best.placed.length<labels.length){
+    const assigned=new Set(best.placed.map(p=>p.el));
+    for(const {el,candidates} of labels){
+      if(assigned.has(el))continue;
+      const slot=candidates(true).filter(s=>!best.occupied.some(p=>Math.abs(p.x-s.x)<p.w+s.w && Math.abs(p.y-s.y)<20))
+        .sort((a,b)=>Math.hypot(a.dx,a.dy)-Math.hypot(b.dx,b.dy))[0];
+      if(slot){best.placed.push({el,slot});best.occupied.push(slot)}
+    }
+  }
+  for(const {el,slot} of best.placed){
     el.dataset.caption = slot.text;
     // Connect displaced labels to their marker, stopping at the text edge.
     const dx = Math.sign(slot.dx) * Math.max(0, Math.abs(slot.dx) - slot.w);
@@ -248,7 +299,6 @@ function labelMarkers(m: Map, markers: Marker[]) {
     el.style.setProperty("--label-x", slot.dx + "px");
     el.style.setProperty("--label-y", slot.dy + "px");
     el.classList.toggle("local-label", !overview);
-    used.push(slot);
   }
 }
 const colors: Record<string,string> = {
@@ -426,27 +476,19 @@ export function Atlas({
         return r.json();
       })
       .then((spec: StyleSpecification) => {
-        // Reserve space above each city for the label while pins are clustered.
+        // Keep administrative boundaries legible on each map style.
         for (const layer of spec.layers) {
-          if (layer.type !== "symbol" || !/^(label|place)_city/.test(layer.id))
-            continue;
-          const offset = layer.layout?.["text-offset"];
-          if (
-            !Array.isArray(offset) ||
-            typeof offset[0] !== "number" ||
-            typeof offset[1] !== "number"
-          )
-            continue;
-          layer.layout = {
-            ...layer.layout,
-            "text-offset": [
-              "step",
-              ["zoom"],
-              ["literal", [0, -1.15]],
-              6,
-              ["literal", offset],
-            ],
-          };
+          if (style==="positron" && layer.type==="fill" && layer.id==="water") {
+            layer.paint={...layer.paint,"fill-color":"#bdd6e5"};
+          }
+          if (layer.type==="line" && layer["source-layer"]==="boundary") {
+            layer.paint={...layer.paint,"line-color":style==="dark"?"#758399":"#70879a","line-opacity":0.72};
+            layer.minzoom=Math.min(layer.minzoom ?? 0,3);
+          }
+          if (layer.type==="symbol" && layer["source-layer"]==="place" && !layer.id.includes("country")) {
+            // At continental scale our own captions identify the markets.
+            layer.minzoom=Math.max(layer.minzoom ?? 0,6);
+          }
         }
         if (!controller.signal.aborted) m.setStyle(spec, { diff: false });
       })

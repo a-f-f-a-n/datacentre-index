@@ -195,3 +195,11 @@ Five profiles have evidence in every category. Some scopes are partial. A job tr
 ## Phase 40 — Early Signals
 
 Added 13 dated public records with links, next checks, local bookmarks, search and CSV export. The register includes a conditional power plant approval in Alberta, a draft operating permit in Virginia and 11 registrations in Texas. It is maintained manually. Development counts are independent of these records. The map preserves unchanged marker arrays across repeated grid requests.
+
+## Phase 41 — Map, relationships and project detail
+
+Project profiles scroll within the workspace at tablet widths. Early Signals evaluates filed targets against the selected date. An elapsed forecast cannot establish an opening or a delay.
+
+The relationship graph groups connected companies and developments, allows dragging over nodes and empty space, and uses the fitted network as its zoom floor. Arrow keys pan the focused graph. Home returns to fit.
+
+The map uses a shared blue palette, stronger boundaries and closer city labels. At overview scale label placement considers the distance from each pin to its caption and checks connector paths against occupied areas. Dense views retain a fallback placement.

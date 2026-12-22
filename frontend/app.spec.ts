@@ -485,3 +485,51 @@ test("Early Signals separates filings, persists bookmarks and opens supporting p
   await expect(list.getByText("Export CSV")).toBeVisible();
   expect(await list.evaluate(el=>el.scrollWidth<=el.clientWidth)).toBeTruthy();
 });
+
+test("signal targets follow the catalogue date and profiles stay above playback",async({page})=>{
+  for(const [date,expected] of [["2026-01-27","Filed target"],["2026-12-22","Target passed"]]){
+    await page.goto("/?view=Early+Signals&q=Mansfield&date="+date);
+    await expect(page.locator(".signals .target")).toContainText(expected);
+  }
+  await page.setViewportSize({width:885,height:589});
+  await page.getByText("View development").click();
+  const panel=page.locator(".profile");
+  await expect(panel).toContainText("Mansfield");
+  for(const width of [885,1024,390,1280]){
+    await page.setViewportSize({width,height:589});
+    if(width===885)await page.screenshot({path:"test-results/mansfield.png"});
+    await panel.evaluate(el=>el.scrollTop=el.scrollHeight);
+    await expect.poll(()=>panel.evaluate(el=>{
+      const rect=el.getBoundingClientRect();
+      return rect.top>=document.querySelector("header")!.getBoundingClientRect().bottom-1 &&
+        rect.bottom<=document.querySelector("footer")!.getBoundingClientRect().top+1 &&
+        rect.right<=innerWidth+1 && el.scrollWidth<=el.clientWidth+1 && document.documentElement.scrollHeight<=innerHeight+1;
+    })).toBe(true);
+  }
+  await page.goto("/?date=2026-12-22#BELL-KAM");
+  await expect(panel).toContainText("Technology partner · Groq");
+  await expect(panel).toContainText("June 2025");
+  await expect(panel).not.toContainText("Actual unknown");
+});
+
+test("relationship canvas pans by dragging and stops zooming out at fit",async({page})=>{
+  await page.goto("/?view=Relationships&country=CA&date=2026-12-22");
+  const frame=page.locator(".graph-canvas");
+  await expect(frame.locator("canvas").first()).toBeVisible({timeout:20000});
+  const out=page.getByLabel("Zoom out graph");
+  await expect(out).toBeDisabled();
+  await page.getByLabel("Zoom in graph").click();
+  await expect(out).toBeEnabled();
+  const r=(await frame.boundingBox())!;
+  const x=r.x+r.width*.35,y=r.y+r.height*.35;
+  await page.mouse.move(x,y);
+  const before=await frame.screenshot();
+  await page.mouse.down();
+  await page.mouse.move(x+100,y+55,{steps:8});
+  await page.mouse.up();
+  await expect.poll(async()=>before.equals(await frame.screenshot())).toBe(false);
+  await page.getByLabel("Fit graph").click();
+  await expect(out).toBeDisabled();
+  await page.mouse.wheel(0,400);
+  await expect(page.locator(".network output")).toHaveText("100%");
+});
