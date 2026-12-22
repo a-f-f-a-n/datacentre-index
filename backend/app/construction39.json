@@ -103,6 +103,170 @@
       "publisher": "H5 Data Centers",
       "title": "H5 Data Centers / H5 Herndon Springpark",
       "kind": "Construction review"
+    },
+    "construction39-w0.4": {
+      "url": "https://opcgis.deq.state.ms.us/enOnline/get_doc.aspx?dt=pdf&id=1735657",
+      "publisher": "Mississippi DEQ",
+      "title": "Mississippi DEQ / AWS Madison County Mississippi Ridgeland",
+      "kind": "Construction review"
+    },
+    "construction39-u12": {
+      "url": "https://majorprojects.alberta.ca/details/Blindman-Industrial-Park-AI-Data-Centre/11890/",
+      "publisher": "Government of Alberta",
+      "title": "Government of Alberta / Blindman industrial park Havenz",
+      "kind": "Construction review"
+    },
+    "construction39-t23": {
+      "url": "https://www.iren.com/data-centers/sweetwater",
+      "publisher": "IREN",
+      "title": "IREN / IREN Sweetwater AI",
+      "kind": "Construction review"
+    },
+    "construction39-m0.1": {
+      "url": "https://www.datacenterdynamics.com/en/news/meta-plans-800m-data-center-campus-in-aiken-county-south-carolina/",
+      "publisher": "Data Center Dynamics",
+      "title": "Data Center Dynamics / Meta Aiken",
+      "kind": "Construction review"
+    },
+    "construction39-m4": {
+      "url": "https://about.fb.com/news/2026/07/meta-announces-new-venture-with-blackrock-to-develop-data-center-in-el-paso/",
+      "publisher": "Meta",
+      "title": "Meta / Meta El Paso",
+      "kind": "Construction review",
+      "published": "2026-07-28"
+    },
+    "construction39-m8": {
+      "url": "https://www.datacenterdynamics.com/en/news/meta-expands-data-center-campus-in-richland-parish-louisiana-to-5gw-will-invest-50bn/",
+      "publisher": "Data Center Dynamics",
+      "title": "Data Center Dynamics / Meta Hyperion Richland",
+      "kind": "Construction review",
+      "published": "2026-07-13"
+    },
+    "construction39-z10": {
+      "url": "https://www.capitalpower.com/media/media_releases/capital-power-enters-long-term-energy-supply-agreement-with-meta-in-alberta/",
+      "publisher": "Capital Power",
+      "title": "Capital Power / Meta Sturgeon Alberta",
+      "kind": "Construction review"
+    },
+    "construction39-m11.1": {
+      "url": "https://www.datacenterdynamics.com/en/news/meta-breaks-ground-on-data-center-in-tulsa-oklahoma/",
+      "publisher": "Data Center Dynamics",
+      "title": "Data Center Dynamics / Meta Tulsa",
+      "kind": "Construction review"
+    },
+    "construction39-m13": {
+      "url": "https://www.related.com/press-releases/2025-07-31/cpp-investments-commits-225-million-construction-financing-ontario-data",
+      "publisher": "Related",
+      "title": "Related / Related Digital Cambridge Ontario",
+      "kind": "Construction review",
+      "published": "2025-07-31"
+    },
+    "construction39-u19": {
+      "url": "https://openai.com/index/stargate-michigan-data-center/",
+      "publisher": "OpenAI",
+      "title": "OpenAI / Stargate Saline Michigan",
+      "kind": "Construction review"
+    },
+    "construction39-u9": {
+      "url": "https://www.tdlr.texas.gov/TABS/Projects/TABS2026024091",
+      "publisher": "Texas Department of Licensing and Regulation",
+      "title": "Texas Department of Licensing and Regulation / Vantage Frontier Shackelford",
+      "kind": "Construction review",
+      "published": "2026-06-29"
+    },
+    "construction39-m25": {
+      "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026024110",
+      "publisher": "Texas Department of Licensing and Regulation",
+      "title": "Texas Department of Licensing and Regulation / Vantage Frontier Shackelford",
+      "kind": "Construction review",
+      "published": "2026-06-29"
+    },
+    "construction39-w13": {
+      "url": "https://vantage-dc.com/fr/data-center-locations/north-america/montreal-iii-canada/",
+      "publisher": "Vantage Data Centers",
+      "title": "Vantage Data Centers / Vantage QC6 Montreal",
+      "kind": "Construction review"
+    },
+    "construction39-k10.3": {
+      "url": "https://arizonaai.com/companies/aligned",
+      "publisher": "Arizona AI",
+      "title": "Arizona AI / Aligned PHX-05 Phoenix",
+      "kind": "Construction review"
+    },
+    "construction39-k9": {
+      "url": "https://www.databank.com/data-centers/northern-virginia/culpeper-campus/iad5/",
+      "publisher": "DataBank",
+      "title": "DataBank / DataBank IAD5 Culpeper",
+      "kind": "Construction review"
+    },
+    "construction39-u13": {
+      "url": "https://miragemetrics.com/data-center-map/bell-ai-fabric-kamloops-mcgill-road",
+      "publisher": "Mirage Metrics",
+      "title": "Mirage Metrics / TRU Hillside Kamloops Bell",
+      "kind": "Construction review"
+    },
+    "construction39-k5": {
+      "url": "https://digital.enr.com/articles/project-delivery?article_id=5086137&i=858397",
+      "publisher": "Engineering News-Record",
+      "title": "Engineering News-Record / Meta Beaver Dam",
+      "kind": "Construction review",
+      "published": "2025-12-15"
+    },
+    "construction39-h1": {
+      "url": "https://www.datacenterdynamics.com/en/news/meta-to-develop-data-center-campus-outside-toledo-ohio/",
+      "publisher": "Data Center Dynamics",
+      "title": "Data Center Dynamics / Meta Bowling Green",
+      "kind": "Construction review"
+    },
+    "construction39-h0": {
+      "url": "https://www.enr.com/mountainstates-southwest/toplists/2024-top-starts-preview",
+      "publisher": "Engineering News-Record",
+      "title": "Engineering News-Record / Meta Cheyenne",
+      "kind": "Construction review"
+    },
+    "construction39-k2": {
+      "url": "https://www.hochtief.com/news-media/press-releases/press-release/hochtief-subsidiary-to-build-hyperscale-data-center-for-meta-in-the-us",
+      "publisher": "HOCHTIEF",
+      "title": "HOCHTIEF / Meta Jeffersonville",
+      "kind": "Construction review"
+    },
+    "construction39-k6.2": {
+      "url": "https://pressroom.grupoacs.com/en/news/turner-selected-as-one-of-the-contractors-for-meta-data-center-campus-in-indiana",
+      "publisher": "ACS",
+      "title": "ACS / Meta Lebanon Indiana",
+      "kind": "Construction review"
+    },
+    "construction39-k3.12": {
+      "url": "https://www.enr.com/articles/58614-hensel-phelps-to-build-metas-800m-montgomery-data-center",
+      "publisher": "Engineering News-Record",
+      "title": "Engineering News-Record / Meta Montgomery Alabama",
+      "kind": "Construction review"
+    },
+    "construction39-k4": {
+      "url": "https://www.datacenterdynamics.com/en/news/meta-to-open-800m-data-center-in-rosemount-minnesota/",
+      "publisher": "Data Center Dynamics",
+      "title": "Data Center Dynamics / Meta Rosemount",
+      "kind": "Construction review"
+    },
+    "construction39-h2.1": {
+      "url": "https://businessjournaldaily.com/softbank-affiliate-takes-title-to-lordstown-plant/",
+      "publisher": "The Business Journal",
+      "title": "The Business Journal / Stargate Lordstown Softbank",
+      "kind": "Construction review"
+    },
+    "construction39-h4": {
+      "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026024068",
+      "publisher": "Texas Department of Licensing and Regulation",
+      "title": "Texas Department of Licensing and Regulation / Vantage Frontier Shackelford",
+      "kind": "Construction review",
+      "published": "2026-06-29"
+    },
+    "construction39-h4.1": {
+      "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026024088",
+      "publisher": "Texas Department of Licensing and Regulation",
+      "title": "Texas Department of Licensing and Regulation / Vantage Frontier Shackelford",
+      "kind": "Construction review",
+      "published": "2026-06-29"
     }
   },
   "projects": {
@@ -491,6 +655,542 @@
           ],
           "id": "US-LAMBDA-CHI-construction39-s24",
           "event": "Construction review"
+        }
+      ]
+    },
+    "US-AWS-MADISON": {
+      "entries": [
+        {
+          "source": "construction39-w0.4",
+          "summary": "Amazon Data Services names Yates-Turner AWS as prime contractor in the Madison County stormwater filing. Scope limited to the filed works.",
+          "roles": {
+            "Prime contractor": "Yates-Turner AWS, A Joint Venture"
+          },
+          "verification": "Confirmed",
+          "id": "US-AWS-MADISON-construction39-w0.4"
+        }
+      ]
+    },
+    "SHERWOOD": {
+      "entries": [
+        {
+          "source": "sk",
+          "summary": "All four first-phase buildings were taking shape with over 500 people on site. The potential $50 billion investment includes generation and depends on full build-out.",
+          "roles": {},
+          "verification": "Confirmed",
+          "id": "SHERWOOD-construction39-u15",
+          "event": "Construction review"
+        }
+      ]
+    },
+    "BLINDMAN": {
+      "entries": [
+        {
+          "source": "construction39-u12",
+          "summary": "The provincial register lists a 2026 construction schedule and leaves estimated cost undisclosed. No commissioning date is given.",
+          "roles": {},
+          "verification": "Confirmed",
+          "estimate": [
+            "2026",
+            "year"
+          ],
+          "id": "BLINDMAN-construction39-u12"
+        }
+      ]
+    },
+    "US-IREN-SWEETWATER": {
+      "entries": [
+        {
+          "source": "construction39-t23",
+          "summary": "Sweetwater 1 accounts for 1,400 MW and Sweetwater 2 for 600 MW of the 2 GW total. The 2027 milestone concerns substation energization, not customer availability.",
+          "roles": {},
+          "verification": "Confirmed",
+          "id": "US-IREN-SWEETWATER-construction39-t23"
+        }
+      ]
+    },
+    "US-META-SC-AIKEN": {
+      "entries": [
+        {
+          "source": "construction39-m0.1",
+          "summary": "Aiken's initial spring 2027 operating target accompanied an $800 million announcement. DPR Construction leads the project.",
+          "roles": {
+            "Construction lead": "DPR Construction"
+          },
+          "verification": "Corroborated",
+          "estimate": [
+            "2027-H1",
+            "half-year"
+          ],
+          "investment": [
+            800000000,
+            "Announced campus investment"
+          ],
+          "id": "US-META-SC-AIKEN-construction39-m0.1",
+          "currency": "USD"
+        }
+      ]
+    },
+    "US-META-TX-EL-PASO": {
+      "entries": [
+        {
+          "source": "construction39-m4",
+          "summary": "Meta expects the first capacity in 2028. The venture with BlackRock covers buildings and long-lived infrastructure. Its estimated costs overlap Meta's investment announcement.",
+          "roles": {
+            "Investment partner": "BlackRock"
+          },
+          "verification": "Confirmed",
+          "power": [
+            1000,
+            "Compute capacity",
+            "Planned campus"
+          ],
+          "estimate": [
+            "2028",
+            "year"
+          ],
+          "investment": [
+            14000000000,
+            "Venture development estimate"
+          ],
+          "id": "US-META-TX-EL-PASO-construction39-m4",
+          "currency": "USD"
+        }
+      ]
+    },
+    "US-META-LA-RICHLAND-PARISH": {
+      "entries": [
+        {
+          "source": "construction39-m8",
+          "summary": "The expanded Hyperion plan targets 5 GW and $50 billion across the campus. The local infrastructure program has a separate budget.",
+          "roles": {},
+          "verification": "Corroborated",
+          "power": [
+            5000,
+            "Unspecified",
+            "Campus plan"
+          ],
+          "investment": [
+            50000000000,
+            "Expanded campus plan"
+          ],
+          "id": "US-META-LA-RICHLAND-PARISH-construction39-m8",
+          "currency": "USD"
+        }
+      ]
+    },
+    "META-STU": {
+      "entries": [
+        {
+          "source": "amp-meta-stu",
+          "summary": "Alberta targets construction through 2029 for the data centre. The power plant has its own delivery schedule.",
+          "roles": {},
+          "verification": "Confirmed",
+          "estimate": [
+            "2029",
+            "year"
+          ],
+          "id": "META-STU-construction39-s35",
+          "event": "Construction review"
+        },
+        {
+          "source": "construction39-z10",
+          "summary": "The agreement covers 250 MW for Sturgeon County with service expected in the second half of 2028. This supply is part of the campus plan.",
+          "roles": {
+            "Power supplier": "Capital Power"
+          },
+          "verification": "Confirmed",
+          "id": "META-STU-construction39-z10"
+        }
+      ]
+    },
+    "US-META-OK-TULSA": {
+      "entries": [
+        {
+          "source": "construction39-m11.1",
+          "summary": "The reported construction target is 2028. Grid additions have a wider footprint than the Tulsa facility.",
+          "roles": {},
+          "verification": "Corroborated",
+          "estimate": [
+            "2028",
+            "year"
+          ],
+          "id": "US-META-OK-TULSA-construction39-m11.1"
+        }
+      ]
+    },
+    "QS-Q01": {
+      "entries": [
+        {
+          "source": "q01-b",
+          "summary": "Building B adds 60 MW of IT capacity. Its CAD 700 million budget covers the second building only.",
+          "roles": {},
+          "verification": "Confirmed",
+          "investment": [
+            700000000,
+            "Building B construction"
+          ],
+          "id": "QS-Q01-construction39-s37",
+          "event": "Construction review",
+          "currency": "CAD"
+        }
+      ]
+    },
+    "CA-RELATED-CAMBRIDGE": {
+      "entries": [
+        {
+          "source": "construction39-m13",
+          "summary": "CPP Investments holds a 50% interest in the construction loan. Deutsche Bank Private Credit & Infrastructure funded the balance. The CAD 225 million commitment covers only CPP's share.",
+          "roles": {
+            "Co-lender": "Deutsche Bank Private Credit & Infrastructure"
+          },
+          "verification": "Confirmed",
+          "id": "CA-RELATED-CAMBRIDGE-construction39-m13"
+        }
+      ]
+    },
+    "US-STARGATE-SALINE": {
+      "entries": [
+        {
+          "source": "construction39-u19",
+          "summary": "OpenAI describes a 1 GW campus in Saline. The projected tax revenue over the lease term is separate from construction spending.",
+          "roles": {},
+          "verification": "Confirmed",
+          "power": [
+            1000,
+            "Unspecified",
+            "Campus plan"
+          ],
+          "id": "US-STARGATE-SALINE-construction39-u19"
+        }
+      ]
+    },
+    "US-VANTAGE-TX-SHACKELFORD-COUNTY": {
+      "entries": [
+        {
+          "source": "construction39-u9",
+          "summary": "TABS2026024091 gives the cost and completion target for Frontier building 4 only. Kiewit is listed for design.",
+          "roles": {
+            "Design firm": "Kiewit"
+          },
+          "verification": "Confirmed",
+          "estimate": [
+            "2027-05",
+            "month"
+          ],
+          "investment": [
+            1315000000,
+            "Building 4 estimate"
+          ],
+          "id": "US-VANTAGE-TX-SHACKELFORD-COUNTY-construction39-u9",
+          "currency": "USD"
+        },
+        {
+          "source": "construction39-m25",
+          "summary": "TABS2026024110 gives the cost and completion target for Frontier building 8 only. Kiewit is listed for design.",
+          "roles": {
+            "Design firm": "Kiewit"
+          },
+          "verification": "Confirmed",
+          "estimate": [
+            "2028-04",
+            "month"
+          ],
+          "investment": [
+            965000000,
+            "Building 8 estimate"
+          ],
+          "id": "US-VANTAGE-TX-SHACKELFORD-COUNTY-construction39-m25",
+          "currency": "USD"
+        },
+        {
+          "source": "construction39-h4",
+          "summary": "TABS2026024068 gives the cost and completion target for Frontier building 1 only. Kiewit is listed for design.",
+          "roles": {
+            "Design firm": "Kiewit"
+          },
+          "verification": "Confirmed",
+          "estimate": [
+            "2027-08",
+            "month"
+          ],
+          "investment": [
+            950000000,
+            "Building 1 estimate"
+          ],
+          "id": "US-VANTAGE-TX-SHACKELFORD-COUNTY-construction39-h4",
+          "currency": "USD"
+        },
+        {
+          "source": "construction39-h4.1",
+          "summary": "TABS2026024088 gives the cost and completion target for Frontier building 3 only. Kiewit is listed for design.",
+          "roles": {
+            "Design firm": "Kiewit"
+          },
+          "verification": "Confirmed",
+          "estimate": [
+            "2027-04",
+            "month"
+          ],
+          "investment": [
+            990000000,
+            "Building 3 estimate"
+          ],
+          "id": "US-VANTAGE-TX-SHACKELFORD-COUNTY-construction39-h4.1",
+          "currency": "USD"
+        }
+      ]
+    },
+    "VAN-QC6": {
+      "entries": [
+        {
+          "source": "construction39-w13",
+          "summary": "The QC6 campus specification lists 30 MW for one data centre. The dedicated 45 MW substation is distinct from facility capacity.",
+          "roles": {},
+          "verification": "Confirmed",
+          "power": [
+            30,
+            "Facility power",
+            "Planned"
+          ],
+          "id": "VAN-QC6-construction39-w13"
+        }
+      ]
+    },
+    "US-VANTAGE-OH-NEW-ALBANY": {
+      "entries": [
+        {
+          "source": "r36-US-VANTAGE-OH-NEW-ALBANY",
+          "summary": "The original OH1 release targeted late 2025 for the first building. The investment floor and 192 MW refer to the full campus. Opening remains unverified.",
+          "roles": {
+            "General contractor": "Turner Construction Company"
+          },
+          "verification": "Confirmed",
+          "power": [
+            192,
+            "Planned power",
+            "Campus plan"
+          ],
+          "estimate": [
+            "2025-H2",
+            "half-year"
+          ],
+          "investment": [
+            2000000000,
+            "Campus lower bound (strict)"
+          ],
+          "id": "US-VANTAGE-OH-NEW-ALBANY-construction39-u10",
+          "event": "Construction review",
+          "currency": "USD"
+        }
+      ]
+    },
+    "US-XAI-GUN": {
+      "entries": [
+        {
+          "source": "ai-e3",
+          "summary": "Gun Range's November service target remains unverified. No individual capacity is assigned from cluster totals.",
+          "roles": {},
+          "verification": "Corroborated",
+          "estimate": [
+            "2026-11",
+            "month"
+          ],
+          "id": "US-XAI-GUN-construction39-w12",
+          "event": "Construction review"
+        }
+      ]
+    },
+    "US-XAI-SPAM": {
+      "entries": [
+        {
+          "source": "ai-e3",
+          "summary": "Spam's December service target remains unverified. No individual capacity is assigned from cluster totals.",
+          "roles": {},
+          "verification": "Corroborated",
+          "estimate": [
+            "2026-12",
+            "month"
+          ],
+          "id": "US-XAI-SPAM-construction39-w12",
+          "event": "Construction review"
+        }
+      ]
+    },
+    "US-ALN-PHX-05": {
+      "entries": [
+        {
+          "source": "construction39-k10.3",
+          "summary": "Permit review reports temporary occupancy for parts of PHX-05 in April 2026 and shell closeout in August. Neither establishes full service or a building-specific MW figure.",
+          "roles": {},
+          "verification": "Corroborated",
+          "id": "US-ALN-PHX-05-construction39-k10.3"
+        }
+      ]
+    },
+    "US-DBK-IAD5": {
+      "entries": [
+        {
+          "source": "construction39-k9",
+          "summary": "IAD5 is the first planned Culpeper building. Its published 72 MW critical load applies to this building. DataBank gives no handover date on this specification.",
+          "roles": {},
+          "verification": "Confirmed",
+          "id": "US-DBK-IAD5-construction39-k9"
+        }
+      ]
+    },
+    "BELL-TRU": {
+      "entries": [
+        {
+          "source": "construction39-u13",
+          "summary": "A secondary review reports the first Hillside structure complete with fit-out underway and phase two in construction. TrueNorth is described as a self-builder.",
+          "roles": {
+            "Design-builder": "TrueNorth Sustainable Infrastructure Inc."
+          },
+          "verification": "Corroborated",
+          "id": "BELL-TRU-construction39-u13"
+        }
+      ]
+    },
+    "US-META-WI-BEAVER-DAM": {
+      "entries": [
+        {
+          "source": "construction39-k5",
+          "summary": "Mortenson's Beaver Dam campus was expected to start operations in 2027.",
+          "roles": {},
+          "verification": "Corroborated",
+          "estimate": [
+            "2027",
+            "year"
+          ],
+          "id": "US-META-WI-BEAVER-DAM-construction39-k5"
+        }
+      ]
+    },
+    "US-META-OH-BOWLING-GREEN": {
+      "entries": [
+        {
+          "source": "construction39-h1",
+          "summary": "The announced Bowling Green plan covers a 715,000 sq ft data centre at a reported $800 million.",
+          "roles": {},
+          "verification": "Corroborated",
+          "investment": [
+            800000000,
+            "Announced development estimate"
+          ],
+          "id": "US-META-OH-BOWLING-GREEN-construction39-h1",
+          "currency": "USD"
+        }
+      ]
+    },
+    "US-META-WY-CHEYENNE": {
+      "entries": [
+        {
+          "source": "construction39-h0",
+          "summary": "ENR lists Project Cosmo in Cheyenne at $800 million with Fortis Construction as general contractor and a 2027 completion target.",
+          "roles": {
+            "General contractor": "Fortis Construction"
+          },
+          "verification": "Corroborated",
+          "estimate": [
+            "2027",
+            "year"
+          ],
+          "investment": [
+            800000000,
+            "Reported construction value"
+          ],
+          "id": "US-META-WY-CHEYENNE-construction39-h0",
+          "currency": "USD"
+        }
+      ]
+    },
+    "US-META-IN-JEFFERSONVILLE": {
+      "entries": [
+        {
+          "source": "construction39-k2",
+          "summary": "Turner's parent confirms the $800 million Jeffersonville project for Meta.",
+          "roles": {
+            "General contractor": "Turner Construction Company"
+          },
+          "verification": "Confirmed",
+          "investment": [
+            800000000,
+            "Announced project value"
+          ],
+          "id": "US-META-IN-JEFFERSONVILLE-construction39-k2",
+          "currency": "USD"
+        }
+      ]
+    },
+    "US-META-IN-LEBANON": {
+      "entries": [
+        {
+          "source": "construction39-k6.2",
+          "summary": "Turner confirms its appointment as one of multiple construction contractors on the Lebanon campus.",
+          "roles": {
+            "Construction contractor": "Turner Construction Company"
+          },
+          "verification": "Confirmed",
+          "id": "US-META-IN-LEBANON-construction39-k6.2"
+        }
+      ]
+    },
+    "US-META-AL-MONTGOMERY": {
+      "entries": [
+        {
+          "source": "construction39-k3.12",
+          "summary": "ENR identifies Hensel Phelps as builder of Meta's $800 million Montgomery facility.",
+          "roles": {
+            "Construction contractor": "Hensel Phelps"
+          },
+          "verification": "Corroborated",
+          "investment": [
+            800000000,
+            "Announced project value"
+          ],
+          "id": "US-META-AL-MONTGOMERY-construction39-k3.12",
+          "currency": "USD"
+        }
+      ]
+    },
+    "US-META-MN-ROSEMOUNT": {
+      "entries": [
+        {
+          "source": "construction39-k4",
+          "summary": "The original Rosemount plan named Mortenson as lead contractor and targeted 2026 for opening. This forecast requires an operating update.",
+          "roles": {
+            "Construction lead": "Mortenson Construction"
+          },
+          "verification": "Corroborated",
+          "estimate": [
+            "2026",
+            "year"
+          ],
+          "investment": [
+            800000000,
+            "Announced project value"
+          ],
+          "id": "US-META-MN-ROSEMOUNT-construction39-k4",
+          "currency": "USD"
+        }
+      ]
+    },
+    "US-LORDSTOWN": {
+      "entries": [
+        {
+          "source": "construction39-h2.1",
+          "summary": "County records show an $88 million transfer to Crescent Dune LLC for the former GM complex and land. The data centre uses only part of the property. Its construction budget remains unknown.",
+          "roles": {
+            "Property owner": "Crescent Dune LLC"
+          },
+          "verification": "Corroborated",
+          "investment": [
+            88000000,
+            "Shared property acquisition"
+          ],
+          "id": "US-LORDSTOWN-construction39-h2.1",
+          "currency": "USD"
         }
       ]
     }

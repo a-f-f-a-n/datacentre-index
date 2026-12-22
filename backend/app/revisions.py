@@ -25,7 +25,7 @@ def shift(first: str, last: str):
 def revisions(db, code, cutoff):
     def records(name):
         table = metadata.tables[name]
-        query = sa.select(table, sources.c.url, sources.c.published.label("known_by")).select_from(
+        query = sa.select(table, claims.c.summary, sources.c.url, sources.c.published.label("known_by")).select_from(
             table.join(claims).join(links).join(sources)
         ).where(claims.c.project == code, cutoff).order_by(sources.c.published, table.c.id)
         result = {}
@@ -36,6 +36,10 @@ def revisions(db, code, cutoff):
     estimates = records("completion_estimates")
     changes = []
     for row in estimates:
+        # Texas registrations cover individual work packages, sometimes in parallel.
+        row["package"] = row["url"].startswith("https://www.tdlr.texas.gov/TABS/")
+        if row["package"]:
+            continue
         if not changes or changes[-1] != row["estimate"]:
             changes.append(row["estimate"])
     return {"estimates": estimates, "investments": records("investments"),

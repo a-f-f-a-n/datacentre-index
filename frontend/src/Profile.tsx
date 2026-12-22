@@ -43,14 +43,14 @@ export function Profile({p}:{p:Detail}){
  const m=e.estimate.match(/^(\d{4})(?:-(H|Q)?(\d{1,2}))?/)
  if(!m)return null
  const n=m[2]==='H'?2:m[2]==='Q'?4:m[3]?12:1
- return <a className="track" key={e.known_by+e.estimate+e.url} href={e.url} target="_blank" rel="noreferrer">Estimated opening · {e.estimate}<i className="forecast" style={{left:pos(+m[1]+(Number(m[3]||1)-1)/n),width:100/n/(end-start)+'%'}}/></a>
+ return <a className="track" key={e.known_by+e.estimate+e.url} href={e.url} target="_blank" rel="noreferrer">{e.package?'Work package':'Forecast'} · {e.estimate}<i className="forecast" style={{left:pos(+m[1]+(Number(m[3]||1)-1)/n),width:100/n/(end-start)+'%'}}/></a>
  })}
  <small>Dots show evidence dates. Amber ranges show forecasts. Construction duration is unknown without documented start and finish dates.</small></>}
  {['Overview','Timeline','Construction'].includes(tab)&&<>
  <h2>Completion estimates</h2>
- {p.estimates.length?p.estimates.map(e=><a href={e.url} key={e.known_by+e.estimate+e.url} target="_blank" rel="noreferrer">{e.known_by} → {e.estimate}</a>):<small>Unknown</small>}
- {p.estimates.length>0&&<small>Original {p.estimates[0].estimate} · Latest {p.estimates.at(-1)?.estimate} · Actual {finishes[0]?.event_date||'unknown'}</small>}
- {p.shift&&<p>{p.revision_count} revisions · Net shift {p.shift.value} {p.shift.unit}</p>}</>}
+ {p.estimates.length?p.estimates.map(e=><a href={e.url} key={e.known_by+e.estimate+e.url} target="_blank" rel="noreferrer">{e.known_by} → {e.estimate}<small>{e.summary}</small></a>):<small>Unknown</small>}
+ {p.estimates.length>0&&<small>Actual {finishes[0]?.event_date||'unknown'}</small>}
+ {p.shift&&<p>{p.revision_count} project revisions · Net shift {p.shift.value} {p.shift.unit}</p>}</>}
  {['Overview','Investment'].includes(tab)&&<>
  <h2>Investment history</h2>
  {p.investments.length?p.investments.map(e=><a key={e.known_by+e.currency+e.amount+e.scope+e.url} href={e.url} target="_blank" rel="noreferrer">{e.known_by} · {e.scope.includes("lower bound")?"More than ":""}{e.currency} {Number(e.amount).toLocaleString()} · {e.scope}</a>):<small>Unknown</small>}</>}

@@ -46,7 +46,7 @@ export type Evidence = {
 export type Detail = Project & {
   related: Pick<Project,"id"|"name">[];
   history: Evidence[];
-  estimates: { estimate: string; url: string; known_by: string }[];
+  estimates: { summary: string; package: boolean; estimate: string; url: string; known_by: string }[];
   investments: {
     scope: string;
     amount: string;
