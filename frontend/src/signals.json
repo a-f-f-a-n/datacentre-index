@@ -19,7 +19,8 @@
     "issuer": "Texas TDLR",
     "detail": "The Kent County filing estimates $2.4 billion for building one, with work scheduled from January 2027 to June 2029.",
     "next": "Verify the developer and construction start.",
-    "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2027002494"
+    "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2027002494",
+    "target": "2029-06-07"
   },
   {
     "date": "2026-08-31",
@@ -30,7 +31,8 @@
     "issuer": "Texas TDLR",
     "detail": "The filing estimates $200 million in new construction from January 2027 through December 2028.",
     "next": "Check the building permit and operator delivery schedule.",
-    "url": "https://www.tdlr.texas.gov/TABS/Projects/TABS2026029194"
+    "url": "https://www.tdlr.texas.gov/TABS/Projects/TABS2026029194",
+    "target": "2028-12-31"
   },
   {
     "date": "2026-08-28",
@@ -50,10 +52,11 @@
     "country": "US",
     "kind": "Registration",
     "issuer": "Texas TDLR",
-    "detail": "Registered estimate of $950,000,000 with a 2027-08 target. Building 1 estimate.",
+    "detail": "Registered estimate of $950,000,000 · Building 1 estimate.",
     "next": "Check for inspection results and operator confirmation.",
     "project": "US-VANTAGE-TX-SHACKELFORD-COUNTY",
-    "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026024068"
+    "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026024068",
+    "target": "2027-08-11"
   },
   {
     "date": "2026-06-29",
@@ -62,10 +65,11 @@
     "country": "US",
     "kind": "Registration",
     "issuer": "Texas TDLR",
-    "detail": "Registered estimate of $990,000,000 with a 2027-04 target. Building 3 estimate.",
+    "detail": "Registered estimate of $990,000,000 · Building 3 estimate.",
     "next": "Check for inspection results and operator confirmation.",
     "project": "US-VANTAGE-TX-SHACKELFORD-COUNTY",
-    "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026024088"
+    "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026024088",
+    "target": "2027-04-19"
   },
   {
     "date": "2026-06-29",
@@ -74,10 +78,11 @@
     "country": "US",
     "kind": "Registration",
     "issuer": "Texas TDLR",
-    "detail": "Registered estimate of $1,315,000,000 with a 2027-05 target. Building 4 estimate.",
+    "detail": "Registered estimate of $1,315,000,000 · Building 4 estimate.",
     "next": "Check for inspection results and operator confirmation.",
     "project": "US-VANTAGE-TX-SHACKELFORD-COUNTY",
-    "url": "https://www.tdlr.texas.gov/TABS/Projects/TABS2026024091"
+    "url": "https://www.tdlr.texas.gov/TABS/Projects/TABS2026024091",
+    "target": "2027-05-18"
   },
   {
     "date": "2026-06-29",
@@ -86,10 +91,11 @@
     "country": "US",
     "kind": "Registration",
     "issuer": "Texas TDLR",
-    "detail": "Registered estimate of $965,000,000 with a 2028-04 target. Building 8 estimate.",
+    "detail": "Registered estimate of $965,000,000 · Building 8 estimate.",
     "next": "Check for inspection results and operator confirmation.",
     "project": "US-VANTAGE-TX-SHACKELFORD-COUNTY",
-    "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026024110"
+    "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026024110",
+    "target": "2028-04-18"
   },
   {
     "date": "2026-03-30",
@@ -98,10 +104,11 @@
     "country": "US",
     "kind": "Registration",
     "issuer": "Texas TDLR",
-    "detail": "Registered estimate of $315,000,000 with a 2027-03 target. DFW11 fit-out estimate.",
+    "detail": "Registered estimate of $315,000,000 · DFW11 fit-out estimate.",
     "next": "Check for inspection results and operator confirmation.",
     "project": "US-DATABANK-RED-OAK-CAMPUS",
-    "url": "https://www.tdlr.texas.gov/TABS/Projects/TABS2026016282"
+    "url": "https://www.tdlr.texas.gov/TABS/Projects/TABS2026016282",
+    "target": "2027-03-01"
   },
   {
     "date": "2026-03-18",
@@ -110,10 +117,11 @@
     "country": "US",
     "kind": "Registration",
     "issuer": "Texas TDLR",
-    "detail": "Registered estimate of $301,000,000 with a 2027-01 target. DFW10 fit-out estimate.",
+    "detail": "Registered estimate of $301,000,000 · DFW10 fit-out estimate.",
     "next": "Check for inspection results and operator confirmation.",
     "project": "US-DATABANK-RED-OAK-CAMPUS",
-    "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026015329"
+    "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026015329",
+    "target": "2027-01-31"
   },
   {
     "date": "2025-07-30",
@@ -122,10 +130,11 @@
     "country": "US",
     "kind": "Registration",
     "issuer": "Texas TDLR",
-    "detail": "Registered estimate of $120,000,000 with a 2026-12 target. Tenant fit-out estimate.",
+    "detail": "Registered estimate of $120,000,000 · Tenant fit-out estimate.",
     "next": "Check for inspection results and operator confirmation.",
     "project": "US-ALN-DFW-04",
-    "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2025024707"
+    "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2025024707",
+    "target": "2026-12-31"
   },
   {
     "date": "2024-06-13",
@@ -134,10 +143,11 @@
     "country": "US",
     "kind": "Registration",
     "issuer": "Texas TDLR",
-    "detail": "Registered estimate of $256,000,000 with a 2027-02 target. DFW9 building estimate.",
+    "detail": "Registered estimate of $256,000,000 · DFW9 building estimate.",
     "next": "Check for inspection results and operator confirmation.",
     "project": "US-DATABANK-RED-OAK-CAMPUS",
-    "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2024020821"
+    "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2024020821",
+    "target": "2027-02-15"
   },
   {
     "date": "2024-05-15",
@@ -146,9 +156,10 @@
     "country": "US",
     "kind": "Registration",
     "issuer": "Texas TDLR",
-    "detail": "Registered estimate of $120,517,941 with a 2026-01 target. Registered building estimate.",
-    "next": "Check for inspection results and operator confirmation.",
+    "detail": "The $120,517,941 estimate covers the two-storey data centre and generator yard. The registry lists the review as complete.",
+    "next": "Look for an occupancy certificate or an opening announcement from Aligned.",
     "project": "US-ALN-DFW-03",
-    "url": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2024018570"
+    "url": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2024018570",
+    "target": "2026-01-27"
   }
 ]

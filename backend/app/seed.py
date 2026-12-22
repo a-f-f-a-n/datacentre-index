@@ -146,6 +146,8 @@ def seed(db):
     from app.facility_review import extend as add_facility_review
     add_facility_review(add)
     from app.canada import add_records
+    kamloops = Path(__file__).with_name("kamloops.json")
+    add_records(add, json.loads(kamloops.read_text(encoding="utf8")), "CAD", date(2026, 12, 22))
     construction = Path(__file__).with_name("construction39.json")
     add_records(add, json.loads(construction.read_text(encoding="utf8")), "USD", date(2026, 12, 22))
     # GeoNames representative city points via cities.json 1.1.67, CC BY 4.0.

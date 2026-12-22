@@ -176,6 +176,7 @@ function App() {
   useEffect(()=>{
     if(code){
       if(!opener.current && document.activeElement instanceof HTMLElement)opener.current=document.activeElement;
+      profile.current?.scrollTo(0,0);
       profile.current?.focus({preventScroll:true});
     }else if(opener.current){
       const target=opener.current.isConnected?opener.current:document.querySelector<HTMLElement>("header input");
@@ -726,7 +727,7 @@ function App() {
                 <h2>
                   Last reported <span>{detail.last_reported_status}</span>
                 </h2>
-                <Profile key={detail.id} p={detail} />
+                <Profile date={date} key={detail.id} p={detail} />
               </>
             ) : (
               "No evidence loaded for this date."

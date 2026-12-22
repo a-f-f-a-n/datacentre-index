@@ -1,10 +1,11 @@
 import {useState} from 'react'
+import {targetPassed,formatDate} from './targets'
 import type {Detail} from './data'
-export function Profile({p}:{p:Detail}){
+export function Profile({p,date}:{p:Detail,date:string}){
  const [tab,set]=useState('Overview'),[kind,filter]=useState('')
  const affiliations = new Map<string, Set<string>>()
  for(const event of p.history) for(const {role,name} of event.companies){
-   if(!/^(owner|co-owner|land owner|operator|tenant|anchor tenant|customer|capacity customer|cloud provider|developer)$/i.test(role)) continue
+   if(!/^(owner|co-owner|land owner|operator|tenant|anchor tenant|customer|capacity customer|technology partner|cloud provider|developer)$/i.test(role)) continue
    if(!affiliations.has(role)) affiliations.set(role,new Set())
    affiliations.get(role)!.add(name)
  }
@@ -48,8 +49,10 @@ export function Profile({p}:{p:Detail}){
  <small>Dots show evidence dates. Amber ranges show forecasts. Construction duration is unknown without documented start and finish dates.</small></>}
  {['Overview','Timeline','Construction'].includes(tab)&&<>
  <h2>Completion estimates</h2>
- {p.estimates.length?p.estimates.map(e=><a href={e.url} key={e.known_by+e.estimate+e.url} target="_blank" rel="noreferrer">{e.known_by} → {e.estimate}<small>{e.summary}</small></a>):<small>Unknown</small>}
- {p.estimates.length>0&&<small>Actual {finishes[0]?.event_date||'unknown'}</small>}
+ {p.estimates.length?p.estimates.map(e=><a className="estimate" href={e.url} key={e.known_by+e.estimate+e.url} target="_blank" rel="noreferrer"><strong>{e.estimate}</strong> · {e.package?"Work package":"Forecast"}
+ {targetPassed(e.estimate,date)&&!finishes.length&&p.last_reported_status!=="Operational"&&<span className="target" data-past="true">Target passed · Verify completion</span>}
+ <small>Reported {formatDate(e.known_by)}</small><p>{e.summary}</p></a>):<small>Unknown</small>}
+ {p.estimates.length>0&&<small>{finishes[0]?.event_date ? 'Construction completed '+finishes[0].event_date : p.last_reported_status==='Operational' ? 'Operating · Exact construction completion date unavailable' : 'Completion date unconfirmed'}</small>}
  {p.shift&&<p>{p.revision_count} project revisions · Net shift {p.shift.value} {p.shift.unit}</p>}</>}
  {['Overview','Investment'].includes(tab)&&<>
  <h2>Investment history</h2>

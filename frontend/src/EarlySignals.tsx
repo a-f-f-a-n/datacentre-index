@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Bookmark, ExternalLink } from "lucide-react";
 import { readStringList, writeStringList } from "./storage";
 import { csvHref } from "./csv";
+import {formatDate,targetPassed} from "./targets";
 import records from "./signals.json";
 import "./signals.css";
 
@@ -24,8 +25,8 @@ export default function EarlySignals({date, q, country, region}: Props) {
     return terms.every(t => text.includes(t));
   });
   const csv = csvHref([
-    ["Record date","Name","Region","Country","Type","Issuer","Evidence","Next check","Source","Development ID"],
-    ...visible.map(s => [s.date,s.name,s.region,s.country,s.kind,s.issuer,s.detail,s.next,s.url,s.project])
+    ["Record date","Name","Region","Country","Type","Issuer","Evidence","Filed target","Target passed","Next check","Source","Development ID"],
+    ...visible.map(s => [s.date,s.name,s.region,s.country,s.kind,s.issuer,s.detail,s.target,s.target ? String(targetPassed(s.target,date)) : "",s.next,s.url,s.project])
   ]);
   function toggle(url: string) {
     const next = saved.includes(url) ? saved.filter(x => x !== url) : [...saved,url];
@@ -51,6 +52,10 @@ export default function EarlySignals({date, q, country, region}: Props) {
       <div>
         <h2>{s.name}</h2>
         <small>{s.region} · {s.country}</small>
+        {s.target && <div className="target" data-past={targetPassed(s.target,date)}>
+          {targetPassed(s.target,date) ? "Target passed" : "Filed target"} · {formatDate(s.target)}
+          {targetPassed(s.target,date) && " · Completion unverified"}
+        </div>}
         <p>{s.detail}</p>
         <p className="signal-next"><strong>Next check</strong> {s.next}</p>
         <div className="signal-links">

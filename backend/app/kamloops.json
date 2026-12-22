@@ -1,0 +1,37 @@
+{
+  "sources": {
+    "groq-license": {
+      "url": "https://groq.com/newsroom/groq-and-nvidia-enter-non-exclusive-inference-technology-licensing-agreement-to-accelerate-ai-inference-at-global-scale",
+      "publisher": "Groq",
+      "title": "Non-exclusive NVIDIA inference licence",
+      "published": "2025-12-24",
+      "kind": "Technology update"
+    },
+    "bce-q126": {
+      "url": "https://www.bce.ca/cs-assets/BCE_Q1_2026_Transcript.pdf-blta4de3e63a78ef8fd",
+      "publisher": "BCE",
+      "title": "Q1 2026 earnings call, slide 5 discussion",
+      "published": "2026-05-07",
+      "kind": "Technology update"
+    }
+  },
+  "projects": {
+    "BELL-KAM": {
+      "entries": [
+        {
+          "source": "groq-license",
+          "summary": "Groq announced a non-exclusive technology licence with NVIDIA and continued independent operations. This announcement did not transfer the Kamloops site.",
+          "roles": {}
+        },
+        {
+          "source": "bce-q126",
+          "status": "Operational",
+          "summary": "Bell opened its first Kamloops facility in June 2025. BCE confirmed in May 2026 that Groq inference technology was serving workloads there. Bell operates the facility. Hillside at TRU is a separate project.",
+          "roles": {
+            "Technology partner": "Groq"
+          }
+        }
+      ]
+    }
+  }
+}
