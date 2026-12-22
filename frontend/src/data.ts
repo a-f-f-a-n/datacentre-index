@@ -6,6 +6,7 @@ export type Edge = {
   known_by: string;
 };
 export type Project = {
+  uses?: string[];
   country: string;
   street?: string;
   status_counts?: Record<string,number>;

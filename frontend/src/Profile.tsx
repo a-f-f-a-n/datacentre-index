@@ -2,6 +2,12 @@ import {useState} from 'react'
 import type {Detail} from './data'
 export function Profile({p}:{p:Detail}){
  const [tab,set]=useState('Overview'),[kind,filter]=useState('')
+ const affiliations = new Map<string, Set<string>>()
+ for(const event of p.history) for(const {role,name} of event.companies){
+   if(!/^(owner|co-owner|land owner|operator|tenant|anchor tenant|customer|capacity customer|cloud provider|developer)$/i.test(role)) continue
+   if(!affiliations.has(role)) affiliations.set(role,new Set())
+   affiliations.get(role)!.add(name)
+ }
  const history=p.history.filter(e=>(!kind||e.kind===kind)&&(tab!=='News'||e.published))
  const statusSource=p.history.filter(e=>e.status===p.last_reported_status && e.status!=="Unknown").at(-1)
  const starts=p.history.filter(e=>e.kind==='Construction commencement'&&e.event_date)
@@ -16,6 +22,8 @@ export function Profile({p}:{p:Detail}){
  <div className="tabs">{['Overview','Timeline','Construction','Companies','Investment','Documents','News','Change history','Related'].map(v=><button key={v} className={tab===v?'active':''} onClick={()=>{set(v);filter('')}}>{v}</button>)}</div>
  {tab==='Overview'&&<>
  <small>{p.country==="US"?"United States":"Canada"} · {new Set(p.history.map(e=>e.url)).size} supporting sources</small>
+ {!!p.uses?.length && <p><strong>Reported or planned use</strong><br/>{p.uses.join(" · ")}</p>}
+ {Array.from(affiliations,([role,names])=><small key={role}>{role} · {[...names].join(", ")}</small>)}
  {p.history.filter(e=>e.mw!=null).map(e=><a href={e.url} key={e.id+e.url} target="_blank" rel="noreferrer">{Number(e.mw)} MW · {e.basis} · {e.scope} ↗</a>)}
  {!p.history.some(e=>e.mw!=null)&&<small>Capacity unknown</small>}
  {statusSource && <small>{statusSource.verification} evidence{statusSource.status==="Likely operational"?" (inferred from facility records, opening unconfirmed)":""}</small>}

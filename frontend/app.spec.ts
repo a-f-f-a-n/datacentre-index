@@ -260,9 +260,9 @@ test("regional drill-down labels every visible site and cluster across markets",
 test("country selection, state scope and US profile", async ({page}) => {
   await page.goto("/?date=2026-12-20");
   const count = page.locator(".directory h2 span");
-  await expect(count).toHaveText("662");
+  await expect(count).toHaveText("673");
   await page.getByRole("group", {name:"Country"}).getByText("United States").click();
-  await expect(count).toHaveText("570");
+  await expect(count).toHaveText("581");
   await expect(page).toHaveURL(/country=US/);
   await expect(page.getByTitle("Fit United States")).toBeVisible();
   const state = page.getByLabel("State or province");
@@ -286,7 +286,7 @@ test("analytics separates US dollars from Canadian dollars", async ({page}) => {
 
 test("analytics and company portfolios include later pages",async({page})=>{
   await page.goto("/?date=2026-12-20&view=Analytics");
-  await expect(page.locator("article")).toContainText("662 distinct");
+  await expect(page.locator("article")).toContainText("673 distinct");
   await page.getByRole("button",{name:"Companies",exact:true}).click();
   await expect(page.locator("article")).toContainText("Flexential · 42 projects");
 });
@@ -445,3 +445,17 @@ test("site evidence distinguishes likely operation from occupancy", async ({page
     await page.getByTitle("Close",{exact:true}).click();
   }
 })
+
+test("facility use filters and distinct property roles", async ({page})=>{
+  await page.goto("/?date=2026-12-21&view=Developments&q=xAI");
+  await page.getByLabel("Facility use").selectOption("AI inference");
+  await expect(page.locator(".directory .row")).toHaveCount(1);
+  await page.reload();
+  await expect(page.getByLabel("Facility use")).toHaveValue("AI inference");
+  await page.locator(".directory .row").filter({hasText:"xAI Spam"}).click();
+  await expect(page.locator(".profile")).toContainText("AI inference");
+  await page.goto("/?date=2026-12-21&view=Developments&q=Saline");
+  await page.locator(".directory .row").filter({hasText:"Stargate Saline"}).click();
+  for(const role of ["Owner · RD Michigan Property Owner I LLC","Tenant · Oracle","Customer · OpenAI"])
+    await expect(page.locator(".profile")).toContainText(role);
+});

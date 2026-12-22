@@ -31,7 +31,7 @@ areas["CA-IREN-CANAL-FLATS"] = dict(
 
 
 # Address-range geocodes are approximate. Preserve the source's street text.
-for filename in ("reviewed_locations.json", "locations37.json"):
+for filename in ("reviewed_locations.json", "locations37.json", "ai_locations.json"):
     areas.update(json.loads((folder / filename).read_text(encoding="utf8")))
 
 

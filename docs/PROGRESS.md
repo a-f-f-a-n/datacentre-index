@@ -174,3 +174,7 @@ Reviewed the 495 unknowns and documented statuses for 50. Another 328 have evide
 ## Phase 37 — Cross-check facility service, permits, construction teams and address points
 
 Reviewed 117 unknown and 328 likely operational records. Added 444 evidence entries and 102 location reviews. Of the prior likely sites, 177 now have operating evidence, 150 remain inferred and one is in development. H5 Nashville remains unresolved. The index now has 339 operational and 184 likely operational sites. Historical service does not establish current availability. The 44 backend tests, 26 browser tests and production build passed. All 662 exported statuses and map positions matched the live site.
+
+## Phase 38 — AI facilities and property roles
+
+Added six xAI properties and five other US developments. The catalogue now has 673 sites. Facility use filters cover 412 projects and show intended workloads separately from status. Profiles distinguish owners, tenants and cloud customers. The production build, 45 backend tests and 27 browser tests passed.

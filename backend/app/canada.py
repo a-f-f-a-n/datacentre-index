@@ -27,7 +27,7 @@ def extend(add):
     add_records(add, expansion, "CAD")
 
 
-def add_records(add, catalogue, currency):
+def add_records(add, catalogue, currency, reviewed=reviewed):
     for key, source in catalogue["sources"].items():
         fields = dict(source)
         published = fields.pop("published", None)
@@ -43,7 +43,7 @@ def add_records(add, catalogue, currency):
         for entry in site["entries"]:
             source = entry["source"]
             key = f"{code}-{source}"
-            add(s.claims, key, project=code, summary=entry["summary"], verification="Confirmed",
+            add(s.claims, key, project=code, summary=entry["summary"], verification=entry.get("verification", "Confirmed"),
                 event_date=date.fromisoformat(entry["date"]) if "date" in entry else None)
             add(s.links, key, claim=key, source=source)
             event_kind = entry["event"] if "event" in entry else catalogue["sources"][source]["kind"]

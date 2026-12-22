@@ -135,7 +135,7 @@ function App() {
     return ()=>{clearTimeout(timer);controller.abort()};
   }, [playing, loading, date, speed, error]);
   const [ranges,setRanges]=useState<Record<string,string>>(()=>Object.fromEntries(
-    ["min_mw","max_mw","min_cost","max_cost","currency","since"].flatMap(k=>params.get(k)?[[k,params.get(k)!]]:[])));
+    ["min_mw","max_mw","min_cost","max_cost","currency","since","use"].flatMap(k=>params.get(k)?[[k,params.get(k)!]]:[])));
   const changeRange=(k:string,v:string)=>setRanges(old=>{
     const next={...old};if(v)next[k]=v;else delete next[k];return next;
   });
@@ -505,6 +505,12 @@ function App() {
                 {(snapshot?.statuses || []).map((s) => (
                   <option key={s}>{s}</option>
                 ))}
+              </select>
+              <select aria-label="Facility use" value={ranges.use || ""}
+                onChange={e=>changeRange("use",e.target.value)}>
+                <option value="">All facility uses</option>
+                {["AI training","AI inference","Hyperscale cloud","Colocation","Enterprise","HPC"].map(use=>
+                  <option key={use} value={use}>{use === "HPC" ? "High-performance computing" : use}</option>)}
               </select>
               {view === "Map" && (
                 <label>

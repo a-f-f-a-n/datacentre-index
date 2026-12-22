@@ -24,7 +24,7 @@ def api(tmp_path_factory):
 
 
 def test_search_and_reseed(api):
-    assert api.get("/projects").json()["total"] == 662
+    assert api.get("/projects").json()["total"] == 673
     result = api.get("/projects?region=Ontario&q=Equinix&limit=2").json()
     assert result["total"] == 6 and len(result["items"]) == 2
     assert api.get("/projects?limit=101").status_code == 422
@@ -153,7 +153,7 @@ def test_reviewed_merge(api, monkeypatch):
     profile=api.get("/projects/mirror").json()
     assert profile["id"]=="TR2"
     assert next(h for h in profile["history"] if h["id"]=="mirror-fact")["companies"][0]["name"]=="Symtech"
-    assert api.get("/projects").json()["total"]==662
+    assert api.get("/projects").json()["total"]==673
 
 
 def test_explorer_scope(api):
@@ -233,12 +233,12 @@ def test_vancouver_sites_and_historical_scope(api):
 
 def test_us_country_scope(api):
     for endpoint in ("/projects", "/explore"):
-        assert api.get(endpoint, params={"country":"US"}).json()["total"] == 570
+        assert api.get(endpoint, params={"country":"US"}).json()["total"] == 581
         assert api.get(endpoint, params={"country":"CA"}).json()["total"] == 92
         assert api.get(endpoint, params={"country":"US","region":"Ontario"}).json()["total"] == 0
-        assert api.get(endpoint, params={"q":"USA"}).json()["total"] == 570
+        assert api.get(endpoint, params={"q":"USA"}).json()["total"] == 581
     both = api.get("/explore?financial=true").json()
-    assert both["total"] == 662
+    assert both["total"] == 673
     assert len(both["markers"]) <= 320
     assert sum(m.get("weight", 1) for m in both["markers"]) == both["total"]
     assert set(both["finance"]) == {"CAD","USD"}
@@ -258,9 +258,9 @@ def test_us_country_scope(api):
 def test_us_colocation_evidence(api):
     us = api.get("/explore?country=US").json()
     second = api.get("/explore?country=US&page=1").json()
-    assert us["total"] == 570 and len(second["items"]) == 100
+    assert us["total"] == 581 and len(second["items"]) == 100
     assert sum(m.get("weight", 1) for m in us["markers"]) == us["total"]
-    assert len(api.get("/explore?country=US&research_page=0").json()) == 570
+    assert len(api.get("/explore?country=US&research_page=0").json()) == 581
     assert api.get("/projects/US-COLOGIX-DSM2").json()["city"] == "Cedar Falls"
     assert api.get("/projects/US-COLOGIX-MIN5").json()["history"][0]["mw"] is None
     assert float(api.get("/projects/US-FLEXENTIAL-SALT-LAKE-CITY-FAIR-PARK").json()["history"][0]["mw"]) == 0.49
@@ -281,7 +281,7 @@ def test_search_fallback_and_combined_filters(api):
     assert explore(min_mw=0.49,max_mw=0.49)["total"]>=1
     assert explore(min_cost=1e9,max_cost=1e9,currency="USD")["total"]>=1
     assert explore(since="2026-12-21",as_of="2026-12-20")["total"]==0
-    assert len(explore(research_page=0))==662
+    assert len(explore(research_page=0))==673
 
 
 def test_grid_transition_and_geographic_index():
@@ -515,3 +515,27 @@ def test_facility_follow_up(api):
     assert project("US-H5-SILICON-VALLEY")["last_reported_status"] == "Likely operational"
     front_street = [project(k) for k in ("TR1", "TOR1", "EST-TOR-1", "CA-DLR-YYZ12")]
     assert len({(p["latitude"], p["longitude"]) for p in front_street}) == 1
+
+
+def test_facility_uses_and_shared_campuses(api):
+    def find(**params):
+        return api.get("/explore", params=params).json()["items"]
+
+    assert len(find(company="xAI")) == 6
+    assert not find(company="xAI", as_of="2024-10-27")
+    assert {p["id"] for p in find(company="xAI", use="AI inference")} == {"US-XAI-SPAM"}
+    assert not find(company="xAI", use="AI inference", as_of="2026-11-01")
+    for use in ("AI training", "AI inference", "HPC", "Enterprise", "Colocation", "Hyperscale cloud"):
+        assert find(use=use)
+        assert all(use in p["uses"] for p in find(use=use))
+    assert [p["id"] for p in find(company="CoreWeave|Applied Digital", q="Ellendale")] == ["US-APLD-ELLENDALE"]
+    saline = api.get("/projects/US-STARGATE-SALINE").json()
+    roles = {(c["role"], c["name"]) for e in saline["history"] for c in e["companies"]}
+    assert {("Tenant", "Oracle"), ("Owner", "RD Michigan Property Owner I LLC"), ("Customer", "OpenAI")} <= roles
+    assert "AI inference" in api.get("/projects/US-ABILENE").json()["uses"]
+    assert not find(company="CoreWeave", q="Kenilworth", as_of="2025-08-03")
+    assert len(find(company="CoreWeave", q="Kenilworth")) == 1
+    assert "Colocation" in api.get("/projects/TR1").json()["uses"]
+    assert "AI training" in api.get("/projects/US-META-LA-RICHLAND-PARISH").json()["uses"]
+    assert len(find(use="AI training", q="Hyperion")) == 1
+    assert not find(use="AI training", q="Hyperion", as_of="2024-01-01")

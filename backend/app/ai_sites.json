@@ -1,0 +1,597 @@
+{
+  "sources": {
+    "ai-a0": {
+      "publisher": "NVIDIA",
+      "title": "Colossus network and training infrastructure",
+      "url": "https://nvidianews.nvidia.com/news/spectrum-x-ethernet-networking-xai-colossus",
+      "kind": "Facility research",
+      "published": "2024-10-28"
+    },
+    "ai-d0": {
+      "publisher": "Phoenix Investors",
+      "title": "Colossus I property sale",
+      "url": "https://www.prnewswire.com/news-releases/affiliate-of-phoenix-investors-sells-memphis-x-ai-data-center-to-subsidiary-of-spacex-for-185-million-302780691.html",
+      "kind": "Facility research",
+      "published": "2026-05-23"
+    },
+    "ai-d1": {
+      "publisher": "Yahoo Finance",
+      "title": "Memphis and Southaven addresses",
+      "url": "https://finance.yahoo.com/news/elon-musks-xai-invest-20b-210636135.html",
+      "kind": "Facility research",
+      "published": "2026-01-08"
+    },
+    "ai-d7": {
+      "publisher": "Data Center Map",
+      "title": "Minihard site profile",
+      "url": "https://www.datacentermap.com/usa/tennessee/memphis/5414-tulane-road/",
+      "kind": "Facility research"
+    },
+    "ai-e2": {
+      "publisher": "Data Center Dynamics",
+      "title": "Colossus 2 grid connection",
+      "url": "https://www.datacenterdynamics.com/en/news/tennessee-valley-authority-connects-spacexsis-12gw-colossus-2-data-center-to-its-grid/",
+      "kind": "Facility research",
+      "published": "2026-12-01"
+    },
+    "ai-a1": {
+      "publisher": "Mississippi Development Authority",
+      "title": "Southaven investment",
+      "url": "https://mississippi.org/news/tech-leader-xai-investing-more-than-20-billion-in-southaven/",
+      "kind": "Facility research",
+      "published": "2026-01-08"
+    },
+    "ai-e0": {
+      "publisher": "Data Center Map",
+      "title": "Gun Range property",
+      "url": "https://www.datacentermap.com/usa/mississippi/southaven/xai-gun-range/",
+      "kind": "Facility research"
+    },
+    "ai-e1": {
+      "publisher": "Data Center Map",
+      "title": "Spam property",
+      "url": "https://www.datacentermap.com/usa/mississippi/southaven/xai-spam/",
+      "kind": "Facility research"
+    },
+    "ai-c11": {
+      "publisher": "Data Center Dynamics",
+      "title": "Two Southaven expansion sites",
+      "url": "https://www.datacenterdynamics.com/en/news/spacexai-launching-two-additional-data-center-campuses-in-mississippi-to-further-expand-colossus-2/",
+      "kind": "Facility research",
+      "published": "2026-11-02"
+    },
+    "ai-a4": {
+      "publisher": "Lambda",
+      "title": "EdgeConneX and Lambda deployments",
+      "url": "https://lambda.ai/blog/lambda-edgeconnex-dc-pr",
+      "kind": "Facility research",
+      "published": "2025-08-21"
+    },
+    "ai-a12": {
+      "publisher": "CoreWeave",
+      "title": "NEST 11 redevelopment",
+      "url": "https://www.coreweave.com/ai-data-center-development/kenilworth-new-jersey",
+      "kind": "Facility research"
+    },
+    "ai-a14": {
+      "publisher": "Oracle",
+      "title": "The Barn construction",
+      "url": "https://www.oracle.com/news/announcement/related-digital-oracle-openai-walbridge-and-governor-whitmer-celebrate-construction-of-stargate-campus-in-saline-township-2026-06-01/",
+      "kind": "Facility research",
+      "published": "2026-06-01"
+    },
+    "ai-d3": {
+      "publisher": "Citizens Research Council of Michigan",
+      "title": "Saline property and lease structure",
+      "url": "https://crcmich.org/PUBLICAT/2020s/2026/rpt426-data_centers_in_Michigan.pdf#page=31",
+      "kind": "Facility research"
+    },
+    "ai-a5": {
+      "publisher": "Applied Digital",
+      "title": "Ellendale leases",
+      "url": "https://ir.applieddigital.com/news-events/press-releases/detail/123/applied-digital-announces-250mw-ai-data-center-lease-with",
+      "kind": "Facility research",
+      "published": "2025-06-02"
+    },
+    "ai-a6": {
+      "publisher": "IREN",
+      "title": "Childress GPU services agreement",
+      "url": "https://iren.com/resources/blog/iren-signs97-billion-agreement-with-microsoft-to-deploy-ai-cloud-infrastructure",
+      "kind": "Facility research",
+      "published": "2025-11-03"
+    },
+    "ai-c10": {
+      "publisher": "IREN",
+      "title": "Prince George cloud infrastructure",
+      "url": "https://iren.com/resources/blog/iren-ai-cloudstrengthens-leadership-with-nvidiablackwell-deployment",
+      "kind": "Facility research",
+      "published": "2025-09-22"
+    },
+    "ai-d4": {
+      "publisher": "Blue Water Healthy Living",
+      "title": "Project Rainier in St. Joseph County",
+      "url": "https://bluewaterhealthyliving.com/news/national-news/indiana/amazon-unveils-new-administration-building-with-work-based-learning/",
+      "kind": "Facility research"
+    },
+    "ai-e3": {
+      "publisher": "Action News 5",
+      "title": "Memphis and Southaven properties",
+      "url": "https://www.actionnews5.com/2026/11/06/spacexai-build-2-more-ai-data-centers-southaven/",
+      "kind": "Facility research",
+      "published": "2026-11-06"
+    },
+    "ai-rainier": {
+      "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-project-rainier-online-amazon-nova-amazon-bedrock-and-more-november-3-2025/",
+      "publisher": "Amazon Web Services",
+      "title": "Project Rainier online",
+      "kind": "Facility research"
+    },
+    "ai-g1": {
+      "url": "https://www.datacenterdynamics.com/en/news/coreweave-acquires-nest-data-center-for-322m-at-life-sciences-campus-in-new-jersey/",
+      "publisher": "Data Center Dynamics",
+      "title": "NEST 11 purchase",
+      "kind": "Facility research",
+      "published": "2025-08-04"
+    },
+    "ai-f3": {
+      "url": "https://www.linkedin.com/posts/highland-associates_coreweave-to-take-280k-sf-space-at-the-nest-activity-7259561710926053376-4X7s",
+      "publisher": "Highland Associates",
+      "title": "Kenilworth design team",
+      "kind": "Facility research"
+    },
+    "ai-f4": {
+      "url": "https://www.walbridge.com/about/news-events/news-item/walbridge-is-building-the-largest-project-in-its-110-year-history-right-here-in-michigan/",
+      "publisher": "Walbridge",
+      "title": "Saline Township construction",
+      "kind": "Facility research",
+      "published": "2026-05-05"
+    },
+    "ai-h0": {
+      "url": "https://www.cycledrag.com/elon-musks-xai-fires-back-at-ihras-darryl-cuttell",
+      "publisher": "CycleDrag",
+      "title": "Reported Memphis project participation",
+      "kind": "Facility research"
+    },
+    "ai-g3": {
+      "url": "https://opengovny.com/place/ChIJ8ymiF65j1YcRMpASYWBpnhQ",
+      "publisher": "OpenGovNY",
+      "title": "Former range location",
+      "kind": "Facility research"
+    },
+    "ai-g4": {
+      "url": "https://www.linkedin.com/feed/update/urn%3Ali%3AugcPost%3A7389381866753224704/",
+      "publisher": "Andy Jassy",
+      "title": "Project Rainier launch in Indiana",
+      "kind": "Facility research"
+    }
+  },
+  "projects": {
+    "US-XAI-C1": {
+      "name": "xAI Colossus 1",
+      "location": "US-GN-TN-MEMPHIS",
+      "entries": [
+        {
+          "source": "ai-a0",
+          "summary": "NVIDIA describes the Memphis supercomputer running model training for xAI.",
+          "roles": {
+            "Operator": "xAI"
+          },
+          "status": "Operational",
+          "event": "Facility research"
+        },
+        {
+          "source": "ai-d0",
+          "summary": "Phoenix Investors reports selling the property to a SpaceX subsidiary. The sale price is excluded from construction spending.",
+          "roles": {
+            "Former owner": "Phoenix Investors",
+            "Buyer parent": "SpaceX"
+          },
+          "event": "Facility research"
+        },
+        {
+          "source": "ai-h0",
+          "summary": "Reporting on project filings identifies Darana Hybrid as a contractor on both Memphis builds. No payment amount or trade scope is inferred.",
+          "roles": {
+            "Construction contractor": "Darana Hybrid"
+          },
+          "event": "Project team",
+          "verification": "Corroborated"
+        }
+      ]
+    },
+    "US-XAI-C2": {
+      "name": "xAI Colossus 2 · Memphis",
+      "location": "US-GN-TN-MEMPHIS",
+      "entries": [
+        {
+          "source": "ai-d1",
+          "summary": "The report places the second Memphis campus on Tulane Road. The pin represents the campus.",
+          "roles": {
+            "Developer": "xAI"
+          },
+          "event": "Facility research"
+        },
+        {
+          "source": "ai-e2",
+          "summary": "The utility connected the operating facility to the grid. Cluster-wide capacity is excluded from the individual buildings.",
+          "roles": {
+            "Operator": "xAI"
+          },
+          "status": "Operational",
+          "event": "Facility research"
+        },
+        {
+          "source": "ai-h0",
+          "summary": "Reporting on project filings identifies Darana Hybrid as a contractor on both Memphis builds. No payment amount or trade scope is inferred.",
+          "roles": {
+            "Construction contractor": "Darana Hybrid"
+          },
+          "event": "Project team",
+          "verification": "Corroborated"
+        }
+      ]
+    },
+    "US-XAI-MINI": {
+      "name": "xAI Minihard",
+      "location": "US-GN-TN-MEMPHIS",
+      "entries": [
+        {
+          "source": "ai-e3",
+          "summary": "Local reporting identifies Minihard as a separate facility next to Colossus 2.",
+          "roles": {
+            "Developer": "xAI"
+          },
+          "event": "Facility research"
+        },
+        {
+          "source": "ai-d7",
+          "summary": "The directory reports October service at the adjacent building. An operator commissioning date remains unverified.",
+          "roles": {},
+          "status": "Likely operational",
+          "event": "Facility research",
+          "verification": "Corroborated"
+        }
+      ]
+    },
+    "US-XAI-MACRO": {
+      "name": "xAI Macrohardrr · Southaven",
+      "location": "US-2869280",
+      "entries": [
+        {
+          "source": "ai-a1",
+          "summary": "Mississippi announced a data centre conversion for xAI training. The stated investment exceeds $20 billion and is not an exact project cost.",
+          "roles": {
+            "Developer": "xAI"
+          },
+          "status": "In development",
+          "event": "Facility research"
+        },
+        {
+          "source": "ai-e3",
+          "summary": "Local reporting distinguishes the Southaven building from the Memphis facilities and the nearby power plant.",
+          "roles": {},
+          "status": "Likely operational",
+          "event": "Facility research",
+          "verification": "Corroborated"
+        }
+      ]
+    },
+    "US-XAI-GUN": {
+      "name": "xAI Gun Range",
+      "location": "US-2869280",
+      "entries": [
+        {
+          "source": "ai-c11",
+          "summary": "The Gun Range conversion targets AI training. The announced service target does not confirm opening.",
+          "roles": {
+            "Developer": "xAI"
+          },
+          "status": "In development",
+          "event": "Facility research"
+        },
+        {
+          "source": "ai-e3",
+          "summary": "Local reporting describes work underway on the Southaven conversion.",
+          "roles": {},
+          "status": "Under construction",
+          "event": "Facility research"
+        },
+        {
+          "source": "ai-g3",
+          "summary": "The former firearms range is the geographic reference for the redevelopment, not a surveyed building footprint.",
+          "roles": {},
+          "event": "Facility research",
+          "verification": "Corroborated"
+        }
+      ]
+    },
+    "US-XAI-SPAM": {
+      "name": "xAI Spam",
+      "location": "US-2869280",
+      "entries": [
+        {
+          "source": "ai-c11",
+          "summary": "The Spam conversion targets AI inference. The announced service target does not confirm opening.",
+          "roles": {
+            "Developer": "xAI"
+          },
+          "status": "In development",
+          "event": "Facility research"
+        },
+        {
+          "source": "ai-e3",
+          "summary": "Local reporting describes work underway on the Southaven conversion.",
+          "roles": {},
+          "status": "Under construction",
+          "event": "Facility research"
+        }
+      ]
+    },
+    "US-LAMBDA-CHI": {
+      "name": "Lambda Chicago AI factory",
+      "location": "US-1714000",
+      "entries": [
+        {
+          "source": "ai-a4",
+          "summary": "EdgeConneX announced a dedicated Chicago build for Lambda. The existing air-cooled deployment is excluded from the new facility capacity.",
+          "roles": {
+            "Developer": "EdgeConneX",
+            "Tenant": "Lambda"
+          },
+          "status": "Under construction",
+          "event": "Facility research",
+          "power": [
+            23,
+            "Unspecified",
+            "Planned"
+          ]
+        }
+      ]
+    },
+    "US-LAMBDA-ATL": {
+      "name": "Lambda Atlanta · ATL02",
+      "location": "US-1304000",
+      "entries": [
+        {
+          "source": "ai-a4",
+          "summary": "EdgeConneX reports operating ATL02 for Lambda. The combined two-market announcement is excluded from Atlanta capacity.",
+          "roles": {
+            "Operator": "EdgeConneX",
+            "Customer": "Lambda"
+          },
+          "status": "Operational",
+          "event": "Facility research"
+        }
+      ]
+    },
+    "US-CW-NEST11": {
+      "name": "CoreWeave Kenilworth · NEST 11",
+      "location": "US-CW-NEST11",
+      "entries": [
+        {
+          "source": "ai-a12",
+          "summary": "CoreWeave describes converting a former pharmaceutical facility for AI cloud computing. Specific model workloads remain undisclosed.",
+          "roles": {
+            "Developer": "CoreWeave"
+          },
+          "status": "Under construction",
+          "event": "Facility research"
+        },
+        {
+          "source": "ai-g1",
+          "summary": "The former landlord reported that CoreWeave purchased its previously leased building. The result is one site under a new owner.",
+          "roles": {
+            "Owner": "CoreWeave"
+          },
+          "event": "Project team",
+          "verification": "Corroborated"
+        },
+        {
+          "source": "ai-f3",
+          "summary": "Highland identifies itself as lead designer for architecture and building systems at NEST.",
+          "roles": {
+            "Architect": "Highland Associates",
+            "MEP engineering": "Highland Associates"
+          },
+          "event": "Project team",
+          "verification": "Confirmed"
+        }
+      ]
+    },
+    "US-STARGATE-SALINE": {
+      "name": "Stargate Saline Township · The Barn",
+      "location": "US-STARGATE-SALINE",
+      "entries": [
+        {
+          "source": "ai-a14",
+          "summary": "Oracle and OpenAI confirmed construction at The Barn with Related Digital and Walbridge.",
+          "roles": {
+            "Developer": "Related Digital",
+            "Construction partner": "Walbridge",
+            "Cloud provider": "Oracle",
+            "Customer": "OpenAI"
+          },
+          "status": "Under construction",
+          "event": "Facility research"
+        },
+        {
+          "source": "ai-d3",
+          "summary": "Michigan research identifies the property company separately from the Oracle lease and OpenAI compute contract.",
+          "roles": {
+            "Owner": "RD Michigan Property Owner I LLC",
+            "Tenant": "Oracle"
+          },
+          "event": "Facility research",
+          "verification": "Corroborated"
+        },
+        {
+          "source": "ai-f4",
+          "summary": "Walbridge identifies itself as general contractor on the Related Digital campus.",
+          "roles": {
+            "General contractor": "Walbridge"
+          },
+          "event": "Project team",
+          "verification": "Confirmed",
+          "status": "Under construction"
+        }
+      ]
+    },
+    "US-MS-FAIRWATER-ATL": {
+      "name": "Microsoft Fairwater Atlanta",
+      "location": "US-1304000",
+      "entries": [
+        {
+          "source": "ms-fairwater-2026",
+          "summary": "Microsoft identifies Atlanta as a second operating Fairwater location alongside Wisconsin.",
+          "roles": {
+            "Operator": "Microsoft"
+          },
+          "status": "Operational",
+          "event": "Facility research"
+        }
+      ]
+    },
+    "US-APLD-ELLENDALE": {
+      "entries": [
+        {
+          "source": "ai-a5",
+          "summary": "Applied Digital signed two HPC colocation leases with CoreWeave for the same Ellendale campus. The option for additional capacity is excluded.",
+          "roles": {
+            "Tenant": "CoreWeave"
+          },
+          "event": "Facility research"
+        }
+      ]
+    },
+    "US-IREN-CHILDRESS": {
+      "entries": [
+        {
+          "source": "ai-a6",
+          "summary": "Microsoft contracted GPU cloud services from IREN at Childress. This is a service agreement, without a disclosed real estate lease.",
+          "roles": {
+            "Cloud provider": "IREN",
+            "Customer": "Microsoft"
+          },
+          "event": "Facility research"
+        }
+      ]
+    },
+    "CA-IREN-PRINCE-GEORGE": {
+      "entries": [
+        {
+          "source": "ai-c10",
+          "summary": "IREN describes the Prince George Blackwell expansion and the training and inference workloads it is designed to support.",
+          "roles": {},
+          "event": "Facility research"
+        }
+      ]
+    },
+    "US-AWS-SJC": {
+      "entries": [
+        {
+          "source": "ai-d4",
+          "summary": "Reporting identifies the St. Joseph County facility as part of Project Rainier, the AWS training cluster for Anthropic. The full cluster is not attributed to Indiana.",
+          "roles": {
+            "Customer": "Anthropic"
+          },
+          "event": "Facility research"
+        },
+        {
+          "source": "ai-rainier",
+          "summary": "AWS describes the training cluster built with Anthropic. Its fleet count covers multiple sites.",
+          "roles": {},
+          "event": "Facility research"
+        },
+        {
+          "source": "ai-g4",
+          "summary": "Amazon describes launching training infrastructure near South Bend for Anthropic. This supports operation of the initial deployment only.",
+          "roles": {},
+          "event": "Facility research",
+          "verification": "Corroborated",
+          "status": "Partially operational"
+        }
+      ]
+    }
+  },
+  "locations": {
+    "US-CW-NEST11": {
+      "state": "New Jersey",
+      "city": "Kenilworth",
+      "latitude": 40.679051,
+      "longitude": -74.27169,
+      "accuracy": "Census address estimate"
+    },
+    "US-STARGATE-SALINE": {
+      "state": "Michigan",
+      "city": "Saline Township",
+      "latitude": 42.117881,
+      "longitude": -83.841486,
+      "accuracy": "Township"
+    },
+    "US-2869280": {
+      "city": "Southaven",
+      "state": "Mississippi",
+      "latitude": 34.951005,
+      "longitude": -89.977669,
+      "accuracy": "City"
+    }
+  },
+  "uses": {
+    "US-XAI-C1-ai-a0": [
+      "AI training",
+      "HPC"
+    ],
+    "US-XAI-MACRO-ai-a1": [
+      "AI training"
+    ],
+    "US-XAI-GUN-ai-c11": [
+      "AI training"
+    ],
+    "US-XAI-SPAM-ai-c11": [
+      "AI inference"
+    ],
+    "US-LAMBDA-CHI-ai-a4": [
+      "AI training",
+      "AI inference",
+      "HPC"
+    ],
+    "US-STARGATE-SALINE-ai-a14": [
+      "Hyperscale cloud"
+    ],
+    "US-MS-FAIRWATER-ATL-ms-fairwater-2026": [
+      "Hyperscale cloud",
+      "AI training"
+    ],
+    "US-APLD-ELLENDALE-ai-a5": [
+      "Colocation",
+      "HPC"
+    ],
+    "US-IREN-CHILDRESS-ai-a6": [
+      "HPC"
+    ],
+    "CA-IREN-PRINCE-GEORGE-ai-c10": [
+      "AI training",
+      "AI inference",
+      "HPC"
+    ],
+    "US-ABILENE-us-openus1": [
+      "AI training",
+      "AI inference",
+      "Hyperscale cloud"
+    ],
+    "US-META-LA-RICHLAND-PARISH-us-metla0": [
+      "AI training"
+    ],
+    "US-FAIRWATER-us-msus1": [
+      "AI training",
+      "Hyperscale cloud"
+    ],
+    "SSC-BOR-ssc-2014": [
+      "Enterprise"
+    ],
+    "US-AWS-SJC-ai-d4": [
+      "AI training",
+      "Hyperscale cloud"
+    ]
+  }
+}

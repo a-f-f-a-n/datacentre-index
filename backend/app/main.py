@@ -4,6 +4,7 @@ from fastapi import FastAPI, Depends, HTTPException, Query
 from fastapi.middleware.gzip import GZipMiddleware
 from sqlalchemy.orm import Session
 from app.areas import locate, areas
+from app.facility_use import classify, visible_uses
 from app.admin import router
 from app.db import session
 from app.explore import router as explorer
@@ -123,7 +124,7 @@ def detail(code: str, as_of: date = date.max, db: Session = Depends(session)):
     market = catalogue(as_of).where(loc.c.region == project.region, loc.c.metro == project.metro,
                                      p.c.id != code).order_by(p.c.name, p.c.id)
     related = [{"id": row.id, "name": row.name} for row in db.execute(market)]
-    return {"related": related, **locate(project), **revisions(db, code, visible(as_of)), "history": list(history.values())}
+    return {"uses": classify(code, visible_uses(db, as_of)[code], project.name), "related": related, **locate(project), **revisions(db, code, visible(as_of)), "history": list(history.values())}
 
 
 @app.get("/redirects")

@@ -1,0 +1,58 @@
+{
+  "US-XAI-C1": {
+    "city": "Memphis",
+    "latitude": 35.06008,
+    "longitude": -90.152192,
+    "accuracy": "Census address estimate",
+    "street": "3231 Paul R Lowry Road",
+    "location_source": "https://www.prnewswire.com/news-releases/affiliate-of-phoenix-investors-sells-memphis-x-ai-data-center-to-subsidiary-of-spacex-for-185-million-302780691.html"
+  },
+  "US-XAI-C2": {
+    "city": "Memphis",
+    "latitude": 34.999488,
+    "longitude": -90.042976,
+    "accuracy": "Campus address estimate",
+    "street": "5420 Tulane Road",
+    "location_source": "https://finance.yahoo.com/news/elon-musks-xai-invest-20b-210636135.html"
+  },
+  "US-XAI-MINI": {
+    "city": "Memphis",
+    "latitude": 34.999558,
+    "longitude": -90.042978,
+    "accuracy": "Census address estimate",
+    "location_source": "https://www.datacentermap.com/usa/tennessee/memphis/5414-tulane-road/",
+    "street": "5414 Tulane Road"
+  },
+  "US-XAI-MACRO": {
+    "city": "Southaven",
+    "latitude": 34.991863,
+    "longitude": -90.034277,
+    "accuracy": "Census address estimate",
+    "street": "2400 Stateline Road West",
+    "location_source": "https://finance.yahoo.com/news/elon-musks-xai-invest-20b-210636135.html"
+  },
+  "US-XAI-GUN": {
+    "city": "Southaven",
+    "latitude": 34.979822,
+    "longitude": -90.043803,
+    "accuracy": "Former site reference",
+    "location_source": "https://www.datacentermap.com/usa/mississippi/southaven/xai-gun-range/",
+    "street": "8325 Tulane Road"
+  },
+  "US-XAI-SPAM": {
+    "city": "Southaven",
+    "latitude": 34.991731,
+    "longitude": -90.0402,
+    "accuracy": "Census address estimate",
+    "street": "2929 Stateline Road West",
+    "location_source": "https://www.datacentermap.com/usa/mississippi/southaven/xai-spam/"
+  },
+  "US-CW-NEST11": {
+    "city": "Kenilworth",
+    "latitude": 40.679051,
+    "longitude": -74.27169,
+    "accuracy": "Census address estimate",
+    "street": "2000 Galloping Hill Road",
+    "location_source": "https://www.coreweave.com/ai-data-center-development/kenilworth-new-jersey"
+  }
+}

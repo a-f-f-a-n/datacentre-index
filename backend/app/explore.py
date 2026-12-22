@@ -10,6 +10,7 @@ from fastapi import APIRouter, Depends, HTTPException, Query
 import sqlalchemy as sa
 from sqlalchemy.orm import Session
 from app.areas import locate
+from app.facility_use import ALTERNATE_NAMES, classify, visible_uses
 from app.db import session
 from app.search import fold, Catalogue
 from app.current import investments, capacity
@@ -42,10 +43,13 @@ def build(db, day, actual):
         loc.c.longitude,loc.c.latitude,sa.func.coalesce(latest.c.status,"Unknown").label("last_reported_status")
     ).select_from(p.join(loc).join(regions).outerjoin(latest,sa.and_(latest.c.project==p.c.id,latest.c.rank==1))
     ).where(sa.or_(latest.c.project.is_not(None),has_evidence)).order_by(p.c.name,p.c.id)
+    uses = visible_uses(db, day)
     result = []
     for row in db.execute(query).mappings():
         item = locate(row)
-        terms = [row.id, row.name, row.region, row.metro, row.city or "",
+        item["uses"] = classify(row.id, uses[row.id], row.name)
+        names = [ALTERNATE_NAMES[cid] for cid in uses[row.id] if cid in ALTERNATE_NAMES]
+        terms = [*names, *item["uses"], row.id, row.name, row.region, row.metro, row.city or "",
                  item["city"] or "", item.get("street", item.get("reported_address", "")), "United States USA" if row.country == "US" else "Canada"]
         result.append((item, fold(" ".join(terms))))
     firms = db.execute(sa.select(c.c.project,partners.c.company)
@@ -134,7 +138,7 @@ def merge_cell(marker, weight, extent, counts):
 
 @router.get("/explore")
 def explore(country:str="", financial:bool=False, as_of:date=date.max, actual:bool=False, q:str="", region:str="", status:str="",
-            company:str="", exclude:bool=False, bbox:str="", zoom:int=Query(4,ge=0,le=20),
+            use:str="", company:str="", exclude:bool=False, bbox:str="", zoom:int=Query(4,ge=0,le=20),
             sort:Literal["name","region","last_reported_status"]="name",
             min_mw:float|None=Query(None,ge=0),max_mw:float|None=Query(None,ge=0),
             min_cost:float|None=Query(None,ge=0),max_cost:float|None=Query(None,ge=0),
@@ -196,7 +200,7 @@ def explore(country:str="", financial:bool=False, as_of:date=date.max, actual:bo
         constraints.append(set(db.scalars(sa.select(c.c.project).select_from(c.join(links).join(sources)).where(
             sources.c.published.between(since,as_of),c.c.verification.in_(["Confirmed","Corroborated"])))))
     fuzzy=[]
-    direct = not (country or selected or status or company or constraints or limits or term or sort!="name")
+    direct = not (use or country or selected or status or company or constraints or limits or term or sort!="name")
     result=catalogue.projects if direct else []
     if limits:
         w,s,e,n=limits
@@ -204,6 +208,8 @@ def explore(country:str="", financial:bool=False, as_of:date=date.max, actual:bo
     else:
         candidates = index
     for row,text in (() if direct else candidates):
+        if use and use not in row.get("uses", ()):
+            continue
         if country and row["country"] != country:
             continue
         if selected and row["region"] not in selected or status and row["last_reported_status"]!=status:
