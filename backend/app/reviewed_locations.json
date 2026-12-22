@@ -1,4 +1,28 @@
 {
+  "CA-DLR-TOR1": {
+    "accuracy": "Address estimate",
+    "city": "Vaughan",
+    "latitude": 43.777681,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/toronto/tor1",
+    "longitude": -79.543482,
+    "street": "1 Century Place"
+  },
+  "CA-DLR-YYZ10": {
+    "accuracy": "Address estimate",
+    "city": "Markham",
+    "latitude": 43.838731,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/toronto/yyz10",
+    "longitude": -79.324925,
+    "street": "371 Gough Road"
+  },
+  "CA-DLR-YYZ12": {
+    "accuracy": "Address estimate",
+    "city": "Toronto",
+    "latitude": 43.64499,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/toronto/yyz12",
+    "longitude": -79.38402,
+    "street": "151 Front Street West"
+  },
   "US-ALN-ATL-01": {
     "accuracy": "Operator map point",
     "city": "Lithia Springs",
@@ -223,6 +247,14 @@
     "longitude": -83.002225,
     "street": "535 Scherers Court, Columbus, OH"
   },
+  "US-COLOGIX-COL2": {
+    "accuracy": "Census address estimate",
+    "city": "Columbus",
+    "latitude": 40.116497,
+    "location_source": "https://cologix.com/data-centers/columbus/col2/",
+    "longitude": -83.00205,
+    "street": "555 Scherers Court, Columbus, OH"
+  },
   "US-COLOGIX-COL3": {
     "accuracy": "Census address estimate",
     "city": "Columbus",
@@ -263,6 +295,14 @@
     "longitude": -82.711897,
     "street": "11719 Duncan Plains Road, Johnstown, OH 43031"
   },
+  "US-COLOGIX-DAL1": {
+    "accuracy": "Census address estimate",
+    "city": "Dallas",
+    "latitude": 32.80154,
+    "location_source": "https://www.cologix.com/data-centers/dallas/dal1/",
+    "longitude": -96.823829,
+    "street": "1950 North Stemmons Freeway, Dallas, TX"
+  },
   "US-COLOGIX-DAL2": {
     "accuracy": "Census address estimate",
     "city": "Dallas",
@@ -278,6 +318,78 @@
     "location_source": "https://cologix.com/data-centers/dallas/dal3/",
     "longitude": -96.823829,
     "street": "1950 North Stemmons Freeway, Dallas, TX"
+  },
+  "US-COLOGIX-DSM2": {
+    "accuracy": "Census address estimate",
+    "city": "Cedar Falls",
+    "latitude": 42.473278,
+    "location_source": "https://cologix.com/data-centers/des-moines/dsm2/",
+    "longitude": -92.45833,
+    "street": "1205 Technology Parkway, Cedar Falls, IA"
+  },
+  "US-COLOGIX-JAX1": {
+    "accuracy": "Census address estimate",
+    "city": "Jacksonville",
+    "latitude": 30.33128,
+    "location_source": "https://cologix.com/data-centers/jacksonville/jax1/",
+    "longitude": -81.662587,
+    "street": "421 West Church Street, Jacksonville, FL"
+  },
+  "US-COLOGIX-JAX2": {
+    "accuracy": "Census address estimate",
+    "city": "Jacksonville",
+    "latitude": 30.274223,
+    "location_source": "https://www.cologix.com/data-centers/jacksonville/jax2/",
+    "longitude": -81.614,
+    "street": "4800 Spring Park Road, Jacksonville, FL"
+  },
+  "US-COLOGIX-LAK1": {
+    "accuracy": "Census address estimate",
+    "city": "Lakeland",
+    "latitude": 28.078958,
+    "location_source": "https://www.cologix.com/data-centers/lakeland/lak1/",
+    "longitude": -81.974694,
+    "street": "2850 Interstate Drive, Lakeland, FL"
+  },
+  "US-COLOGIX-MIN1": {
+    "accuracy": "Census address estimate",
+    "city": "Minneapolis",
+    "latitude": 44.972379,
+    "location_source": "https://www.cologix.com/data-centers/minneapolis/min1/",
+    "longitude": -93.255588,
+    "street": "511 11th Avenue South, Minneapolis, MN"
+  },
+  "US-COLOGIX-MIN2": {
+    "accuracy": "Census address estimate",
+    "city": "Minneapolis",
+    "latitude": 44.972379,
+    "location_source": "https://cologix.com/data-centers/minneapolis/min2/",
+    "longitude": -93.255588,
+    "street": "511 11th Avenue South, Minneapolis, MN"
+  },
+  "US-COLOGIX-MIN3": {
+    "accuracy": "Census address estimate",
+    "city": "Minneapolis",
+    "latitude": 44.972379,
+    "location_source": "https://www.cologix.com/data-centers/minneapolis/min3/",
+    "longitude": -93.255588,
+    "street": "511 11th Avenue South, Minneapolis, MN"
+  },
+  "US-COLOGIX-MIN4": {
+    "accuracy": "Census address estimate",
+    "city": "Minneapolis",
+    "latitude": 44.972379,
+    "location_source": "https://cologix.com/data-centers/minneapolis/min4/",
+    "longitude": -93.255588,
+    "street": "511 11th Avenue South, Minneapolis, MN"
+  },
+  "US-COLOGIX-MIN5": {
+    "accuracy": "Census address estimate",
+    "city": "Minneapolis",
+    "latitude": 44.972379,
+    "location_source": "https://cologix.com/data-centers/minneapolis/min5/",
+    "longitude": -93.255588,
+    "street": "511 11th Avenue South, Minneapolis, MN"
   },
   "US-COLOGIX-NNJ2": {
     "accuracy": "Census address estimate",
@@ -1878,6 +1990,70 @@
     "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/silicon-valley-data-centers/sv8",
     "longitude": -122.160998,
     "street": "529 Bryant Street, Palo Alto, CA 94301"
+  },
+  "US-EXP-BALTIMORE": {
+    "accuracy": "Census address estimate",
+    "city": "Owings Mills",
+    "latitude": 39.428484,
+    "location_source": "https://expedient.com/data-centers/baltimore/",
+    "longitude": -76.811057,
+    "street": "11155 Red Run Blvd, Owings Mills, MD 21117"
+  },
+  "US-EXP-BOSTON": {
+    "accuracy": "Census address estimate",
+    "city": "Somerville",
+    "latitude": 42.377127,
+    "location_source": "https://expedient.com/data-centers/boston/",
+    "longitude": -71.080769,
+    "street": "70 Inner Belt Rd, Somerville, MA"
+  },
+  "US-EXP-DENVER": {
+    "accuracy": "Census address estimate",
+    "city": "Centennial",
+    "latitude": 39.582786,
+    "location_source": "https://expedient.com/data-centers/denver/",
+    "longitude": -104.840406,
+    "street": "7347 S Revere Parkway, Centennial, CO 80112"
+  },
+  "US-EXP-INDIANAPOLIS": {
+    "accuracy": "Census address estimate",
+    "city": "Carmel",
+    "latitude": 39.961164,
+    "location_source": "https://expedient.com/data-centers/indianapolis/",
+    "longitude": -86.147686,
+    "street": "701 Congressional Blvd, Carmel, IN 46032"
+  },
+  "US-EXP-MEMPHIS": {
+    "accuracy": "Census address estimate",
+    "city": "Memphis",
+    "latitude": 35.060967,
+    "location_source": "https://expedient.com/data-centers/memphis/",
+    "longitude": -89.786299,
+    "street": "3180 Players Lane, Memphis, TN 38125"
+  },
+  "US-EXP-MILWAUKEE": {
+    "accuracy": "Census address estimate",
+    "city": "Franklin",
+    "latitude": 42.863784,
+    "location_source": "https://expedient.com/data-centers/milwaukee/",
+    "longitude": -87.977884,
+    "street": "4777 W Ironwood, Franklin, WI 53132"
+  },
+  "US-EXP-PHOENIX": {
+    "accuracy": "Census address estimate",
+    "city": "Phoenix",
+    "latitude": 33.565631,
+    "location_source": "https://expedient.com/data-centers/phoenix/",
+    "longitude": -112.111931,
+    "street": "2475 W Townley Ave, Phoenix, AZ 85021"
+  },
+  "US-GOOGLE-AZ-MESA": {
+    "accuracy": "Municipal permit point",
+    "city": "Mesa",
+    "latitude": 33.350771,
+    "location_source": "https://data.mesaaz.gov/resource/2gkz-7z4f.json?permit_number=PMT23-13926",
+    "longitude": -111.678122,
+    "street": "7232 E Elliot Road, Mesa, AZ"
   },
   "US-H5-ALBUQUERQUE": {
     "accuracy": "Census address estimate",

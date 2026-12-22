@@ -78,7 +78,7 @@ def test_undated(api):
 def test_partial_estimate_and_market_listings(api):
     assert api.get("/projects/MT2?as_of=2023-04-04").status_code == 404
     assert api.get("/projects/MT2").json()["estimates"][0]["estimate"] == "2023-H2"
-    assert api.get("/projects/VAN5").json()["last_reported_status"] == "Unknown"
+    assert api.get("/projects/VAN5?as_of=2026-12-20").json()["last_reported_status"] == "Unknown"
 
 
 def test_viewport(api):
@@ -194,7 +194,7 @@ def test_reviewed_locations(api):
     assert api.get("/projects/TR6").json()["city"] == "Brampton"
     for route in ("/projects", "/explore"):
         matches = api.get(route, params={"bbox": "-79.385,43.644,-79.383,43.646"}).json()
-        assert {r["id"] for r in matches["items"]} == {"TOR1", "TR1", "EST-TOR-1"}
+        assert {r["id"] for r in matches["items"]} == {"TOR1", "TR1", "EST-TOR-1", "CA-DLR-YYZ12"}
         assert api.get(route, params={"q": "905 King"}).json()["total"] == 2
 
 
@@ -414,7 +414,9 @@ def test_north_american_expansion(api):
     mtl8 = api.get("/projects/MTL8").json()
     assert any(h["status"] == "Operational" and float(h["mw"] or 0) == 21 for h in mtl8["history"])
     assert any(i["scope"] == "Senior debt financing" and float(i["amount"]) == 240000000 for i in mtl8["investments"])
-    assert api.get("/projects/MTL8?as_of=2026-03-04").status_code == 404
+    assert api.get("/projects/MTL8?as_of=2023-10-12").status_code == 404
+    assert api.get("/projects/MTL8?as_of=2026-03-04").json()["last_reported_status"] == "Unknown"
+    assert mtl8["last_reported_status"] == "Operational"
     assert api.get("/projects/MTL8?as_of=2026-03-05").json()["last_reported_status"] == "Operational"
 
 
@@ -446,7 +448,8 @@ def test_operator_status_dates(api):
         assert p["last_reported_status"]=="Operational"
         assert any(e["kind"]=="Operating status confirmation" for e in p["history"])
     assert api.get("/projects/US-GOOGLE-NE-LINCOLN?as_of=2026-12-20").json()["last_reported_status"]=="Unknown"
-    assert api.get("/projects/US-META-ID-KUNA?as_of=2026-09-02").status_code==404
+    assert api.get("/projects/US-META-ID-KUNA?as_of=2022-02-15").status_code==404
+    assert api.get("/projects/US-META-ID-KUNA?as_of=2026-09-02").json()["last_reported_status"]=="Unknown"
     assert api.get("/projects/US-META-ID-KUNA?as_of=2026-09-03").json()["last_reported_status"]=="Operational"
 
 
@@ -473,3 +476,22 @@ def test_cluster_status_totals(size):
     assert len(pins)<=320
     assert all(sum(p["status_counts"].values()) == p["weight"] for p in pins)
     assert sum(p["status_counts"]["Operational"] for p in pins)==size//2
+
+
+def test_facility_review_provenance(api):
+    lookup = lambda code: api.get("/projects/" + code).json()
+    assert lookup("US-GOOGLE-AZ-MESA")["last_reported_status"] == "Completed"
+    assert lookup("US-GOOGLE-AZ-MESA")["accuracy"] == "Municipal permit point"
+    assert lookup("US-GOOGLE-OH-LANCASTER")["last_reported_status"] == "Operational"
+    assert lookup("US-DBK-IAD6")["last_reported_status"] == "In development"
+    assert lookup("US-DBK-IAD5")["last_reported_status"] != "Operational"
+    assert lookup("VAN5")["last_reported_status"] == "Likely operational"
+    rows = api.get("/explore?research_page=0").json()
+    assert next(r for r in rows if r["id"] == "MTL8")["last_reported_status"] == "Operational"
+    assert any(e["verification"] == "Corroborated" and e["status"] == "Likely operational"
+               for e in lookup("US-EQX-DC1")["history"])
+    assert api.get("/explore?company=DAWCO&as_of=2023-10-12").json()["total"] == 0
+    assert api.get("/explore?company=DAWCO&as_of=2023-10-13").json()["total"] == 1
+    for code in ("CA-DLR-YYZ10", "CA-DLR-YYZ12"):
+        assert lookup(code)["last_reported_status"] == "Likely operational"
+    assert lookup("CA-DLR-TOR1")["last_reported_status"] == "Operational"

@@ -143,6 +143,8 @@ def seed(db):
     add_us_projects(add)
     from app.status_review import extend as add_status_review
     add_status_review(add)
+    from app.facility_review import extend as add_facility_review
+    add_facility_review(add)
     # GeoNames representative city points via cities.json 1.1.67, CC BY 4.0.
     for name, (lon, lat) in json.loads(Path(__file__).with_name("points.json").read_text(encoding="utf8")).items():
         db.execute(s.locations.update().where(s.locations.c.id == name).values(longitude=lon, latitude=lat))

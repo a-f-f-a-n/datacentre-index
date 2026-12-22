@@ -18,7 +18,9 @@ export function Profile({p}:{p:Detail}){
  <small>{p.country==="US"?"United States":"Canada"} · {new Set(p.history.map(e=>e.url)).size} supporting sources</small>
  {p.history.filter(e=>e.mw!=null).map(e=><a href={e.url} key={e.id+e.url} target="_blank" rel="noreferrer">{Number(e.mw)} MW · {e.basis} · {e.scope} ↗</a>)}
  {!p.history.some(e=>e.mw!=null)&&<small>Capacity unknown</small>}
+ {statusSource && <small>{statusSource.verification} evidence{statusSource.status==="Likely operational"?" (inferred from facility records, opening unconfirmed)":""}</small>}
  {statusSource?<a href={statusSource.url} target="_blank" rel="noreferrer">Status evidence · {statusSource.publisher} · {statusSource.published?"Published":"Observed"} {statusSource.known_by} ↗</a>:<p>Operating status unverified. A facility listing alone does not confirm operation.</p>}
+ {statusSource && statusSource.id!==p.history.at(-1)?.id && <p>{statusSource.summary}</p>}
  <p>{p.history.at(-1)?.summary}</p></>}
  {['Timeline','Construction'].includes(tab)&&<>
  <select aria-label="Milestone type" value={kind} onChange={e=>filter(e.target.value)}><option value="">All milestones</option>{[...new Set(p.history.map(e=>e.kind).filter(Boolean))].map(k=><option key={k!}>{k}</option>)}</select>

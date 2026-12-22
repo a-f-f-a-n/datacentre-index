@@ -39,7 +39,7 @@ def catalogue(as_of: date, actual: bool = False, cursor: bool = False):
     clock = sa.func.coalesce(c.c.event_date, sources.c.published) if actual else sources.c.published
     cutoff = sa.and_(clock <= as_of, c.c.verification.in_(["Confirmed","Corroborated"]))
     latest = sa.select(statuses.c.status).select_from(verified.join(statuses)).where(
-        cutoff, c.c.project == p.c.id, statuses.c.status.is_not(None)
+        cutoff, c.c.project == p.c.id, statuses.c.status != "Unknown"
     ).order_by(clock.desc(), sources.c.published.desc(), c.c.id.desc()).limit(1).correlate(p)
     permitted = sa.select(1).select_from(verified).where(c.c.project == p.c.id, cutoff)
     if cursor:

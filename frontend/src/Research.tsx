@@ -28,7 +28,7 @@ export default function Research({view,rows,edges,date,select}:{view:string,rows
  return <div className="sheet"><h1>{view}</h1>{error&&'Unable to load evidence.'}
  {portfolioView?<Portfolios key={view} projects={projects} edges={edges} contractors={view==='Contractors'} select={select} date={date}/>:view==='Overview'?<>
  <p>Matching development records with evidence available by {date}.</p>
- <div className="metrics">{Object.entries({'Developments':rows.length,'Reported operational':rows.filter(p=>p.last_reported_status==='Operational').length,'Unknown status':rows.filter(p=>p.last_reported_status==='Unknown').length,'Companies':firms.size,'Sources':groups.size,'Capacity disclosures':new Set(selected.filter(r=>r.mw!=null).map(r=>r.project)).size}).map(([k,v])=><div key={k}><small>{k}</small><b>{v}</b></div>)}</div>
+ <div className="metrics">{Object.entries({'Developments':rows.length,'Reported operational':rows.filter(p=>p.last_reported_status==='Operational').length,'Likely operational':rows.filter(p=>p.last_reported_status==='Likely operational').length,'Unknown status':rows.filter(p=>p.last_reported_status==='Unknown').length,'Companies':firms.size,'Sources':groups.size,'Capacity disclosures':new Set(selected.filter(r=>r.mw!=null).map(r=>r.project)).size}).map(([k,v])=><div key={k}><small>{k}</small><b>{v}</b></div>)}</div>
  <h2>Latest dated publications</h2>{[...groups.values()].filter(g=>g[0].published).slice(0,5).map(([r])=><a key={r.url} href={r.url} target="_blank" rel="noreferrer">{r.published} · {r.title} ↗</a>)}
  </>:<>
  <label><input type="search" aria-label="Search sources and milestones" placeholder="Search sources and milestones" value={term} onChange={e=>search(e.target.value)}/></label>

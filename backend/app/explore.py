@@ -34,7 +34,8 @@ def build(db, day, actual):
     # Rank status evidence only, avoiding a join to every historical milestone.
     latest = sa.select(c.c.project, statuses.c.status, sa.func.row_number().over(
         partition_by=c.c.project, order_by=(clock.desc(), sources.c.published.desc(),c.c.id.desc())
-    ).label("rank")).select_from(statuses.join(c).join(links).join(sources)).where(valid).subquery()
+    ).label("rank")).select_from(statuses.join(c).join(links).join(sources)).where(
+        valid, statuses.c.status != "Unknown").subquery()
     has_evidence = sa.exists(sa.select(1).select_from(evidence).where(
         c.c.project==p.c.id, valid).offset(0))
     query = sa.select(p.c.id,p.c.name,regions.c.country,loc.c.region,loc.c.metro,loc.c.city,loc.c.accuracy,

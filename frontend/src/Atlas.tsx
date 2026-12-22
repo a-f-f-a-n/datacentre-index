@@ -252,7 +252,7 @@ function labelMarkers(m: Map, markers: Marker[]) {
   }
 }
 const colors: Record<string,string> = {
-  Operational:"#007452","Partially operational":"#006977",Completed:"#245ab4",
+  "Likely operational":"#386951",Operational:"#007452","Partially operational":"#006977",Completed:"#245ab4",
   "Under construction":"#a34608","In development":"#79409c",
   Announced:"#a62460",Proposed:"#806404",Unknown:"#586577",Mixed:"#172238",
 };

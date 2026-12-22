@@ -166,3 +166,7 @@ Companies and Contractors rank distinct projects, show roles and coverage, compa
 ## Phase 35 — Refine site addresses using operator maps and Census address ranges
 
 324 US site reviews include 273 street or campus estimates and 25 operator map points. Another 24 use ZIP areas and two retain city references. Each address links to an operator source.
+
+## Phase 36 — Separate operational evidence from inferred service and expand construction teams
+
+Reviewed the 495 unknowns and documented statuses for 50. Another 328 have evidence consistent with operation and 117 remain unresolved. Added 37 firm and role links, plus 22 more location checks. Directory rows cannot erase prior status evidence. The 43 backend tests, 26 browser checks and production build passed.

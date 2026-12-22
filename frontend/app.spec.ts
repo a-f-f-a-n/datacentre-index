@@ -84,9 +84,9 @@ test("commitments exclude undisclosed values and honour dates", async ({
 test("contractor coverage and unknowns are distinct", async ({ page }) => {
   await page.goto("/?country=CA&view=Management&date=2026-12-20");
   const management = page.locator("article");
-  await expect(management).toContainText("Contractor evidence · 14 of 92");
+  await expect(management).toContainText("Contractor evidence · 15 of 92");
   await expect(management).toContainText(
-    "2 with engineering only · 76 without either",
+    "2 with engineering only · 75 without either",
   );
   await management.getByText("Review documented scopes").click();
   await expect(management).toContainText(
@@ -128,11 +128,11 @@ test("tray persistence, Toronto drill-down and shared addresses", async ({
   );
   await page.waitForTimeout(6000);
   await page.screenshot({ path: "test-results/toronto.png" });
-  if ((await toronto.textContent()) !== "3") await toronto.click();
-  await expect(toronto).toHaveText("3");
-  await expect(toronto).toHaveAccessibleName("Toronto · 3 developments");
+  if ((await toronto.textContent()) !== "4") await toronto.click();
+  await expect(toronto).toHaveText("4");
+  await expect(toronto).toHaveAccessibleName("Toronto · 4 developments");
   await toronto.click();
-  await expect(page.locator(".choices button")).toHaveCount(3);
+  await expect(page.locator(".choices button")).toHaveCount(4);
   await page.locator(".choices button").first().click();
   await expect(page.locator(".profile")).toContainText("151 Front Street West");
 });
@@ -408,7 +408,7 @@ test("status map preserves mixed groups and the layer preference",async({page})=
   await page.setViewportSize({width:885,height:589});
   await page.goto("/");
   await page.getByTitle("Color by status").click();
-  await expect(page.locator('.pin[data-status="Mixed"]').first()).toHaveAttribute("aria-label",/Unknown/);
+  await expect(page.locator('.pin[data-status="Mixed"]').first()).toHaveAttribute("aria-label",/developments.*(operational|Operational|construction|Unknown)/);
   await page.locator(".status-key summary").click();
   await expect(page.locator(".status-key")).toContainText("Operational");
   await page.waitForTimeout(900);
@@ -427,4 +427,19 @@ test("contractor discovery, coverage and portfolio export",async({page})=>{
   await expect(page.locator(".sheet")).toContainText("Also named on the same developments");
   await expect(page.getByText("Export portfolios (1)")).toHaveAttribute("href",/^data:text\/csv/);
   await page.screenshot({path:"test-results/portfolio.png"});
+})
+
+test("site evidence distinguishes likely operation from occupancy", async ({page})=>{
+  await page.goto("/?view=Developments&date=2026-12-21");
+  for (const [query,name,status,text] of [
+    ["21711 Filigree","Equinix DC1","Likely operational","Corroborated evidence"],
+    ["7232 E Elliot","Google Mesa","Completed","JE Dunn Construction"]
+  ]){
+    await page.getByLabel("Global search").fill(query);
+    await page.locator(".directory .row").filter({hasText:name}).first().click();
+    await expect(page.locator(".profile")).toContainText(status);
+    await expect(page.locator(".profile")).toContainText(text);
+    await page.screenshot({path:"test-results/"+name.split(" ")[0]+".png"});
+    await page.getByTitle("Close",{exact:true}).click();
+  }
 })
