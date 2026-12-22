@@ -9,7 +9,12 @@ REVIEWED = date(2026, 12, 21)
 
 
 def extend(add):
-    data = json.loads(Path(__file__).with_suffix(".json").read_text(encoding="utf8"))
+    for filename in ("facility_review.json", "review37.json"):
+        _load(add, Path(__file__).with_name(filename))
+
+
+def _load(add, path):
+    data = json.loads(path.read_text(encoding="utf8"))
     for ref, source in data["sources"].items():
         day = source.pop("published", None)
         add(s.sources, ref, **source, retrieved=REVIEWED, kind="Facility review",

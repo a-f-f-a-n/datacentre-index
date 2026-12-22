@@ -170,3 +170,7 @@ Companies and Contractors rank distinct projects, show roles and coverage, compa
 ## Phase 36 — Separate operational evidence from inferred service and expand construction teams
 
 Reviewed the 495 unknowns and documented statuses for 50. Another 328 have evidence consistent with operation and 117 remain unresolved. Added 37 firm and role links, plus 22 more location checks. Directory rows cannot erase prior status evidence. The 43 backend tests, 26 browser checks and production build passed.
+
+## Phase 37 — Cross-check facility service, permits, construction teams and address points
+
+Reviewed 117 unknown and 328 likely operational records. Added 444 evidence entries and 102 location reviews. Of the prior likely sites, 177 now have operating evidence, 150 remain inferred and one is in development. H5 Nashville remains unresolved. The index now has 339 operational and 184 likely operational sites. Historical service does not establish current availability. The 44 backend tests, 26 browser tests and production build passed. All 662 exported statuses and map positions matched the live site.

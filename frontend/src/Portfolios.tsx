@@ -2,7 +2,7 @@ import {useMemo,useState} from "react"
 import type {Edge,Project} from "./data"
 import {csvHref} from "./csv"
 
-const buildingRole = /contractor|engineering|construction manager|construction partner|builder|architect/i
+const buildingRole = /contractor|engineering|construction manager|construction partner|builder|architect|fabricator|commissioning|planning consultant/i
 function counts(values:string[]){
   const totals=new Map<string,number>()
   for(const value of values) totals.set(value,(totals.get(value)||0)+1)

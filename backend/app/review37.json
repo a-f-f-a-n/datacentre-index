@@ -1,0 +1,4001 @@
+{
+  "claims": {
+    "r37-CA-STACK-CAL-airdc": {
+      "project": "CA-STACK-CAL",
+      "source": "r37-airdc",
+      "status": "Likely operational",
+      "summary": "Baxtel reports service with further expansion at 61 Highland Park Way NE. Independent confirmation of service from the operator is still needed.",
+      "verification": "Corroborated"
+    },
+    "r37-CA-STACK-CAL-airpermit": {
+      "project": "CA-STACK-CAL",
+      "roles": {
+        "Construction contractor": [
+          "EllisDon Construction Services"
+        ]
+      },
+      "source": "r37-airpermit",
+      "summary": "Airdrie base building permit PRBBD202102339 lists EllisDon at 61 Highland Park Way NE. Attribution is limited to the base building.",
+      "verification": "Corroborated"
+    },
+    "r37-CA-STACK-TOR01-torbuild": {
+      "project": "CA-STACK-TOR01",
+      "roles": {
+        "Construction contractor": [
+          "NBIZ Contracting Group"
+        ]
+      },
+      "source": "r37-torbuild",
+      "summary": "NBIZ identifies its work on TOR01A without specifying a trade.",
+      "verification": "Confirmed"
+    },
+    "r37-CA-STACK-TOR01-torelec": {
+      "project": "CA-STACK-TOR01",
+      "roles": {
+        "Electrical contractor": [
+          "Symtech Innovations Ltd."
+        ]
+      },
+      "source": "r37-torelec",
+      "summary": "Symtech handled medium and low voltage electrical work and communication infrastructure at 3650 Danforth.",
+      "verification": "Confirmed"
+    },
+    "r37-CA-STACK-TOR01-toreng": {
+      "project": "CA-STACK-TOR01",
+      "roles": {
+        "Engineering consultant": [
+          "Morrison Hershfield"
+        ]
+      },
+      "source": "r37-toreng",
+      "summary": "The firm identifies its commissioning support and mechanical, electrical, plumbing and structural design work for TOR1.",
+      "verification": "Confirmed"
+    },
+    "r37-CA-STACK-TOR01-torfit": {
+      "project": "CA-STACK-TOR01",
+      "roles": {
+        "Construction contractor": [
+          "EllisDon"
+        ]
+      },
+      "source": "r37-torfit",
+      "summary": "The substantial performance certificate names EllisDon Corporation for the DH120 fit-out at 3650 Danforth Avenue, signed December 9, 2026. This concerns one hall only.",
+      "verification": "Confirmed"
+    },
+    "r37-CA-STACK-TOR01-toropen": {
+      "project": "CA-STACK-TOR01",
+      "source": "r37-toropen",
+      "status": "Completed",
+      "summary": "STACK reported delivery of the initial 8 MW in September 2023. The remaining planned capacity is outside this milestone.",
+      "verification": "Confirmed"
+    },
+    "r37-CA-STACK-TOR01-torpartner": {
+      "project": "CA-STACK-TOR01",
+      "roles": {
+        "Development partner": [
+          "First Gulf"
+        ]
+      },
+      "source": "r37-torpartner",
+      "summary": "First Gulf reports collaborating with STACK on delivery of the initial 8 MW phase.",
+      "verification": "Confirmed"
+    },
+    "r37-MTL10-google": {
+      "project": "MTL10",
+      "source": "r37-google",
+      "status": "Operational",
+      "summary": "Google Cloud independently identifies Cologix MTL10 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-MTL3-aws": {
+      "project": "MTL3",
+      "source": "r37-aws",
+      "status": "Operational",
+      "summary": "Amazon Web Services independently identifies Cologix MTL3 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-MTL7-azure": {
+      "project": "MTL7",
+      "source": "r37-azure",
+      "status": "Operational",
+      "summary": "Microsoft independently identifies Cologix MTL7 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-TOR1-azure": {
+      "project": "TOR1",
+      "source": "r37-azure",
+      "status": "Operational",
+      "summary": "Microsoft independently identifies Cologix TOR1 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-TOR1-meg": {
+      "project": "TOR1",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at Cologix TOR1, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-TOR2-meg": {
+      "project": "TOR2",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at Cologix TOR2, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-TOR3-cotor": {
+      "project": "TOR3",
+      "source": "r37-cotor",
+      "status": "Operational",
+      "summary": "Cologix reported opening TOR3 in downtown Toronto in May 2019.",
+      "verification": "Confirmed"
+    },
+    "r37-US-ALN-ATL-01-aatl": {
+      "project": "US-ALN-ATL-01",
+      "source": "r37-aatl",
+      "status": "Likely operational",
+      "summary": "The directory identifies service at 1551 N River Road. A dated operator opening remains unverified.",
+      "verification": "Corroborated"
+    },
+    "r37-US-ALN-CMH-02-acmh": {
+      "project": "US-ALN-CMH-02",
+      "source": "r37-acmh",
+      "status": "In development",
+      "summary": "The industrial park reports Aligned acquired Parcel C to develop a multi-building campus in Conesville.",
+      "verification": "Corroborated"
+    },
+    "r37-US-ALN-DFW-01-dfw1": {
+      "project": "US-ALN-DFW-01",
+      "source": "r37-dfw1",
+      "status": "Operational",
+      "summary": "Aligned announced opening its first Plano facility in November 2015.",
+      "verification": "Confirmed"
+    },
+    "r37-US-ALN-DFW-02-adfw2": {
+      "project": "US-ALN-DFW-02",
+      "source": "r37-adfw2",
+      "status": "Likely operational",
+      "summary": "Baxtel reports construction finished in February 2025 and identifies on-net carriers in Plano.",
+      "verification": "Corroborated"
+    },
+    "r37-US-ALN-DFW-02-dfw2": {
+      "project": "US-ALN-DFW-02",
+      "source": "r37-dfw2",
+      "status": "Announced",
+      "summary": "Aligned announced a second Plano facility adjacent to DFW-01.",
+      "verification": "Confirmed"
+    },
+    "r37-US-ALN-DFW-03-adfw3": {
+      "project": "US-ALN-DFW-03",
+      "source": "r37-adfw3",
+      "status": "Under construction",
+      "summary": "Baxtel reports construction at 3801 Britton Road in Mansfield.",
+      "verification": "Corroborated"
+    },
+    "r37-US-ALN-DFW-03-al7": {
+      "project": "US-ALN-DFW-03",
+      "source": "r37-al7",
+      "status": "Announced",
+      "summary": "Aligned announced a new data centre in Mansfield.",
+      "verification": "Confirmed"
+    },
+    "r37-US-ALN-DFW-04-adfw": {
+      "project": "US-ALN-DFW-04",
+      "roles": {
+        "Construction partner": [
+          "Turner Construction Company"
+        ],
+        "Delivery partner": [
+          "Olsson",
+          "WSP",
+          "Corgan Associates"
+        ]
+      },
+      "source": "r37-adfw",
+      "status": "Under construction",
+      "summary": "Reporting on 601 North Star Road identifies Turner and the development team during construction. Specific trades were not assigned.",
+      "verification": "Corroborated"
+    },
+    "r37-US-ALN-IAD-01-al12": {
+      "project": "US-ALN-IAD-01",
+      "source": "r37-al12",
+      "status": "Completed",
+      "summary": "Aligned reported delivery of the first phase of IAD-01 in September 2019.",
+      "verification": "Confirmed"
+    },
+    "r37-US-ALN-IAD-01-hia1": {
+      "project": "US-ALN-IAD-01",
+      "source": "r37-hia1",
+      "status": "Likely operational",
+      "summary": "The directory reports operation in Ashburn subsequent to the initial construction milestone. No service date is established.",
+      "verification": "Corroborated"
+    },
+    "r37-US-ALN-IAD-01-hitt1": {
+      "project": "US-ALN-IAD-01",
+      "roles": {
+        "Construction contractor": [
+          "HITT Contracting"
+        ]
+      },
+      "source": "r37-dprdc15",
+      "summary": "Building permit record B80399590100 identifies HITT Contracting for the new data center at 21890 Uunet Drive. Attribution is restricted to the permitted scope.",
+      "verification": "Confirmed"
+    },
+    "r37-US-ALN-IAD-02-aiad": {
+      "project": "US-ALN-IAD-02",
+      "roles": {
+        "General contractor": [
+          "HITT Contracting"
+        ]
+      },
+      "source": "r37-aiad",
+      "status": "Under construction",
+      "summary": "Aligned named HITT as its general contractor when the second Ashburn building topped out.",
+      "verification": "Confirmed"
+    },
+    "r37-US-ALN-IAD-02-hia": {
+      "project": "US-ALN-IAD-02",
+      "source": "r37-hia",
+      "status": "Likely operational",
+      "summary": "The directory reports operation in Ashburn subsequent to the initial construction milestone. No service date is established.",
+      "verification": "Corroborated"
+    },
+    "r37-US-ALN-IAD-03-aiad3": {
+      "project": "US-ALN-IAD-03",
+      "roles": {
+        "Construction contractor": [
+          "Holder Construction"
+        ],
+        "Electrical contractor": [
+          "J.E. Richards"
+        ]
+      },
+      "source": "r37-aiad3",
+      "summary": "A review of Loudoun County permits at 22715 Relocation Drive names Holder for building work and J.E. Richards for data hall electrical work. Open permits cover individual fit-outs.",
+      "verification": "Corroborated"
+    },
+    "r37-US-ALN-IAD-03-bx23": {
+      "project": "US-ALN-IAD-03",
+      "source": "r37-bx23",
+      "status": "Likely operational",
+      "summary": "Baxtel lists Aligned IAD-03 as operating. This is a secondary listing, without an independently verified service date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-ALN-IAD-04-aiad4": {
+      "project": "US-ALN-IAD-04",
+      "source": "r37-aiad4",
+      "status": "Under construction",
+      "summary": "The article on IAD-06 separately reports groundbreaking at IAD-04 in Frederick. The IAD-06 team and topping-out milestone are excluded.",
+      "verification": "Corroborated"
+    },
+    "r37-US-ALN-LBB-01-albb": {
+      "project": "US-ALN-LBB-01",
+      "roles": {
+        "Construction partner": [
+          "Ryan Companies"
+        ]
+      },
+      "source": "r37-albb",
+      "status": "Under construction",
+      "summary": "The Ryan team reports groundbreaking on Project Caprock near Abernathy. This refers to the campus only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-ALN-NEO-01-aneo": {
+      "project": "US-ALN-NEO-01",
+      "roles": {
+        "General contractor": [
+          "Turner Construction Company"
+        ]
+      },
+      "source": "r37-aneo",
+      "status": "Under construction",
+      "summary": "A Turner project representative identifies the general contractor at the Perkins Township NEO-01 groundbreaking.",
+      "verification": "Corroborated"
+    },
+    "r37-US-ALN-ORD-01-al41": {
+      "project": "US-ALN-ORD-01",
+      "source": "r37-al41",
+      "status": "Operational",
+      "summary": "Aligned announced the launch of ORD-01 and groundbreaking for ORD-02. The status refers to the milestone for ORD-01.",
+      "verification": "Confirmed"
+    },
+    "r37-US-ALN-ORD-01-aord": {
+      "project": "US-ALN-ORD-01",
+      "roles": {
+        "Architect": [
+          "Sheehan Nagle Hartray Architects"
+        ],
+        "Engineering consultant": [
+          "Gewalt Hamilton Associates"
+        ]
+      },
+      "source": "r37-aord",
+      "summary": "GHA reports engineering services in collaboration with Sheehan Nagle Hartray Architects on ORD-01 and ORD-02.",
+      "verification": "Confirmed"
+    },
+    "r37-US-ALN-ORD-02-al41": {
+      "project": "US-ALN-ORD-02",
+      "source": "r37-al41",
+      "status": "Under construction",
+      "summary": "Aligned announced the launch of ORD-01 and groundbreaking for ORD-02. The status refers to the milestone for ORD-02.",
+      "verification": "Confirmed"
+    },
+    "r37-US-ALN-ORD-02-aord": {
+      "project": "US-ALN-ORD-02",
+      "roles": {
+        "Architect": [
+          "Sheehan Nagle Hartray Architects"
+        ],
+        "Engineering consultant": [
+          "Gewalt Hamilton Associates"
+        ]
+      },
+      "source": "r37-aord",
+      "summary": "GHA reports engineering services in collaboration with Sheehan Nagle Hartray Architects on ORD-01 and ORD-02.",
+      "verification": "Confirmed"
+    },
+    "r37-US-ALN-ORD-03-aord3": {
+      "project": "US-ALN-ORD-03",
+      "source": "r37-aord3",
+      "status": "Under construction",
+      "summary": "The Elk Grove Village inventory distinguishes ORD-03 under construction from planned ORD-04.",
+      "verification": "Corroborated"
+    },
+    "r37-US-ALN-PDX-01-apd1": {
+      "project": "US-ALN-PDX-01",
+      "source": "r37-apd1",
+      "status": "Likely operational",
+      "summary": "Baxtel reports operation at PDX-01 following the earlier construction milestone. No opening date is confirmed.",
+      "verification": "Corroborated"
+    },
+    "r37-US-ALN-PDX-01-apdx": {
+      "project": "US-ALN-PDX-01",
+      "roles": {
+        "Construction contractor": [
+          "Holder Construction"
+        ],
+        "Foundation contractor": [
+          "Pacific Foundation"
+        ]
+      },
+      "source": "r37-apdx",
+      "status": "Under construction",
+      "summary": "Pacific Foundation reports foundation installation for Holder at the Hillsboro site on NE 30th and Evergreen.",
+      "verification": "Corroborated"
+    },
+    "r37-US-ALN-PHX-01-02-03-aph1": {
+      "project": "US-ALN-PHX-01-02-03",
+      "source": "r37-aph1",
+      "status": "Operational",
+      "summary": "Aligned reports opening the initial Phoenix phase. This record groups three phases and does not establish delivery of all three.",
+      "verification": "Corroborated"
+    },
+    "r37-US-ALN-PHX-04-aph4": {
+      "project": "US-ALN-PHX-04",
+      "source": "r37-aph4",
+      "summary": "The team reports a January 2023 topping out of PHX-04 in Chandler. No parcel-level assignment to adjacent phases is inferred.",
+      "verification": "Corroborated"
+    },
+    "r37-US-ALN-PHX-04-bx19": {
+      "project": "US-ALN-PHX-04",
+      "source": "r37-bx19",
+      "status": "Likely operational",
+      "summary": "Baxtel lists Aligned PHX-04 as operating. This is a secondary listing, without an independently verified service date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-ALN-PHX-05-aph5": {
+      "project": "US-ALN-PHX-05",
+      "source": "r37-aph5",
+      "status": "Under construction",
+      "summary": "Phoenix permits 23003918 and 23020602 document shell work at 2500 W Union Hills. The review also identifies open hall work under permit 23009280.",
+      "verification": "Corroborated"
+    },
+    "r37-US-ALN-PHX-06-aph6": {
+      "project": "US-ALN-PHX-06",
+      "roles": {
+        "Architect": [
+          "Sheehan Nagle Hartray Architects"
+        ],
+        "Commissioning": [
+          "Hood Patterson & Dewar"
+        ],
+        "General contractor": [
+          "Holder Construction"
+        ],
+        "Mechanical engineering": [
+          "DLB"
+        ],
+        "Structural engineering": [
+          "PASE"
+        ],
+        "Subcontractor": [
+          "DP Electric",
+          "Bel-Aire Mechanical",
+          "Kovach",
+          "Suntec Concrete",
+          "E&K Drywall",
+          "WW Clyde",
+          "Schuff Steel",
+          "IES Communications",
+          "Walters & Wolf",
+          "Cherry Coatings"
+        ]
+      },
+      "source": "r37-aph6",
+      "status": "Completed",
+      "summary": "The project profile documents construction of PHX-06 and identifies the design, construction, commissioning and subcontracting teams. The award does not confirm commissioning.",
+      "verification": "Corroborated"
+    },
+    "r37-US-ALN-PHX-07-aph7": {
+      "project": "US-ALN-PHX-07",
+      "roles": {
+        "Construction contractor": [
+          "Lease Crutcher Lewis"
+        ]
+      },
+      "source": "r37-aph7",
+      "status": "Under construction",
+      "summary": "Lewis reports delivery work including tenant fit-out for phase two in Waddell. This milestone concerns the expansion.",
+      "verification": "Corroborated"
+    },
+    "r37-US-ALN-SLC-01-asl1": {
+      "project": "US-ALN-SLC-01",
+      "source": "r37-asl1",
+      "status": "Operational",
+      "summary": "Aligned reports opening its first West Jordan facility four months before this expansion announcement.",
+      "verification": "Corroborated"
+    },
+    "r37-US-ALN-SLC-02-al11": {
+      "project": "US-ALN-SLC-02",
+      "source": "r37-al11",
+      "status": "Completed",
+      "summary": "Aligned announced that the initial phase of SLC-02 had been completed.",
+      "verification": "Confirmed"
+    },
+    "r37-US-ALN-SLC-02-aslc": {
+      "project": "US-ALN-SLC-02",
+      "roles": {
+        "Construction contractor": [
+          "Turner Construction Company"
+        ],
+        "Delivery partner": [
+          "Corgan Associates"
+        ]
+      },
+      "source": "r37-aslc",
+      "summary": "Turner identifies itself and Corgan as delivery partners on the SLC-02 project.",
+      "verification": "Confirmed"
+    },
+    "r37-US-ALN-SLC-02-aslc2": {
+      "project": "US-ALN-SLC-02",
+      "source": "r37-aslc2",
+      "status": "Likely operational",
+      "summary": "Baxtel reports operation at SLC-02 following the earlier construction milestone. No opening date is confirmed.",
+      "verification": "Corroborated"
+    },
+    "r37-US-ALN-SLC-03-asl3": {
+      "project": "US-ALN-SLC-03",
+      "roles": {
+        "Concrete contractor": [
+          "Suntec Concrete"
+        ],
+        "General contractor": [
+          "Layton Construction"
+        ]
+      },
+      "source": "r37-asl3",
+      "status": "Under construction",
+      "summary": "The trade association identifies the general contractor and concrete contractor for the third campus building.",
+      "verification": "Corroborated"
+    },
+    "r37-US-ALN-SLC-04-asl4": {
+      "project": "US-ALN-SLC-04",
+      "source": "r37-asl4",
+      "status": "Completed",
+      "summary": "Aligned reports completion of the initial build-to-scale phase in February 2022.",
+      "verification": "Corroborated"
+    },
+    "r37-US-ALN-SLC-04-aslc4": {
+      "project": "US-ALN-SLC-04",
+      "source": "r37-aslc4",
+      "status": "Likely operational",
+      "summary": "Baxtel reports operation at SLC-04 following the earlier construction milestone. No opening date is confirmed.",
+      "verification": "Corroborated"
+    },
+    "r37-US-COLOGIX-ASH1-star37": {
+      "project": "US-COLOGIX-ASH1",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies Ashburn 1 as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-COLOGIX-COL1-star37": {
+      "project": "US-COLOGIX-COL1",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies Columbus 1 as certified in 2023, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-COLOGIX-COL2-star37": {
+      "project": "US-COLOGIX-COL2",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies Columbus 2 as certified in 2023, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-COLOGIX-COL3-meg": {
+      "project": "US-COLOGIX-COL3",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at Cologix COL3, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-COLOGIX-COL3-star37": {
+      "project": "US-COLOGIX-COL3",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies Columbus 3 as certified in 2023, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-COLOGIX-COL4-star37": {
+      "project": "US-COLOGIX-COL4",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies Columbus 4 as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-COLOGIX-COL7-coloh": {
+      "project": "US-COLOGIX-COL7",
+      "source": "r37-coloh",
+      "status": "In development",
+      "summary": "Cologix offers COL7 for pre-leasing. This does not establish a start of operations.",
+      "verification": "Confirmed"
+    },
+    "r37-US-COLOGIX-COL8-coloh": {
+      "project": "US-COLOGIX-COL8",
+      "source": "r37-coloh",
+      "status": "In development",
+      "summary": "Cologix offers COL8 for pre-leasing. This does not establish a start of operations.",
+      "verification": "Confirmed"
+    },
+    "r37-US-COLOGIX-DSM1-dsm": {
+      "project": "US-COLOGIX-DSM1",
+      "source": "r37-dsm",
+      "status": "Operational",
+      "summary": "Cologix reported immediate integration of DSM1 into its portfolio and a fiber ring connecting the two Iowa sites.",
+      "verification": "Confirmed"
+    },
+    "r37-US-COLOGIX-DSM2-dsm": {
+      "project": "US-COLOGIX-DSM2",
+      "source": "r37-dsm",
+      "status": "Operational",
+      "summary": "Cologix reported immediate integration of DSM2 into its portfolio and a fiber ring connecting the two Iowa sites.",
+      "verification": "Confirmed"
+    },
+    "r37-US-COLOGIX-MIN1-azure": {
+      "project": "US-COLOGIX-MIN1",
+      "source": "r37-azure",
+      "status": "Operational",
+      "summary": "Microsoft independently identifies Cologix MIN1 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-COLOGIX-MIN3-aws": {
+      "project": "US-COLOGIX-MIN3",
+      "source": "r37-aws",
+      "status": "Operational",
+      "summary": "Amazon Web Services independently identifies Cologix MIN3 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-COLOGIX-NNJ3-star37": {
+      "project": "US-COLOGIX-NNJ3",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies New Jersey 3 as certified in 2025, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DATABANK-RED-OAK-CAMPUS-db3a1": {
+      "project": "US-DATABANK-RED-OAK-CAMPUS",
+      "source": "r37-db3a1",
+      "status": "Under construction",
+      "summary": "DataBank reported construction underway on the first Red Oak phase.",
+      "verification": "Confirmed"
+    },
+    "r37-US-DATABANK-RED-OAK-CAMPUS-red14": {
+      "project": "US-DATABANK-RED-OAK-CAMPUS",
+      "roles": {
+        "Architect": [
+          "JHET Architects"
+        ]
+      },
+      "source": "r37-red14",
+      "summary": "TABS2026027681 identifies JHET for the DFW14 base building at 3600 Batchler Road. This scope is separate from DFW9.",
+      "verification": "Confirmed"
+    },
+    "r37-US-DATABANK-RED-OAK-CAMPUS-red9": {
+      "project": "US-DATABANK-RED-OAK-CAMPUS",
+      "source": "r37-red9",
+      "summary": "DataBank identifies 3080 Batchler Road as DFW9. This building represents the campus on the map.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-ACT1-cx0": {
+      "project": "US-DBK-ACT1",
+      "source": "r37-cx0",
+      "summary": "DataBank lists direct cross-connect availability for Lumen at ACT1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-ACT1-cx1": {
+      "project": "US-DBK-ACT1",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at ACT1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-ATL1-cx1": {
+      "project": "US-DBK-ATL1",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at ATL1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-ATL1-cx2": {
+      "project": "US-DBK-ATL1",
+      "source": "r37-cx2",
+      "summary": "DataBank lists direct cross-connect availability for AT&T at ATL1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-ATL2-cx0": {
+      "project": "US-DBK-ATL2",
+      "source": "r37-cx0",
+      "summary": "DataBank lists direct cross-connect availability for Lumen at ATL2. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-ATL2-cx1": {
+      "project": "US-DBK-ATL2",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at ATL2. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-ATL3-meg": {
+      "project": "US-DBK-ATL3",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at DataBank ATL3, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-ATL4-titan": {
+      "project": "US-DBK-ATL4",
+      "roles": {
+        "Architect": [
+          "Corgan Associates"
+        ],
+        "Electrical contractor": [
+          "Titan Electric"
+        ],
+        "General contractor": [
+          "Brasfield & Gorrie"
+        ]
+      },
+      "source": "r37-titan",
+      "summary": "Titan identifies its electrical work with Brasfield & Gorrie and names Corgan as architect on ATL4.",
+      "verification": "Confirmed"
+    },
+    "r37-US-DBK-ATL5-steel": {
+      "project": "US-DBK-ATL5",
+      "roles": {
+        "Architect": [
+          "Corgan Associates"
+        ],
+        "Civil engineering": [
+          "Kimley-Horn"
+        ],
+        "General contractor": [
+          "Brasfield & Gorrie"
+        ],
+        "MEP engineering": [
+          "KW Mission Critical Engineering"
+        ],
+        "Steel fabricator": [
+          "FabArc"
+        ],
+        "Structural engineering": [
+          "Bennett & Pless"
+        ]
+      },
+      "source": "r37-steel",
+      "summary": "The June 2026 project team report identifies the shared Lithia Springs design and construction team and specifies FabArc for ATL5.",
+      "verification": "Confirmed"
+    },
+    "r37-US-DBK-ATL6-steel": {
+      "project": "US-DBK-ATL6",
+      "roles": {
+        "Architect": [
+          "Corgan Associates"
+        ],
+        "Civil engineering": [
+          "Kimley-Horn"
+        ],
+        "General contractor": [
+          "Brasfield & Gorrie"
+        ],
+        "MEP engineering": [
+          "KW Mission Critical Engineering"
+        ],
+        "Steel fabricator": [
+          "SteelFab"
+        ],
+        "Structural engineering": [
+          "Bennett & Pless"
+        ]
+      },
+      "source": "r37-steel",
+      "summary": "The June 2026 project team report identifies the shared Lithia Springs design and construction team and specifies SteelFab for ATL6.",
+      "verification": "Confirmed"
+    },
+    "r37-US-DBK-AUS1-cx1": {
+      "project": "US-DBK-AUS1",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at AUS1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-AUS1-cx2": {
+      "project": "US-DBK-AUS1",
+      "source": "r37-cx2",
+      "summary": "DataBank lists direct cross-connect availability for AT&T at AUS1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-BOS1-cx0": {
+      "project": "US-DBK-BOS1",
+      "source": "r37-cx0",
+      "summary": "DataBank lists direct cross-connect availability for Lumen at BOS1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-BOS1-cx1": {
+      "project": "US-DBK-BOS1",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at BOS1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-CLE1-cx0": {
+      "project": "US-DBK-CLE1",
+      "source": "r37-cx0",
+      "summary": "DataBank lists direct cross-connect availability for Lumen at CLE1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-CLE1-cx1": {
+      "project": "US-DBK-CLE1",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at CLE1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-DEN1-cx0": {
+      "project": "US-DBK-DEN1",
+      "source": "r37-cx0",
+      "summary": "DataBank lists direct cross-connect availability for Lumen at DEN1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-DEN1-cx1": {
+      "project": "US-DBK-DEN1",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at DEN1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-DEN2-meg": {
+      "project": "US-DBK-DEN2",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at DataBank DEN2, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-DEN3-cx1": {
+      "project": "US-DBK-DEN3",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at DEN3. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-DEN3-cx2": {
+      "project": "US-DBK-DEN3",
+      "source": "r37-cx2",
+      "summary": "DataBank lists direct cross-connect availability for AT&T at DEN3. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-DEN5-den": {
+      "project": "US-DBK-DEN5",
+      "source": "r37-den",
+      "status": "Operational",
+      "summary": "DataBank announced the grand opening of DEN5 in September 2024.",
+      "verification": "Confirmed"
+    },
+    "r37-US-DBK-DFW1-cx0": {
+      "project": "US-DBK-DFW1",
+      "source": "r37-cx0",
+      "summary": "DataBank lists direct cross-connect availability for Lumen at DFW1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-DFW1-cx1": {
+      "project": "US-DBK-DFW1",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at DFW1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-DFW2-cx0": {
+      "project": "US-DBK-DFW2",
+      "source": "r37-cx0",
+      "summary": "DataBank lists direct cross-connect availability for Lumen at DFW2. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-DFW2-cx1": {
+      "project": "US-DBK-DFW2",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at DFW2. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-DFW3-meg": {
+      "project": "US-DBK-DFW3",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at DataBank DFW3, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-DFW4-cx0": {
+      "project": "US-DBK-DFW4",
+      "source": "r37-cx0",
+      "summary": "DataBank lists direct cross-connect availability for Lumen at DFW4. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-DFW4-cx1": {
+      "project": "US-DBK-DFW4",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at DFW4. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-DFW5-cx0": {
+      "project": "US-DBK-DFW5",
+      "source": "r37-cx0",
+      "summary": "DataBank lists direct cross-connect availability for Lumen at DFW5. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-DFW5-cx1": {
+      "project": "US-DBK-DFW5",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at DFW5. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-DFW6-cx0": {
+      "project": "US-DBK-DFW6",
+      "source": "r37-cx0",
+      "summary": "DataBank lists direct cross-connect availability for Lumen at DFW6. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-DFW6-cx1": {
+      "project": "US-DBK-DFW6",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at DFW6. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-DFW7-cx0": {
+      "project": "US-DBK-DFW7",
+      "source": "r37-cx0",
+      "summary": "DataBank lists direct cross-connect availability for Lumen at DFW7. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-DFW7-cx1": {
+      "project": "US-DBK-DFW7",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at DFW7. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-DFW8-d8": {
+      "project": "US-DBK-DFW8",
+      "source": "r37-d8",
+      "summary": "The directory cites first-phase opening in 2025. The later expansion schedule is not a confirmed milestone.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-EWR1-cx0": {
+      "project": "US-DBK-EWR1",
+      "source": "r37-cx0",
+      "summary": "DataBank lists direct cross-connect availability for Lumen at EWR1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-EWR1-cx1": {
+      "project": "US-DBK-EWR1",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at EWR1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-EWR2-meg": {
+      "project": "US-DBK-EWR2",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at DataBank EWR2, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-HOU1-cx0": {
+      "project": "US-DBK-HOU1",
+      "source": "r37-cx0",
+      "summary": "DataBank lists direct cross-connect availability for Lumen at HOU1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-HOU1-cx1": {
+      "project": "US-DBK-HOU1",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at HOU1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-HOU2-meg": {
+      "project": "US-DBK-HOU2",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at DataBank HOU2, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-HOU3-aws": {
+      "project": "US-DBK-HOU3",
+      "source": "r37-aws",
+      "status": "Operational",
+      "summary": "Amazon Web Services independently identifies DataBank HOU3 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-HOU5-meg": {
+      "project": "US-DBK-HOU5",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at DataBank HOU5, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-IAD1-meg": {
+      "project": "US-DBK-IAD1",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at DataBank IAD1, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-IAD2-meg": {
+      "project": "US-DBK-IAD2",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at DataBank IAD2, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-IAD3-dbiad": {
+      "project": "US-DBK-IAD3",
+      "source": "r37-dbiad",
+      "status": "Operational",
+      "summary": "DataBank describes a visit to the operating IAD1 and IAD3 sites and their operations teams.",
+      "verification": "Confirmed"
+    },
+    "r37-US-DBK-IAD4-iadv": {
+      "project": "US-DBK-IAD4",
+      "source": "r36-US-DBK-IAD4",
+      "status": "In development",
+      "summary": "The site description distinguishes IAD4 as a future addition to the two operating facilities at this campus. Generic support and carrier listings are insufficient to confirm occupancy.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-IND1-meg": {
+      "project": "US-DBK-IND1",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at DataBank IND1, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-IND2-cx0": {
+      "project": "US-DBK-IND2",
+      "source": "r37-cx0",
+      "summary": "DataBank lists direct cross-connect availability for Lumen at IND2. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-IND2-cx2": {
+      "project": "US-DBK-IND2",
+      "source": "r37-cx2",
+      "summary": "DataBank lists direct cross-connect availability for AT&T at IND2. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-LAS1-aws": {
+      "project": "US-DBK-LAS1",
+      "source": "r37-aws",
+      "status": "Operational",
+      "summary": "Amazon Web Services independently identifies DataBank LAS1 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-LAX1-cx1": {
+      "project": "US-DBK-LAX1",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at LAX1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-LAX1-cx2": {
+      "project": "US-DBK-LAX1",
+      "source": "r37-cx2",
+      "summary": "DataBank lists direct cross-connect availability for AT&T at LAX1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-LAX2-db2a1": {
+      "project": "US-DBK-LAX2",
+      "roles": {
+        "Joint venture partner": [
+          "Goodman Group"
+        ]
+      },
+      "source": "r37-db2a1",
+      "status": "In development",
+      "summary": "DataBank and Goodman announced a joint venture targeting first capacity in December 2026. Scheduled delivery is not confirmed service.",
+      "verification": "Confirmed"
+    },
+    "r37-US-DBK-LGA1-google": {
+      "project": "US-DBK-LGA1",
+      "source": "r37-google",
+      "status": "Operational",
+      "summary": "Google Cloud independently identifies DataBank LGA1 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-LGA2-cx0": {
+      "project": "US-DBK-LGA2",
+      "source": "r37-cx0",
+      "summary": "DataBank lists direct cross-connect availability for Lumen at LGA2. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-LGA2-cx1": {
+      "project": "US-DBK-LGA2",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at LGA2. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-LGA4-lga4": {
+      "project": "US-DBK-LGA4",
+      "source": "r37-lga4",
+      "status": "In development",
+      "summary": "The operator describes LGA4 as a future second facility on the Orangeburg campus.",
+      "verification": "Confirmed"
+    },
+    "r37-US-DBK-MCI2-meg": {
+      "project": "US-DBK-MCI2",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at DataBank MCI2, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-MCI3-dbmci": {
+      "project": "US-DBK-MCI3",
+      "source": "r37-dbmci",
+      "status": "Operational",
+      "summary": "The operator confirms that the expansion at its Lenexa facility is open.",
+      "verification": "Confirmed"
+    },
+    "r37-US-DBK-MEM1-cx0": {
+      "project": "US-DBK-MEM1",
+      "source": "r37-cx0",
+      "summary": "DataBank lists direct cross-connect availability for Lumen at MEM1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-MEM1-cx1": {
+      "project": "US-DBK-MEM1",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at MEM1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-MIA1-cx1": {
+      "project": "US-DBK-MIA1",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at MIA1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-MIA1-cx4": {
+      "project": "US-DBK-MIA1",
+      "source": "r37-cx4",
+      "summary": "DataBank lists direct cross-connect availability for Cogent at MIA1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-MSP1-cx0": {
+      "project": "US-DBK-MSP1",
+      "source": "r37-cx0",
+      "summary": "DataBank lists direct cross-connect availability for Lumen at MSP1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-MSP1-cx1": {
+      "project": "US-DBK-MSP1",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at MSP1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-MSP2-meg": {
+      "project": "US-DBK-MSP2",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at DataBank MSP2, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-MSP3-meg": {
+      "project": "US-DBK-MSP3",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at DataBank MSP3, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-MSP4-cx1": {
+      "project": "US-DBK-MSP4",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at MSP4. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-MSP4-cx3": {
+      "project": "US-DBK-MSP4",
+      "source": "r37-cx3",
+      "summary": "DataBank lists direct cross-connect availability for Verizon at MSP4. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-ORD1-cx0": {
+      "project": "US-DBK-ORD1",
+      "source": "r37-cx0",
+      "summary": "DataBank lists direct cross-connect availability for Lumen at ORD1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-ORD1-cx1": {
+      "project": "US-DBK-ORD1",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at ORD1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-ORD2-cx1": {
+      "project": "US-DBK-ORD2",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at ORD2. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-ORD2-cx2": {
+      "project": "US-DBK-ORD2",
+      "source": "r37-cx2",
+      "summary": "DataBank lists direct cross-connect availability for AT&T at ORD2. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-ORD3-cx1": {
+      "project": "US-DBK-ORD3",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at ORD3. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-ORD3-cx2": {
+      "project": "US-DBK-ORD3",
+      "source": "r37-cx2",
+      "summary": "DataBank lists direct cross-connect availability for AT&T at ORD3. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-ORD4-meg": {
+      "project": "US-DBK-ORD4",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at DataBank ORD4, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-PHL1-cx0": {
+      "project": "US-DBK-PHL1",
+      "source": "r37-cx0",
+      "summary": "DataBank lists direct cross-connect availability for Lumen at PHL1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-PHL1-cx1": {
+      "project": "US-DBK-PHL1",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at PHL1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-PIT1-meg": {
+      "project": "US-DBK-PIT1",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at DataBank PIT1, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-PIT2-cx0": {
+      "project": "US-DBK-PIT2",
+      "source": "r37-cx0",
+      "summary": "DataBank lists direct cross-connect availability for Lumen at PIT2. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-PIT2-cx2": {
+      "project": "US-DBK-PIT2",
+      "source": "r37-cx2",
+      "summary": "DataBank lists direct cross-connect availability for AT&T at PIT2. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-SAN1-meg": {
+      "project": "US-DBK-SAN1",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at DataBank SAN1, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-SAN1-san": {
+      "project": "US-DBK-SAN1",
+      "source": "r37-san",
+      "summary": "DataBank reported expanding its SAN1 facility at 12270 World Trade Drive in 2022.",
+      "verification": "Confirmed"
+    },
+    "r37-US-DBK-SEA2-cx1": {
+      "project": "US-DBK-SEA2",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at SEA2. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-SEA2-cx4": {
+      "project": "US-DBK-SEA2",
+      "source": "r37-cx4",
+      "summary": "DataBank lists direct cross-connect availability for Cogent at SEA2. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-SFO1-cx1": {
+      "project": "US-DBK-SFO1",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at SFO1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-SFO1-cx2": {
+      "project": "US-DBK-SFO1",
+      "source": "r37-cx2",
+      "summary": "DataBank lists direct cross-connect availability for AT&T at SFO1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-SLC1-cx0": {
+      "project": "US-DBK-SLC1",
+      "source": "r37-cx0",
+      "summary": "DataBank lists direct cross-connect availability for Lumen at SLC1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-SLC1-cx1": {
+      "project": "US-DBK-SLC1",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at SLC1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-SLC2-meg": {
+      "project": "US-DBK-SLC2",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at DataBank SLC2, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-SLC3-cx0": {
+      "project": "US-DBK-SLC3",
+      "source": "r37-cx0",
+      "summary": "DataBank lists direct cross-connect availability for Lumen at SLC3. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-SLC3-cx1": {
+      "project": "US-DBK-SLC3",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at SLC3. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-SLC4-harris": {
+      "project": "US-DBK-SLC4",
+      "roles": {
+        "Architect": [
+          "Corgan Associates"
+        ],
+        "Engineering consultant": [
+          "Telios"
+        ],
+        "General contractor": [
+          "Structure Tone"
+        ],
+        "Mechanical contractor": [
+          "Harris"
+        ]
+      },
+      "source": "r37-harris",
+      "status": "Operational",
+      "summary": "Harris reports its cooling installation, the project team and occupancy within months of opening at SLC4.",
+      "verification": "Confirmed"
+    },
+    "r37-US-DBK-SLC5-google": {
+      "project": "US-DBK-SLC5",
+      "source": "r37-google",
+      "status": "Operational",
+      "summary": "Google Cloud independently identifies DataBank SLC5 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-SLC6-cve": {
+      "project": "US-DBK-SLC6",
+      "roles": {
+        "Electrical contractor": [
+          "Cache Valley Electric"
+        ],
+        "General contractor": [
+          "Layton Construction"
+        ]
+      },
+      "source": "r36-US-DBK-SLC6-team",
+      "summary": "CVE describes electrical work alongside Layton at SLC6. The contractor list applies to this project only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-DBK-SLC6-slcop": {
+      "project": "US-DBK-SLC6",
+      "source": "r36-US-DBK-SLC6",
+      "status": "Operational",
+      "summary": "The facility description explicitly reports that SLC6 opened in 2023.",
+      "verification": "Confirmed"
+    },
+    "r37-US-DBK-SNA1-cx0": {
+      "project": "US-DBK-SNA1",
+      "source": "r37-cx0",
+      "summary": "DataBank lists direct cross-connect availability for Lumen at SNA1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-SNA1-cx1": {
+      "project": "US-DBK-SNA1",
+      "source": "r37-cx1",
+      "summary": "DataBank lists direct cross-connect availability for Zayo at SNA1. This is an operator offering, without independent confirmation of live customer traffic.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DBK-SNA2-meg": {
+      "project": "US-DBK-SNA2",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at DataBank SNA2, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-ACC4-star37": {
+      "project": "US-DLR-ACC4",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 44480 Hastings Dr (ACC4) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-ACC5-star37": {
+      "project": "US-DLR-ACC5",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 44521 Hastings Dr (ACC5) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-ACC6-star37": {
+      "project": "US-DLR-ACC6",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 44461 Chilum Place (ACC6) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-ACC7-star37": {
+      "project": "US-DLR-ACC7",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 21625 Gresham Dr (ACC7) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-ATL13-dlrsoc": {
+      "project": "US-DLR-ATL13",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes ATL13 on page 6 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-ATL14-dlrsoc": {
+      "project": "US-DLR-ATL14",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes ATL14 on page 6 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-ATL15-dfort": {
+      "project": "US-DLR-ATL15",
+      "source": "r37-dfort",
+      "status": "In development",
+      "summary": "Digital Realty describes remediation and development of the Fort Gillem site and a target of early 2028 for the first phase. Status refers to campus development.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-ATL15-fort15": {
+      "project": "US-DLR-ATL15",
+      "source": "r37-fort15",
+      "summary": "The directory links ATL15 to the 97-acre Fort Gillem development. No individual building coordinates are established.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-ATL16-dfort": {
+      "project": "US-DLR-ATL16",
+      "source": "r37-dfort",
+      "status": "In development",
+      "summary": "Digital Realty describes remediation and development of the Fort Gillem site and a target of early 2028 for the first phase. Status refers to campus development.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-ATL16-fort15": {
+      "project": "US-DLR-ATL16",
+      "source": "r37-fort15",
+      "summary": "The directory links ATL16 to the 97-acre Fort Gillem development. No individual building coordinates are established.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-AUS11-star37": {
+      "project": "US-DLR-AUS11",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 7500 Metro Center Dr (AUS11) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-BOS14-dlrsoc": {
+      "project": "US-DLR-BOS14",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes BOS14 on page 6 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-BUR10-star37": {
+      "project": "US-DLR-BUR10",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 3015 Winona Avenue (BUR10) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-CH1-star37": {
+      "project": "US-DLR-CH1",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 2200 Busse Rd (CH1) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-CH2-star37": {
+      "project": "US-DLR-CH2",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 2299 Busse Rd (CH2) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-CH3-star37": {
+      "project": "US-DLR-CH3",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 1400 E Devon Ave (CH3) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-CLT10-dlrsoc": {
+      "project": "US-DLR-CLT10",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes CLT10 on page 6 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-DFW10-dlrsoc": {
+      "project": "US-DLR-DFW10",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes DFW10 on page 6 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-DFW11-dlrsoc": {
+      "project": "US-DLR-DFW11",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes DFW11 on page 6 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-DFW12-dlrsoc": {
+      "project": "US-DLR-DFW12",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes DFW12 on page 6 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-DFW16-dlrsoc": {
+      "project": "US-DLR-DFW16",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes DFW16 on page 6 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-DFW17-dlrsoc": {
+      "project": "US-DLR-DFW17",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes DFW17 on page 6 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-DFW18-star37": {
+      "project": "US-DLR-DFW18",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 1210 Integrity Dr (DFW18) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-DFW25-d25": {
+      "project": "US-DLR-DFW25",
+      "source": "r37-d25",
+      "status": "Likely operational",
+      "summary": "The directory reports service for DFW25 at 1215 Integrity Drive, Richardson, TX 75081. A primary service date remains unverified.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-DFW26-d26": {
+      "project": "US-DLR-DFW26",
+      "source": "r37-d26",
+      "status": "Likely operational",
+      "summary": "The directory reports service for DFW26 at 2501 State Highway 121, Lewisville, TX 75056. A primary service date remains unverified.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-DFW28-dlrsoc": {
+      "project": "US-DLR-DFW28",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes DFW28 on page 7 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-DFW29-star37": {
+      "project": "US-DLR-DFW29",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 950 E Collins Blvd (DFW29) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-DFW35-dlrsoc": {
+      "project": "US-DLR-DFW35",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes DFW35 on page 7 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-DFW36-ddal": {
+      "project": "US-DLR-DFW36",
+      "source": "r37-ddal",
+      "status": "Likely operational",
+      "summary": "The directory reports operation at 8435 North Stemmons Freeway. An operator opening notice is unverified.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-EWR11-dlrsoc": {
+      "project": "US-DLR-EWR11",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes EWR11 on page 7 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-EWR12-dlrsoc": {
+      "project": "US-DLR-EWR12",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes EWR12 on page 7 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-EWR20-dlrsoc": {
+      "project": "US-DLR-EWR20",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes EWR20 on page 7 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-EWR21-star37": {
+      "project": "US-DLR-EWR21",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 2 Peekay Dr (EWR21) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-IAD12-dlrsoc": {
+      "project": "US-DLR-IAD12",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes IAD12 on page 8 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-IAD14-star37": {
+      "project": "US-DLR-IAD14",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 43791 Devin Shafron Dr - Bldg D as certified in 2022, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-IAD24-dlrsoc": {
+      "project": "US-DLR-IAD24",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes IAD24 on page 8 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-IAD35-star37": {
+      "project": "US-DLR-IAD35",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 43940 Digital Loudoun Plaza (Bldg G) (IAD35) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-IAD36-star37": {
+      "project": "US-DLR-IAD36",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 43780 Digital Loudoun Plaza (Bldg H) (IAD36) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-IAD37-star37": {
+      "project": "US-DLR-IAD37",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 44060 Digital Loudoun Plaza (Bldg K) (IAD37) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-IAD38-star37": {
+      "project": "US-DLR-IAD38",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 44100 Digital Loudoun Plaza (Bldg J) (IAD38) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-IAD39-star37": {
+      "project": "US-DLR-IAD39",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 44274 Round Table Plaza (Bldg L) (IAD39) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-IAD40-star37": {
+      "project": "US-DLR-IAD40",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 44372 Round Table Plaza (Bldg M) (IAD40) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-IAD44-star37": {
+      "project": "US-DLR-IAD44",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 43704 Efficiency Dr (Bldg 7) (IAD44) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-JFK10-dlrsoc": {
+      "project": "US-DLR-JFK10",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes JFK10 on page 8 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-JFK12-dlrsoc": {
+      "project": "US-DLR-JFK12",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes JFK12 on page 8 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-JFK13-dlrsoc": {
+      "project": "US-DLR-JFK13",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes JFK13 on page 8 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-LAX10-dlrsoc": {
+      "project": "US-DLR-LAX10",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes LAX10 on page 8 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-LAX11-star37": {
+      "project": "US-DLR-LAX11",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 200 N Nash St (LAX11) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-LAX12-dlrsoc": {
+      "project": "US-DLR-LAX12",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes LAX12 on page 8 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-MIA10-star37": {
+      "project": "US-DLR-MIA10",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 36 NE 2nd St (MIA10) as certified in 2025, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-OAK10-dlrsoc": {
+      "project": "US-DLR-OAK10",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes OAK10 on page 9 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-ORD10-dlrsoc": {
+      "project": "US-DLR-ORD10",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes ORD10 on page 9 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-ORD11-dlrsoc": {
+      "project": "US-DLR-ORD11",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes ORD11 on page 9 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-ORD12-star37": {
+      "project": "US-DLR-ORD12",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 9333 W Grand Ave (ORD12) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-ORD13-star37": {
+      "project": "US-DLR-ORD13",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 9355 W Grand Ave (ORD13) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-ORD14-star37": {
+      "project": "US-DLR-ORD14",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 9377 W Grand Ave (ORD14) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-ORD23-dlrsoc": {
+      "project": "US-DLR-ORD23",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes ORD23 on page 9 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-PDX10-star37": {
+      "project": "US-DLR-PDX10",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 3825 NE Aloclek Dr (PDX10) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-PDX12-star37": {
+      "project": "US-DLR-PDX12",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 5870 NE Schaaf St (PDX12) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-PHX10-dlrsoc": {
+      "project": "US-DLR-PHX10",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes PHX10 on page 10 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-PHX15-dlrsoc": {
+      "project": "US-DLR-PHX15",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes PHX15 on page 10 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-SC1-star37": {
+      "project": "US-DLR-SC1",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 2220 De La Cruz Blvd (SC1) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-SEA10-dlrsoc": {
+      "project": "US-DLR-SEA10",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes SEA10 on page 10 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-SFO10-dlrsoc": {
+      "project": "US-DLR-SFO10",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes SFO10 on page 10 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-SFO12-dlrsoc": {
+      "project": "US-DLR-SFO12",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes SFO12 on page 10 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-SJC10-dlrsoc": {
+      "project": "US-DLR-SJC10",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes SJC10 on page 10 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-SJC11-star37": {
+      "project": "US-DLR-SJC11",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 3011 Lafayette St (SJC11) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-SJC14-bx2": {
+      "project": "US-DLR-SJC14",
+      "source": "r37-bx2",
+      "status": "Likely operational",
+      "summary": "Baxtel lists Digital Realty SJC14 as operating. This is a secondary listing, without an independently verified service date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-SJC15-dlrsoc": {
+      "project": "US-DLR-SJC15",
+      "source": "r37-dlrsoc",
+      "status": "Operational",
+      "summary": "Digital Realty includes SJC15 on page 10 of the facilities covered by its 2023 data centre service audit. This establishes historical service only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-SJC16-star37": {
+      "project": "US-DLR-SJC16",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 1525 Comstock St (SJC16) as certified in 2025, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-SJC29-star37": {
+      "project": "US-DLR-SJC29",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 1725 Comstock St (SJC29) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-SJC30-star37": {
+      "project": "US-DLR-SJC30",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 3105 Alfred St (SJC30) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-SJC31-star37": {
+      "project": "US-DLR-SJC31",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 2805 Lafayette St (SJC31) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-SJC34-star37": {
+      "project": "US-DLR-SJC34",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 2820 Northwestern Pkwy (SJC34) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-SJC35-star37": {
+      "project": "US-DLR-SJC35",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 3205 Alfred St (SJC35) as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-SJC37-bx3": {
+      "project": "US-DLR-SJC37",
+      "source": "r37-bx3",
+      "status": "Likely operational",
+      "summary": "Baxtel lists Digital Realty SJC37 as operating. This is a secondary listing, without an independently verified service date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-SJC37-dsjc": {
+      "project": "US-DLR-SJC37",
+      "roles": {
+        "General contractor": [
+          "Layton Construction"
+        ],
+        "Steel contractor": [
+          "GrayWolf"
+        ]
+      },
+      "source": "r37-dsjc",
+      "summary": "The steel project profile identifies Layton as general contractor at 641 Walsh Avenue and records the structural steel package.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-VA3-meg": {
+      "project": "US-DLR-VA3",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at Digital Realty VA3, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-DLR-VA3-star37": {
+      "project": "US-DLR-VA3",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies 1780 Business Center Dr (VA3) as certified in 2024, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-AT1-google": {
+      "project": "US-EQX-AT1",
+      "source": "r37-google",
+      "status": "Operational",
+      "summary": "Google Cloud independently identifies Equinix AT1 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-AT4-equs": {
+      "project": "US-EQX-AT4",
+      "source": "r37-equs",
+      "status": "Likely operational",
+      "summary": "Equinix lists AT4 in its May 2017 transfer of Verizon facilities and customers. The operator crosswalk and current facility listing support likely operation. The transaction does not confirm individual opening dates or site-level occupancy.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-BO2-equs": {
+      "project": "US-EQX-BO2",
+      "source": "r37-equs",
+      "status": "Likely operational",
+      "summary": "Equinix lists BO2 in its May 2017 transfer of Verizon facilities and customers. The operator crosswalk and current facility listing support likely operation. The transaction does not confirm individual opening dates or site-level occupancy.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-CH1-google": {
+      "project": "US-EQX-CH1",
+      "source": "r37-google",
+      "status": "Operational",
+      "summary": "Google Cloud independently identifies Equinix CH1 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-CH2-aws": {
+      "project": "US-EQX-CH2",
+      "source": "r37-aws",
+      "status": "Operational",
+      "summary": "Amazon Web Services independently identifies Equinix CH2 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-CH3-star37": {
+      "project": "US-EQX-CH3",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies CH3 as certified in 2021, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-CH4-meg": {
+      "project": "US-EQX-CH4",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at Equinix CH4, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-CH7-equs": {
+      "project": "US-EQX-CH7",
+      "source": "r37-equs",
+      "status": "Likely operational",
+      "summary": "Equinix lists CH7 in its May 2017 transfer of Verizon facilities and customers. The operator crosswalk and current facility listing support likely operation. The transaction does not confirm individual opening dates or site-level occupancy.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-CU1-equs": {
+      "project": "US-EQX-CU1",
+      "source": "r37-equs",
+      "status": "Likely operational",
+      "summary": "Equinix lists CU1 in its May 2017 transfer of Verizon facilities and customers. The operator crosswalk and current facility listing support likely operation. The transaction does not confirm individual opening dates or site-level occupancy.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-CU2-equs": {
+      "project": "US-EQX-CU2",
+      "source": "r37-equs",
+      "status": "Likely operational",
+      "summary": "Equinix lists CU2 in its May 2017 transfer of Verizon facilities and customers. The operator crosswalk and current facility listing support likely operation. The transaction does not confirm individual opening dates or site-level occupancy.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-CU3-equs": {
+      "project": "US-EQX-CU3",
+      "source": "r37-equs",
+      "status": "Likely operational",
+      "summary": "Equinix lists CU3 in its May 2017 transfer of Verizon facilities and customers. The operator crosswalk and current facility listing support likely operation. The transaction does not confirm individual opening dates or site-level occupancy.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-CU4-equs": {
+      "project": "US-EQX-CU4",
+      "source": "r37-equs",
+      "status": "Likely operational",
+      "summary": "Equinix lists CU4 in its May 2017 transfer of Verizon facilities and customers. The operator crosswalk and current facility listing support likely operation. The transaction does not confirm individual opening dates or site-level occupancy.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-DA1-google": {
+      "project": "US-EQX-DA1",
+      "source": "r37-google",
+      "status": "Operational",
+      "summary": "Google Cloud independently identifies Equinix DA1 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-DA2-aws": {
+      "project": "US-EQX-DA2",
+      "source": "r37-aws",
+      "status": "Operational",
+      "summary": "Amazon Web Services independently identifies Equinix DA2 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-DA3-azure": {
+      "project": "US-EQX-DA3",
+      "source": "r37-azure",
+      "status": "Operational",
+      "summary": "Microsoft independently identifies Equinix DA3 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-DA6-azure": {
+      "project": "US-EQX-DA6",
+      "source": "r37-azure",
+      "status": "Operational",
+      "summary": "Microsoft independently identifies Equinix DA6 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-DA9-equs": {
+      "project": "US-EQX-DA9",
+      "source": "r37-equs",
+      "status": "Likely operational",
+      "summary": "Equinix lists DA9 in its May 2017 transfer of Verizon facilities and customers. The operator crosswalk and current facility listing support likely operation. The transaction does not confirm individual opening dates or site-level occupancy.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-DC1-google": {
+      "project": "US-EQX-DC1",
+      "source": "r37-google",
+      "status": "Operational",
+      "summary": "Google Cloud independently identifies Equinix DC1 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-DC11-aws": {
+      "project": "US-EQX-DC11",
+      "source": "r37-aws",
+      "status": "Operational",
+      "summary": "Amazon Web Services independently identifies Equinix DC11 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-DC12-dprdc12": {
+      "project": "US-EQX-DC12",
+      "roles": {
+        "Construction contractor": [
+          "DPR Construction"
+        ]
+      },
+      "source": "r37-dprdc12",
+      "summary": "Building permit record B60293770100 identifies DPR Construction for the data center at 44790 Performance Circle. Attribution is restricted to the permitted scope.",
+      "verification": "Confirmed"
+    },
+    "r37-US-EQX-DC12-eqdc12": {
+      "project": "US-EQX-DC12",
+      "source": "r37-eqdc12",
+      "status": "Operational",
+      "summary": "The operator announced the opening of DC12 and described the initial facility offering. This does not date subsequent expansions.",
+      "verification": "Confirmed"
+    },
+    "r37-US-EQX-DC13-equs": {
+      "project": "US-EQX-DC13",
+      "source": "r37-equs",
+      "status": "Likely operational",
+      "summary": "Equinix lists DC13 in its May 2017 transfer of Verizon facilities and customers. The operator crosswalk and current facility listing support likely operation. The transaction does not confirm individual opening dates or site-level occupancy.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-DC14-equs": {
+      "project": "US-EQX-DC14",
+      "source": "r37-equs",
+      "status": "Likely operational",
+      "summary": "Equinix lists DC14 in its May 2017 transfer of Verizon facilities and customers. The operator crosswalk and current facility listing support likely operation. The transaction does not confirm individual opening dates or site-level occupancy.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-DC15-dprdc15": {
+      "project": "US-EQX-DC15",
+      "roles": {
+        "Construction contractor": [
+          "DPR Construction"
+        ]
+      },
+      "source": "r37-dprdc15",
+      "summary": "Building permit record B80381160100 identifies DPR Construction for the new data center at 44780 Performance Circle. Attribution is restricted to the permitted scope.",
+      "verification": "Confirmed"
+    },
+    "r37-US-EQX-DC2-star37": {
+      "project": "US-EQX-DC2",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies DC2 as certified in 2021, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-DC21-dprdc21": {
+      "project": "US-EQX-DC21",
+      "roles": {
+        "Construction contractor": [
+          "DPR Construction"
+        ]
+      },
+      "source": "r37-dprdc21",
+      "summary": "Building permit record B90377630100 identifies DPR Construction for the new data center at 22175 Beaumeade Circle. Attribution is restricted to the permitted scope.",
+      "verification": "Confirmed"
+    },
+    "r37-US-EQX-DC22-eqpar": {
+      "project": "US-EQX-DC22",
+      "roles": {
+        "Structural engineering": [
+          "PARADIGM Structural Engineers"
+        ]
+      },
+      "source": "r37-eqpar",
+      "summary": "The structural engineering firm lists DC22 in its Ashburn portfolio.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-DC22-eqsoc": {
+      "project": "US-EQX-DC22",
+      "source": "r37-eqsoc",
+      "status": "Operational",
+      "summary": "Equinix identifies DC22 as newly included in the SOC Type II reporting period ending October 2026.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-DC4-meg": {
+      "project": "US-EQX-DC4",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at Equinix DC4, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-DC6-azure": {
+      "project": "US-EQX-DC6",
+      "source": "r37-azure",
+      "status": "Operational",
+      "summary": "Microsoft independently identifies Equinix DC6 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-DE2-meg": {
+      "project": "US-EQX-DE2",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at Equinix DE2, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-HO1-equs": {
+      "project": "US-EQX-HO1",
+      "source": "r37-equs",
+      "status": "Likely operational",
+      "summary": "Equinix lists HO1 in its May 2017 transfer of Verizon facilities and customers. The operator crosswalk and current facility listing support likely operation. The transaction does not confirm individual opening dates or site-level occupancy.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-LA1-google": {
+      "project": "US-EQX-LA1",
+      "source": "r37-google",
+      "status": "Operational",
+      "summary": "Google Cloud independently identifies Equinix LA1 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-LA3-star37": {
+      "project": "US-EQX-LA3",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies LA3 as certified in 2019, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-LA4-star37": {
+      "project": "US-EQX-LA4",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies LA4 as certified in 2017, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-LA7-equs": {
+      "project": "US-EQX-LA7",
+      "source": "r37-equs",
+      "status": "Likely operational",
+      "summary": "Equinix lists LA7 in its May 2017 transfer of Verizon facilities and customers. The operator crosswalk and current facility listing support likely operation. The transaction does not confirm individual opening dates or site-level occupancy.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-MI1-aws": {
+      "project": "US-EQX-MI1",
+      "source": "r37-aws",
+      "status": "Operational",
+      "summary": "Amazon Web Services independently identifies Equinix MI1 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-MI3-eqmi3": {
+      "project": "US-EQX-MI3",
+      "source": "r37-eqmi3",
+      "status": "Operational",
+      "summary": "The operator announced the opening of MI3 and described the initial facility offering. This does not date subsequent expansions.",
+      "verification": "Confirmed"
+    },
+    "r37-US-EQX-MI6-equs": {
+      "project": "US-EQX-MI6",
+      "source": "r37-equs",
+      "status": "Likely operational",
+      "summary": "Equinix lists MI6 in its May 2017 transfer of Verizon facilities and customers. The operator crosswalk and current facility listing support likely operation. The transaction does not confirm individual opening dates or site-level occupancy.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-NY11-equs": {
+      "project": "US-EQX-NY11",
+      "source": "r37-equs",
+      "status": "Likely operational",
+      "summary": "Equinix lists NY11 in its May 2017 transfer of Verizon facilities and customers. The operator crosswalk and current facility listing support likely operation. The transaction does not confirm individual opening dates or site-level occupancy.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-NY13-equs": {
+      "project": "US-EQX-NY13",
+      "source": "r37-equs",
+      "status": "Likely operational",
+      "summary": "Equinix lists NY13 in its May 2017 transfer of Verizon facilities and customers. The operator crosswalk and current facility listing support likely operation. The transaction does not confirm individual opening dates or site-level occupancy.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-NY2-meg": {
+      "project": "US-EQX-NY2",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at Equinix NY2, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-NY4-star37": {
+      "project": "US-EQX-NY4",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies NY4 as certified in 2018, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-NY5-aws": {
+      "project": "US-EQX-NY5",
+      "source": "r37-aws",
+      "status": "Operational",
+      "summary": "Amazon Web Services independently identifies Equinix NY5 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-NY9-meg": {
+      "project": "US-EQX-NY9",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at Equinix NY9, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-PH1-google": {
+      "project": "US-EQX-PH1",
+      "source": "r37-google",
+      "status": "Operational",
+      "summary": "Google Cloud independently identifies Equinix PH1 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-SE2-aws": {
+      "project": "US-EQX-SE2",
+      "source": "r37-aws",
+      "status": "Operational",
+      "summary": "Amazon Web Services independently identifies Equinix SE2 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-SE3-star37": {
+      "project": "US-EQX-SE3",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies Equinix SE3 as certified in 2022, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-SE4-equs": {
+      "project": "US-EQX-SE4",
+      "source": "r37-equs",
+      "status": "Likely operational",
+      "summary": "Equinix lists SE4 in its May 2017 transfer of Verizon facilities and customers. The operator crosswalk and current facility listing support likely operation. The transaction does not confirm individual opening dates or site-level occupancy.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-SV1-google": {
+      "project": "US-EQX-SV1",
+      "source": "r37-google",
+      "status": "Operational",
+      "summary": "Google Cloud independently identifies Equinix SV1 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-SV10-eqsv10": {
+      "project": "US-EQX-SV10",
+      "source": "r37-eqsv10",
+      "status": "Operational",
+      "summary": "The operator announced the opening of SV10 and described the initial facility offering. This does not date subsequent expansions.",
+      "verification": "Confirmed"
+    },
+    "r37-US-EQX-SV11-eqsv11": {
+      "project": "US-EQX-SV11",
+      "source": "r37-eqsv11",
+      "status": "Operational",
+      "summary": "Equinix announced the opening of SV11 in Silicon Valley.",
+      "verification": "Confirmed"
+    },
+    "r37-US-EQX-SV12X-eqsv12": {
+      "project": "US-EQX-SV12X",
+      "source": "r37-eqsv12",
+      "status": "Likely operational",
+      "summary": "The directory lists 2026 as the operational year for 123 Great Oaks Boulevard. A primary opening notice remains unverified.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-SV14-equs": {
+      "project": "US-EQX-SV14",
+      "source": "r37-equs",
+      "status": "Likely operational",
+      "summary": "Equinix lists SV14 in its May 2017 transfer of Verizon facilities and customers. The operator crosswalk and current facility listing support likely operation. The transaction does not confirm individual opening dates or site-level occupancy.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-SV15-equs": {
+      "project": "US-EQX-SV15",
+      "source": "r37-equs",
+      "status": "Likely operational",
+      "summary": "Equinix lists SV15 in its May 2017 transfer of Verizon facilities and customers. The operator crosswalk and current facility listing support likely operation. The transaction does not confirm individual opening dates or site-level occupancy.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-SV16-equs": {
+      "project": "US-EQX-SV16",
+      "source": "r37-equs",
+      "status": "Likely operational",
+      "summary": "Equinix lists SV16 in its May 2017 transfer of Verizon facilities and customers. The operator crosswalk and current facility listing support likely operation. The transaction does not confirm individual opening dates or site-level occupancy.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-SV18-eqopen": {
+      "project": "US-EQX-SV18",
+      "source": "r37-eqopen",
+      "status": "Operational",
+      "summary": "Equinix reported that SV18 had opened in Silicon Valley.",
+      "verification": "Confirmed"
+    },
+    "r37-US-EQX-SV2-star37": {
+      "project": "US-EQX-SV2",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies SV2 as certified in 2018, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-SV3-star37": {
+      "project": "US-EQX-SV3",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies SV3 as certified in 2021, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-SV4-star37": {
+      "project": "US-EQX-SV4",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies SV4 as certified in 2018, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EQX-SV5-star37": {
+      "project": "US-EQX-SV5",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies Equinix SV5 as certified in 2018, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EXP-CLEVELAND-hexp": {
+      "project": "US-EXP-CLEVELAND",
+      "source": "r37-hexp",
+      "summary": "The operator lists two locations for this market: 15166 and 15248 NEO Parkway. The market marker cannot represent one exact building.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EXP-COLUMBUS-hexp": {
+      "project": "US-EXP-COLUMBUS",
+      "source": "r37-hexp",
+      "summary": "The operator lists two locations for this market: 5000 Arlington Centre Boulevard and 5700 Innovation Drive. The market marker cannot represent one exact building.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EXP-INDIANAPOLIS-chicagoexp": {
+      "project": "US-EXP-INDIANAPOLIS",
+      "source": "r37-chicagoexp",
+      "summary": "Expedient described expansion of the existing Carmel data centre in 2014 and advertised an open house. No opening date is inferred.",
+      "verification": "Corroborated"
+    },
+    "r37-US-EXP-MILWAUKEE-mke1": {
+      "project": "US-EXP-MILWAUKEE",
+      "source": "r37-mke1",
+      "status": "Operational",
+      "summary": "Expedient announced the opening of its new Milwaukee-area facility in Franklin, Wisconsin.",
+      "verification": "Confirmed"
+    },
+    "r37-US-EXP-PITTSBURGH-hexp": {
+      "project": "US-EXP-PITTSBURGH",
+      "source": "r37-hexp",
+      "summary": "The operator lists two locations for this market: 810 Parish Street and 1 Allegheny Center. The market marker cannot represent one exact building.",
+      "verification": "Corroborated"
+    },
+    "r37-US-FLEXENTIAL-ATLANTA-ALPHARETTA-flr1": {
+      "project": "US-FLEXENTIAL-ATLANTA-ALPHARETTA",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Atlanta - Alpharetta appears at item 13 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-ATLANTA-DOUGLASVILLE-1-fls1": {
+      "project": "US-FLEXENTIAL-ATLANTA-DOUGLASVILLE-1",
+      "source": "r37-fls1",
+      "status": "Likely operational",
+      "summary": "Lumen identifies Douglasville 1 at 1700 N River Road in its 2024 service guide.",
+      "verification": "Corroborated"
+    },
+    "r37-US-FLEXENTIAL-ATLANTA-DOUGLASVILLE-2-fl39": {
+      "project": "US-FLEXENTIAL-ATLANTA-DOUGLASVILLE-2",
+      "source": "r37-fl39",
+      "status": "Likely operational",
+      "summary": "Flexential reports acquiring its Douglasville 2 facility in May 2025. The transaction does not confirm occupancy.",
+      "verification": "Corroborated"
+    },
+    "r37-US-FLEXENTIAL-ATLANTA-NORCROSS-1-flr1": {
+      "project": "US-FLEXENTIAL-ATLANTA-NORCROSS-1",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Atlanta - Norcross 1 appears at item 14 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-ATLANTA-NORCROSS-2-fln": {
+      "project": "US-FLEXENTIAL-ATLANTA-NORCROSS-2",
+      "source": "r37-fln",
+      "status": "In development",
+      "summary": "The operator targets availability in the first half of 2028 for Norcross 2.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-CHARLOTTE-NORTH-flr1": {
+      "project": "US-FLEXENTIAL-CHARLOTTE-NORTH",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Charlotte - North appears at item 1 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-CHARLOTTE-SOUTH-flr1": {
+      "project": "US-FLEXENTIAL-CHARLOTTE-SOUTH",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Charlotte - South appears at item 2 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-CINCINNATI-flr1": {
+      "project": "US-FLEXENTIAL-CINCINNATI",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Cincinnati appears at item 21 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-DALLAS-DOWNTOWN-DALLAS-flr1": {
+      "project": "US-FLEXENTIAL-DALLAS-DOWNTOWN-DALLAS",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Dallas - Downtown Dallas appears at item 31 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-DALLAS-PLANO-flr1": {
+      "project": "US-FLEXENTIAL-DALLAS-PLANO",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Dallas - Plano appears at item 32 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-DALLAS-RICHARDSON-flr1": {
+      "project": "US-FLEXENTIAL-DALLAS-RICHARDSON",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Dallas - Richardson appears at item 33 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-DENVER-AURORA-flr1": {
+      "project": "US-FLEXENTIAL-DENVER-AURORA",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Denver - Aurora appears at item 5 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-DENVER-CENTENNIAL-flr1": {
+      "project": "US-FLEXENTIAL-DENVER-CENTENNIAL",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Denver - Centennial appears at item 7 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-DENVER-ENGLEWOOD-flr1": {
+      "project": "US-FLEXENTIAL-DENVER-ENGLEWOOD",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Denver - Englewood appears at item 8 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-DENVER-PARKER-fln": {
+      "project": "US-FLEXENTIAL-DENVER-PARKER",
+      "source": "r37-fln",
+      "status": "Under construction",
+      "summary": "Flexential reports ongoing construction at its Parker location.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-DENVER-PARKER-park": {
+      "project": "US-FLEXENTIAL-DENVER-PARKER",
+      "roles": {
+        "Geotechnical engineering": [
+          "CTL Thompson"
+        ],
+        "Planning consultant": [
+          "The Mulhern Group"
+        ]
+      },
+      "source": "r37-park",
+      "summary": "The October 2024 site plan lists The Mulhern Group for application preparation and CTL Thompson for soils work at South Chambers Road and Compark Boulevard.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-FORT-LAUDERDALE-FLORIDA-flr1": {
+      "project": "US-FLEXENTIAL-FORT-LAUDERDALE-FLORIDA",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Fort Lauderdale, Florida appears at item 10 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-JACKSONVILLE-FLORIDA-flr1": {
+      "project": "US-FLEXENTIAL-JACKSONVILLE-FLORIDA",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Jacksonville, Florida appears at item 9 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-LAS-VEGAS-DOWNTOWN-flr1": {
+      "project": "US-FLEXENTIAL-LAS-VEGAS-DOWNTOWN",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Las Vegas - Downtown appears at item 18 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-LAS-VEGAS-NORTH-flr1": {
+      "project": "US-FLEXENTIAL-LAS-VEGAS-NORTH",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Las Vegas - North appears at item 20 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-LOUISVILLE-DOWNTOWN-flr1": {
+      "project": "US-FLEXENTIAL-LOUISVILLE-DOWNTOWN",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Louisville - Downtown appears at item 16 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-LOUISVILLE-EAST-flr1": {
+      "project": "US-FLEXENTIAL-LOUISVILLE-EAST",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Louisville - East appears at item 15 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-MINNEAPOLIS-CHASKA-flr1": {
+      "project": "US-FLEXENTIAL-MINNEAPOLIS-CHASKA",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Minneapolis - Chaska appears at item 17 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-NASHVILLE-BRENTWOOD-flr1": {
+      "project": "US-FLEXENTIAL-NASHVILLE-BRENTWOOD",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Nashville - Brentwood appears at item 30 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-NASHVILLE-COOL-SPRINGS-flr1": {
+      "project": "US-FLEXENTIAL-NASHVILLE-COOL-SPRINGS",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Nashville - Cool Springs appears at item 28 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-NASHVILLE-FRANKLIN-flr1": {
+      "project": "US-FLEXENTIAL-NASHVILLE-FRANKLIN",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Nashville - Franklin appears at item 29 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-NORTH-TAMPA-FLORIDA-flr1": {
+      "project": "US-FLEXENTIAL-NORTH-TAMPA-FLORIDA",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential North Tampa, Florida appears at item 11 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-PHILADELPHIA-COLLEGEVILLE-flr1": {
+      "project": "US-FLEXENTIAL-PHILADELPHIA-COLLEGEVILLE",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Philadelphia - Collegeville appears at item 27 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-PHOENIX-ARIZONA-DEER-VALLEY-flr1": {
+      "project": "US-FLEXENTIAL-PHOENIX-ARIZONA-DEER-VALLEY",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Phoenix, Arizona - Deer Valley appears at item 4 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-PORTLAND-HILLSBORO-1-flr1": {
+      "project": "US-FLEXENTIAL-PORTLAND-HILLSBORO-1",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Portland - Hillsboro 1 appears at item 22 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-PORTLAND-HILLSBORO-2-flr1": {
+      "project": "US-FLEXENTIAL-PORTLAND-HILLSBORO-2",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Portland - Hillsboro 2 appears at item 23 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-PORTLAND-HILLSBORO-3-flb": {
+      "project": "US-FLEXENTIAL-PORTLAND-HILLSBORO-3",
+      "roles": {
+        "Construction contractor": [
+          "Skanska"
+        ],
+        "Delivery partner": [
+          "The Mulhern Group",
+          "KW Engineering",
+          "Sturgeon Electric"
+        ]
+      },
+      "source": "r37-flb",
+      "summary": "Flexential names Skanska as construction contractor alongside The Mulhern Group, KW Engineering and Sturgeon Electric.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-PORTLAND-HILLSBORO-3-flr1": {
+      "project": "US-FLEXENTIAL-PORTLAND-HILLSBORO-3",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Portland - Hillsboro 3 appears at item 24 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-RALEIGH-flr1": {
+      "project": "US-FLEXENTIAL-RALEIGH",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Raleigh appears at item 3 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-RICHMOND-flr1": {
+      "project": "US-FLEXENTIAL-RICHMOND",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Richmond appears at item 39 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-SALT-LAKE-CITY-DOWNTOWN-flr1": {
+      "project": "US-FLEXENTIAL-SALT-LAKE-CITY-DOWNTOWN",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Salt Lake City - Downtown appears at item 37 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-SALT-LAKE-CITY-FAIR-PARK-flr1": {
+      "project": "US-FLEXENTIAL-SALT-LAKE-CITY-FAIR-PARK",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Salt Lake City - Fair Park appears at item 38 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-SALT-LAKE-CITY-MILLCREEK-flr1": {
+      "project": "US-FLEXENTIAL-SALT-LAKE-CITY-MILLCREEK",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Salt Lake City - Millcreek appears at item 36 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-SALT-LAKE-CITY-SOUTH-VALLEY-flr1": {
+      "project": "US-FLEXENTIAL-SALT-LAKE-CITY-SOUTH-VALLEY",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential Salt Lake City - South Valley appears at item 34 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-FLEXENTIAL-WEST-TAMPA-FLORIDA-flr1": {
+      "project": "US-FLEXENTIAL-WEST-TAMPA-FLORIDA",
+      "source": "r37-flr1",
+      "status": "Operational",
+      "summary": "Flexential West Tampa, Florida appears at item 12 in the operating locations covered by the audit through October 2023. This confirms historical service only.",
+      "verification": "Confirmed"
+    },
+    "r37-US-H5-ALBUQUERQUE-meg": {
+      "project": "US-H5-ALBUQUERQUE",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at H5 Data Centers Albuquerque, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-ALBUQUERQUE-zabq": {
+      "project": "US-H5-ALBUQUERQUE",
+      "source": "r37-zabq",
+      "status": "Operational",
+      "summary": "ABQIX identifies a presence at 505 Marquette NW, also listed as a Megaport site.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-ASHBURN-bx10": {
+      "project": "US-H5-ASHBURN",
+      "source": "r37-bx10",
+      "status": "Likely operational",
+      "summary": "Baxtel lists H5 Data Centers Ashburn as operating. This is a secondary listing, without an independently verified service date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-ATLANTA-meg": {
+      "project": "US-H5-ATLANTA",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at H5 Data Centers Atlanta, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-BUFFALO-III-bx15": {
+      "project": "US-H5-BUFFALO-III",
+      "source": "r37-bx15",
+      "status": "Likely operational",
+      "summary": "Baxtel lists H5 Data Centers Buffalo III as operating. This is a secondary listing, without an independently verified service date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-CHARLOTTE-bx8": {
+      "project": "US-H5-CHARLOTTE",
+      "source": "r37-bx8",
+      "status": "Likely operational",
+      "summary": "Baxtel lists H5 Data Centers Charlotte as operating. This is a secondary listing, without an independently verified service date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-CHICAGO-hch": {
+      "project": "US-H5-CHICAGO",
+      "source": "r37-hch",
+      "status": "In development",
+      "summary": "The directory identifies a planned IMD1 facility at 1951 W Hastings Street.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-CINCINNATI-II-bx9": {
+      "project": "US-H5-CINCINNATI-II",
+      "source": "r37-bx9",
+      "status": "Likely operational",
+      "summary": "Baxtel lists H5 Data Centers Cincinnati II as operating. This is a secondary listing, without an independently verified service date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-CLEVELAND-meg": {
+      "project": "US-H5-CLEVELAND",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at H5 Data Centers Cleveland, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-DENVER-meg": {
+      "project": "US-H5-DENVER",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at H5 Data Centers Denver, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-HERNDON-bx5": {
+      "project": "US-H5-HERNDON",
+      "source": "r37-bx5",
+      "status": "Under construction",
+      "summary": "The directory identifies construction at 480 Springpark Place on this two-address campus. This status applies to that development only.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-HERNDON-hh": {
+      "project": "US-H5-HERNDON",
+      "source": "r37-hh",
+      "summary": "H5 identifies 470 and 480 Springpark Place as a single campus and lists 480 as its colocation location.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-NASHVILLE-bx4": {
+      "project": "US-H5-NASHVILLE",
+      "source": "r37-bx4",
+      "summary": "Baxtel marks 211 Commerce Street decommissioned, conflicting with the H5 location listing. No closure date is confirmed. The nearby acquisition on Fourth Avenue is a different property.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-NASHVILLE-h5n": {
+      "project": "US-H5-NASHVILLE",
+      "source": "r37-h5n",
+      "summary": "H5 continues to list 211 Commerce Street, Suite 700. Current service is unresolved because a secondary source reports closure.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-NEW-YORK-hny": {
+      "project": "US-H5-NEW-YORK",
+      "source": "r37-hny",
+      "status": "Likely operational",
+      "summary": "The operator reports connectivity to over 40 networks and names internet exchanges at 325 Hudson.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-OMAHA-bx6": {
+      "project": "US-H5-OMAHA",
+      "source": "r37-bx6",
+      "status": "Likely operational",
+      "summary": "Baxtel lists H5 Data Centers Omaha as operating. This is a secondary listing, without an independently verified service date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-OMAHA-homa": {
+      "project": "US-H5-OMAHA",
+      "source": "r37-homa",
+      "summary": "The acquisition report identifies the former Yahoo site on Harry Watanabe Parkway in La Vista as available for colocation.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-PHILADELPHIA-meg": {
+      "project": "US-H5-PHILADELPHIA",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at H5 Data Centers Philadelphia, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-PHOENIX-meg": {
+      "project": "US-H5-PHOENIX",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at H5 Data Centers Phoenix, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-PHOENIX-zph": {
+      "project": "US-H5-PHOENIX",
+      "source": "r37-zph",
+      "status": "Operational",
+      "summary": "H5 reports customer deployments and existing leases at 2600 W Germann Road in Chandler.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-PITTSBURGH-meg": {
+      "project": "US-H5-PITTSBURGH",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at H5 Data Centers Pittsburgh, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-PORTLAND-meg": {
+      "project": "US-H5-PORTLAND",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at H5 Data Centers Portland, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-QUINCY-meg": {
+      "project": "US-H5-QUINCY",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at H5 Data Centers Quincy, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-QUINCY-zqw": {
+      "project": "US-H5-QUINCY",
+      "source": "r37-zqw",
+      "status": "Operational",
+      "summary": "The operator reports the establishment of QW-IX in 2020 and identifies 1711 M Street NE as its meet-me location.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-SAN-LUIS-OBISPO-hsan": {
+      "project": "US-H5-SAN-LUIS-OBISPO",
+      "source": "r37-hsan",
+      "status": "Likely operational",
+      "summary": "The directory reports a fully leased powered shell on Sacramento Drive. Tenant service remains unconfirmed.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-SILICON-VALLEY-meg": {
+      "project": "US-H5-SILICON-VALLEY",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at H5 Data Centers Silicon Valley, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-SILICON-VALLEY-zsv": {
+      "project": "US-H5-SILICON-VALLEY",
+      "source": "r37-zsv",
+      "status": "Likely operational",
+      "summary": "The operator lists this address. The two Megaport references describe the same network service. Without a separate site-level milestone, operation remains inferred.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-ST-LOUIS-meg": {
+      "project": "US-H5-ST-LOUIS",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at H5 Data Centers St. Louis, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-ST-LOUIS-zstl": {
+      "project": "US-H5-ST-LOUIS",
+      "source": "r37-zstl",
+      "status": "Operational",
+      "summary": "The exchange lists its H5 presence at 710 North Tucker Boulevard, Suite 610.",
+      "verification": "Corroborated"
+    },
+    "r37-US-H5-TAMPA-bx16": {
+      "project": "US-H5-TAMPA",
+      "source": "r37-bx16",
+      "status": "Likely operational",
+      "summary": "Baxtel lists H5 Data Centers Tampa as operating. This is a secondary listing, without an independently verified service date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-QTS-ASHBURN-1-star37": {
+      "project": "US-QTS-ASHBURN-1",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies ASH1 - Ashburn Broderick DC1 as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-QTS-ASHBURN-1-turner1": {
+      "project": "US-QTS-ASHBURN-1",
+      "roles": {
+        "Construction contractor": [
+          "Turner Construction Company"
+        ]
+      },
+      "source": "r37-turner1",
+      "summary": "Building permit record B70306650100 and B70375790100 identifies Turner Construction Company for the shell, core and first tenant fit-up at 22271 Broderick Drive. Attribution is restricted to the permitted scope.",
+      "verification": "Confirmed"
+    },
+    "r37-US-QTS-ASHBURN-2-star37": {
+      "project": "US-QTS-ASHBURN-2",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies ASH2 - Ashburn - Lockridge DC1 as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-QTS-ASHBURN-3-qash1": {
+      "project": "US-QTS-ASHBURN-3",
+      "roles": {
+        "Construction manager": [
+          "DPR Construction"
+        ]
+      },
+      "source": "r37-qash1",
+      "summary": "DPR identifies its construction management role on the Shellhorn project.",
+      "verification": "Confirmed"
+    },
+    "r37-US-QTS-ASHBURN-3-star37": {
+      "project": "US-QTS-ASHBURN-3",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies ASH3 - Ashburn - Shellhorn DC2 as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-QTS-ASHBURN-MORAN-qa1": {
+      "project": "US-QTS-ASHBURN-MORAN",
+      "source": "r37-qa1",
+      "status": "Likely operational",
+      "summary": "QTS identifies Ashburn-Moran in its building-level matrix with SOC and other compliance coverage. No commissioning date is inferred.",
+      "verification": "Corroborated"
+    },
+    "r37-US-QTS-ATLANTA-1-star37": {
+      "project": "US-QTS-ATLANTA-1",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies ATL1 - Atlanta DC1 as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-QTS-CHICAGO-star37": {
+      "project": "US-QTS-CHICAGO",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies CHI1 - Chicago DC1 as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-QTS-COLORADO-SPRINGS-meg": {
+      "project": "US-QTS-COLORADO-SPRINGS",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at QTS Colorado Springs, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-QTS-COLORADO-SPRINGS-zqts": {
+      "project": "US-QTS-COLORADO-SPRINGS",
+      "source": "r37-zqts",
+      "status": "Likely operational",
+      "summary": "The operator lists this address. The two Megaport references describe the same network service. Without a separate site-level milestone, operation remains inferred.",
+      "verification": "Corroborated"
+    },
+    "r37-US-QTS-DENVER-qa1": {
+      "project": "US-QTS-DENVER",
+      "source": "r37-qa1",
+      "status": "Likely operational",
+      "summary": "QTS identifies Denver in its building-level matrix with SOC and other compliance coverage. No commissioning date is inferred.",
+      "verification": "Corroborated"
+    },
+    "r37-US-QTS-EAST-WINDSOR-star37": {
+      "project": "US-QTS-EAST-WINDSOR",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies PJC1 - Princeton Junction DC1 as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-QTS-FORT-WORTH-qa1": {
+      "project": "US-QTS-FORT-WORTH",
+      "source": "r37-qa1",
+      "status": "Likely operational",
+      "summary": "QTS identifies Fort-Worth in its building-level matrix with SOC and other compliance coverage. No commissioning date is inferred.",
+      "verification": "Corroborated"
+    },
+    "r37-US-QTS-HILLSBORO-1-star37": {
+      "project": "US-QTS-HILLSBORO-1",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies HIL1 - Hillsboro DC1 as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-QTS-HILLSBORO-2-star37": {
+      "project": "US-QTS-HILLSBORO-2",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies HIL2 - Hillsboro DC1 as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-QTS-IRVING-star37": {
+      "project": "US-QTS-IRVING",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies DFW1 - Irving -Dallas DC1 as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-QTS-MANASSAS-1-qman": {
+      "project": "US-QTS-MANASSAS-1",
+      "roles": {
+        "Electrical contractor": [
+          "Power Solutions"
+        ],
+        "General contractor": [
+          "DPR Construction"
+        ]
+      },
+      "source": "r37-qman",
+      "summary": "Power Solutions identifies DPR as general contractor on the Manassas project and describes its electrical installation.",
+      "verification": "Confirmed"
+    },
+    "r37-US-QTS-MANASSAS-1-star37": {
+      "project": "US-QTS-MANASSAS-1",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies MAN1 - Manassas DC1 as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-QTS-MIAMI-star37": {
+      "project": "US-QTS-MIAMI",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies MIA1 - Miami as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-QTS-PISCATAWAY-star37": {
+      "project": "US-QTS-PISCATAWAY",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies PNJ1 - Piscataway as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-QTS-RICHMOND-1-star37": {
+      "project": "US-QTS-RICHMOND-1",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies RIC1 - Richmond DC3 as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-QTS-SACRAMENTO-star37": {
+      "project": "US-QTS-SACRAMENTO",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies SAC1 -Sacramento as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-QTS-SAN-ANTONIO-qa1": {
+      "project": "US-QTS-SAN-ANTONIO",
+      "source": "r37-qa1",
+      "status": "Likely operational",
+      "summary": "QTS identifies San-Antonio in its building-level matrix with SOC and other compliance coverage. No commissioning date is inferred.",
+      "verification": "Corroborated"
+    },
+    "r37-US-QTS-SANTA-CLARA-star37": {
+      "project": "US-QTS-SANTA-CLARA",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies SJC1 - Santa Clara as certified in 2026, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-QTS-SUWANEE-1-qa1": {
+      "project": "US-QTS-SUWANEE-1",
+      "source": "r37-qa1",
+      "status": "Likely operational",
+      "summary": "QTS identifies Suwanee-1 in its building-level matrix with SOC and other compliance coverage. No commissioning date is inferred.",
+      "verification": "Corroborated"
+    },
+    "r37-US-TP-BALTIMORE-BWI-meg": {
+      "project": "US-TP-BALTIMORE-BWI",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at TierPoint Baltimore BWI, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-TP-BOSTON-ANDOVER-meg": {
+      "project": "US-TP-BOSTON-ANDOVER",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at TierPoint Boston Andover, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-TP-BOSTON-MARLBOROUGH-meg": {
+      "project": "US-TP-BOSTON-MARLBOROUGH",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at TierPoint Boston Marlborough, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-TP-CHARLOTTE-CENTER-PARK-meg": {
+      "project": "US-TP-CHARLOTTE-CENTER-PARK",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at TierPoint Charlotte Center Park, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-TP-CHICAGO-POLK-tpchi": {
+      "project": "US-TP-CHICAGO-POLK",
+      "source": "r37-tpchi",
+      "summary": "The directory reports the 2013 opening of 601 West Polk and its acquisition by TierPoint in 2015. The operator listing supports the site identity.",
+      "verification": "Corroborated"
+    },
+    "r37-US-TP-CHICAGO-WEST-meg": {
+      "project": "US-TP-CHICAGO-WEST",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at TierPoint Chicago West, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-TP-DALLAS-ALLEN-meg": {
+      "project": "US-TP-DALLAS-ALLEN",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at TierPoint Dallas Allen, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-TP-DALLAS-FORT-WORTH-hillfw": {
+      "project": "US-TP-DALLAS-FORT-WORTH",
+      "roles": {
+        "Original builder": [
+          "Hillwood Development Company"
+        ]
+      },
+      "source": "r37-hillfw",
+      "summary": "The report names Hillwood as original builder at 13701 Independence Parkway in 2001. Later fit-outs are excluded.",
+      "verification": "Corroborated"
+    },
+    "r37-US-TP-JACKSONVILLE-meg": {
+      "project": "US-TP-JACKSONVILLE",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at TierPoint Jacksonville, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-TP-LITTLE-ROCK-meg": {
+      "project": "US-TP-LITTLE-ROCK",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at TierPoint Little Rock, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-TP-NASHVILLE-meg": {
+      "project": "US-TP-NASHVILLE",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at TierPoint Nashville, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-TP-NEW-YORK-HAWTHORNE-meg": {
+      "project": "US-TP-NEW-YORK-HAWTHORNE",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at TierPoint New York Hawthorne, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-TP-OKLAHOMA-CITY-meg": {
+      "project": "US-TP-OKLAHOMA-CITY",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at TierPoint Oklahoma City, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-TP-OMAHA-MIDLANDS-star37": {
+      "project": "US-TP-OMAHA-MIDLANDS",
+      "source": "r37-star37",
+      "status": "Operational",
+      "summary": "The registry identifies Midlands Data Center as certified in 2023, supporting operation during that reporting period. Certification of one building does not cover subsequent phases.",
+      "verification": "Corroborated"
+    },
+    "r37-US-TP-RALEIGH-RTP-meg": {
+      "project": "US-TP-RALEIGH-RTP",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at TierPoint Raleigh RTP, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-TP-RALEIGH-meg": {
+      "project": "US-TP-RALEIGH",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at TierPoint Raleigh, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-TP-SIOUX-FALLS-EAST-bx12": {
+      "project": "US-TP-SIOUX-FALLS-EAST",
+      "source": "r37-bx12",
+      "status": "Likely operational",
+      "summary": "Baxtel lists TierPoint Sioux Falls East as operating. This is a secondary listing, without an independently verified service date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-TP-SPOKANE-meg": {
+      "project": "US-TP-SPOKANE",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at TierPoint Spokane, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-TP-ST-LOUIS-LOCUST-tloc": {
+      "project": "US-TP-ST-LOUIS-LOCUST",
+      "source": "r37-tloc",
+      "status": "In development",
+      "summary": "TierPoint describes 2300 Locust as being developed. A tenant commitment alone does not confirm occupancy.",
+      "verification": "Corroborated"
+    },
+    "r37-US-TP-ST-LOUIS-MILLPARK-tpmill": {
+      "project": "US-TP-ST-LOUIS-MILLPARK",
+      "source": "r37-tpmill",
+      "summary": "TierPoint reported completion at 2315 Millpark Drive in 2021. Delivery alone does not date the start of operations.",
+      "verification": "Corroborated"
+    },
+    "r37-US-TP-ST-LOUIS-OLIVE-meg": {
+      "project": "US-TP-ST-LOUIS-OLIVE",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at TierPoint St. Louis Olive, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-TP-TEKPARK-CAMPUS-bx13": {
+      "project": "US-TP-TEKPARK-CAMPUS",
+      "source": "r37-bx13",
+      "status": "Likely operational",
+      "summary": "Baxtel lists TierPoint TekPark Campus as operating. This is a secondary listing, without an independently verified service date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-TP-TULSA-STATE-FARM-meg": {
+      "project": "US-TP-TULSA-STATE-FARM",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at TierPoint Tulsa State Farm, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-TP-VALLEY-FORGE-meg": {
+      "project": "US-TP-VALLEY-FORGE",
+      "source": "r37-meg",
+      "status": "Operational",
+      "summary": "Megaport lists active connectivity at TierPoint Valley Forge, matched to its street address. This supports operation at that location, without establishing a facility opening date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-TP-WATERBURY-bx11": {
+      "project": "US-TP-WATERBURY",
+      "source": "r37-bx11",
+      "status": "Likely operational",
+      "summary": "Baxtel lists TierPoint Waterbury as operating. This is a secondary listing, without an independently verified service date.",
+      "verification": "Corroborated"
+    },
+    "r37-US-VANTAGE-AZ-PHOENIX-az11": {
+      "project": "US-VANTAGE-AZ-PHOENIX",
+      "roles": {
+        "Design-build contractor": [
+          "Southland Industries"
+        ],
+        "General contractor": [
+          "McCarthy Building Companies"
+        ]
+      },
+      "source": "r37-az11",
+      "summary": "Southland reports its design-build work and names McCarthy as general contractor at AZ1 in Goodyear.",
+      "verification": "Confirmed"
+    },
+    "r37-US-VANTAGE-AZ-PHOENIX-bsi": {
+      "project": "US-VANTAGE-AZ-PHOENIX",
+      "source": "r37-bsi",
+      "status": "Likely operational",
+      "summary": "The environmental management certificate covers AZ1 buildings 11 to 13. This supports the site identification but does not independently establish the start of customer service.",
+      "verification": "Corroborated"
+    },
+    "r37-US-VANTAGE-TX-SAN-ANTONIO-bsi": {
+      "project": "US-VANTAGE-TX-SAN-ANTONIO",
+      "source": "r37-bsi",
+      "status": "Likely operational",
+      "summary": "The environmental management certificate covers TX1 building 11. This supports the site identification but does not independently establish the start of customer service.",
+      "verification": "Corroborated"
+    },
+    "r37-US-VANTAGE-TX-SAN-ANTONIO-tx11": {
+      "project": "US-VANTAGE-TX-SAN-ANTONIO",
+      "roles": {
+        "Architect": [
+          "Sheehan Nagle Hartray Architects"
+        ]
+      },
+      "source": "r37-tx11",
+      "summary": "Registration TABS2024007561 identifies the design firm for TX11 on Omicron Drive. The attribution applies only to TX11.",
+      "verification": "Confirmed"
+    },
+    "r37-US-VANTAGE-VA-STERLING-bsi": {
+      "project": "US-VANTAGE-VA-STERLING",
+      "source": "r37-bsi",
+      "status": "Likely operational",
+      "summary": "The environmental management certificate covers VA2 buildings 21 and 22. This supports the site identification but does not independently establish the start of customer service.",
+      "verification": "Corroborated"
+    },
+    "r37-US-VANTAGE-WA-QUINCY-wa13": {
+      "project": "US-VANTAGE-WA-QUINCY",
+      "roles": {
+        "Architect": [
+          "Corgan Associates"
+        ],
+        "Construction contractor": [
+          "DPR Construction"
+        ]
+      },
+      "source": "r37-wa13",
+      "status": "Completed",
+      "summary": "Vantage announced delivery of the final WA1 building in 2023 and identified Corgan and DPR as project partners.",
+      "verification": "Confirmed"
+    },
+    "r37-VAN1-azure": {
+      "project": "VAN1",
+      "source": "r37-azure",
+      "status": "Operational",
+      "summary": "Microsoft independently identifies Cologix VAN1 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-VAN2-aws": {
+      "project": "VAN2",
+      "source": "r37-aws",
+      "status": "Operational",
+      "summary": "Amazon Web Services independently identifies Cologix VAN2 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    },
+    "r37-VAN3-aws": {
+      "project": "VAN3",
+      "source": "r37-aws",
+      "status": "Operational",
+      "summary": "Amazon Web Services independently identifies Cologix VAN3 as an interconnection location for its cloud network. This corroborates service at the named facility only.",
+      "verification": "Corroborated"
+    }
+  },
+  "sources": {
+    "r37-aatl": {
+      "publisher": "Baxtel",
+      "title": "Aligned ATL-01 site review",
+      "url": "https://baxtel.com/data-center/aligned-atl-01"
+    },
+    "r37-acmh": {
+      "publisher": "Conesville Industrial Park",
+      "title": "Aligned CMH-02 site review",
+      "url": "https://conesvilleindustrialpark.com/cool_timeline/infrastructure-construction-and-data-center-development/"
+    },
+    "r37-adfw": {
+      "published": "2026-03-16",
+      "publisher": "Connect CRE",
+      "title": "Aligned DFW-04 project team",
+      "url": "https://www.connectcre.com/stories/work-underway-on-425k-sf-plano-data-center/"
+    },
+    "r37-adfw2": {
+      "publisher": "Baxtel",
+      "title": "Aligned DFW-02 site review",
+      "url": "https://baxtel.com/data-center/aligned-dfw-02"
+    },
+    "r37-adfw3": {
+      "publisher": "Baxtel",
+      "title": "Aligned DFW-03 site review",
+      "url": "https://baxtel.com/data-center/aligned-dfw-03"
+    },
+    "r37-aiad": {
+      "publisher": "Aligned Data Centers",
+      "title": "Aligned IAD-02 project team",
+      "url": "https://aligneddc.com/blog/aligned-tops-out-its-second-ashburn-va-hyperscale-data-center/"
+    },
+    "r37-aiad3": {
+      "publisher": "American Trades Index",
+      "title": "Aligned IAD-03 site review",
+      "url": "https://americantradesindex.com/the-index/aligned-data-center-sterling"
+    },
+    "r37-aiad4": {
+      "publisher": "Construction Review Online",
+      "title": "Aligned IAD-04 site review",
+      "url": "https://constructionreviewonline.com/turner-and-aligned-top-out-aligned-iad-06-data-center-campus-in-frederick-maryland/"
+    },
+    "r37-airdc": {
+      "publisher": "Baxtel",
+      "title": "CAL01 in Airdrie",
+      "url": "https://baxtel.com/data-center/stack-calgary-cal01"
+    },
+    "r37-airpermit": {
+      "publisher": "BuildIntel",
+      "title": "STACK Infrastructure Calgary project team",
+      "url": "https://buildintelapp.com/property/airdrie/61-highland-park-way-ne-airdrie-ab"
+    },
+    "r37-al11": {
+      "publisher": "Aligned Data Centers",
+      "title": "Salt Lake City facility delivery",
+      "url": "https://aligneddc.com/blog/signed-stamped-and-delivered/"
+    },
+    "r37-al12": {
+      "published": "2022-07-26",
+      "publisher": "Aligned Data Centers",
+      "title": "Northern Virginia expansion",
+      "url": "https://aligneddc.com/press-release/aligned-data-centers-expands-presence-in-northern-virginia-with-new-sterling-hyperscale-campus/"
+    },
+    "r37-al41": {
+      "publisher": "Aligned Data Centers",
+      "title": "Chicago campus launch and second building groundbreaking",
+      "url": "https://aligneddc.com/press-release/Aligned-launches-chicago-hyperscale-data-center-campus-and-breaks-ground-on-second-adjacent-facility/"
+    },
+    "r37-al7": {
+      "published": "2025-02-19",
+      "publisher": "Aligned Data Centers",
+      "title": "Mansfield development announcement",
+      "url": "https://aligneddc.com/press-release/aligned-data-centers-expands-dfw-footprint-with-new-data-center-in-mansfield-tx/"
+    },
+    "r37-albb": {
+      "publisher": "Ryan Companies project team",
+      "title": "Aligned LBB-01 site review",
+      "url": "https://www.linkedin.com/posts/nathan-golik-4941391_missioncritical-datacenters-construction-activity-7450250302038933504-AqU9"
+    },
+    "r37-aneo": {
+      "publisher": "Turner project team",
+      "title": "Aligned NEO-01 site review",
+      "url": "https://www.linkedin.com/posts/thomas-woeste-leed-ap-cpc-1308a711_very-proud-to-be-the-general-contractor-for-activity-7198445518216212482-izFy"
+    },
+    "r37-aord": {
+      "publisher": "Gewalt Hamilton Associates",
+      "title": "Aligned ORD-01 project team",
+      "url": "https://www.ghaway.com/project/aligned-energy-data-center/"
+    },
+    "r37-aord3": {
+      "publisher": "Baxtel",
+      "title": "Aligned ORD-03 site review",
+      "url": "https://baxtel.com/campus/aligned-chicago-elk-grove-campus"
+    },
+    "r37-apd1": {
+      "publisher": "Baxtel",
+      "title": "Aligned PDX-01 site review",
+      "url": "https://baxtel.com/data-center/aligned-pdx-01"
+    },
+    "r37-apdx": {
+      "publisher": "Pacific Foundation",
+      "title": "Aligned PDX-01 site review",
+      "url": "https://pacific-foundation.com/project/aligned-pdx01/"
+    },
+    "r37-aph1": {
+      "publisher": "Aligned Data Centers",
+      "title": "Aligned PHX-01/02/03 site review",
+      "url": "https://aligneddc.com/press-release/aligned-energy-opens-adaptive-ultra-efficient-data-center-in-phoenix-arizona/"
+    },
+    "r37-aph4": {
+      "publisher": "Aligned project team",
+      "title": "Aligned PHX-04 site review",
+      "url": "https://www.linkedin.com/posts/coltonb_sunny-skies-and-lots-of-smiles-greeted-us-activity-7027266954797174785-H7IB"
+    },
+    "r37-aph5": {
+      "publisher": "Data Center Atlas",
+      "title": "Aligned PHX-05 site review",
+      "url": "https://kiankyars.github.io/datacenter-atlas/sites/vcc-site-75b2e66146cca1b903a2/"
+    },
+    "r37-aph6": {
+      "publisher": "Engineering News-Record",
+      "title": "Aligned PHX-06 site review",
+      "url": "https://www.enr.com/articles/63960-best-manufacturing-aligned-phx-06"
+    },
+    "r37-aph7": {
+      "publisher": "Lease Crutcher Lewis",
+      "title": "Aligned PHX-07 site review",
+      "url": "https://lewisbuilds.com/projects/phx-07-2-data-center-2/"
+    },
+    "r37-asl1": {
+      "publisher": "Aligned Data Centers",
+      "title": "Aligned SLC-01 site review",
+      "url": "https://aligneddc.com/blog/growing-need-for-adaptable-sustainable-infrastructure-drives-aligneds-latest-expansion-in-silicon-slopes/"
+    },
+    "r37-asl3": {
+      "publisher": "Tilt-Up Concrete Association",
+      "title": "Aligned SLC-03 site review",
+      "url": "https://tilt-up.org/projects/profile/?id=6541"
+    },
+    "r37-asl4": {
+      "publisher": "Aligned Data Centers",
+      "title": "Aligned SLC-04 site review",
+      "url": "https://aligneddc.com/press-release/aligned-completes-phase-i-of-build-to-scale-salt-lake-metro-data-center/"
+    },
+    "r37-aslc": {
+      "publisher": "Turner Construction Company",
+      "title": "Aligned SLC-02 project team",
+      "url": "https://www.linkedin.com/posts/turner-construction-company_builtbyturner-turnerdenver-projectdelivery-activity-7492973310985519106-z_dm"
+    },
+    "r37-aslc2": {
+      "publisher": "Baxtel",
+      "title": "Aligned SLC-02 site review",
+      "url": "https://baxtel.com/data-center/aligned-slc-02"
+    },
+    "r37-aslc4": {
+      "publisher": "Baxtel",
+      "title": "Aligned SLC-04 site review",
+      "url": "https://baxtel.com/data-center/aligned-slc-04"
+    },
+    "r37-aws": {
+      "publisher": "Amazon Web Services",
+      "title": "AWS Direct Connect locations",
+      "url": "https://aws.amazon.com/directconnect/locations/"
+    },
+    "r37-az11": {
+      "publisher": "Southland Industries",
+      "title": "Vantage Phoenix project team",
+      "url": "https://southlandind.com/project/vantage-az1"
+    },
+    "r37-azure": {
+      "publisher": "Microsoft",
+      "title": "ExpressRoute peering locations",
+      "url": "https://learn.microsoft.com/en-us/azure/expressroute/expressroute-locations-providers"
+    },
+    "r37-bsi": {
+      "publisher": "BSI",
+      "title": "Vantage ISO 14001 site register",
+      "url": "https://www.bsigroup.com/en-GB/products-and-services/assessment-and-certification/validation-and-verification/client-directory-profile/VDC_MA-0047915937-026/"
+    },
+    "r37-bx10": {
+      "publisher": "Baxtel",
+      "title": "H5 Data Centers Ashburn site review",
+      "url": "https://baxtel.com/data-center/h5-ashburn"
+    },
+    "r37-bx11": {
+      "publisher": "Baxtel",
+      "title": "TierPoint Waterbury site review",
+      "url": "https://baxtel.com/data-center/tierpoint-waterbury"
+    },
+    "r37-bx12": {
+      "publisher": "Baxtel",
+      "title": "TierPoint Sioux Falls East site review",
+      "url": "https://baxtel.com/data-center/cosentry-sioux-falls-east"
+    },
+    "r37-bx13": {
+      "publisher": "Baxtel",
+      "title": "TierPoint TekPark Campus site review",
+      "url": "https://baxtel.com/campus/tierpoint-allentown-tekpark"
+    },
+    "r37-bx15": {
+      "publisher": "Baxtel",
+      "title": "H5 Data Centers Buffalo III site review",
+      "url": "https://baxtel.com/data-center/h5-buffalo-ny"
+    },
+    "r37-bx16": {
+      "publisher": "Baxtel",
+      "title": "H5 Data Centers Tampa site review",
+      "url": "https://baxtel.com/data-center/h5-tampa-florida"
+    },
+    "r37-bx19": {
+      "publisher": "Baxtel",
+      "title": "Aligned PHX-04 site review",
+      "url": "https://baxtel.com/data-center/aligned-phx-04"
+    },
+    "r37-bx2": {
+      "publisher": "Baxtel",
+      "title": "Digital Realty SJC14 site review",
+      "url": "https://baxtel.com/data-center/digital-realty-sjc14"
+    },
+    "r37-bx23": {
+      "publisher": "Baxtel",
+      "title": "Aligned IAD-03 site review",
+      "url": "https://baxtel.com/data-center/aligned-iad03"
+    },
+    "r37-bx3": {
+      "publisher": "Baxtel",
+      "title": "Digital Realty SJC37 site review",
+      "url": "https://baxtel.com/data-center/digital-realty-sjc37"
+    },
+    "r37-bx4": {
+      "publisher": "Baxtel",
+      "title": "H5 Data Centers Nashville site review",
+      "url": "https://baxtel.com/data-center/h5-nashville"
+    },
+    "r37-bx5": {
+      "publisher": "Baxtel",
+      "title": "H5 Data Centers Herndon site review",
+      "url": "https://baxtel.com/data-center/h5-herndon"
+    },
+    "r37-bx6": {
+      "publisher": "Baxtel",
+      "title": "H5 Data Centers Omaha site review",
+      "url": "https://baxtel.com/data-center/h5-omaha-ne"
+    },
+    "r37-bx8": {
+      "publisher": "Baxtel",
+      "title": "H5 Data Centers Charlotte site review",
+      "url": "https://baxtel.com/data-center/h5-charlotte"
+    },
+    "r37-bx9": {
+      "publisher": "Baxtel",
+      "title": "H5 Data Centers Cincinnati II site review",
+      "url": "https://baxtel.com/data-center/h5-cincinnati-ii"
+    },
+    "r37-chicagoexp": {
+      "publisher": "Expedient",
+      "title": "Expedient Indianapolis site review",
+      "url": "https://expedient.com/knowledgebase/blog/2014-07-30-expedients-indianapolis-data-center-expansion-nearly-complete/"
+    },
+    "r37-coloh": {
+      "publisher": "Cologix",
+      "title": "Columbus pre-leasing",
+      "url": "https://www.cologix.com/data-centers/columbus/col7/"
+    },
+    "r37-cotor": {
+      "publisher": "Cologix",
+      "title": "Third Toronto facility opens",
+      "url": "https://cologix.com/news/cologix-opens-third-datacenter-toronto/"
+    },
+    "r37-cx0": {
+      "publisher": "DataBank",
+      "title": "Direct cross-connect availability for Lumen",
+      "url": "https://www.databank.com/solutions/interconnection/interconnection-marketplace/lumen/"
+    },
+    "r37-cx1": {
+      "publisher": "DataBank",
+      "title": "Direct cross-connect availability for Zayo",
+      "url": "https://www.databank.com/solutions/interconnection/interconnection-marketplace/zayo/"
+    },
+    "r37-cx2": {
+      "publisher": "DataBank",
+      "title": "Direct cross-connect availability for AT&T",
+      "url": "https://www.databank.com/solutions/interconnection/interconnection-marketplace/att-business/"
+    },
+    "r37-cx3": {
+      "publisher": "DataBank",
+      "title": "Direct cross-connect availability for Verizon",
+      "url": "https://www.databank.com/solutions/interconnection/interconnection-marketplace/verizon/"
+    },
+    "r37-cx4": {
+      "publisher": "DataBank",
+      "title": "Direct cross-connect availability for Cogent",
+      "url": "https://www.databank.com/solutions/interconnection/interconnection-marketplace/cogent-communications/"
+    },
+    "r37-d25": {
+      "publisher": "Baxtel",
+      "title": "Digital Realty DFW25 site review",
+      "url": "https://baxtel.com/data-center/digital-realty-dfw25"
+    },
+    "r37-d26": {
+      "publisher": "Baxtel",
+      "title": "Digital Realty DFW26 site review",
+      "url": "https://baxtel.com/data-center/digital-realty-dfw26"
+    },
+    "r37-d8": {
+      "publisher": "Baxtel",
+      "title": "DataBank DFW8 site review",
+      "url": "https://baxtel.com/data-center/databank-dfw8"
+    },
+    "r37-db2a1": {
+      "published": "2026-04-07",
+      "publisher": "DataBank",
+      "title": "Vernon campus development",
+      "url": "https://www.databank.com/resources/press-releases/databank-and-goodman-group-partner-to-open-new-landmark-data-center-in-los-angeles/"
+    },
+    "r37-db3a1": {
+      "published": "2025-11-10",
+      "publisher": "DataBank",
+      "title": "Red Oak construction update",
+      "url": "https://www.databank.com/resources/blogs/building-the-future-inside-databanks-red-oak-campus-construction/"
+    },
+    "r37-dbiad": {
+      "publisher": "DataBank",
+      "title": "DataBank IAD3 site review",
+      "url": "https://www.databank.com/resources/blogs/building-careers-alongside-data-centers-in-culpeper/"
+    },
+    "r37-dbmci": {
+      "publisher": "DataBank",
+      "title": "DataBank MCI3 site review",
+      "url": "https://www.databank.com/resources/videos/databanks-latest-data-center-expansion-in-lenexa-kansas-is-now-open/"
+    },
+    "r37-ddal": {
+      "publisher": "Baxtel",
+      "title": "Digital Realty DFW36 site review",
+      "url": "https://baxtel.com/data-center/digital-realty-dfw36"
+    },
+    "r37-den": {
+      "publisher": "DataBank",
+      "title": "Denver opening",
+      "url": "https://www.databank.com/resources/press-releases/databank-celebrates-grand-opening-of-newest-metro-denver-data-center/"
+    },
+    "r37-dfort": {
+      "publisher": "Digital Realty",
+      "title": "Digital Realty ATL15 site review",
+      "url": "https://www.digitalrealty.com/about/projects/fort-gillem"
+    },
+    "r37-dfw1": {
+      "published": "2015-11-23",
+      "publisher": "Aligned Data Centers",
+      "title": "Plano opening",
+      "url": "https://aligneddc.com/press-release/aligned-data-centers-opens-ultra-efficient-data-center-in-plano/"
+    },
+    "r37-dfw2": {
+      "published": "2022-09-13",
+      "publisher": "Aligned Data Centers",
+      "title": "Plano expansion",
+      "url": "https://aligneddc.com/press-release/aligned-to-expand-dallas-fort-worth-metro-area-campus-with-second-hyperscale-data-center/"
+    },
+    "r37-dlrsoc": {
+      "publisher": "Digital Realty",
+      "title": "2023 SOC 3 report for data center services",
+      "url": "https://www.senbee.com/privacy/downloads/Digital%20Realty%20203%20SOC%203%20Report.pdf"
+    },
+    "r37-dprdc12": {
+      "publisher": "Loudoun County",
+      "title": "Issued building permits",
+      "url": "https://www.loudoun.gov/DocumentCenter/View/122929/Building-Permits-Issued-2016-07July-1-31st?bidId="
+    },
+    "r37-dprdc15": {
+      "publisher": "Loudoun County",
+      "title": "Issued building permits",
+      "url": "https://www.loudoun.gov/DocumentCenter/View/143354/Building-Permits-Issued-2018-11November-1-30th?bidId="
+    },
+    "r37-dprdc21": {
+      "publisher": "Loudoun County",
+      "title": "Issued building permits",
+      "url": "https://www.loudoun.gov/DocumentCenter/View/158132/Issued-Building-Permit-Report-November-1-30-2019?bidId="
+    },
+    "r37-dsjc": {
+      "publisher": "GrayWolf",
+      "title": "Digital Realty SJC37 site review",
+      "url": "https://www.graywolf.com/projects/data-center-ecosystem/silicon-valley-sjc37/"
+    },
+    "r37-dsm": {
+      "published": "2024-06-05",
+      "publisher": "Cologix",
+      "title": "Acquisition of two Iowa facilities",
+      "url": "https://cologix.com/news/cologix-expands-footprint-acquisition-two-data-centers-iowa-including-des-moines-carrier-hotel/"
+    },
+    "r37-eqdc12": {
+      "publisher": "Equinix",
+      "title": "Equinix DC12 site review",
+      "url": "https://investor.equinix.com/news-events/press-releases/detail/252/equinix-expands-in-washington-d-c-area-with-new-flagship"
+    },
+    "r37-eqmi3": {
+      "publisher": "Equinix",
+      "title": "Equinix MI3 site review",
+      "url": "https://investor.equinix.com/news-events/press-releases/detail/641/equinix-opens-new-data-center-in-greater-miami-area"
+    },
+    "r37-eqopen": {
+      "published": "2026-08-05",
+      "publisher": "Equinix",
+      "title": "Silicon Valley opening",
+      "url": "https://community.equinix.com/data-center-strategy-colocation-8/what-s-new-ibx-openings-in-madrid-silicon-valley-1155"
+    },
+    "r37-eqpar": {
+      "publisher": "PARADIGM Structural Engineers",
+      "title": "Equinix DC22 project team",
+      "url": "https://www.paradigmse.com/projects/equinix-dc22"
+    },
+    "r37-eqsoc": {
+      "published": "2026-12-21",
+      "publisher": "Equinix",
+      "title": "2026 IBX audit coverage",
+      "url": "https://community.equinix.com/security-compliance-7/2026-global-ibx-data-center-soc-1-and-soc-2-reports-now-available-1323"
+    },
+    "r37-eqsv10": {
+      "publisher": "Equinix",
+      "title": "Equinix SV10 site review",
+      "url": "https://investor.equinix.com/news-events/press-releases/detail/259/equinix-opens-newest-state-of-the-art-data-center-in"
+    },
+    "r37-eqsv11": {
+      "publisher": "Equinix",
+      "title": "Equinix SV11 site review",
+      "url": "https://investor.equinix.com/news-events/press-releases/detail/50/equinix-expands-silicon-valley-campus-with-new-142m-highly"
+    },
+    "r37-eqsv12": {
+      "publisher": "Data Center Map",
+      "title": "SV12x facility specifications",
+      "url": "https://www.datacentermap.com/usa/california/san-jose/equinix-sv12x/specs/"
+    },
+    "r37-equs": {
+      "publisher": "Equinix",
+      "title": "Equinix AT4 site review",
+      "url": "https://newsroom.equinix.com/2017-05-01-Equinix-Completes-Acquisition-of-29-Data-Centers-from-Verizon"
+    },
+    "r37-fl39": {
+      "publisher": "Flexential",
+      "title": "Atlanta property acquisitions",
+      "url": "https://www.flexential.com/resources/press-release/flexential-secures-strategic-real-estate-control-atlanta-acquisition"
+    },
+    "r37-flb": {
+      "publisher": "Flexential",
+      "title": "Hillsboro 3 construction team",
+      "url": "https://www.prnewswire.com/news-releases/flexential-to-break-ground-on-its-largest-data-center-on-oct-1-301139196.html"
+    },
+    "r37-fln": {
+      "publisher": "Flexential",
+      "title": "Atlanta expansion and construction update",
+      "url": "https://www.flexential.com/resources/press-release/flexential-adding-fifth-atlanta-area-data-center"
+    },
+    "r37-flr1": {
+      "publisher": "Flexential",
+      "title": "Data center and cloud operations SOC 3 report (2022-2023)",
+      "url": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf"
+    },
+    "r37-fls1": {
+      "publisher": "Lumen",
+      "title": "Flexential network service locations",
+      "url": "https://assets.lumen.com/is/content/Lumen/lumen-naas-solutions-integrated-with-cloud-fabric-at-flexential-data-center-locations?Creativeid=add68889-d1cf-413d-b6f5-33ce6e47eb29"
+    },
+    "r37-fort15": {
+      "publisher": "Baxtel",
+      "title": "Digital Realty ATL15 site review",
+      "url": "https://baxtel.com/data-center/digital-realty-atl-15"
+    },
+    "r37-google": {
+      "publisher": "Google Cloud",
+      "title": "Dedicated Interconnect facilities",
+      "url": "https://docs.cloud.google.com/network-connectivity/docs/interconnect/concepts/choosing-colocation-facilities"
+    },
+    "r37-h5n": {
+      "publisher": "H5 Data Centers",
+      "title": "H5 Data Centers Nashville site review",
+      "url": "https://h5datacenters.com/colocation.html"
+    },
+    "r37-harris": {
+      "publisher": "Harris",
+      "title": "DataBank SLC4 project team",
+      "url": "https://harriscompany.com/projects/databank-slc4"
+    },
+    "r37-hch": {
+      "publisher": "Baxtel",
+      "title": "H5 Data Centers Chicago site review",
+      "url": "https://baxtel.com/data-center/h5-chicago-imd1"
+    },
+    "r37-hexp": {
+      "publisher": "Expedient",
+      "title": "Expedient Cleveland site review",
+      "url": "https://expedient.com/data-centers-ach/"
+    },
+    "r37-hh": {
+      "publisher": "H5 Data Centers",
+      "title": "H5 Data Centers Herndon site review",
+      "url": "https://h5datacenters.com/herndon-colocation.html"
+    },
+    "r37-hia": {
+      "publisher": "Baxtel",
+      "title": "Aligned IAD-02 site review",
+      "url": "https://baxtel.com/data-center/aligned-iad-02"
+    },
+    "r37-hia1": {
+      "publisher": "Baxtel",
+      "title": "Aligned IAD-01 site review",
+      "url": "https://baxtel.com/data-center/aligned-iad-01"
+    },
+    "r37-hillfw": {
+      "publisher": "Data Center Dynamics",
+      "title": "TierPoint Dallas Fort Worth site review",
+      "url": "https://www.datacenterdynamics.com/en/news/alliance-gateway-data-center-in-fort-worth-texas-up-for-sale/"
+    },
+    "r37-hny": {
+      "publisher": "H5 Data Centers",
+      "title": "H5 Data Centers New York site review",
+      "url": "https://h5datacenters.com/new-york-data-center.html"
+    },
+    "r37-homa": {
+      "publisher": "Data Center Dynamics",
+      "title": "H5 Data Centers Omaha site review",
+      "url": "https://www.datacenterdynamics.com/en/news/h5-acquires-new-york-data-centers-from-yahoo-in-sale-leaseback-deal/"
+    },
+    "r37-hsan": {
+      "publisher": "OCOLO",
+      "title": "H5 Data Centers San Luis Obispo site review",
+      "url": "https://www.ocolo.io/colocation/h5-data-centers/san-luis-obispo/"
+    },
+    "r37-lga4": {
+      "publisher": "DataBank",
+      "title": "Orangeburg expansion",
+      "url": "https://www.databank.com/data-centers/new-york-city/orangeburg-campus/lga4/"
+    },
+    "r37-meg": {
+      "publisher": "Megaport",
+      "title": "North American interconnection locations",
+      "url": "https://go.megaport.com/data-center-connections"
+    },
+    "r37-mke1": {
+      "publisher": "Expedient",
+      "title": "Expedient Milwaukee site review",
+      "url": "https://expedient.com/about/media/expedient-continues-expansion-with-addition-of-new-milwaukee-data-center/"
+    },
+    "r37-park": {
+      "publisher": "Town of Parker",
+      "title": "Flexential Denver - Parker project team",
+      "url": "https://prkc-trk.aspgov.com/eTRAKiT/viewAttachment.aspx?ActivityNo=SP24-114&Group=PROJECT&key=ECO%3A24102805400039"
+    },
+    "r37-qa1": {
+      "publisher": "QTS",
+      "title": "Building compliance matrix",
+      "url": "https://q.com/wp-content/uploads/2025/03/QTS_ComplianceMatrix.pdf"
+    },
+    "r37-qash1": {
+      "publisher": "DPR Construction",
+      "title": "QTS Ashburn 3 project team",
+      "url": "https://www.dpr.com/projects/qts-data-centers-ashburn-shellhorn"
+    },
+    "r37-qman": {
+      "publisher": "Power Solutions",
+      "title": "QTS Manassas 1 project team",
+      "url": "https://powersolutions-llc.com/portfolio/qts-realty-trust/"
+    },
+    "r37-red14": {
+      "publisher": "Texas Department of Licensing and Regulation",
+      "title": "DataBank Red Oak campus project team",
+      "url": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2026027681"
+    },
+    "r37-red9": {
+      "publisher": "DataBank",
+      "title": "DataBank Red Oak campus site review",
+      "url": "https://www.databank.com/data-centers/dallas/red-oak-campus/dfw9/"
+    },
+    "r37-san": {
+      "publisher": "DataBank",
+      "title": "San Diego expansion",
+      "url": "https://www.databank.com/resources/press-releases/databank-expands-capacity-of-san1-data-center-in-san-diego/"
+    },
+    "r37-star37": {
+      "publisher": "ENERGY STAR",
+      "title": "Certified data centers by location and year",
+      "url": "https://www.energystar.gov/buildings/certified-data-centers"
+    },
+    "r37-steel": {
+      "publisher": "Modern Steel Construction",
+      "title": "DataBank ATL5 project team",
+      "url": "https://lsc-pagepro.mydigitalpublication.com/publication/?i=864572&p=28&view=issueViewer"
+    },
+    "r37-titan": {
+      "publisher": "Titan Electric",
+      "title": "DataBank ATL4 project team",
+      "url": "https://titanelectric-co.com/project/databank-atl4/"
+    },
+    "r37-tloc": {
+      "publisher": "TierPoint",
+      "title": "TierPoint St. Louis Locust site review",
+      "url": "https://www.tierpoint.com/data-centers/missouri/st-louis-locust/"
+    },
+    "r37-torbuild": {
+      "publisher": "NBIZ Contracting Group",
+      "title": "STACK Infrastructure TOR01 project team",
+      "url": "https://nbizcontracting.com/projects/stack-infrastructure-tor01a/"
+    },
+    "r37-torelec": {
+      "publisher": "Federated Electrical Contractors",
+      "title": "STACK Infrastructure TOR01 project team",
+      "url": "https://fec.org/projects/stack-tor01-data-centre/"
+    },
+    "r37-toreng": {
+      "publisher": "Morrison Hershfield",
+      "title": "STACK Infrastructure TOR01 project team",
+      "url": "https://2011056.fs1.hubspotusercontent-na1.net/hubfs/2011056/Digital%20Brochures/Mission%20Critical%20Brochure.pdf"
+    },
+    "r37-torfit": {
+      "published": "2026-12-17",
+      "publisher": "Daily Commercial News",
+      "title": "STACK Infrastructure TOR01 project team",
+      "url": "https://canada.constructconnect.com/dcn/certificates-and-notices/18F8008B-197F-4D31-902B-285BC15CE915"
+    },
+    "r37-toropen": {
+      "published": "2023-09-18",
+      "publisher": "STACK Infrastructure",
+      "title": "Toronto first phase delivery",
+      "url": "https://www.stackinfra.com/about/news-press/press-releases/stack-infrastructure-delivers-first-phase-of-its-56mw-flagship-toronto-campus/"
+    },
+    "r37-torpartner": {
+      "publisher": "First Gulf",
+      "title": "STACK Infrastructure TOR01 project team",
+      "url": "https://www.firstgulf.com/projects/stack-infrastructure"
+    },
+    "r37-tpchi": {
+      "publisher": "Baxtel",
+      "title": "TierPoint Chicago Polk site review",
+      "url": "https://baxtel.com/data-center/tierpoint-chicago-polk"
+    },
+    "r37-tpmill": {
+      "publisher": "TierPoint",
+      "title": "TierPoint St. Louis Millpark site review",
+      "url": "https://www.tierpoint.com/news/tierpoint-completes-construction-of-new-st-louis-area-data-center/"
+    },
+    "r37-turner1": {
+      "publisher": "Loudoun County",
+      "title": "Issued building permits",
+      "url": "https://www.loudoun.gov/DocumentCenter/View/129110/Building-Permits-Issued-2017-08-August-1-31st"
+    },
+    "r37-tx11": {
+      "published": "2023-12-15",
+      "publisher": "Texas Department of Licensing and Regulation",
+      "title": "Vantage San Antonio project team",
+      "url": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2024007561"
+    },
+    "r37-wa13": {
+      "publisher": "Vantage Data Centers",
+      "title": "Vantage Quincy project team",
+      "url": "https://vantage-dc.com/news/vantage-data-centers-completes-development-of-89mw-1billion-quincy-washington-campus/"
+    },
+    "r37-zabq": {
+      "publisher": "Albuquerque Internet Exchange",
+      "title": "H5 Data Centers Albuquerque site review",
+      "url": "https://abqix.net/"
+    },
+    "r37-zph": {
+      "publisher": "H5 Data Centers",
+      "title": "H5 Data Centers Phoenix site review",
+      "url": "https://h5datacenters.com/h5-announces-second-quarter-growth-phoenix.html"
+    },
+    "r37-zqts": {
+      "publisher": "QTS",
+      "title": "QTS Colorado Springs site review",
+      "url": "https://q.com/data-centers/colorado-springs/"
+    },
+    "r37-zqw": {
+      "publisher": "H5 Data Centers",
+      "title": "H5 Data Centers Quincy site review",
+      "url": "https://h5datacenters.com/h5-qw-ix.html"
+    },
+    "r37-zstl": {
+      "publisher": "FD-IX",
+      "title": "H5 Data Centers St. Louis site review",
+      "url": "https://www.fd-ix.com/locations/stlouis/"
+    },
+    "r37-zsv": {
+      "publisher": "H5 Data Centers",
+      "title": "H5 Data Centers Silicon Valley site review",
+      "url": "https://h5datacenters.com/silicon-valley-data-center.html"
+    }
+  }
+}

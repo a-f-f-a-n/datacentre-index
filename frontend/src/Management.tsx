@@ -35,16 +35,16 @@ export function Management({rows,edges}:{rows:Project[],edges:Edge[]}){
  }
  const delivery=edges.filter(e=>/contractor|construction manager/i.test(e.role))
  const construction=new Set(delivery.map(e=>e.project))
- const engineering=new Set(edges.filter(e=>/engineering consultant/i.test(e.role)).map(e=>e.project))
+ const engineering=new Set(edges.filter(e=>/engineering/i.test(e.role)).map(e=>e.project))
  const missing=rows.filter(p=>!construction.has(p.id))
- const audit=rows.map(p=>[p.id,p.name,construction.has(p.id)?'Contractor documented':engineering.has(p.id)?'Engineering only':'Unknown',...new Set(edges.filter(e=>e.project===p.id&&/contractor|construction manager|engineering consultant/i.test(e.role)).map(e=>e.company+' · '+e.role))])
+ const audit=rows.map(p=>[p.id,p.name,construction.has(p.id)?'Contractor documented':engineering.has(p.id)?'Engineering only':'Unknown',...new Set(edges.filter(e=>e.project===p.id&&/contractor|construction manager|engineering|architect|construction partner|commissioning|planning consultant|fabricator|builder/i.test(e.role)).map(e=>e.company+' · '+e.role))])
  const csvRows=[['ID','Project','Status','Evidence-backed roles'],...audit.map(r=>[...r.slice(0,3),r.slice(3).join(' | ')])]
  return <div className="sheet"><h1>Data management</h1>
  <h2>Contractor evidence · {construction.size} of {rows.length}</h2>
  <small>{missing.filter(p=>engineering.has(p.id)).length} with engineering only · {missing.filter(p=>!engineering.has(p.id)).length} without either</small>
  <a download="contractor-coverage.csv" href={csvHref(csvRows)}>Export visible coverage</a>
  <details><summary>Review documented scopes</summary>
- {edges.filter(e=>/contractor|construction manager|engineering consultant/i.test(e.role)).map(e=><a href={e.url} key={e.project+e.company+e.url+e.role} target="_blank" rel="noreferrer">{e.project} · {e.company} · {e.role} ↗</a>)}</details>
+ {edges.filter(e=>/contractor|construction manager|engineering|architect|construction partner|commissioning|planning consultant|fabricator|builder/i.test(e.role)).map(e=><a href={e.url} key={e.project+e.company+e.url+e.role} target="_blank" rel="noreferrer">{e.project} · {e.company} · {e.role} ↗</a>)}</details>
  <h2>Missing contractor evidence · {missing.length} of {rows.length}</h2>
  <p>{missing.map(p=>p.id).join(', ')}</p>
  <h2>Collection review</h2>

@@ -84,9 +84,9 @@ test("commitments exclude undisclosed values and honour dates", async ({
 test("contractor coverage and unknowns are distinct", async ({ page }) => {
   await page.goto("/?country=CA&view=Management&date=2026-12-20");
   const management = page.locator("article");
-  await expect(management).toContainText("Contractor evidence · 15 of 92");
+  await expect(management).toContainText("Contractor evidence · 16 of 92");
   await expect(management).toContainText(
-    "2 with engineering only · 75 without either",
+    "2 with engineering only · 74 without either",
   );
   await management.getByText("Review documented scopes").click();
   await expect(management).toContainText(
@@ -432,7 +432,9 @@ test("contractor discovery, coverage and portfolio export",async({page})=>{
 test("site evidence distinguishes likely operation from occupancy", async ({page})=>{
   await page.goto("/?view=Developments&date=2026-12-21");
   for (const [query,name,status,text] of [
-    ["21711 Filigree","Equinix DC1","Likely operational","Corroborated evidence"],
+    ["1215 Integrity","Digital Realty DFW25","Likely operational","Baxtel"],
+    ["21711 Filigree","Equinix DC1","Operational","Google Cloud"],
+    ["3650 Danforth","STACK Infrastructure TOR01","Completed","EllisDon"],
     ["7232 E Elliot","Google Mesa","Completed","JE Dunn Construction"]
   ]){
     await page.getByLabel("Global search").fill(query);

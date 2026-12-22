@@ -158,9 +158,9 @@ def test_reviewed_merge(api, monkeypatch):
 
 def test_explorer_scope(api):
     assert api.get("/explore?country=CA").json()["total"]==92
-    assert api.get("/explore?q=EllisDon").json()["total"]==4
+    assert api.get("/explore?q=EllisDon").json()["total"]==6
     assert api.get("/explore?q=EllisDon&as_of=2022-01-01").json()["total"]==0
-    assert api.get("/explore?region=Ontario&company=EllisDon").json()["total"]==2
+    assert api.get("/explore?region=Ontario&company=EllisDon").json()["total"]==3
     assert api.get("/explore?bbox=-124,49,-123,50").json()["total"]==10
     assert api.get("/explore?bbox=nonsense").status_code==422
     assert {r["project"] for r in api.get("/reports?ids=TR5").json()}=={"TR5"}
@@ -407,7 +407,8 @@ def test_north_american_expansion(api):
     assert api.get("/explore?company=IREN").json()["total"] == 5
 
     # Canadian additions and non-Project financial scopes
-    assert float(api.get("/projects/CA-STACK-TOR01").json()["history"][0]["mw"]) == 56
+    assert any(float(h["mw"] or 0) == 56
+               for h in api.get("/projects/CA-STACK-TOR01").json()["history"])
     cam = api.get("/projects/CA-RELATED-CAMBRIDGE").json()
     assert float(cam["history"][0]["mw"]) == 54
     assert cam["investments"][0]["scope"] == "Construction loan"
@@ -457,10 +458,10 @@ def test_area_references(api):
     from app.areas import areas
     from app.merging import fingerprint
     assert areas["CA-IREN-CANAL-FLATS"]["city"] == "Canal Flats"
-    assert areas["US-DLR-ACC4"]["accuracy"] == "Census address estimate"
+    assert areas["US-DLR-ACC4"]["accuracy"] == "County address point"
     assert areas["US-EQX-SV8"]["city"] == "Palo Alto"
     assert areas["US-ALN-ATL-01"]["accuracy"] == "Operator map point"
-    assert areas["US-DLR-ACC7"]["accuracy"] == "ZIP area reference"
+    assert areas["US-DLR-ACC7"]["accuracy"] == "County address point"
     assert all(-180 <= a["longitude"] <= 180 and -90 <= a["latitude"] <= 90 for a in areas.values())
     assert api.get("/explore?q=44480%20Hastings").json()["total"] >= 1
     assert fingerprint("Data Centre Inc", "company") == fingerprint("Data Center", "company")
@@ -495,3 +496,22 @@ def test_facility_review_provenance(api):
     for code in ("CA-DLR-YYZ10", "CA-DLR-YYZ12"):
         assert lookup(code)["last_reported_status"] == "Likely operational"
     assert lookup("CA-DLR-TOR1")["last_reported_status"] == "Operational"
+
+
+def test_facility_follow_up(api):
+    def project(code):
+        return api.get("/projects/" + code).json()
+
+    assert project("US-DBK-IAD4")["last_reported_status"] == "In development"
+    assert project("US-EQX-DC1")["last_reported_status"] == "Operational"
+    assert project("US-DLR-DFW25")["last_reported_status"] == "Likely operational"
+    assert project("US-H5-NASHVILLE")["last_reported_status"] == "Unknown"
+    assert project("US-QTS-MIAMI")["street"].startswith("11234 NW")
+    assert project("CA-STACK-CAL")["accuracy"] == "Street reference"
+    assert project("CA-STACK-TOR01")["street"] == "3650 Danforth Avenue"
+    assert project("US-FLEXENTIAL-PORTLAND-HILLSBORO-4")["accuracy"] == "Directory estimate"
+    assert project("US-DLR-IAD36")["accuracy"] == "County address point"
+    assert api.get("/explore?company=Titan Electric").json()["total"] == 1
+    assert project("US-H5-SILICON-VALLEY")["last_reported_status"] == "Likely operational"
+    front_street = [project(k) for k in ("TR1", "TOR1", "EST-TOR-1", "CA-DLR-YYZ12")]
+    assert len({(p["latitude"], p["longitude"]) for p in front_street}) == 1

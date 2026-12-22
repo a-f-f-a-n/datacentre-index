@@ -1,0 +1,818 @@
+{
+  "CA-STACK-CAL": {
+    "accuracy": "Street reference",
+    "city": "Airdrie",
+    "latitude": 51.302711,
+    "location_source": "https://baxtel.com/data-center/stack-calgary-cal01",
+    "longitude": -113.985092,
+    "reported_address": "61 Highland Park Way NE"
+  },
+  "CA-STACK-TOR01": {
+    "accuracy": "Address estimate",
+    "city": "Toronto",
+    "latitude": 43.696706,
+    "location_source": "https://canada.constructconnect.com/dcn/certificates-and-notices/18F8008B-197F-4D31-902B-285BC15CE915",
+    "longitude": -79.264971,
+    "street": "3650 Danforth Avenue"
+  },
+  "EST-CAL-1": {
+    "accuracy": "Operator map point",
+    "city": "Calgary",
+    "latitude": 50.992111,
+    "location_source": "https://www.estruxture.com/hubfs/site-files/eStruxture_CAL-1_Data_Sheet__2022.pdf?hsLang=en",
+    "longitude": -113.957079,
+    "street": "7007 54 Street SE"
+  },
+  "EST-TOR-2": {
+    "accuracy": "Operator map point",
+    "city": "Toronto",
+    "latitude": 43.64905,
+    "location_source": "https://www.estruxture.com/hubfs/site-files/eStruxture_Datasheet_TOR2_EN-V4.pdf?hsLang=en",
+    "longitude": -79.37849,
+    "street": "145 King Street West"
+  },
+  "EST-TOR-4": {
+    "accuracy": "Operator map point",
+    "city": "Toronto",
+    "latitude": 43.82074,
+    "location_source": "https://info.estruxture.com/hubfs/site-files/eStruxture_Datasheet_TOR4_EN-V4.pdf?hsLang=en",
+    "longitude": -79.2389,
+    "street": "20 Pullman Court"
+  },
+  "EST-TOR-5": {
+    "accuracy": "Operator map point",
+    "city": "Barrie",
+    "latitude": 44.33788,
+    "location_source": "https://www.estruxture.com/hubfs/site-files/eStruxture_Datasheet_TOR5_EN-1-2023.pdf?hsLang=en",
+    "longitude": -79.66991,
+    "street": "612 Welham Road"
+  },
+  "EST-VAN-2": {
+    "accuracy": "Operator map point",
+    "city": "Vancouver",
+    "latitude": 49.28468,
+    "location_source": "https://www.estruxture.com/hubfs/site-files/eStruxture_Datasheet_VAN2_EN-V5.pdf?hsLang=en",
+    "longitude": -123.11189,
+    "street": "555 West Hastings Street"
+  },
+  "EST-VAN-3": {
+    "accuracy": "Operator map point",
+    "city": "Burnaby",
+    "latitude": 49.254484,
+    "location_source": "https://info.estruxture.com/hubfs/site-files/eStruxture_Datasheet_VAN3_EN-2.pdf?hsLang=en",
+    "longitude": -122.99724,
+    "street": "4590 Canada Way"
+  },
+  "US-ALN-IAD-01": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0135967,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D264754&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4707478,
+    "street": "21890 Uunet Dr, Ashburn, VA 20147"
+  },
+  "US-ALN-IAD-02": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.010562,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D264756&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.475183,
+    "street": "21821 Uunet Dr, Ashburn, VA 20147"
+  },
+  "US-ALN-IAD-03": {
+    "accuracy": "County address point",
+    "city": "Sterling",
+    "latitude": 38.9884895,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D278521&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4408557,
+    "street": "22715 Relocation Dr, Sterling, VA 20166"
+  },
+  "US-COLOGIX-ASH1": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0180045,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D270216&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4593151,
+    "street": "21745 Beaumeade Circle, Ashburn, VA"
+  },
+  "US-COLOGIX-DSM1": {
+    "accuracy": "Census address estimate",
+    "city": "Des Moines",
+    "latitude": 41.585683,
+    "location_source": "https://cologix.com/news/cologix-expands-footprint-acquisition-two-data-centers-iowa-including-des-moines-carrier-hotel/",
+    "longitude": -93.6254,
+    "street": "666 Walnut Street"
+  },
+  "US-DATABANK-RED-OAK-CAMPUS": {
+    "accuracy": "Campus directory estimate",
+    "city": "Red Oak",
+    "latitude": 32.5135,
+    "location_source": "https://www.datacenters.world/facility/databank-dfw9-red-oak",
+    "longitude": -96.7282,
+    "street": "3080 Batchler Road"
+  },
+  "US-DBK-IAD1": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0154851,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D28856&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4817237,
+    "street": "21635 Red Rum Drive, Ashburn, VA 20147"
+  },
+  "US-DBK-IAD3": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0178729,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D274889&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4818195,
+    "street": "21630 Red Rum Drive, Ashburn, VA 20147"
+  },
+  "US-DBK-IAD4": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0156538,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D28871&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4833098,
+    "street": "21625 Red Rum Drive, Ashburn, VA 20147"
+  },
+  "US-DBK-SAN1": {
+    "accuracy": "Census address estimate",
+    "city": "San Diego",
+    "latitude": 32.987934,
+    "location_source": "https://www.databank.com/resources/press-releases/databank-expands-capacity-of-san1-data-center-in-san-diego/",
+    "longitude": -117.07253,
+    "street": "12270 World Trade Drive"
+  },
+  "US-DLR-ACC4": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0179944,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D187042&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4625936,
+    "street": "44480 Hastings Drive, Ashburn, VA 20147"
+  },
+  "US-DLR-ACC5": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0201317,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D199112&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4630194,
+    "street": "44521 Hastings Drive, Ashburn, VA 20147"
+  },
+  "US-DLR-ACC6": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0211343,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D199110&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4635204,
+    "street": "44461 Chilum Place, Ashburn, VA 20147"
+  },
+  "US-DLR-ACC7": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0175091,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D218621&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4656415,
+    "street": "21625 Gresham Drive, Ashburn, VA 20147"
+  },
+  "US-DLR-CH3": {
+    "accuracy": "Census address estimate",
+    "city": "Elk Grove Village",
+    "latitude": 41.993132,
+    "location_source": "https://www.senbee.com/privacy/downloads/Digital%20Realty%20203%20SOC%203%20Report.pdf",
+    "longitude": -87.965542,
+    "street": "1400 East Devon Avenue"
+  },
+  "US-DLR-IAD12": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0020548,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D98431&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4834192,
+    "street": "43881 Devin Shafron Drive (Bldg B), Ashburn, VA 20147"
+  },
+  "US-DLR-IAD14": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0034002,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D117654&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4871364,
+    "street": "43791 Devin Shafron Drive (Bldg D), Ashburn, VA 20147"
+  },
+  "US-DLR-IAD24": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0042726,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D201692&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4842188,
+    "street": "43830 Devin Shafron Drive (Bldg F), Ashburn, VA 20147"
+  },
+  "US-DLR-IAD35": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0004836,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D223059&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4805201,
+    "street": "43940 Digital Loudoun Plaza (Bldg G), Ashburn, VA 20147"
+  },
+  "US-DLR-IAD36": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0015027,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D223057&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4793082,
+    "street": "43780 Digital Loudoun Plaza"
+  },
+  "US-DLR-IAD37": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0001095,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D223061&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4780696,
+    "street": "44060 Digital Loudoun Plaza (Bldg K), Ashburn, VA 20147"
+  },
+  "US-DLR-IAD38": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0011335,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D223063&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4774074,
+    "street": "44100 Digital Loudoun Plaza (Bldg J), Ashburn, VA 20147"
+  },
+  "US-DLR-IAD39": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0078118,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D249695&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4676462,
+    "street": "44274 Round Table Plaza (Bldg L), Ashburn, VA 20147"
+  },
+  "US-DLR-IAD40": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0062493,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D249691&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4681086,
+    "street": "44372 Round Table Plaza (Bldg M), Ashburn, VA 20147"
+  },
+  "US-DLR-IAD44": {
+    "accuracy": "County address point",
+    "city": "Sterling",
+    "latitude": 38.9608532,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D273685&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4914844,
+    "street": "43704 Efficiency Drive, Sterling, VA 20166"
+  },
+  "US-EQX-DC1": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0155467,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D137998&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4603425,
+    "street": "21711 Filigree Court, Ashburn, VA 20147"
+  },
+  "US-EQX-DC10": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.021273,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D200394&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4516338,
+    "street": "21551 Beaumeade Circle, Ashburn, VA 20147"
+  },
+  "US-EQX-DC11": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0151953,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D11642&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.459463,
+    "street": "21721 Filigree Court, Suite B, Ashburn, VA 20147"
+  },
+  "US-EQX-DC12": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0230103,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D249077&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4497782,
+    "street": "44790 Performance Circle, Ashburn, VA 20147"
+  },
+  "US-EQX-DC13": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0125625,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D194905&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4751937,
+    "street": "21830 Uunet Drive"
+  },
+  "US-EQX-DC15": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0225037,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D249079&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4502258,
+    "street": "44780 Performance Circle, Ashburn, VA 20147"
+  },
+  "US-EQX-DC16": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0242023,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D270248&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4522818,
+    "street": "44740 Performance Circle, Ashburn, VA 20147"
+  },
+  "US-EQX-DC2": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.016486,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D11641&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4590735,
+    "street": "21715 Filigree Court, Ashburn, VA 20147"
+  },
+  "US-EQX-DC21": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.011855,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D262577&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4544794,
+    "street": "22175 Beaumeade Circle, Ashburn, VA 20147"
+  },
+  "US-EQX-DC22": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0138374,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D262573&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4537965,
+    "street": "22165 Beaumeade Circle, Ashburn, VA 20147"
+  },
+  "US-EQX-DC3": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0222561,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D137873&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4612226,
+    "street": "44470 Chilum Place, Ashburn, VA 20147"
+  },
+  "US-EQX-DC4": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0164771,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D11638&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4619592,
+    "street": "21691 Filigree Court, Ashburn, VA 20147"
+  },
+  "US-EQX-DC5": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0159096,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D11639&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4611717,
+    "street": "21701 Filigree Court, Ashburn, VA 20147"
+  },
+  "US-EQX-DC6": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0151953,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D11642&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.459463,
+    "street": "21721 Filigree Court, Suite A, Ashburn, VA 20147"
+  },
+  "US-FLEXENTIAL-ATLANTA-ALPHARETTA": {
+    "accuracy": "Census address estimate",
+    "city": "Alpharetta",
+    "latitude": 34.086746,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -84.253704,
+    "street": "12655 Edison Drive"
+  },
+  "US-FLEXENTIAL-ATLANTA-DOUGLASVILLE-1": {
+    "accuracy": "Census address estimate",
+    "city": "Douglasville",
+    "latitude": 33.728717,
+    "location_source": "https://assets.lumen.com/is/content/Lumen/lumen-naas-solutions-integrated-with-cloud-fabric-at-flexential-data-center-locations?Creativeid=add68889-d1cf-413d-b6f5-33ce6e47eb29",
+    "longitude": -84.61789,
+    "street": "1700 N River Rd"
+  },
+  "US-FLEXENTIAL-ATLANTA-DOUGLASVILLE-2": {
+    "accuracy": "Census address estimate",
+    "city": "Douglasville",
+    "latitude": 33.731693,
+    "location_source": "https://assets.lumen.com/is/content/Lumen/lumen-naas-solutions-integrated-with-cloud-fabric-at-flexential-data-center-locations?Creativeid=add68889-d1cf-413d-b6f5-33ce6e47eb29",
+    "longitude": -84.616203,
+    "street": "1750 N River Rd"
+  },
+  "US-FLEXENTIAL-ATLANTA-NORCROSS-1": {
+    "accuracy": "Census address estimate",
+    "city": "Norcross",
+    "latitude": 33.955237,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -84.199037,
+    "street": "2775 Northwoods Parkway"
+  },
+  "US-FLEXENTIAL-ATLANTA-NORCROSS-2": {
+    "accuracy": "Census address estimate",
+    "city": "Norcross",
+    "latitude": 33.954748,
+    "location_source": "https://www.flexential.com/resources/press-release/flexential-adding-fifth-atlanta-area-data-center",
+    "longitude": -84.199598,
+    "street": "2755 Northwoods Parkway"
+  },
+  "US-FLEXENTIAL-CHARLOTTE-NORTH": {
+    "accuracy": "Census address estimate",
+    "city": "Charlotte",
+    "latitude": 35.333594,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -80.76355,
+    "street": "10105 David Taylor Drive"
+  },
+  "US-FLEXENTIAL-CHARLOTTE-SOUTH": {
+    "accuracy": "Census address estimate",
+    "city": "Charlotte",
+    "latitude": 35.134674,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -80.936589,
+    "street": "8910 Lenox Pointe Drive, Suites A, G"
+  },
+  "US-FLEXENTIAL-CINCINNATI": {
+    "accuracy": "Census address estimate",
+    "city": "West Chester Township",
+    "latitude": 39.316346,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -84.449674,
+    "street": "5307 Muhlhauser Road"
+  },
+  "US-FLEXENTIAL-DALLAS-DOWNTOWN-DALLAS": {
+    "accuracy": "Census address estimate",
+    "city": "Dallas",
+    "latitude": 32.80154,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -96.823829,
+    "street": "1950 N Stemmons Freeway"
+  },
+  "US-FLEXENTIAL-DALLAS-PLANO": {
+    "accuracy": "Census address estimate",
+    "city": "Plano",
+    "latitude": 33.006961,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -96.669644,
+    "street": "3500 E Plano Parkway"
+  },
+  "US-FLEXENTIAL-DALLAS-RICHARDSON": {
+    "accuracy": "Census address estimate",
+    "city": "Richardson",
+    "latitude": 32.993286,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -96.756173,
+    "street": "3010 Waterview Parkway"
+  },
+  "US-FLEXENTIAL-DENVER-AURORA": {
+    "accuracy": "Census address estimate",
+    "city": "Aurora",
+    "latitude": 39.661631,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -104.849892,
+    "street": "11900 E Cornell Avenue, Suite A"
+  },
+  "US-FLEXENTIAL-DENVER-CENTENNIAL": {
+    "accuracy": "Census address estimate",
+    "city": "Centennial",
+    "latitude": 39.595002,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -104.843718,
+    "street": "12500 E Arapahoe Road, Suite C"
+  },
+  "US-FLEXENTIAL-DENVER-ENGLEWOOD": {
+    "accuracy": "Census address estimate",
+    "city": "Englewood",
+    "latitude": 39.559134,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -104.839366,
+    "street": "8636 South Peoria Street"
+  },
+  "US-FLEXENTIAL-DENVER-PARKER": {
+    "accuracy": "Intersection reference",
+    "city": "Parker",
+    "latitude": 39.562132,
+    "location_source": "https://prkc-trk.aspgov.com/eTRAKiT/viewAttachment.aspx?ActivityNo=SP24-114&Group=PROJECT&key=ECO%3A24102805400039",
+    "longitude": -104.810821,
+    "reported_address": "S Chambers Rd and Compark Blvd"
+  },
+  "US-FLEXENTIAL-FORT-LAUDERDALE-FLORIDA": {
+    "accuracy": "Census address estimate",
+    "city": "Fort Lauderdale",
+    "latitude": 26.189782,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -80.191845,
+    "street": "5301 NW 33rd Avenue"
+  },
+  "US-FLEXENTIAL-JACKSONVILLE-FLORIDA": {
+    "accuracy": "Census address estimate",
+    "city": "Jacksonville",
+    "latitude": 30.247126,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -81.583765,
+    "street": "4905 Belfort Road, Suite 145"
+  },
+  "US-FLEXENTIAL-LAS-VEGAS-DOWNTOWN": {
+    "accuracy": "Census address estimate",
+    "city": "Las Vegas",
+    "latitude": 36.168975,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -115.143639,
+    "street": "302 Carson Avenue, Suite 100"
+  },
+  "US-FLEXENTIAL-LAS-VEGAS-NORTH": {
+    "accuracy": "Census address estimate",
+    "city": "North Las Vegas",
+    "latitude": 36.24704,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -115.101391,
+    "street": "3330 E Lone Mountain Road"
+  },
+  "US-FLEXENTIAL-LOUISVILLE-DOWNTOWN": {
+    "accuracy": "Census address estimate",
+    "city": "Louisville",
+    "latitude": 38.242718,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -85.733178,
+    "street": "752 Barret Avenue"
+  },
+  "US-FLEXENTIAL-LOUISVILLE-EAST": {
+    "accuracy": "Census address estimate",
+    "city": "Louisville",
+    "latitude": 38.275675,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -85.50718,
+    "street": "2101 Nelson Miller Parkway"
+  },
+  "US-FLEXENTIAL-MINNEAPOLIS-CHASKA": {
+    "accuracy": "Census address estimate",
+    "city": "Chaska",
+    "latitude": 44.849513,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -93.599407,
+    "street": "3500 Lyman Boulevard"
+  },
+  "US-FLEXENTIAL-NASHVILLE-BRENTWOOD": {
+    "accuracy": "Census address estimate",
+    "city": "Brentwood",
+    "latitude": 35.970217,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -86.809148,
+    "street": "7100 Commerce Way"
+  },
+  "US-FLEXENTIAL-NASHVILLE-COOL-SPRINGS": {
+    "accuracy": "Census address estimate",
+    "city": "Franklin",
+    "latitude": 35.949933,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -86.83247,
+    "street": "425 Duke Drive, Suite 400"
+  },
+  "US-FLEXENTIAL-NASHVILLE-FRANKLIN": {
+    "accuracy": "Census address estimate",
+    "city": "Franklin",
+    "latitude": 35.919126,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -86.816426,
+    "street": "4600 Carothers Parkway"
+  },
+  "US-FLEXENTIAL-NORTH-TAMPA-FLORIDA": {
+    "accuracy": "Census address estimate",
+    "city": "Tampa",
+    "latitude": 28.07201,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -82.3686,
+    "street": "8350 Parkedge Drive"
+  },
+  "US-FLEXENTIAL-PHILADELPHIA-COLLEGEVILLE": {
+    "accuracy": "Census address estimate",
+    "city": "Collegeville",
+    "latitude": 40.151649,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -75.474687,
+    "street": "101 Troutman Road"
+  },
+  "US-FLEXENTIAL-PHOENIX-ARIZONA-DEER-VALLEY": {
+    "accuracy": "Census address estimate",
+    "city": "Phoenix",
+    "latitude": 33.683911,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -112.0993,
+    "street": "1850 W. Deer Valley Road"
+  },
+  "US-FLEXENTIAL-PORTLAND-HILLSBORO-1": {
+    "accuracy": "Census address estimate",
+    "city": "Hillsboro",
+    "latitude": 45.547939,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -122.89065,
+    "street": "3935 NW Aloclek Place, Building C"
+  },
+  "US-FLEXENTIAL-PORTLAND-HILLSBORO-2": {
+    "accuracy": "Directory estimate",
+    "city": "Hillsboro",
+    "latitude": 45.5583,
+    "location_source": "https://www.datacenternearme.app/dc/2447-flexential-portland-hillsboro-2-pdx02",
+    "longitude": -122.91716,
+    "street": "5737 NE Huffman Street"
+  },
+  "US-FLEXENTIAL-PORTLAND-HILLSBORO-3": {
+    "accuracy": "Census address estimate",
+    "city": "Hillsboro",
+    "latitude": 45.560579,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -122.9362,
+    "street": "5419 NE Starr Boulevard"
+  },
+  "US-FLEXENTIAL-PORTLAND-HILLSBORO-4": {
+    "accuracy": "Directory estimate",
+    "city": "Hillsboro",
+    "latitude": 45.55531,
+    "location_source": "https://www.datacenternearme.app/dc/13391-flexential-portland-hillsboro-4-pdx04",
+    "longitude": -122.94013,
+    "street": "4915 NE Starr Blvd"
+  },
+  "US-FLEXENTIAL-PORTLAND-HILLSBORO-5": {
+    "accuracy": "Directory estimate",
+    "city": "Hillsboro",
+    "latitude": 45.55647,
+    "location_source": "https://datacentersintel.com/facility/flexential-portland-hillsboro-5/",
+    "longitude": -122.93933,
+    "street": "4975 NE Starr Blvd"
+  },
+  "US-FLEXENTIAL-RALEIGH": {
+    "accuracy": "Census address estimate",
+    "city": "Morrisville",
+    "latitude": 35.849009,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -78.82875,
+    "street": "5150 McCrimmon Parkway"
+  },
+  "US-FLEXENTIAL-RICHMOND": {
+    "accuracy": "Census address estimate",
+    "city": "Richmond",
+    "latitude": 37.647537,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -77.440957,
+    "street": "8851 Park Central Drive"
+  },
+  "US-FLEXENTIAL-SALT-LAKE-CITY-DOWNTOWN": {
+    "accuracy": "Census address estimate",
+    "city": "Salt Lake City",
+    "latitude": 40.757109,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -111.953434,
+    "street": "572 Delong Street, Suite 100"
+  },
+  "US-FLEXENTIAL-SALT-LAKE-CITY-FAIR-PARK": {
+    "accuracy": "Census address estimate",
+    "city": "Salt Lake City",
+    "latitude": 40.766925,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -111.919765,
+    "street": "118 S 1000 W"
+  },
+  "US-FLEXENTIAL-SALT-LAKE-CITY-MILLCREEK": {
+    "accuracy": "Census address estimate",
+    "city": "Murray",
+    "latitude": 40.68667,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -111.885424,
+    "street": "3949 S 200 E"
+  },
+  "US-FLEXENTIAL-SALT-LAKE-CITY-SOUTH-VALLEY": {
+    "accuracy": "Census address estimate",
+    "city": "West Jordan",
+    "latitude": 40.618996,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -111.985013,
+    "street": "7202 S Campus View Drive"
+  },
+  "US-FLEXENTIAL-WEST-TAMPA-FLORIDA": {
+    "accuracy": "Census address estimate",
+    "city": "Tampa",
+    "latitude": 28.035394,
+    "location_source": "https://www.entrust.com/sites/default/files/documentation/legal-and-compliance/ifi-due-diligence/flexential-corp-2022-type-2-soc-3-report-disclaimer-lg.pdf",
+    "longitude": -82.540799,
+    "street": "9417 Corporate Lake Drive"
+  },
+  "US-H5-ASHBURN": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 39.0138183,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D56390&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4515599,
+    "street": "21800 Beaumeade Circle, Ashburn, VA 20147"
+  },
+  "US-QTS-ASHBURN-1": {
+    "accuracy": "County address point",
+    "city": "Sterling",
+    "latitude": 38.999497,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D257543&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.450148,
+    "street": "22271 Broderick Drive, Sterling, VA 20166"
+  },
+  "US-QTS-ASHBURN-2": {
+    "accuracy": "County address point",
+    "city": "Sterling",
+    "latitude": 38.9953618,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D276199&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4551525,
+    "street": "44675 Quality Tech Lane, Sterling, VA 20166"
+  },
+  "US-QTS-ASHBURN-3": {
+    "accuracy": "County address point",
+    "city": "Ashburn",
+    "latitude": 38.9980208,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D269376&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4755486,
+    "street": "22291 Shellhorn Rd, Ashburn, VA 20147"
+  },
+  "US-QTS-ASHBURN-MORAN": {
+    "accuracy": "County address point",
+    "city": "Sterling",
+    "latitude": 38.9942116,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D220921&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4482833,
+    "street": "44874 Moran Road, Sterling, VA 20166"
+  },
+  "US-QTS-CHICAGO": {
+    "accuracy": "Census address estimate",
+    "city": "Chicago",
+    "latitude": 41.842193,
+    "location_source": "https://q.com/wp-content/uploads/2025/03/QTS_ComplianceMatrix.pdf",
+    "longitude": -87.665913,
+    "street": "2800 S Ashland Ave"
+  },
+  "US-QTS-DENVER": {
+    "accuracy": "Census address estimate",
+    "city": "Aurora",
+    "latitude": 39.736079,
+    "location_source": "https://q.com/wp-content/uploads/2025/03/QTS_ComplianceMatrix.pdf",
+    "longitude": -104.714343,
+    "street": "1160 N Gun Club Rd"
+  },
+  "US-QTS-EAST-WINDSOR": {
+    "accuracy": "Census address estimate",
+    "city": "East Windsor",
+    "latitude": 40.282546,
+    "location_source": "https://q.com/wp-content/uploads/2025/03/QTS_ComplianceMatrix.pdf",
+    "longitude": -74.557773,
+    "street": "159 Princeton-Hightstown Rd"
+  },
+  "US-QTS-HILLSBORO-1": {
+    "accuracy": "Census address estimate",
+    "city": "Hillsboro",
+    "latitude": 45.556953,
+    "location_source": "https://q.com/wp-content/uploads/2025/03/QTS_ComplianceMatrix.pdf",
+    "longitude": -122.931527,
+    "street": "4951 NE Huffman St"
+  },
+  "US-QTS-HILLSBORO-2": {
+    "accuracy": "Census address estimate",
+    "city": "Hillsboro",
+    "latitude": 45.556953,
+    "location_source": "https://www.qtsdatacenters.com/-/media/files/external-docs/qts_compliance-matrix_2023.pdf",
+    "longitude": -122.931942,
+    "street": "4755 NE Huffman St"
+  },
+  "US-QTS-MIAMI": {
+    "accuracy": "Census address estimate",
+    "city": "Miami",
+    "latitude": 25.792286,
+    "location_source": "https://q.com/wp-content/uploads/2025/03/QTS_ComplianceMatrix.pdf",
+    "longitude": -80.378103,
+    "street": "11234 NW 20th St"
+  },
+  "US-VANTAGE-AZ-PHOENIX": {
+    "accuracy": "Campus address estimate",
+    "city": "Goodyear",
+    "latitude": 33.448012,
+    "location_source": "https://www.bsigroup.com/en-GB/products-and-services/assessment-and-certification/validation-and-verification/client-directory-profile/VDC_MA-0047915937-026/",
+    "longitude": -112.375445,
+    "street": "155 N Bullard Avenue"
+  },
+  "US-VANTAGE-TX-SAN-ANTONIO": {
+    "accuracy": "Campus address estimate",
+    "city": "San Antonio",
+    "latitude": 29.416684,
+    "location_source": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2024007561",
+    "longitude": -98.788564,
+    "street": "14720 Omicron Drive"
+  },
+  "US-VANTAGE-VA-STERLING": {
+    "accuracy": "County address point",
+    "city": "Sterling",
+    "latitude": 38.9975355,
+    "location_source": "https://logis.loudoun.gov/gis/rest/services/COL/LandRecords/MapServer/2/query?where=AM_LOUD_ID_PT1%3D279271&outFields=AM_STD_BASE_ADDRESS%2CAM_TOWN&outSR=4326&f=pjson",
+    "longitude": -77.4303846,
+    "street": "22435 Glenn Drive"
+  },
+  "US-VANTAGE-WA-QUINCY": {
+    "accuracy": "Campus address estimate",
+    "city": "Quincy",
+    "latitude": 47.2485,
+    "location_source": "https://www.bsigroup.com/en-GB/products-and-services/assessment-and-certification/validation-and-verification/client-directory-profile/VDC_MA-0047915937-026/",
+    "longitude": -119.815395,
+    "street": "2101 M Street NE"
+  }
+}
