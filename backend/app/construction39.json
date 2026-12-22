@@ -1,0 +1,477 @@
+{
+  "sources": {
+    "construction39-u0": {
+      "url": "https://richmondcc.edu/Student-Resources/Student-Services-and-Supports/Career-and-Transfer-Center/Career-Exploration/Amazon-Web-Services-Contractors",
+      "publisher": "Richmond Community College",
+      "title": "Richmond Community College / Amazon Richmond county Hamlet NC",
+      "kind": "Construction review"
+    },
+    "construction39-t2": {
+      "url": "https://www.ryancompanies.com/about/news-insights/amazon-breaks-ground-on-7-billion-data-center-campus-in-jasper-county-celebrates-with-community/",
+      "publisher": "Ryan Companies",
+      "title": "Ryan Companies / AWS Wheatfield Indiana Ryan",
+      "kind": "Construction review"
+    },
+    "construction39-t3": {
+      "url": "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2024018570",
+      "publisher": "Texas Department of Licensing and Regulation",
+      "title": "Texas Department of Licensing and Regulation / Aligned Mansfield Britton Road",
+      "kind": "Construction review",
+      "published": "2024-05-15"
+    },
+    "construction39-t4": {
+      "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2025024707",
+      "publisher": "Texas Department of Licensing and Regulation",
+      "title": "Texas Department of Licensing and Regulation / Aligned Plano North Star Lambda",
+      "kind": "Construction review",
+      "published": "2025-07-30"
+    },
+    "construction39-t5.2": {
+      "url": "https://thejobwalk.com/p/aligned-iad-04-md",
+      "publisher": "The Job Walk",
+      "title": "The Job Walk / Aligned IAD-04 Frederick Turner",
+      "kind": "Construction review",
+      "published": null
+    },
+    "construction39-t6": {
+      "url": "https://aligneddc.com/press-release/aligned-breaks-ground-on-project-caprock/",
+      "publisher": "Aligned Data Centers",
+      "title": "Aligned Data Centers / Aligned Abernathy Project Caprock",
+      "kind": "Construction review"
+    },
+    "construction39-u1": {
+      "url": "https://www.opencompute.org/wp-content/uploads/2026/10/OCP-Ready-v2-for-Hyperscale-Data-Center-Site-Assessment-v1.0-rev1.15-Aligned-Data-Centers-NEO01.pdf",
+      "publisher": "Open Compute Project",
+      "title": "Open Compute Project / Aligned Sandusky NEO-01",
+      "kind": "Construction review"
+    },
+    "construction39-s8": {
+      "url": "https://www.opencompute.org/wp-content/uploads/2026/10/OCP-Ready-v2-for-Hyperscale-Data-Center-Site-Assessment-v1.0-rev1.15-Aligned-Data-Centers-ORD02.pdf",
+      "publisher": "Open Compute Project",
+      "title": "Open Compute Project / Aligned Northlake ORD-02",
+      "kind": "Construction review"
+    },
+    "construction39-s9.2": {
+      "url": "https://baxtel.com/data-center/aligned-ord-03",
+      "publisher": "Baxtel",
+      "title": "Baxtel / Aligned ORD-03 Elk Grove",
+      "kind": "Construction review",
+      "published": null
+    },
+    "construction39-t10": {
+      "url": "https://aligneddc.com/wp-content/uploads/2024/10/ALI-CampusBrochure-Hillsboro-241015.pdf",
+      "publisher": "Aligned Data Centers",
+      "title": "Aligned Data Centers / Aligned PDX-01 Hillsboro",
+      "kind": "Construction review"
+    },
+    "construction39-t13.3": {
+      "url": "https://colomap.com/facilities/aligned-salt-lake-city-campus/",
+      "publisher": "ColoMap",
+      "title": "Aligned Data Centers / Aligned SLC-03 West Jordan",
+      "kind": "Construction review"
+    },
+    "construction39-u8": {
+      "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2024020821",
+      "publisher": "Texas Department of Licensing and Regulation",
+      "title": "Texas Department of Licensing and Regulation / Databank Red Oak DFW9",
+      "kind": "Construction review",
+      "published": "2024-06-13"
+    },
+    "construction39-m21": {
+      "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026015329",
+      "publisher": "Texas Department of Licensing and Regulation",
+      "title": "Texas Department of Licensing and Regulation / Databank Red Oak DFW9",
+      "kind": "Construction review",
+      "published": "2026-03-18"
+    },
+    "construction39-m22": {
+      "url": "https://www.tdlr.texas.gov/TABS/Projects/TABS2026016282",
+      "publisher": "Texas Department of Licensing and Regulation",
+      "title": "Texas Department of Licensing and Regulation / Databank Red Oak DFW9",
+      "kind": "Construction review",
+      "published": "2026-03-30"
+    },
+    "construction39-s20": {
+      "url": "https://finance.yahoo.com/sectors/technology/articles/192-million-parker-data-center-221844746.html",
+      "publisher": "Yahoo Finance",
+      "title": "Yahoo Finance / Flexential Parker",
+      "kind": "Construction review",
+      "published": null
+    },
+    "construction39-s21.1": {
+      "url": "https://h5datacenters.com/slick_herndondFV.pdf",
+      "publisher": "H5 Data Centers",
+      "title": "H5 Data Centers / H5 Herndon Springpark",
+      "kind": "Construction review"
+    }
+  },
+  "projects": {
+    "US-AWS-RICHMOND-NC": {
+      "entries": [
+        {
+          "source": "construction39-u0",
+          "summary": "The local workforce directory names Walbridge and six trades working on the Hamlet build. Specific subcontract packages are not disclosed.",
+          "roles": {
+            "Construction contractor": "Walbridge",
+            "Construction partner": [
+              "Phillips Heavy Civil",
+              "SteelFab",
+              "Slifco Electric",
+              "Gaylor Electric",
+              "Icon Mechanical",
+              "MasTec"
+            ]
+          },
+          "verification": "Confirmed"
+        }
+      ]
+    },
+    "US-AWS-WHEATFIELD": {
+      "entries": [
+        {
+          "source": "construction39-t2",
+          "summary": "Ryan explicitly identifies its general contractor role at the Indiana groundbreaking.",
+          "roles": {
+            "General contractor": "Ryan Companies"
+          },
+          "verification": "Confirmed"
+        }
+      ]
+    },
+    "US-ALN-DFW-03": {
+      "entries": [
+        {
+          "source": "construction39-t3",
+          "summary": "TABS2024018570 covers the two-story building and generator yard. The January filing target has passed without confirmation of delivery.",
+          "roles": {
+            "Architect": "Gensler"
+          },
+          "verification": "Confirmed",
+          "estimate": [
+            "2026-01",
+            "month"
+          ],
+          "investment": [
+            120517941,
+            "Registered building estimate"
+          ],
+          "currency": "USD"
+        }
+      ]
+    },
+    "US-ALN-DFW-04": {
+      "entries": [
+        {
+          "source": "construction39-t4",
+          "summary": "TABS2025024707 covers the 169,600 sq ft tenant fit-out only. The December target and cost exclude other phases.",
+          "roles": {
+            "Architect": "Corgan Associates"
+          },
+          "verification": "Confirmed",
+          "estimate": [
+            "2026-12",
+            "month"
+          ],
+          "investment": [
+            120000000,
+            "Tenant fit-out estimate"
+          ],
+          "currency": "USD"
+        },
+        {
+          "source": "r37-adfw",
+          "summary": "The 601 North Star Road build for Lambda was reported at $700 million with 72 MW planned and a 2027 full-build target. The fit-out is not additive.",
+          "roles": {
+            "Customer": "Lambda"
+          },
+          "verification": "Corroborated",
+          "power": [
+            72,
+            "Computing power",
+            "Planned"
+          ],
+          "estimate": [
+            "2027",
+            "year"
+          ],
+          "investment": [
+            700000000,
+            "Reported development estimate"
+          ],
+          "event": "Construction review",
+          "currency": "USD"
+        }
+      ]
+    },
+    "US-ALN-IAD-04": {
+      "entries": [
+        {
+          "source": "construction39-t5.2",
+          "summary": "The IAD-04 team report identifies Turner and the electrical, mechanical and concrete trades. Capacity applies to this building, not IAD-06.",
+          "roles": {
+            "General contractor": "Turner Construction Company",
+            "Electrical contractor": "Facility Solutions Group",
+            "Mechanical contractor": "Polk Mechanical",
+            "Concrete contractor": "Lithko Contracting"
+          },
+          "verification": "Corroborated",
+          "power": [
+            72,
+            "Unspecified",
+            "Initial facility"
+          ]
+        }
+      ]
+    },
+    "US-ALN-LBB-01": {
+      "entries": [
+        {
+          "source": "construction39-t6",
+          "summary": "Service is targeted for the first building in Q1 2027. The 540 MW figure covers six buildings. Projected regional economic impact is excluded from construction costs.",
+          "roles": {
+            "Construction contractor": "Ryan Companies"
+          },
+          "verification": "Confirmed",
+          "power": [
+            540,
+            "Unspecified",
+            "Planned campus"
+          ],
+          "estimate": [
+            "2027-Q1",
+            "quarter"
+          ]
+        }
+      ]
+    },
+    "US-ALN-NEO-01": {
+      "entries": [
+        {
+          "source": "construction39-u1",
+          "summary": "The NEO01 assessment specifies critical IT power for the first facility.",
+          "roles": {},
+          "verification": "Confirmed",
+          "power": [
+            72,
+            "IT load",
+            "Design"
+          ]
+        }
+      ]
+    },
+    "US-ALN-ORD-02": {
+      "entries": [
+        {
+          "source": "construction39-s8",
+          "summary": "The ORD02 assessment lists 36 MW critical IT power expandable to 52 MW. Expansion is excluded from the base figure.",
+          "roles": {},
+          "verification": "Confirmed",
+          "power": [
+            36,
+            "IT load",
+            "Design"
+          ]
+        }
+      ]
+    },
+    "US-ALN-ORD-03": {
+      "entries": [
+        {
+          "source": "construction39-s9.2",
+          "summary": "The directory estimates late 2028 for the first Elk Grove building. No operator delivery confirmation is implied.",
+          "roles": {},
+          "verification": "Corroborated",
+          "estimate": [
+            "2028",
+            "year"
+          ]
+        }
+      ]
+    },
+    "US-ALN-PDX-01": {
+      "entries": [
+        {
+          "source": "construction39-t10",
+          "summary": "The Hillsboro design provides twelve 6 MW data halls. This is design capacity, not a commissioned load.",
+          "roles": {},
+          "verification": "Confirmed",
+          "power": [
+            72,
+            "IT load",
+            "Design"
+          ]
+        }
+      ]
+    },
+    "US-ALN-PHX-07": {
+      "entries": [
+        {
+          "source": "r37-aph7",
+          "summary": "Lewis identifies 40 MW of added IT load across six halls in phase 07-2. This is the incremental package only.",
+          "roles": {},
+          "verification": "Confirmed",
+          "power": [
+            40,
+            "IT load",
+            "Phase 07-2"
+          ],
+          "event": "Construction review"
+        }
+      ]
+    },
+    "US-ALN-SLC-03": {
+      "entries": [
+        {
+          "source": "construction39-t13.3",
+          "summary": "Aligned describes SLC-03 as adding more than 100 MW. The stated threshold is not an exact capacity.",
+          "roles": {},
+          "verification": "Corroborated",
+          "power": [
+            100,
+            "Unspecified",
+            "Lower bound (strict)"
+          ]
+        }
+      ]
+    },
+    "US-COLOGIX-ASH2": {
+      "entries": [
+        {
+          "source": "r36-US-COLOGIX-ASH2",
+          "summary": "ASH2 distinguishes available power of 51 MW from its 64 MW site rating. The two figures must not be added.",
+          "roles": {},
+          "verification": "Confirmed",
+          "power": [
+            51,
+            "Available power",
+            "Available at listing"
+          ],
+          "event": "Construction review"
+        }
+      ]
+    },
+    "US-CW-NEST11": {
+      "entries": [
+        {
+          "source": "ai-a12",
+          "summary": "CoreWeave reports a planned 40 MW load and $1.8 billion redevelopment at NEST 11. This is separate from the earlier property transaction.",
+          "roles": {},
+          "verification": "Confirmed",
+          "power": [
+            40,
+            "Unspecified",
+            "Planned"
+          ],
+          "investment": [
+            1800000000,
+            "Redevelopment estimate"
+          ],
+          "event": "Construction review",
+          "currency": "USD"
+        }
+      ]
+    },
+    "US-DATABANK-RED-OAK-CAMPUS": {
+      "entries": [
+        {
+          "source": "construction39-u8",
+          "summary": "DFW9 registration TABS2024020821 targets February 2027 for the registered building work.",
+          "roles": {
+            "Architect": "JHET Architects"
+          },
+          "verification": "Confirmed",
+          "estimate": [
+            "2027-02",
+            "month"
+          ],
+          "investment": [
+            256000000,
+            "DFW9 building estimate"
+          ],
+          "currency": "USD"
+        },
+        {
+          "source": "construction39-m21",
+          "summary": "DFW10 tenant fit-out on levels one and two, TABS2026015329. January 2027 refers only to this package.",
+          "roles": {},
+          "verification": "Confirmed",
+          "estimate": [
+            "2027-01",
+            "month"
+          ],
+          "investment": [
+            301000000,
+            "DFW10 fit-out estimate"
+          ],
+          "currency": "USD"
+        },
+        {
+          "source": "construction39-m22",
+          "summary": "DFW11 tenant fit-out on levels one and two, TABS2026016282. March 2027 is the package target.",
+          "roles": {},
+          "verification": "Confirmed",
+          "estimate": [
+            "2027-03",
+            "month"
+          ],
+          "investment": [
+            315000000,
+            "DFW11 fit-out estimate"
+          ],
+          "currency": "USD"
+        }
+      ]
+    },
+    "US-FLEXENTIAL-DENVER-PARKER": {
+      "entries": [
+        {
+          "source": "construction39-s20",
+          "summary": "Reporting on the structural milestone identifies PCL and a $192 million project cost. Topping out is not a service date.",
+          "roles": {
+            "Construction contractor": "PCL Construction"
+          },
+          "verification": "Corroborated",
+          "investment": [
+            192000000,
+            "Reported construction cost"
+          ],
+          "currency": "USD"
+        }
+      ]
+    },
+    "US-H5-HERNDON": {
+      "entries": [
+        {
+          "source": "construction39-s21.1",
+          "summary": "Herndon marketing materials target 15 MW of critical capacity available in Q1 2027.",
+          "roles": {},
+          "verification": "Confirmed",
+          "power": [
+            15,
+            "Critical power",
+            "Planned"
+          ],
+          "estimate": [
+            "2027-Q1",
+            "quarter"
+          ]
+        }
+      ]
+    },
+    "US-LAMBDA-CHI": {
+      "entries": [
+        {
+          "source": "ai-a4",
+          "summary": "The Chicago build-to-density announcement targets service in 2026. No opening is inferred from the target.",
+          "roles": {},
+          "verification": "Confirmed",
+          "estimate": [
+            "2026",
+            "year"
+          ],
+          "event": "Construction review"
+        }
+      ]
+    }
+  }
+}
