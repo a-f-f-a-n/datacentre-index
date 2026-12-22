@@ -78,3 +78,7 @@ On December 21, 2026 the review added 44 status confirmations. [CoreSite](https:
 ## Location references
 
 Run `python postal_review.py 2025_Gaz_zcta_national.zip` from backend with the [2025 Census national ZCTA Gazetteer](https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.2025.html). Operator directory addresses provide the ZIP. Internal points represent statistical areas, never building coordinates. Only city-level records within 25 km of the reference point qualify. [Canadian Geographical Names Database](https://geonames.nrcan.gc.ca/search-place-names/unique?id=JBZXG) supplies the Canal Flats village reference.
+
+## Facility location review, 2026-12-21
+
+Each reviewed location links to the operator page used for its address. Examples include [Equinix SV8](https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/silicon-valley-data-centers/sv8), [TierPoint Little Rock](https://www.tierpoint.com/data-centers/arkansas/little-rock/) and [Aligned](https://aligneddc.com/locations/). The [Census Geocoder](https://geocoding.geo.census.gov/geocoder/) current benchmark estimates positions from street ranges. Non-exact matches were checked against street text, with conflicting streets excluded. Multi-building campuses may use one published address. Operator map points, estimates, ZIP areas and city fallbacks all retain distinct accuracy labels. Coordinates do not identify entrances.

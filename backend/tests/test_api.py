@@ -454,7 +454,11 @@ def test_area_references(api):
     from app.areas import areas
     from app.merging import fingerprint
     assert areas["CA-IREN-CANAL-FLATS"]["city"] == "Canal Flats"
-    assert areas["US-DLR-ACC4"]["accuracy"] == "ZIP area reference"
+    assert areas["US-DLR-ACC4"]["accuracy"] == "Census address estimate"
+    assert areas["US-EQX-SV8"]["city"] == "Palo Alto"
+    assert areas["US-ALN-ATL-01"]["accuracy"] == "Operator map point"
+    assert areas["US-DLR-ACC7"]["accuracy"] == "ZIP area reference"
+    assert all(-180 <= a["longitude"] <= 180 and -90 <= a["latitude"] <= 90 for a in areas.values())
     assert api.get("/explore?q=44480%20Hastings").json()["total"] >= 1
     assert fingerprint("Data Centre Inc", "company") == fingerprint("Data Center", "company")
 

@@ -30,5 +30,9 @@ areas["CA-IREN-CANAL-FLATS"] = dict(
 )
 
 
+# Address-range geocodes are approximate. Preserve the source's street text.
+areas.update(json.loads((folder / "reviewed_locations.json").read_text(encoding="utf8")))
+
+
 def locate(row):
     return {**row, **areas.get(row["id"], {})}

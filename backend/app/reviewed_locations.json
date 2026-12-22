@@ -1,0 +1,2594 @@
+{
+  "US-ALN-ATL-01": {
+    "accuracy": "Operator map point",
+    "city": "Lithia Springs",
+    "latitude": 33.725151355708554,
+    "location_source": "https://aligneddc.com/locations/",
+    "longitude": -84.61737977682974,
+    "street": "1551 N River Rd., Lithia Springs, GA 30122"
+  },
+  "US-ALN-CMH-02": {
+    "accuracy": "Operator map point",
+    "city": "Conesville",
+    "latitude": 40.18504161834269,
+    "location_source": "https://aligneddc.com/locations/",
+    "longitude": -81.88217927286354,
+    "street": "47201 County Rd 273 Conesville, OH 43811"
+  },
+  "US-ALN-DFW-01": {
+    "accuracy": "Operator map point",
+    "city": "Plano",
+    "latitude": 33.0091291,
+    "location_source": "https://aligneddc.com/locations/",
+    "longitude": -96.67580819999999,
+    "street": "2800 Summit Ave, Plano, TX 75074"
+  },
+  "US-ALN-DFW-02": {
+    "accuracy": "Operator map point",
+    "city": "Plano",
+    "latitude": 33.0091291,
+    "location_source": "https://aligneddc.com/locations/",
+    "longitude": -96.67580819999999,
+    "street": "2800 Summit Ave, Plano, TX 75074"
+  },
+  "US-ALN-DFW-03": {
+    "accuracy": "Operator map point",
+    "city": "Mansfield",
+    "latitude": 32.55002,
+    "location_source": "https://aligneddc.com/locations/",
+    "longitude": -97.07486,
+    "street": "3801 Britton Rd, Mansfield, TX 76063"
+  },
+  "US-ALN-DFW-04": {
+    "accuracy": "Operator map point",
+    "city": "Plano",
+    "latitude": 33.004373,
+    "location_source": "https://aligneddc.com/locations/",
+    "longitude": -96.65024050000001,
+    "street": "601 North Star Road, Plano, TX 75074"
+  },
+  "US-ALN-IAD-01": {
+    "accuracy": "Operator map point",
+    "city": "Ashburn",
+    "latitude": 39.013487,
+    "location_source": "https://aligneddc.com/locations/",
+    "longitude": -77.4711367,
+    "street": "21890 Uunet Dr, Ashburn, VA 20147"
+  },
+  "US-ALN-IAD-02": {
+    "accuracy": "Operator map point",
+    "city": "Ashburn",
+    "latitude": 39.010247,
+    "location_source": "https://aligneddc.com/locations/",
+    "longitude": -77.4749719,
+    "street": "21821 Uunet Dr, Ashburn, VA 20147"
+  },
+  "US-ALN-IAD-03": {
+    "accuracy": "Operator map point",
+    "city": "Sterling",
+    "latitude": 38.98849,
+    "location_source": "https://aligneddc.com/locations/",
+    "longitude": -77.440856,
+    "street": "22715 Relocation Dr, Sterling, VA 20166"
+  },
+  "US-ALN-IAD-04": {
+    "accuracy": "Operator map point",
+    "city": "Frederick",
+    "latitude": 39.3343248,
+    "location_source": "https://aligneddc.com/locations/",
+    "longitude": -77.46735350000002,
+    "street": "5601 Manor Woods Rd, Frederick, MD 21703"
+  },
+  "US-ALN-LBB-01": {
+    "accuracy": "Operator map point",
+    "city": "Abernathy",
+    "latitude": 33.86364727727106,
+    "location_source": "https://aligneddc.com/locations/",
+    "longitude": -101.8515426461666,
+    "street": "1498 County Road 315, Abernathy, TX 79311"
+  },
+  "US-ALN-NEO-01": {
+    "accuracy": "Operator map point",
+    "city": "Sandusky",
+    "latitude": 41.43074980000001,
+    "location_source": "https://aligneddc.com/locations/",
+    "longitude": -82.7172635,
+    "street": "2509 Hayes Ave, Sandusky, OH 44870"
+  },
+  "US-ALN-ORD-01": {
+    "accuracy": "Operator map point",
+    "city": "Northlake",
+    "latitude": 41.91398849999999,
+    "location_source": "https://aligneddc.com/locations/",
+    "longitude": -87.9173766,
+    "street": "505 Northwest Ave, Northlake, IL 60164"
+  },
+  "US-ALN-ORD-02": {
+    "accuracy": "Operator map point",
+    "city": "Northlake",
+    "latitude": 41.9127524,
+    "location_source": "https://aligneddc.com/locations/",
+    "longitude": -87.91726059999999,
+    "street": "501 Northwest Ave, Northlake, IL 60164"
+  },
+  "US-ALN-ORD-03": {
+    "accuracy": "Operator map point",
+    "city": "Elk Grove Village",
+    "latitude": 42.0335645,
+    "location_source": "https://aligneddc.com/locations/",
+    "longitude": -87.98229409999999,
+    "street": "50 NW Point Blvd, Elk Grove Village, IL 60007"
+  },
+  "US-ALN-PDX-01": {
+    "accuracy": "Operator map point",
+    "city": "Hillsboro",
+    "latitude": 45.5511712,
+    "location_source": "https://aligneddc.com/locations/",
+    "longitude": -122.9482994,
+    "street": "NE 30th Ave & NE Evergreen Rd, Hillsboro, OR 97124"
+  },
+  "US-ALN-PHX-01-02-03": {
+    "accuracy": "Operator map point",
+    "city": "Phoenix",
+    "latitude": 33.6593724,
+    "location_source": "https://aligneddc.com/locations/",
+    "longitude": -112.1104725,
+    "street": "2500 W Union Hills Dr, Phoenix, AZ 85027"
+  },
+  "US-ALN-PHX-04": {
+    "accuracy": "Operator map point",
+    "city": "Chandler",
+    "latitude": 33.2681969,
+    "location_source": "https://aligneddc.com/locations/",
+    "longitude": -111.8857431,
+    "street": "2501 S Price Rd, Chandler, AZ 85286"
+  },
+  "US-ALN-PHX-05": {
+    "accuracy": "Operator map point",
+    "city": "Phoenix",
+    "latitude": 33.6593724,
+    "location_source": "https://aligneddc.com/locations/",
+    "longitude": -112.1104725,
+    "street": "2500 W Union Hills Dr, Phoenix, AZ 85027"
+  },
+  "US-ALN-PHX-06": {
+    "accuracy": "Operator map point",
+    "city": "Chandler",
+    "latitude": 33.266181672810674,
+    "location_source": "https://aligneddc.com/locations/",
+    "longitude": -111.88631186068788,
+    "street": "2955 West Innovation Street Chandler, AZ 85286"
+  },
+  "US-ALN-PHX-07": {
+    "accuracy": "Operator map point",
+    "city": "Waddell",
+    "latitude": 33.5637331,
+    "location_source": "https://aligneddc.com/locations/",
+    "longitude": -112.3934264,
+    "street": "8907 N Reems Rd, Waddell, AZ 85355"
+  },
+  "US-ALN-SLC-01": {
+    "accuracy": "Operator map point",
+    "city": "West Jordan",
+    "latitude": 40.5860914,
+    "location_source": "https://aligneddc.com/locations/",
+    "longitude": -111.9697289,
+    "street": "3333 9000 S, West Jordan, UT 84088"
+  },
+  "US-ALN-SLC-02": {
+    "accuracy": "Operator map point",
+    "city": "West Jordan",
+    "latitude": 40.5860914,
+    "location_source": "https://aligneddc.com/locations/",
+    "longitude": -111.9697289,
+    "street": "3333 9000 S, West Jordan, UT 84088"
+  },
+  "US-ALN-SLC-03": {
+    "accuracy": "Operator map point",
+    "city": "West Jordan",
+    "latitude": 40.5860914,
+    "location_source": "https://aligneddc.com/locations/",
+    "longitude": -111.9697289,
+    "street": "3333 9000 S, West Jordan, UT 84088"
+  },
+  "US-ALN-SLC-04": {
+    "accuracy": "Operator map point",
+    "city": "West Valley City",
+    "latitude": 40.7156831,
+    "location_source": "https://aligneddc.com/locations/",
+    "longitude": -112.0433369,
+    "street": "6368 W Beagley Rd, West Valley City, UT 84128"
+  },
+  "US-COLOGIX-ASH1": {
+    "accuracy": "Census address estimate",
+    "city": "Ashburn",
+    "latitude": 39.017187,
+    "location_source": "https://cologix.com/data-centers/ashburn/ash1/",
+    "longitude": -77.457688,
+    "street": "21745 Beaumeade Circle, Ashburn, VA"
+  },
+  "US-COLOGIX-ASH2": {
+    "accuracy": "Census address estimate",
+    "city": "Ashburn",
+    "latitude": 39.019114,
+    "location_source": "https://cologix.com/data-centers/ashburn/ash2/",
+    "longitude": -77.456738,
+    "street": "21673 Beaumeade Circle, Ashburn, VA"
+  },
+  "US-COLOGIX-COL1": {
+    "accuracy": "Census address estimate",
+    "city": "Columbus",
+    "latitude": 40.116504,
+    "location_source": "https://cologix.com/data-centers/columbus/col1/",
+    "longitude": -83.002225,
+    "street": "535 Scherers Court, Columbus, OH"
+  },
+  "US-COLOGIX-COL3": {
+    "accuracy": "Census address estimate",
+    "city": "Columbus",
+    "latitude": 40.116487,
+    "location_source": "https://cologix.com/data-centers/columbus/col3/",
+    "longitude": -83.001789,
+    "street": "585 Scherers Court, Columbus, OH"
+  },
+  "US-COLOGIX-COL4": {
+    "accuracy": "City",
+    "city": "Columbus",
+    "latitude": 39.985531,
+    "location_source": "https://cologix.com/data-centers/columbus/col4/",
+    "longitude": -82.985594,
+    "reported_address": "7500 Alta View, Columbus, OH"
+  },
+  "US-COLOGIX-COL5": {
+    "accuracy": "City",
+    "city": "Columbus",
+    "latitude": 39.985531,
+    "location_source": "https://cologix.com/data-centers/columbus/col5/",
+    "longitude": -82.985594,
+    "reported_address": "6787 Green Meadows Drive, Columbus, OH"
+  },
+  "US-COLOGIX-COL7": {
+    "accuracy": "Census address estimate",
+    "city": "Johnstown",
+    "latitude": 40.137174,
+    "location_source": "https://cologix.com/data-centers/columbus/col7/",
+    "longitude": -82.715468,
+    "street": "12017 Duncan Plains Road, Johnstown, OH 43031"
+  },
+  "US-COLOGIX-COL8": {
+    "accuracy": "Census address estimate",
+    "city": "Johnstown",
+    "latitude": 40.135629,
+    "location_source": "https://cologix.com/data-centers/columbus/col8/",
+    "longitude": -82.711897,
+    "street": "11719 Duncan Plains Road, Johnstown, OH 43031"
+  },
+  "US-COLOGIX-DAL2": {
+    "accuracy": "Census address estimate",
+    "city": "Dallas",
+    "latitude": 32.80154,
+    "location_source": "https://cologix.com/data-centers/dallas/dal2/",
+    "longitude": -96.823829,
+    "street": "1950 North Stemmons Freeway, Dallas, TX"
+  },
+  "US-COLOGIX-DAL3": {
+    "accuracy": "Census address estimate",
+    "city": "Dallas",
+    "latitude": 32.80154,
+    "location_source": "https://cologix.com/data-centers/dallas/dal3/",
+    "longitude": -96.823829,
+    "street": "1950 North Stemmons Freeway, Dallas, TX"
+  },
+  "US-COLOGIX-NNJ2": {
+    "accuracy": "Census address estimate",
+    "city": "Cedar Knolls",
+    "latitude": 40.83163,
+    "location_source": "https://cologix.com/data-centers/new-jersey/nnj2/",
+    "longitude": -74.445749,
+    "street": "9 Wing Drive, Cedar Knolls, NJ"
+  },
+  "US-COLOGIX-NNJ3": {
+    "accuracy": "Census address estimate",
+    "city": "Parsippany",
+    "latitude": 40.857856,
+    "location_source": "https://cologix.com/data-centers/new-jersey/nnj3/",
+    "longitude": -74.418221,
+    "street": "200 Webro Road, Parsippany, NJ"
+  },
+  "US-COLOGIX-NNJ4": {
+    "accuracy": "Census address estimate",
+    "city": "Cedar Knolls",
+    "latitude": 40.831847,
+    "location_source": "https://cologix.com/data-centers/new-jersey/nnj4/",
+    "longitude": -74.44615,
+    "street": "16 Wing Drive, Cedar Knolls, NJ"
+  },
+  "US-DBK-ACT1": {
+    "accuracy": "Census address estimate",
+    "city": "Waco",
+    "latitude": 31.555182,
+    "location_source": "https://www.databank.com/data-centers/waco/waco-700-austin-avenue/",
+    "longitude": -97.133524,
+    "street": "700 Austin Avenue, Waco, TX 76701"
+  },
+  "US-DBK-ATL1": {
+    "accuracy": "Census address estimate",
+    "city": "Atlanta",
+    "latitude": 33.775266,
+    "location_source": "https://www.databank.com/data-centers/atlanta/",
+    "longitude": -84.387389,
+    "street": "760 W Peachtree St NW, Atlanta, GA 30308"
+  },
+  "US-DBK-ATL2": {
+    "accuracy": "Census address estimate",
+    "city": "Atlanta",
+    "latitude": 33.733467,
+    "location_source": "https://www.databank.com/data-centers/atlanta/",
+    "longitude": -84.4237,
+    "street": "1100 White Street Southwest, Atlanta, GA 30310"
+  },
+  "US-DBK-ATL3": {
+    "accuracy": "Census address estimate",
+    "city": "Atlanta",
+    "latitude": 33.734016,
+    "location_source": "https://www.databank.com/data-centers/atlanta/",
+    "longitude": -84.42459,
+    "street": "1150 White Street Southwest, Atlanta, GA 30310"
+  },
+  "US-DBK-ATL4": {
+    "accuracy": "Census address estimate",
+    "city": "Atlanta",
+    "latitude": 33.757169,
+    "location_source": "https://www.databank.com/data-centers/atlanta/",
+    "longitude": -84.540704,
+    "street": "200 Selig Dr SW, Atlanta, GA 30336"
+  },
+  "US-DBK-ATL5": {
+    "accuracy": "Census address estimate",
+    "city": "Atlanta",
+    "latitude": 33.746976,
+    "location_source": "https://www.databank.com/data-centers/atlanta/",
+    "longitude": -84.543149,
+    "street": "4764 Bakers Ferry Rd. SW, South Fulton, GA 30336"
+  },
+  "US-DBK-ATL6": {
+    "accuracy": "Census address estimate",
+    "city": "Atlanta",
+    "latitude": 33.746976,
+    "location_source": "https://www.databank.com/data-centers/atlanta/",
+    "longitude": -84.543149,
+    "street": "4764 Bakers Ferry Rd. SW, South Fulton, GA 30336"
+  },
+  "US-DBK-AUS1": {
+    "accuracy": "Census address estimate",
+    "city": "Austin",
+    "latitude": 30.435722,
+    "location_source": "https://www.databank.com/data-centers/austin/",
+    "longitude": -97.765598,
+    "street": "7218 McNeil Dr, Suite #300, Austin, TX 78729"
+  },
+  "US-DBK-BOS1": {
+    "accuracy": "Census address estimate",
+    "city": "Boston",
+    "latitude": 42.355418,
+    "location_source": "https://www.databank.com/data-centers/boston/",
+    "longitude": -71.060477,
+    "street": "1 Summer Street, Suite #704, Boston, MA 02110"
+  },
+  "US-DBK-CLE1": {
+    "accuracy": "Census address estimate",
+    "city": "Cleveland",
+    "latitude": 41.500748,
+    "location_source": "https://www.databank.com/data-centers/cleveland/",
+    "longitude": -81.683703,
+    "street": "1255 Euclid Ave, Suite #200, Cleveland, OH 44115"
+  },
+  "US-DBK-DEN1": {
+    "accuracy": "Census address estimate",
+    "city": "Englewood",
+    "latitude": 39.560952,
+    "location_source": "https://www.databank.com/data-centers/denver/",
+    "longitude": -104.865649,
+    "street": "393 Inverness Parkway, Englewood, CO 80112"
+  },
+  "US-DBK-DEN2": {
+    "accuracy": "Census address estimate",
+    "city": "Centennial",
+    "latitude": 39.591823,
+    "location_source": "https://www.databank.com/data-centers/denver/",
+    "longitude": -104.848018,
+    "street": "6900 South Peoria Street, Centennial, CO 80112"
+  },
+  "US-DBK-DEN3": {
+    "accuracy": "Census address estimate",
+    "city": "Denver",
+    "latitude": 39.745592,
+    "location_source": "https://www.databank.com/data-centers/denver/",
+    "longitude": -104.995046,
+    "street": "1500 Champa Street, Denver, CO 80202"
+  },
+  "US-DBK-DEN4": {
+    "accuracy": "Census address estimate",
+    "city": "Westminster",
+    "latitude": 39.883504,
+    "location_source": "https://www.databank.com/data-centers/denver/",
+    "longitude": -105.079517,
+    "street": "7579 W. 103rd Avenue, Westminster, CO 80021"
+  },
+  "US-DBK-DEN5": {
+    "accuracy": "Census address estimate",
+    "city": "Centennial",
+    "latitude": 39.590507,
+    "location_source": "https://www.databank.com/data-centers/denver/",
+    "longitude": -104.845942,
+    "street": "6961 S. Quentin Street, Centennial, CO 80112"
+  },
+  "US-DBK-DFW1": {
+    "accuracy": "Census address estimate",
+    "city": "Dallas",
+    "latitude": 32.778405,
+    "location_source": "https://www.databank.com/data-centers/dallas/",
+    "longitude": -96.798998,
+    "street": "400 South Akard, Dallas, TX 75202"
+  },
+  "US-DBK-DFW2": {
+    "accuracy": "Census address estimate",
+    "city": "Richardson",
+    "latitude": 32.966737,
+    "location_source": "https://www.databank.com/data-centers/dallas/",
+    "longitude": -96.714196,
+    "street": "904 Quality Way, Richardson, TX 75081"
+  },
+  "US-DBK-DFW3": {
+    "accuracy": "Census address estimate",
+    "city": "Plano",
+    "latitude": 33.085202,
+    "location_source": "https://www.databank.com/data-centers/dallas/",
+    "longitude": -96.812384,
+    "street": "8375 Dominion Pkwy, Plano, TX 75024"
+  },
+  "US-DBK-DFW4": {
+    "accuracy": "Census address estimate",
+    "city": "Dallas",
+    "latitude": 32.822855,
+    "location_source": "https://www.databank.com/data-centers/dallas/",
+    "longitude": -96.873609,
+    "street": "1100 Empire Central Place, Dallas, TX 75247"
+  },
+  "US-DBK-DFW5": {
+    "accuracy": "Census address estimate",
+    "city": "Dallas",
+    "latitude": 32.80154,
+    "location_source": "https://www.databank.com/data-centers/dallas/",
+    "longitude": -96.823829,
+    "street": "1950 North Stemmons Freeway, Suite #4006, Dallas, TX 75207"
+  },
+  "US-DBK-DFW6": {
+    "accuracy": "Census address estimate",
+    "city": "Dallas",
+    "latitude": 32.83737,
+    "location_source": "https://www.databank.com/data-centers/dallas/",
+    "longitude": -96.865475,
+    "street": "8600 Harry Hines Boulevard, Suite #200, Dallas, TX 75207"
+  },
+  "US-DBK-DFW7": {
+    "accuracy": "Census address estimate",
+    "city": "Dallas",
+    "latitude": 32.924434,
+    "location_source": "https://www.databank.com/data-centers/dallas/",
+    "longitude": -96.791727,
+    "street": "6606 LBJ Freeway, Suite #145, Dallas, TX 75240"
+  },
+  "US-DBK-DFW8": {
+    "accuracy": "Census address estimate",
+    "city": "Plano",
+    "latitude": 33.085202,
+    "location_source": "https://www.databank.com/data-centers/dallas/",
+    "longitude": -96.812384,
+    "street": "8375 Dominion Pkwy, Plano, TX 75024"
+  },
+  "US-DBK-EWR1": {
+    "accuracy": "Census address estimate",
+    "city": "Newark",
+    "latitude": 40.736834,
+    "location_source": "https://www.databank.com/data-centers/new-jersey/",
+    "longitude": -74.173359,
+    "street": "165 Halsey Street, Suite #500, Newark, NJ 07102"
+  },
+  "US-DBK-EWR2": {
+    "accuracy": "Census address estimate",
+    "city": "Piscataway",
+    "latitude": 40.549647,
+    "location_source": "https://www.databank.com/data-centers/new-jersey/",
+    "longitude": -74.455355,
+    "street": "25 Corporate Place South, Piscataway, NJ 08854"
+  },
+  "US-DBK-HOU1": {
+    "accuracy": "Census address estimate",
+    "city": "Houston",
+    "latitude": 29.84402,
+    "location_source": "https://www.databank.com/data-centers/houston/",
+    "longitude": -95.557304,
+    "street": "5150 Westway Park Blvd, Houston, TX 77041"
+  },
+  "US-DBK-HOU2": {
+    "accuracy": "Census address estimate",
+    "city": "Houston",
+    "latitude": 29.844466,
+    "location_source": "https://www.databank.com/data-centers/houston/",
+    "longitude": -95.557301,
+    "street": "5170 Westway Park Blvd, Houston, TX 77041"
+  },
+  "US-DBK-HOU3": {
+    "accuracy": "Census address estimate",
+    "city": "Houston",
+    "latitude": 29.841089,
+    "location_source": "https://www.databank.com/data-centers/houston/",
+    "longitude": -95.563241,
+    "street": "11003 Corporate Centre Dr., Houston, TX 77041"
+  },
+  "US-DBK-HOU5": {
+    "accuracy": "Census address estimate",
+    "city": "Houston",
+    "latitude": 29.728651,
+    "location_source": "https://www.databank.com/data-centers/houston/",
+    "longitude": -95.444336,
+    "street": "4201 Southwest Freeway, Houston, TX 77027"
+  },
+  "US-DBK-IAD1": {
+    "accuracy": "Census address estimate",
+    "city": "Ashburn",
+    "latitude": 39.01675,
+    "location_source": "https://www.databank.com/data-centers/northern-virginia/",
+    "longitude": -77.481845,
+    "street": "21635 Red Rum Drive, Ashburn, VA 20147"
+  },
+  "US-DBK-IAD2": {
+    "accuracy": "Census address estimate",
+    "city": "McLean",
+    "latitude": 38.919722,
+    "location_source": "https://www.databank.com/data-centers/northern-virginia/",
+    "longitude": -77.214076,
+    "street": "1764A Old Meadow Lane, McLean, VA 22102"
+  },
+  "US-DBK-IAD3": {
+    "accuracy": "Census address estimate",
+    "city": "Ashburn",
+    "latitude": 39.016836,
+    "location_source": "https://www.databank.com/data-centers/northern-virginia/",
+    "longitude": -77.482085,
+    "street": "21630 Red Rum Drive, Ashburn, VA 20147"
+  },
+  "US-DBK-IAD4": {
+    "accuracy": "Census address estimate",
+    "city": "Ashburn",
+    "latitude": 39.016689,
+    "location_source": "https://www.databank.com/data-centers/northern-virginia/",
+    "longitude": -77.482394,
+    "street": "21625 Red Rum Drive, Ashburn, VA 20147"
+  },
+  "US-DBK-IAD5": {
+    "accuracy": "Census address estimate",
+    "city": "Culpeper",
+    "latitude": 38.449137,
+    "location_source": "https://www.databank.com/data-centers/northern-virginia/",
+    "longitude": -77.982061,
+    "street": "14601 Germanna Hwy, Culpeper, VA 22701"
+  },
+  "US-DBK-IAD6": {
+    "accuracy": "Census address estimate",
+    "city": "Culpeper",
+    "latitude": 38.449137,
+    "location_source": "https://www.databank.com/data-centers/northern-virginia/",
+    "longitude": -77.982061,
+    "street": "14601 Germanna Hwy, Culpeper, VA 22701"
+  },
+  "US-DBK-IND1": {
+    "accuracy": "Census address estimate",
+    "city": "Indianapolis",
+    "latitude": 39.759833,
+    "location_source": "https://www.databank.com/data-centers/indianapolis/",
+    "longitude": -86.171236,
+    "street": "731 West Henry Street, Indianapolis, IN 46225"
+  },
+  "US-DBK-IND2": {
+    "accuracy": "Census address estimate",
+    "city": "Indianapolis",
+    "latitude": 39.75996,
+    "location_source": "https://www.databank.com/data-centers/indianapolis/",
+    "longitude": -86.170387,
+    "street": "650 West Henry Street, Indianapolis, IN 46225"
+  },
+  "US-DBK-LAS1": {
+    "accuracy": "Census address estimate",
+    "city": "Las Vegas",
+    "latitude": 36.059051,
+    "location_source": "https://www.databank.com/data-centers/las-vegas/",
+    "longitude": -115.145572,
+    "street": "7185 Pollock Drive, Las Vegas, NV 89119"
+  },
+  "US-DBK-LAX1": {
+    "accuracy": "Census address estimate",
+    "city": "Los Angeles",
+    "latitude": 34.04815,
+    "location_source": "https://www.databank.com/data-centers/los-angeles/",
+    "longitude": -118.255723,
+    "street": "624 South Grand Avenue, Suite #2900, Los Angeles, CA 90017"
+  },
+  "US-DBK-LAX2": {
+    "accuracy": "Census address estimate",
+    "city": "Los Angeles",
+    "latitude": 34.005433,
+    "location_source": "https://www.databank.com/data-centers/los-angeles/",
+    "longitude": -118.218656,
+    "street": "3094 E. Vernon Avenue, Vernon, CA 90058"
+  },
+  "US-DBK-LGA1": {
+    "accuracy": "Census address estimate",
+    "city": "New York",
+    "latitude": 40.718203,
+    "location_source": "https://www.databank.com/data-centers/new-york-city/",
+    "longitude": -74.008818,
+    "street": "60 Hudson Street, Suite #1903, New York, NY 10013"
+  },
+  "US-DBK-LGA2": {
+    "accuracy": "Census address estimate",
+    "city": "New York",
+    "latitude": 40.740905,
+    "location_source": "https://www.databank.com/data-centers/new-york-city/",
+    "longitude": -74.001769,
+    "street": "111 Eighth Ave, Suite #311A, New York, NY 10011"
+  },
+  "US-DBK-LGA3": {
+    "accuracy": "Census address estimate",
+    "city": "Orangeburg",
+    "latitude": 41.037331,
+    "location_source": "https://www.databank.com/data-centers/new-york-city/",
+    "longitude": -73.987847,
+    "street": "2000 Corporate Dr., Orangeburg, NY 10962"
+  },
+  "US-DBK-LGA4": {
+    "accuracy": "Census address estimate",
+    "city": "Orangeburg",
+    "latitude": 41.037331,
+    "location_source": "https://www.databank.com/data-centers/new-york-city/",
+    "longitude": -73.987847,
+    "street": "2000 Corporate Dr., Orangeburg, NY 10962"
+  },
+  "US-DBK-MCI2": {
+    "accuracy": "Census address estimate",
+    "city": "Overland Park",
+    "latitude": 38.975741,
+    "location_source": "https://www.databank.com/data-centers/kansas-city/",
+    "longitude": -94.708633,
+    "street": "10605 W. 84th Terrace, Overland Park, KS 66214"
+  },
+  "US-DBK-MCI3": {
+    "accuracy": "Census address estimate",
+    "city": "Lenexa",
+    "latitude": 38.925689,
+    "location_source": "https://www.databank.com/data-centers/kansas-city/",
+    "longitude": -94.76952,
+    "street": "11200 Lakeview Ave, Lenexa, KS 66219"
+  },
+  "US-DBK-MEM1": {
+    "accuracy": "Census address estimate",
+    "city": "Memphis",
+    "latitude": 35.202639,
+    "location_source": "https://www.databank.com/data-centers/memphis/",
+    "longitude": -89.810038,
+    "street": "7620 Appling Center Drive, Memphis, TN 38133"
+  },
+  "US-DBK-MIA1": {
+    "accuracy": "Census address estimate",
+    "city": "Miami",
+    "latitude": 25.776033,
+    "location_source": "https://www.databank.com/data-centers/miami/",
+    "longitude": -80.193093,
+    "street": "36 Northeast 2nd Street, Suite #700, Miami, FL 33132"
+  },
+  "US-DBK-MSP1": {
+    "accuracy": "Census address estimate",
+    "city": "Edina",
+    "latitude": 44.863355,
+    "location_source": "https://www.databank.com/data-centers/minneapolis/",
+    "longitude": -93.329014,
+    "street": "7700 France Ave S, Edina, MN 55435"
+  },
+  "US-DBK-MSP2": {
+    "accuracy": "Census address estimate",
+    "city": "Eagan",
+    "latitude": 44.837518,
+    "location_source": "https://www.databank.com/data-centers/minneapolis/",
+    "longitude": -93.145338,
+    "street": "3255 Neil Armstrong Blvd, Eagan, MN 55121"
+  },
+  "US-DBK-MSP4": {
+    "accuracy": "Census address estimate",
+    "city": "Minneapolis",
+    "latitude": 44.972379,
+    "location_source": "https://www.databank.com/data-centers/minneapolis/",
+    "longitude": -93.255588,
+    "street": "511 11th Avenue S, Minneapolis, MN 55415"
+  },
+  "US-DBK-ORD1": {
+    "accuracy": "Census address estimate",
+    "city": "Chicago",
+    "latitude": 41.874475,
+    "location_source": "https://www.databank.com/data-centers/chicago/",
+    "longitude": -87.629744,
+    "street": "600 South Federal Street, Suites 150 & 142, Chicago, IL 60605"
+  },
+  "US-DBK-ORD3": {
+    "accuracy": "Census address estimate",
+    "city": "Mount Prospect",
+    "latitude": 42.077108,
+    "location_source": "https://www.databank.com/data-centers/chicago/",
+    "longitude": -87.923761,
+    "street": "800 E. Business Center Drive, Mount Prospect, IL 60056"
+  },
+  "US-DBK-ORD4": {
+    "accuracy": "Census address estimate",
+    "city": "Oak Brook",
+    "latitude": 41.853928,
+    "location_source": "https://www.databank.com/data-centers/chicago/",
+    "longitude": -87.922088,
+    "street": "1808 Swift Drive, Suite B & C, Oak Brook, IL 60523"
+  },
+  "US-DBK-PHL1": {
+    "accuracy": "Census address estimate",
+    "city": "Philadelphia",
+    "latitude": 39.959618,
+    "location_source": "https://www.databank.com/data-centers/philadelphia/",
+    "longitude": -75.161873,
+    "street": "401 North Broad Street, Suite #240, Philadelphia, PA 19108"
+  },
+  "US-DBK-PIT1": {
+    "accuracy": "Census address estimate",
+    "city": "Pittsburgh",
+    "latitude": 40.45016,
+    "location_source": "https://www.databank.com/data-centers/pittsburgh/",
+    "longitude": -80.006043,
+    "street": "100 S Commons #126, Pittsburgh, PA 15212"
+  },
+  "US-DBK-SEA1": {
+    "accuracy": "Census address estimate",
+    "city": "Seattle",
+    "latitude": 47.614391,
+    "location_source": "https://www.databank.com/data-centers/seattle/",
+    "longitude": -122.338436,
+    "street": "2001 6th Ave 12th Floor, Suite #12500, Seattle, WA 98109"
+  },
+  "US-DBK-SEA2": {
+    "accuracy": "Census address estimate",
+    "city": "Tukwila",
+    "latitude": 47.495428,
+    "location_source": "https://www.databank.com/data-centers/seattle/",
+    "longitude": -122.29134,
+    "street": "3311 South 120th Place, Suite #120, Tukwila, WA 98168"
+  },
+  "US-DBK-SLC1": {
+    "accuracy": "Census address estimate",
+    "city": "Salt Lake City",
+    "latitude": 40.768289,
+    "location_source": "https://www.databank.com/data-centers/salt-lake-city/",
+    "longitude": -111.885995,
+    "street": "179 E Social Hall Ave, Suite #200, Salt Lake City, UT 84111"
+  },
+  "US-DBK-SLC2": {
+    "accuracy": "Census address estimate",
+    "city": "Bluffdale",
+    "latitude": 40.478388,
+    "location_source": "https://www.databank.com/data-centers/salt-lake-city/",
+    "longitude": -111.904777,
+    "street": "14944 S Pony Express Rd, Bluffdale, UT 84065"
+  },
+  "US-DBK-SLC3": {
+    "accuracy": "Census address estimate",
+    "city": "Bluffdale",
+    "latitude": 40.478802,
+    "location_source": "https://www.databank.com/data-centers/salt-lake-city/",
+    "longitude": -111.904491,
+    "street": "14926 S Pony Express Rd, Bluffdale, UT 84065"
+  },
+  "US-DBK-SLC4": {
+    "accuracy": "Census address estimate",
+    "city": "Bluffdale",
+    "latitude": 40.480315,
+    "location_source": "https://www.databank.com/data-centers/salt-lake-city/",
+    "longitude": -111.903436,
+    "street": "14860 S Pony Express Rd, Bluffdale, UT 84065"
+  },
+  "US-DBK-SLC5": {
+    "accuracy": "Census address estimate",
+    "city": "Bluffdale",
+    "latitude": 40.48055,
+    "location_source": "https://www.databank.com/data-centers/salt-lake-city/",
+    "longitude": -111.903302,
+    "street": "14850 S Pony Express Rd, Bluffdale, UT 84065"
+  },
+  "US-DBK-SLC6": {
+    "accuracy": "Census address estimate",
+    "city": "Bluffdale",
+    "latitude": 40.48008,
+    "location_source": "https://www.databank.com/data-centers/salt-lake-city/",
+    "longitude": -111.90358,
+    "street": "14870 S Pony Express Road, Bluffdale, UT 84065"
+  },
+  "US-DBK-SNA1": {
+    "accuracy": "Census address estimate",
+    "city": "Irvine",
+    "latitude": 33.691367,
+    "location_source": "https://www.databank.com/data-centers/irvine/",
+    "longitude": -117.840359,
+    "street": "17222 Von Karman Avenue, Irvine, CA 92614"
+  },
+  "US-DBK-SNA2": {
+    "accuracy": "Census address estimate",
+    "city": "Irvine",
+    "latitude": 33.688822,
+    "location_source": "https://www.databank.com/data-centers/irvine/",
+    "longitude": -117.842894,
+    "street": "17400 Von Karman Avenue, Irvine, CA 92614"
+  },
+  "US-DLR-ACC4": {
+    "accuracy": "Census address estimate",
+    "city": "Ashburn",
+    "latitude": 39.019377,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/northern-virginia",
+    "longitude": -77.462011,
+    "street": "44480 Hastings Drive, Ashburn, VA 20147"
+  },
+  "US-DLR-ACC5": {
+    "accuracy": "Census address estimate",
+    "city": "Ashburn",
+    "latitude": 39.019204,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/northern-virginia",
+    "longitude": -77.462952,
+    "street": "44521 Hastings Drive, Ashburn, VA 20147"
+  },
+  "US-DLR-ACC6": {
+    "accuracy": "Census address estimate",
+    "city": "Ashburn",
+    "latitude": 39.021787,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/northern-virginia",
+    "longitude": -77.46188,
+    "street": "44461 Chilum Place, Ashburn, VA 20147"
+  },
+  "US-DLR-ATL13": {
+    "accuracy": "Census address estimate",
+    "city": "Atlanta",
+    "latitude": 33.755401,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/atlanta",
+    "longitude": -84.391199,
+    "street": "56 Marietta Street, Atlanta, GA 30303"
+  },
+  "US-DLR-ATL14": {
+    "accuracy": "Census address estimate",
+    "city": "Atlanta",
+    "latitude": 33.76164,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/atlanta",
+    "longitude": -84.39062,
+    "street": "250 Williams Street NW, Atlanta, GA 30303"
+  },
+  "US-DLR-AUS11": {
+    "accuracy": "Census address estimate",
+    "city": "Austin",
+    "latitude": 30.211552,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/austin",
+    "longitude": -97.695615,
+    "street": "7500 Metro Center Drive, Austin, TX 78744"
+  },
+  "US-DLR-BOS14": {
+    "accuracy": "Census address estimate",
+    "city": "Needham",
+    "latitude": 42.301773,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/boston",
+    "longitude": -71.221844,
+    "street": "128 First Avenue, Needham, MA 02494"
+  },
+  "US-DLR-BUR10": {
+    "accuracy": "Census address estimate",
+    "city": "Burbank",
+    "latitude": 34.199318,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/los-angeles",
+    "longitude": -118.343534,
+    "street": "3015 Winona Avenue, Burbank, CA 91504"
+  },
+  "US-DLR-CH1": {
+    "accuracy": "Census address estimate",
+    "city": "Elk Grove Village",
+    "latitude": 41.995593,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/chicago",
+    "longitude": -87.959459,
+    "street": "2200 Busse Road, Elk Grove Village, IL 60007"
+  },
+  "US-DLR-CH2": {
+    "accuracy": "Census address estimate",
+    "city": "Elk Grove Village",
+    "latitude": 41.994096,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/chicago",
+    "longitude": -87.95927,
+    "street": "2299 Busse Road, Elk Grove Village, IL 60007"
+  },
+  "US-DLR-CLT10": {
+    "accuracy": "Census address estimate",
+    "city": "Charlotte",
+    "latitude": 35.2214,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/charlotte",
+    "longitude": -80.835948,
+    "street": "113 North Myers Street, Charlotte, NC 28202"
+  },
+  "US-DLR-DFW10": {
+    "accuracy": "Census address estimate",
+    "city": "Dallas",
+    "latitude": 32.786933,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/dallas",
+    "longitude": -96.794018,
+    "street": "2323 Bryan Street, Dallas, TX 75201"
+  },
+  "US-DLR-DFW11": {
+    "accuracy": "Census address estimate",
+    "city": "Carrollton",
+    "latitude": 33.021334,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/dallas",
+    "longitude": -96.843619,
+    "street": "4025 Midway Rd, Carrollton, TX 75007"
+  },
+  "US-DLR-DFW12": {
+    "accuracy": "Census address estimate",
+    "city": "Carrollton",
+    "latitude": 32.979913,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/dallas",
+    "longitude": -96.855516,
+    "street": "2440 Marsh Lane, Carrollton, TX 75006"
+  },
+  "US-DLR-DFW16": {
+    "accuracy": "Census address estimate",
+    "city": "Richardson",
+    "latitude": 32.963484,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/dallas",
+    "longitude": -96.717178,
+    "street": "1232 Alma Road, Richardson, TX 75081"
+  },
+  "US-DLR-DFW17": {
+    "accuracy": "Census address estimate",
+    "city": "Richardson",
+    "latitude": 32.966738,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/dallas",
+    "longitude": -96.7144,
+    "street": "900 Quality Way, Richardson, TX 75081"
+  },
+  "US-DLR-DFW26": {
+    "accuracy": "Census address estimate",
+    "city": "Lewisville",
+    "latitude": 33.054387,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/dallas",
+    "longitude": -96.915201,
+    "street": "2501 State Highway 121, Lewisville, TX 75056"
+  },
+  "US-DLR-DFW28": {
+    "accuracy": "Census address estimate",
+    "city": "Richardson",
+    "latitude": 32.967922,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/dallas",
+    "longitude": -96.714099,
+    "street": "850 E. Collins Boulevard, Richardson, TX 75081"
+  },
+  "US-DLR-DFW29": {
+    "accuracy": "Census address estimate",
+    "city": "Richardson",
+    "latitude": 32.967909,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/dallas",
+    "longitude": -96.71139,
+    "street": "950 E. Collins Boulevard, Richardson, TX 75081"
+  },
+  "US-DLR-DFW35": {
+    "accuracy": "Census address estimate",
+    "city": "Richardson",
+    "latitude": 32.964264,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/dallas",
+    "longitude": -96.710597,
+    "street": "907 Security Row, Richardson, TX 75081"
+  },
+  "US-DLR-DFW36": {
+    "accuracy": "Census address estimate",
+    "city": "Dallas",
+    "latitude": 32.827974,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/dallas",
+    "longitude": -96.873442,
+    "street": "8435 N. Stemmons Freeway, Dallas, TX 75247"
+  },
+  "US-DLR-EWR11": {
+    "accuracy": "Census address estimate",
+    "city": "Piscataway",
+    "latitude": 40.554373,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/new-york",
+    "longitude": -74.458809,
+    "street": "3 Corporate Place, Piscataway Township, NJ 08854"
+  },
+  "US-DLR-EWR12": {
+    "accuracy": "Census address estimate",
+    "city": "Piscataway",
+    "latitude": 40.553321,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/new-york",
+    "longitude": -74.460647,
+    "street": "365 S. Randolphville Road, Piscataway Township, NJ 08854"
+  },
+  "US-DLR-EWR20": {
+    "accuracy": "Census address estimate",
+    "city": "Clifton",
+    "latitude": 40.829521,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/new-york",
+    "longitude": -74.126671,
+    "street": "100 Delawanna Avenue, Clifton, NJ 07014"
+  },
+  "US-DLR-EWR21": {
+    "accuracy": "Census address estimate",
+    "city": "Clifton",
+    "latitude": 40.832501,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/new-york",
+    "longitude": -74.123887,
+    "street": "2 Peekay Drive, Clifton, NJ 07014"
+  },
+  "US-DLR-IAD12": {
+    "accuracy": "Census address estimate",
+    "city": "Ashburn",
+    "latitude": 39.003319,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/northern-virginia",
+    "longitude": -77.484519,
+    "street": "43881 Devin Shafron Drive (Bldg B), Ashburn, VA 20147"
+  },
+  "US-DLR-IAD14": {
+    "accuracy": "Census address estimate",
+    "city": "Ashburn",
+    "latitude": 39.003786,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/northern-virginia",
+    "longitude": -77.486038,
+    "street": "43791 Devin Shafron Drive (Bldg D), Ashburn, VA 20147"
+  },
+  "US-DLR-IAD24": {
+    "accuracy": "Census address estimate",
+    "city": "Ashburn",
+    "latitude": 39.003661,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/northern-virginia",
+    "longitude": -77.485321,
+    "street": "43830 Devin Shafron Drive (Bldg F), Ashburn, VA 20147"
+  },
+  "US-DLR-IAH10": {
+    "accuracy": "Census address estimate",
+    "city": "Houston",
+    "latitude": 29.942877,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/houston",
+    "longitude": -95.415349,
+    "street": "12001 North Freeway, Houston, TX 77060"
+  },
+  "US-DLR-JFK10": {
+    "accuracy": "Census address estimate",
+    "city": "New York",
+    "latitude": 40.740905,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/new-york",
+    "longitude": -74.001769,
+    "street": "111 8th Avenue, New York, NY 10011"
+  },
+  "US-DLR-JFK12": {
+    "accuracy": "Census address estimate",
+    "city": "New York",
+    "latitude": 40.718203,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/new-york",
+    "longitude": -74.008818,
+    "street": "60 Hudson Street, New York, NY 10013"
+  },
+  "US-DLR-JFK13": {
+    "accuracy": "Census address estimate",
+    "city": "New York",
+    "latitude": 40.719896,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/new-york",
+    "longitude": -74.005113,
+    "street": "32 Avenue of the Americas, New York, NY 10013"
+  },
+  "US-DLR-LAX10": {
+    "accuracy": "Census address estimate",
+    "city": "Los Angeles",
+    "latitude": 34.047281,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/los-angeles",
+    "longitude": -118.25669,
+    "street": "600 West 7th Street, Los Angeles, CA 90017"
+  },
+  "US-DLR-LAX11": {
+    "accuracy": "Census address estimate",
+    "city": "El Segundo",
+    "latitude": 33.918074,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/los-angeles",
+    "longitude": -118.387349,
+    "street": "200 North Nash Street, El Segundo, CA 90245"
+  },
+  "US-DLR-LAX12": {
+    "accuracy": "Census address estimate",
+    "city": "El Segundo",
+    "latitude": 33.916301,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/los-angeles",
+    "longitude": -118.384828,
+    "street": "2260 East El Segundo Boulevard, El Segundo, CA 90245"
+  },
+  "US-DLR-MIA10": {
+    "accuracy": "Census address estimate",
+    "city": "Miami",
+    "latitude": 25.776033,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/miami",
+    "longitude": -80.193093,
+    "street": "36 NE 2nd Street, Miami, FL 33132"
+  },
+  "US-DLR-OAK10": {
+    "accuracy": "Census address estimate",
+    "city": "Oakland",
+    "latitude": 37.798563,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley",
+    "longitude": -122.282585,
+    "street": "720 2nd Street, Oakland, CA 94607"
+  },
+  "US-DLR-ORD10": {
+    "accuracy": "Census address estimate",
+    "city": "Chicago",
+    "latitude": 41.853061,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/chicago",
+    "longitude": -87.618915,
+    "street": "350 East Cermak, Chicago, IL 60616"
+  },
+  "US-DLR-ORD11": {
+    "accuracy": "Census address estimate",
+    "city": "Chicago",
+    "latitude": 41.874475,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/chicago",
+    "longitude": -87.629744,
+    "street": "600 South Federal Street, Chicago, IL 60605"
+  },
+  "US-DLR-ORD12": {
+    "accuracy": "Census address estimate",
+    "city": "Franklin Park",
+    "latitude": 41.9291,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/chicago",
+    "longitude": -87.858094,
+    "street": "9333 Grand Avenue, Franklin Park, IL 60131"
+  },
+  "US-DLR-ORD13": {
+    "accuracy": "Census address estimate",
+    "city": "Franklin Park",
+    "latitude": 41.929108,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/chicago",
+    "longitude": -87.858776,
+    "street": "9355 Grand Avenue, Franklin Park, IL 60131"
+  },
+  "US-DLR-ORD14": {
+    "accuracy": "Census address estimate",
+    "city": "Franklin Park",
+    "latitude": 41.929144,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/chicago",
+    "longitude": -87.85946,
+    "street": "9377 Grand Avenue, Franklin Park, IL 60131"
+  },
+  "US-DLR-ORD23": {
+    "accuracy": "Census address estimate",
+    "city": "Northlake",
+    "latitude": 41.919728,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/chicago",
+    "longitude": -87.912963,
+    "street": "505 North Railroad Avenue, Northlake, IL 60164"
+  },
+  "US-DLR-PHX10": {
+    "accuracy": "Census address estimate",
+    "city": "Phoenix",
+    "latitude": 33.451462,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/phoenix",
+    "longitude": -112.072243,
+    "street": "120 East Van Buren Street, Phoenix, AZ 85004"
+  },
+  "US-DLR-PHX15": {
+    "accuracy": "Census address estimate",
+    "city": "Chandler",
+    "latitude": 33.274555,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/phoenix",
+    "longitude": -111.889083,
+    "street": "2121 South Price Road, Chandler, AZ 85286"
+  },
+  "US-DLR-SC1": {
+    "accuracy": "Census address estimate",
+    "city": "Santa Clara",
+    "latitude": 37.36266,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley",
+    "longitude": -121.941582,
+    "street": "2220 De La Cruz Boulevard, Santa Clara, CA 95050"
+  },
+  "US-DLR-SEA10": {
+    "accuracy": "Census address estimate",
+    "city": "Seattle",
+    "latitude": 47.614391,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/seattle",
+    "longitude": -122.338436,
+    "street": "2001 Sixth Avenue (Westin Building), Seattle, WA 98121"
+  },
+  "US-DLR-SFO10": {
+    "accuracy": "Census address estimate",
+    "city": "San Francisco",
+    "latitude": 37.722945,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley",
+    "longitude": -122.397716,
+    "street": "200 Paul Avenue, San Francisco, CA 94124"
+  },
+  "US-DLR-SFO12": {
+    "accuracy": "Census address estimate",
+    "city": "San Francisco",
+    "latitude": 37.788616,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley",
+    "longitude": -122.390817,
+    "street": "365 Main Street, San Francisco, CA 94105"
+  },
+  "US-DLR-SJC10": {
+    "accuracy": "Census address estimate",
+    "city": "Santa Clara",
+    "latitude": 37.37617,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley",
+    "longitude": -121.953294,
+    "street": "1100 Space Park Drive, Santa Clara, CA 95054"
+  },
+  "US-DLR-SJC11": {
+    "accuracy": "Census address estimate",
+    "city": "Santa Clara",
+    "latitude": 37.376627,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley",
+    "longitude": -121.949138,
+    "street": "3011 Lafayette Street, Santa Clara, CA 95054"
+  },
+  "US-DLR-SJC14": {
+    "accuracy": "Census address estimate",
+    "city": "Santa Clara",
+    "latitude": 37.376193,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley",
+    "longitude": -121.955955,
+    "street": "1500 Space Park Drive, Santa Clara, CA 95054"
+  },
+  "US-DLR-SJC15": {
+    "accuracy": "Census address estimate",
+    "city": "Santa Clara",
+    "latitude": 37.374664,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley",
+    "longitude": -121.952797,
+    "street": "1201 Comstock Street, Santa Clara, CA 95054"
+  },
+  "US-DLR-SJC16": {
+    "accuracy": "Census address estimate",
+    "city": "Santa Clara",
+    "latitude": 37.374643,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley",
+    "longitude": -121.955941,
+    "street": "1525 Comstock Street, Santa Clara, CA 95054"
+  },
+  "US-DLR-SJC29": {
+    "accuracy": "Census address estimate",
+    "city": "Santa Clara",
+    "latitude": 37.374629,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley",
+    "longitude": -121.957604,
+    "street": "1725 Comstock Street, Santa Clara, CA 95054"
+  },
+  "US-DLR-SJC30": {
+    "accuracy": "Census address estimate",
+    "city": "Santa Clara",
+    "latitude": 37.377653,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley",
+    "longitude": -121.958502,
+    "street": "3105 Alfred Street, Santa Clara, CA 95054"
+  },
+  "US-DLR-SJC34": {
+    "accuracy": "Census address estimate",
+    "city": "Santa Clara",
+    "latitude": 37.37273,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley",
+    "longitude": -121.972052,
+    "street": "2820 Northwestern Parkway, Santa Clara, CA 95051"
+  },
+  "US-DLR-SJC35": {
+    "accuracy": "Census address estimate",
+    "city": "Santa Clara",
+    "latitude": 37.37895,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley",
+    "longitude": -121.958532,
+    "street": "3205 Alfred Street, Santa Clara, CA 95054"
+  },
+  "US-DLR-SJC37": {
+    "accuracy": "Census address estimate",
+    "city": "Santa Clara",
+    "latitude": 37.370105,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/silicon-valley",
+    "longitude": -121.947492,
+    "street": "641 Walsh Ave, Santa Clara, CA 95050"
+  },
+  "US-DLR-VA3": {
+    "accuracy": "Census address estimate",
+    "city": "Reston",
+    "latitude": 38.949205,
+    "location_source": "https://www.digitalrealty.com/data-centers/americas/northern-virginia",
+    "longitude": -77.326073,
+    "street": "1780 Business Center Drive, Reston, VA 20190"
+  },
+  "US-EQX-AT1": {
+    "accuracy": "Census address estimate",
+    "city": "Atlanta",
+    "latitude": 33.758484,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/atlanta-data-centers/at1",
+    "longitude": -84.387675,
+    "street": "180 Peachtree Street NW, 2nd, 3rd and 6th Floors, Atlanta, GA 30303"
+  },
+  "US-EQX-AT4": {
+    "accuracy": "ZIP area reference",
+    "city": "Atlanta",
+    "latitude": 33.86757,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/atlanta-data-centers/at4",
+    "longitude": -84.4646,
+    "reported_address": "450 Interstate to N PKWY, Atlanta, GA 30339"
+  },
+  "US-EQX-BO2": {
+    "accuracy": "Census address estimate",
+    "city": "Billerica",
+    "latitude": 42.552909,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/boston-data-centers/bo2",
+    "longitude": -71.217439,
+    "street": "41 Alexander Road, Billerica, MA 01821"
+  },
+  "US-EQX-CH1": {
+    "accuracy": "Census address estimate",
+    "city": "Chicago",
+    "latitude": 41.853061,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/chicago-data-centers/ch1",
+    "longitude": -87.618915,
+    "street": "350 E Cermak Rd, 5th Floor, Chicago, IL 60616"
+  },
+  "US-EQX-CH2": {
+    "accuracy": "Census address estimate",
+    "city": "Chicago",
+    "latitude": 41.853061,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/chicago-data-centers/ch2",
+    "longitude": -87.618915,
+    "street": "350 E Cermak Rd, 6th Floor, Chicago, IL 60616"
+  },
+  "US-EQX-CH3": {
+    "accuracy": "Census address estimate",
+    "city": "Elk Grove Village",
+    "latitude": 42.002061,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/chicago-data-centers/ch3",
+    "longitude": -87.955302,
+    "street": "1905 Lunt Avenue, Elk Grove Village, IL 60007"
+  },
+  "US-EQX-CH4": {
+    "accuracy": "Census address estimate",
+    "city": "Chicago",
+    "latitude": 41.853061,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/chicago-data-centers/ch4",
+    "longitude": -87.618915,
+    "street": "350 E Cermak Rd, 8th Floor, Chicago, IL 60616"
+  },
+  "US-EQX-CH7": {
+    "accuracy": "Census address estimate",
+    "city": "Westmont",
+    "latitude": 41.812971,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/chicago-data-centers/ch7",
+    "longitude": -87.973008,
+    "street": "111 Plaza Drive, Westmont, IL 60559"
+  },
+  "US-EQX-CU1": {
+    "accuracy": "ZIP area reference",
+    "city": "Culpeper",
+    "latitude": 38.425697,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/culpeper-data-centers/cu1",
+    "longitude": -78.010459,
+    "reported_address": "18155 Technology Drive, Building A, Culpeper, VA 22701"
+  },
+  "US-EQX-CU2": {
+    "accuracy": "ZIP area reference",
+    "city": "Culpeper",
+    "latitude": 38.425697,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/culpeper-data-centers/cu2",
+    "longitude": -78.010459,
+    "reported_address": "18155 Technology Drive, Building B, Culpeper, VA 22701"
+  },
+  "US-EQX-CU3": {
+    "accuracy": "ZIP area reference",
+    "city": "Culpeper",
+    "latitude": 38.425697,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/culpeper-data-centers/cu3",
+    "longitude": -78.010459,
+    "reported_address": "18155 Technology Drive, Building C, Culpeper, VA 22701"
+  },
+  "US-EQX-CU4": {
+    "accuracy": "ZIP area reference",
+    "city": "Culpeper",
+    "latitude": 38.425697,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/culpeper-data-centers/cu4",
+    "longitude": -78.010459,
+    "reported_address": "18155 Technology Drive, Building D, Culpeper, VA 22701"
+  },
+  "US-EQX-DA1": {
+    "accuracy": "Census address estimate",
+    "city": "Dallas",
+    "latitude": 32.80154,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/dallas-data-centers/da1",
+    "longitude": -96.823829,
+    "street": "1950 North Stemmons Freeway, Suite 1034, Dallas, TX 75207"
+  },
+  "US-EQX-DA2": {
+    "accuracy": "Census address estimate",
+    "city": "Dallas",
+    "latitude": 32.80154,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/dallas-data-centers/da2",
+    "longitude": -96.823829,
+    "street": "1950 North Stemmons Freeway, Suite 2027, Dallas, TX 75207"
+  },
+  "US-EQX-DA3": {
+    "accuracy": "Census address estimate",
+    "city": "Dallas",
+    "latitude": 32.80154,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/dallas-data-centers/da3",
+    "longitude": -96.823829,
+    "street": "1950 North Stemmons Freeway, Suites 1039A & 2048, Dallas, TX 75207"
+  },
+  "US-EQX-DA4": {
+    "accuracy": "Census address estimate",
+    "city": "Dallas",
+    "latitude": 32.786933,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/dallas-data-centers/da4",
+    "longitude": -96.794018,
+    "street": "2323 Bryan St, Dallas, TX 75201"
+  },
+  "US-EQX-DA6": {
+    "accuracy": "Census address estimate",
+    "city": "Dallas",
+    "latitude": 32.80154,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/dallas-data-centers/da6",
+    "longitude": -96.823829,
+    "street": "1950 North Stemmons Freeway, Suite 3050, Dallas, TX 75207"
+  },
+  "US-EQX-DA7": {
+    "accuracy": "Census address estimate",
+    "city": "Plano",
+    "latitude": 33.062842,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/dallas-data-centers/da7",
+    "longitude": -96.809477,
+    "street": "6653 Pinecrest Dr, Plano, TX 75024"
+  },
+  "US-EQX-DA9": {
+    "accuracy": "Census address estimate",
+    "city": "Irving",
+    "latitude": 32.830659,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/dallas-data-centers/da9",
+    "longitude": -96.912476,
+    "street": "2222 East Grauwyler Road, Irving, TX 75061"
+  },
+  "US-EQX-DC1": {
+    "accuracy": "Census address estimate",
+    "city": "Ashburn",
+    "latitude": 39.014416,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/washington-dc-data-centers/dc1",
+    "longitude": -77.457841,
+    "street": "21711 Filigree Court, Ashburn, VA 20147"
+  },
+  "US-EQX-DC10": {
+    "accuracy": "Census address estimate",
+    "city": "Ashburn",
+    "latitude": 39.020991,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/washington-dc-data-centers/dc10",
+    "longitude": -77.453998,
+    "street": "21551 Beaumeade Circle, Ashburn, VA 20147"
+  },
+  "US-EQX-DC11": {
+    "accuracy": "Census address estimate",
+    "city": "Ashburn",
+    "latitude": 39.014283,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/washington-dc-data-centers/dc11",
+    "longitude": -77.457843,
+    "street": "21721 Filigree Court, Suite B, Ashburn, VA 20147"
+  },
+  "US-EQX-DC12": {
+    "accuracy": "ZIP area reference",
+    "city": "Ashburn",
+    "latitude": 39.041947,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/washington-dc-data-centers/dc12",
+    "longitude": -77.47813,
+    "reported_address": "44790 Performance Circle, Ashburn, VA 20147"
+  },
+  "US-EQX-DC13": {
+    "accuracy": "ZIP area reference",
+    "city": "Ashburn",
+    "latitude": 39.041947,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/washington-dc-data-centers/dc13",
+    "longitude": -77.47813,
+    "reported_address": "21830 Uunet Way, Ashburn, VA 20147"
+  },
+  "US-EQX-DC14": {
+    "accuracy": "Census address estimate",
+    "city": "Manassas",
+    "latitude": 38.803721,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/washington-dc-data-centers/dc14",
+    "longitude": -77.514393,
+    "street": "7400 Infantry Ridge Road, Manassas, VA 20109"
+  },
+  "US-EQX-DC15": {
+    "accuracy": "ZIP area reference",
+    "city": "Ashburn",
+    "latitude": 39.041947,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/washington-dc-data-centers/dc15",
+    "longitude": -77.47813,
+    "reported_address": "44780 Performance Circle, Ashburn, VA 20147"
+  },
+  "US-EQX-DC16": {
+    "accuracy": "ZIP area reference",
+    "city": "Ashburn",
+    "latitude": 39.041947,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/washington-dc-data-centers/dc16",
+    "longitude": -77.47813,
+    "reported_address": "44740 Performance Circle, Ashburn, VA 20147"
+  },
+  "US-EQX-DC2": {
+    "accuracy": "Census address estimate",
+    "city": "Ashburn",
+    "latitude": 39.014363,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/washington-dc-data-centers/dc2",
+    "longitude": -77.457842,
+    "street": "21715 Filigree Court, Ashburn, VA 20147"
+  },
+  "US-EQX-DC21": {
+    "accuracy": "Census address estimate",
+    "city": "Ashburn",
+    "latitude": 39.011291,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/washington-dc-data-centers/dc21",
+    "longitude": -77.454054,
+    "street": "22175 Beaumeade Circle, Ashburn, VA 20147"
+  },
+  "US-EQX-DC22": {
+    "accuracy": "Census address estimate",
+    "city": "Ashburn",
+    "latitude": 39.011677,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/washington-dc-data-centers/dc22",
+    "longitude": -77.453861,
+    "street": "22165 Beaumeade Circle, Ashburn, VA 20147"
+  },
+  "US-EQX-DC3": {
+    "accuracy": "Census address estimate",
+    "city": "Ashburn",
+    "latitude": 39.021575,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/washington-dc-data-centers/dc3",
+    "longitude": -77.461073,
+    "street": "44470 Chilum Place, Ashburn, VA 20147"
+  },
+  "US-EQX-DC4": {
+    "accuracy": "Census address estimate",
+    "city": "Ashburn",
+    "latitude": 39.014689,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/washington-dc-data-centers/dc4",
+    "longitude": -77.457816,
+    "street": "21691 Filigree Court, Ashburn, VA 20147"
+  },
+  "US-EQX-DC5": {
+    "accuracy": "Census address estimate",
+    "city": "Ashburn",
+    "latitude": 39.014549,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/washington-dc-data-centers/dc5",
+    "longitude": -77.457839,
+    "street": "21701 Filigree Court, Ashburn, VA 20147"
+  },
+  "US-EQX-DC6": {
+    "accuracy": "Census address estimate",
+    "city": "Ashburn",
+    "latitude": 39.014283,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/washington-dc-data-centers/dc6",
+    "longitude": -77.457843,
+    "street": "21721 Filigree Court, Suite A, Ashburn, VA 20147"
+  },
+  "US-EQX-DE1": {
+    "accuracy": "Census address estimate",
+    "city": "Centennial",
+    "latitude": 39.587746,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/denver-data-centers/de1",
+    "longitude": -104.87629,
+    "street": "9706 E Easter Ave, Suite #160, Centennial, CO 80112"
+  },
+  "US-EQX-DE2": {
+    "accuracy": "Census address estimate",
+    "city": "Englewood",
+    "latitude": 39.561029,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/denver-data-centers/de2",
+    "longitude": -104.858662,
+    "street": "335 Inverness Drive South, Inverness Business Park, Englewood, CO 80112"
+  },
+  "US-EQX-HO1": {
+    "accuracy": "Census address estimate",
+    "city": "Houston",
+    "latitude": 29.935193,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/houston-data-centers/ho1",
+    "longitude": -95.35643,
+    "street": "1515 Aldine Meadows Road, Houston, TX 77032"
+  },
+  "US-EQX-LA1": {
+    "accuracy": "Census address estimate",
+    "city": "Los Angeles",
+    "latitude": 34.047281,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/los-angeles-data-centers/la1",
+    "longitude": -118.25669,
+    "street": "600 W 7th Street, 6th & 7th Floors, Los Angeles, CA 90017"
+  },
+  "US-EQX-LA3": {
+    "accuracy": "Census address estimate",
+    "city": "El Segundo",
+    "latitude": 33.926858,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/los-angeles-data-centers/la3",
+    "longitude": -118.394155,
+    "street": "1920 E Maple Ave, First Floor, El Segundo, CA 90245"
+  },
+  "US-EQX-LA4": {
+    "accuracy": "Census address estimate",
+    "city": "El Segundo",
+    "latitude": 33.918852,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/los-angeles-data-centers/la4",
+    "longitude": -118.383278,
+    "street": "445 N Douglas St, El Segundo, CA 90245"
+  },
+  "US-EQX-LA7": {
+    "accuracy": "Census address estimate",
+    "city": "Torrance",
+    "latitude": 33.850033,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/los-angeles-data-centers/la7",
+    "longitude": -118.303306,
+    "street": "1501 Francisco Street, Torrance, CA 90501"
+  },
+  "US-EQX-MI1": {
+    "accuracy": "Census address estimate",
+    "city": "Miami",
+    "latitude": 25.782753,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/miami-data-centers/mi1",
+    "longitude": -80.193061,
+    "street": "50 NE 9th Street, Miami, FL 33132"
+  },
+  "US-EQX-MI2": {
+    "accuracy": "Census address estimate",
+    "city": "Miami",
+    "latitude": 25.776033,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/miami-data-centers/mi2",
+    "longitude": -80.193093,
+    "street": "36 NE 2nd Street Suite 550, Miami, FL 33132"
+  },
+  "US-EQX-MI3": {
+    "accuracy": "Census address estimate",
+    "city": "Boca Raton",
+    "latitude": 26.390198,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/miami-data-centers/mi3",
+    "longitude": -80.108656,
+    "street": "4680 Conference Way South, Suite 150, Boca Raton, FL 33431"
+  },
+  "US-EQX-MI6": {
+    "accuracy": "Census address estimate",
+    "city": "Doral",
+    "latitude": 25.787443,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/miami-data-centers/mi6",
+    "longitude": -80.355573,
+    "street": "1525 NW 98th Court, International Corporate Park, Doral, FL 33172"
+  },
+  "US-EQX-NY1": {
+    "accuracy": "Census address estimate",
+    "city": "Newark",
+    "latitude": 40.736834,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/new-york-data-centers/ny1",
+    "longitude": -74.173359,
+    "street": "165 Halsey St, 8th Floor, Newark, NJ 07102"
+  },
+  "US-EQX-NY11": {
+    "accuracy": "ZIP area reference",
+    "city": "Carteret",
+    "latitude": 40.58379,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/new-york-data-centers/ny11",
+    "longitude": -74.227457,
+    "reported_address": "1400 Federal Boulevard, Carteret, NJ 07008"
+  },
+  "US-EQX-NY13": {
+    "accuracy": "Census address estimate",
+    "city": "Elmsford",
+    "latitude": 41.071645,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/new-york-data-centers/ny13",
+    "longitude": -73.819307,
+    "street": "401 Fieldcrest Drive, Elmsford, NY 10523"
+  },
+  "US-EQX-NY2": {
+    "accuracy": "Census address estimate",
+    "city": "Secaucus",
+    "latitude": 40.77519,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/new-york-data-centers/ny2",
+    "longitude": -74.075447,
+    "street": "275 Hartz Way, Secaucus, NJ 07094"
+  },
+  "US-EQX-NY3": {
+    "accuracy": "Census address estimate",
+    "city": "Secaucus",
+    "latitude": 40.774159,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/new-york-data-centers/ny3",
+    "longitude": -74.065886,
+    "street": "600 Jefferson Avenue, Secaucus, NJ 07094"
+  },
+  "US-EQX-NY4": {
+    "accuracy": "Census address estimate",
+    "city": "Secaucus",
+    "latitude": 40.778576,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/new-york-data-centers/ny4",
+    "longitude": -74.069359,
+    "street": "755 Secaucus Rd, Secaucus, NJ 07094"
+  },
+  "US-EQX-NY5": {
+    "accuracy": "Census address estimate",
+    "city": "Secaucus",
+    "latitude": 40.779087,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/new-york-data-centers/ny5",
+    "longitude": -74.070632,
+    "street": "800 Secaucus Rd, Secaucus, NJ 07094"
+  },
+  "US-EQX-NY7": {
+    "accuracy": "Census address estimate",
+    "city": "North Bergen",
+    "latitude": 40.782021,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/new-york-data-centers/ny7",
+    "longitude": -74.039756,
+    "street": "5851 West Side Ave, North Bergen, NJ 07047"
+  },
+  "US-EQX-NY9": {
+    "accuracy": "Census address estimate",
+    "city": "New York",
+    "latitude": 40.740905,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/new-york-data-centers/ny9",
+    "longitude": -74.001769,
+    "street": "111 8th Ave, New York, NY 10011"
+  },
+  "US-EQX-PH1": {
+    "accuracy": "Census address estimate",
+    "city": "Philadelphia",
+    "latitude": 39.959618,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/philadelphia-data-centers/ph1",
+    "longitude": -75.161873,
+    "street": "401 N Broad Street, Suite 990, Philadelphia, PA 19108"
+  },
+  "US-EQX-SE2": {
+    "accuracy": "Census address estimate",
+    "city": "Seattle",
+    "latitude": 47.614391,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/seattle-data-centers/se2",
+    "longitude": -122.338436,
+    "street": "2001 Sixth Ave, #350, Seattle, WA 98121"
+  },
+  "US-EQX-SE3": {
+    "accuracy": "Census address estimate",
+    "city": "Seattle",
+    "latitude": 47.613943,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/seattle-data-centers/se3",
+    "longitude": -122.339385,
+    "street": "2020 Fifth Avenue, Seattle, WA 98121"
+  },
+  "US-EQX-SE4": {
+    "accuracy": "Census address estimate",
+    "city": "Kent",
+    "latitude": 47.419439,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/seattle-data-centers/se4",
+    "longitude": -122.248366,
+    "street": "6906 South 204th Street, Kent, WA 98032"
+  },
+  "US-EQX-SV1": {
+    "accuracy": "Census address estimate",
+    "city": "San Jose",
+    "latitude": 37.239515,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/silicon-valley-data-centers/sv1",
+    "longitude": -121.776653,
+    "street": "11 Great Oaks Boulevard, San Jose, CA 95119"
+  },
+  "US-EQX-SV10": {
+    "accuracy": "Census address estimate",
+    "city": "San Jose",
+    "latitude": 37.239604,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/silicon-valley-data-centers/sv10",
+    "longitude": -121.776802,
+    "street": "7 Great Oaks Boulevard, San Jose, CA 95119"
+  },
+  "US-EQX-SV11": {
+    "accuracy": "Census address estimate",
+    "city": "San Jose",
+    "latitude": 37.239648,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/silicon-valley-data-centers/sv11",
+    "longitude": -121.776877,
+    "street": "5 Great Oaks Blvd, San Jose, CA 95119"
+  },
+  "US-EQX-SV12X": {
+    "accuracy": "Census address estimate",
+    "city": "San Jose",
+    "latitude": 37.232669,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/silicon-valley-data-centers/sv12x",
+    "longitude": -121.78027,
+    "street": "123 Great Oaks Blvd, San Jose, CA 95119"
+  },
+  "US-EQX-SV14": {
+    "accuracy": "Census address estimate",
+    "city": "Santa Clara",
+    "latitude": 37.375141,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/silicon-valley-data-centers/sv14",
+    "longitude": -121.987919,
+    "street": "2960 Corvin Drive, Pod D, Santa Clara, CA 95051"
+  },
+  "US-EQX-SV15": {
+    "accuracy": "Census address estimate",
+    "city": "Santa Clara",
+    "latitude": 37.375315,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/silicon-valley-data-centers/sv15",
+    "longitude": -121.987922,
+    "street": "2970 Corvin Drive, Pod C, Santa Clara, CA 95051"
+  },
+  "US-EQX-SV16": {
+    "accuracy": "Census address estimate",
+    "city": "Santa Clara",
+    "latitude": 37.375831,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/silicon-valley-data-centers/sv16",
+    "longitude": -121.987929,
+    "street": "3000 Corvin Drive, Pod B, Santa Clara, CA 95051"
+  },
+  "US-EQX-SV18": {
+    "accuracy": "Census address estimate",
+    "city": "San Jose",
+    "latitude": 37.232629,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/silicon-valley-data-centers/sv18",
+    "longitude": -121.78034,
+    "street": "127 Great Oaks Blvd., San Jose, CA 95119"
+  },
+  "US-EQX-SV2": {
+    "accuracy": "Census address estimate",
+    "city": "Santa Clara",
+    "latitude": 37.379038,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/silicon-valley-data-centers/sv2",
+    "longitude": -121.954774,
+    "street": "1350 Duane Ave, Santa Clara, CA 95054"
+  },
+  "US-EQX-SV3": {
+    "accuracy": "Census address estimate",
+    "city": "San Jose",
+    "latitude": 37.388811,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/silicon-valley-data-centers/sv3",
+    "longitude": -121.887379,
+    "street": "1735 Lundy Ave, San Jose, CA 95131"
+  },
+  "US-EQX-SV4": {
+    "accuracy": "Census address estimate",
+    "city": "Sunnyvale",
+    "latitude": 37.413493,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/silicon-valley-data-centers/sv4",
+    "longitude": -122.01503,
+    "street": "255 Caspian Drive, Sunnyvale, CA 94089"
+  },
+  "US-EQX-SV5": {
+    "accuracy": "Census address estimate",
+    "city": "San Jose",
+    "latitude": 37.239559,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/silicon-valley-data-centers/sv5",
+    "longitude": -121.776728,
+    "street": "9 Great Oaks Boulevard, San Jose, CA 95119"
+  },
+  "US-EQX-SV8": {
+    "accuracy": "Census address estimate",
+    "city": "Palo Alto",
+    "latitude": 37.445591,
+    "location_source": "https://www.equinix.com/data-centers/americas-colocation/united-states-colocation/silicon-valley-data-centers/sv8",
+    "longitude": -122.160998,
+    "street": "529 Bryant Street, Palo Alto, CA 94301"
+  },
+  "US-H5-ALBUQUERQUE": {
+    "accuracy": "Census address estimate",
+    "city": "Albuquerque",
+    "latitude": 35.088401,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -106.652229,
+    "street": "505 Marquette Ave NW, Albuquerque, NM 87102"
+  },
+  "US-H5-ASHBURN": {
+    "accuracy": "Census address estimate",
+    "city": "Ashburn",
+    "latitude": 39.015403,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -77.455141,
+    "street": "21800 Beaumeade Circle, Ashburn, VA 20147"
+  },
+  "US-H5-ATLANTA": {
+    "accuracy": "Census address estimate",
+    "city": "Atlanta",
+    "latitude": 33.764606,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -84.384045,
+    "street": "345 Courtland Street NE, Atlanta, GA 30308"
+  },
+  "US-H5-BUFFALO-I": {
+    "accuracy": "Census address estimate",
+    "city": "Lockport",
+    "latitude": 43.167525,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -78.749927,
+    "street": "5319 Enterprise Dr., Lockport, NY 14094"
+  },
+  "US-H5-BUFFALO-II": {
+    "accuracy": "Census address estimate",
+    "city": "Lockport",
+    "latitude": 43.167525,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -78.749927,
+    "street": "5319 Enterprise Dr., Lockport, NY 14094"
+  },
+  "US-H5-BUFFALO-III": {
+    "accuracy": "Census address estimate",
+    "city": "Buffalo",
+    "latitude": 42.884248,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -78.874928,
+    "street": "350 Main Street, Buffalo, NY 14202"
+  },
+  "US-H5-CHARLOTTE": {
+    "accuracy": "Census address estimate",
+    "city": "Charlotte",
+    "latitude": 35.333594,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -80.76355,
+    "street": "10105 David Taylor Drive, Charlotte, NC 28262"
+  },
+  "US-H5-CHICAGO": {
+    "accuracy": "Census address estimate",
+    "city": "Chicago",
+    "latitude": 41.863994,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -87.674971,
+    "street": "1951 W. Hastings St., Chicago, IL 60608"
+  },
+  "US-H5-CINCINNATI-I": {
+    "accuracy": "Census address estimate",
+    "city": "Cincinnati",
+    "latitude": 39.098133,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -84.526137,
+    "street": "360 Gest Street, Cincinnati, OH 45203"
+  },
+  "US-H5-CINCINNATI-II": {
+    "accuracy": "Census address estimate",
+    "city": "Cincinnati",
+    "latitude": 39.106022,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -84.536429,
+    "street": "925 Dalton Avenue, Cincinnati, OH 45203"
+  },
+  "US-H5-CLEVELAND": {
+    "accuracy": "Census address estimate",
+    "city": "Cleveland",
+    "latitude": 41.506306,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -81.683245,
+    "street": "1625 Rockwell Avenue, Cleveland, OH 44114"
+  },
+  "US-H5-DENVER": {
+    "accuracy": "Census address estimate",
+    "city": "Greenwood Village",
+    "latitude": 39.618198,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -104.892184,
+    "street": "5350 South Valentia Way, Greenwood Village, CO 80111"
+  },
+  "US-H5-HERNDON": {
+    "accuracy": "Census address estimate",
+    "city": "Herndon",
+    "latitude": 38.962404,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -77.37792,
+    "street": "470 Springpark Pl, Herndon, VA 20170"
+  },
+  "US-H5-MINNEAPOLIS": {
+    "accuracy": "Census address estimate",
+    "city": "Saint Paul",
+    "latitude": 44.970584,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -93.147194,
+    "street": "1125 Energy Park Dr., Suite 100, St. Paul, MN 55108"
+  },
+  "US-H5-NASHVILLE": {
+    "accuracy": "Census address estimate",
+    "city": "Nashville",
+    "latitude": 36.162995,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -86.776501,
+    "street": "211 Commerce St., Suite 700, Nashville, TN 37201"
+  },
+  "US-H5-NEW-JERSEY": {
+    "accuracy": "Census address estimate",
+    "city": "Secaucus",
+    "latitude": 40.784744,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -74.076231,
+    "street": "200B Meadowlands Parkway, Secaucus, NJ 07094"
+  },
+  "US-H5-NEW-YORK": {
+    "accuracy": "Census address estimate",
+    "city": "New York",
+    "latitude": 40.726818,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -74.007476,
+    "street": "325 Hudson St., New York, NY 10013"
+  },
+  "US-H5-OMAHA": {
+    "accuracy": "Census address estimate",
+    "city": "Omaha",
+    "latitude": 41.180601,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -96.082713,
+    "street": "10917 Harry Watanabe Pkwy, Omaha, NE 68128"
+  },
+  "US-H5-PHILADELPHIA": {
+    "accuracy": "Census address estimate",
+    "city": "Philadelphia",
+    "latitude": 39.962548,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -75.163198,
+    "street": "1500 Spring Garden St., Suite 520, Philadelphia, PA 19130"
+  },
+  "US-H5-PHOENIX": {
+    "accuracy": "Census address estimate",
+    "city": "Chandler",
+    "latitude": 33.276091,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -111.884897,
+    "street": "2600 W Germann Rd, Chandler, AZ 85286"
+  },
+  "US-H5-PITTSBURGH": {
+    "accuracy": "Census address estimate",
+    "city": "Pittsburgh",
+    "latitude": 40.451704,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -79.981503,
+    "street": "2202 Liberty Ave., Pittsburgh, PA 15222"
+  },
+  "US-H5-PORTLAND": {
+    "accuracy": "Census address estimate",
+    "city": "Portland",
+    "latitude": 45.531745,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -122.68355,
+    "street": "1233 NW 12th Avenue, Suite 201, Portland, OR 97209"
+  },
+  "US-H5-QUINCY-III": {
+    "accuracy": "Census address estimate",
+    "city": "Quincy",
+    "latitude": 47.24849,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -119.818234,
+    "street": "1500 M Street NE, Quincy, WA 98848"
+  },
+  "US-H5-SAN-ANTONIO": {
+    "accuracy": "Census address estimate",
+    "city": "San Antonio",
+    "latitude": 29.4293,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -98.487402,
+    "street": "100 Taylor St., San Antonio, TX 78205"
+  },
+  "US-H5-SAN-LUIS-OBISPO": {
+    "accuracy": "Census address estimate",
+    "city": "San Luis Obispo",
+    "latitude": 35.254955,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -120.641539,
+    "street": "3610 Sacramento Drive, San Luis Obispo, CA 93401"
+  },
+  "US-H5-SEATTLE": {
+    "accuracy": "Census address estimate",
+    "city": "Seattle",
+    "latitude": 47.618587,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -122.337129,
+    "street": "1000 Denny Way, Seattle, WA 98109"
+  },
+  "US-H5-ST-LOUIS": {
+    "accuracy": "Census address estimate",
+    "city": "St. Louis",
+    "latitude": 38.632525,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -90.196345,
+    "street": "710 N. Tucker Blvd., Suite 610, St. Louis, MO 63101"
+  },
+  "US-H5-TAMPA": {
+    "accuracy": "Census address estimate",
+    "city": "Tampa",
+    "latitude": 27.949596,
+    "location_source": "https://h5datacenters.com/data-centers.html",
+    "longitude": -82.458714,
+    "street": "655 North Franklin Street, Tampa, FL 33602"
+  },
+  "US-QTS-ASHBURN-1": {
+    "accuracy": "Campus address estimate",
+    "city": "Sterling",
+    "latitude": 39.000409,
+    "location_source": "https://q.com/data-centers/ashburn-1/",
+    "longitude": -77.448518,
+    "street": "22271 Broderick Drive, Sterling, VA 20166"
+  },
+  "US-QTS-ASHBURN-2": {
+    "accuracy": "ZIP area reference",
+    "city": "Sterling",
+    "latitude": 38.970032,
+    "location_source": "https://q.com/data-centers/ashburn-2/",
+    "longitude": -77.464002,
+    "reported_address": "44675 Quality Tech Lane, Sterling, VA 20166"
+  },
+  "US-QTS-ASHBURN-3": {
+    "accuracy": "Campus address estimate",
+    "city": "Ashburn",
+    "latitude": 39.001101,
+    "location_source": "https://q.com/data-centers/ashburn-3/",
+    "longitude": -77.475463,
+    "street": "22291 Shellhorn Rd, Ashburn, VA 20147"
+  },
+  "US-QTS-ASHBURN-MORAN": {
+    "accuracy": "ZIP area reference",
+    "city": "Sterling",
+    "latitude": 38.970032,
+    "location_source": "https://q.com/data-centers/ashburn-moran/",
+    "longitude": -77.464002,
+    "reported_address": "44874 Moran Road, Sterling, VA 20166"
+  },
+  "US-QTS-ATLANTA-1": {
+    "accuracy": "Campus address estimate",
+    "city": "Atlanta",
+    "latitude": 33.784691,
+    "location_source": "https://q.com/data-centers/atlanta-1/",
+    "longitude": -84.422324,
+    "street": "1103 Herndon St NW, Atlanta, GA 30318"
+  },
+  "US-QTS-COLORADO-SPRINGS": {
+    "accuracy": "Campus address estimate",
+    "city": "Colorado Springs",
+    "latitude": 38.922121,
+    "location_source": "https://q.com/data-centers/colorado-springs/",
+    "longitude": -104.84268,
+    "street": "311 S. Rockrimmon Blvd, Colorado Springs, CO 80919"
+  },
+  "US-QTS-FORT-WORTH": {
+    "accuracy": "Campus address estimate",
+    "city": "Fort Worth",
+    "latitude": 32.981366,
+    "location_source": "https://q.com/data-centers/fort-worth/",
+    "longitude": -97.262723,
+    "street": "14100 Park Vista Boulevard, Fort Worth, TX 76177"
+  },
+  "US-QTS-IRVING": {
+    "accuracy": "Campus address estimate",
+    "city": "Irving",
+    "latitude": 32.895974,
+    "location_source": "https://q.com/data-centers/irving/",
+    "longitude": -96.981239,
+    "street": "6431 Longhorn Dr, Irving, TX 75063"
+  },
+  "US-QTS-MANASSAS-1": {
+    "accuracy": "ZIP area reference",
+    "city": "Manassas",
+    "latitude": 38.746071,
+    "location_source": "https://q.com/data-centers/manassas/",
+    "longitude": -77.487673,
+    "reported_address": "9400 Godwin Dr, Manassas, VA 20110"
+  },
+  "US-QTS-MIAMI": {
+    "accuracy": "Campus address estimate",
+    "city": "Miami",
+    "latitude": 25.794942,
+    "location_source": "https://q.com/data-centers/miami/",
+    "longitude": -80.215173,
+    "street": "1234 NW 20th Street, Miami, FL 33172"
+  },
+  "US-QTS-NEW-ALBANY-1": {
+    "accuracy": "ZIP area reference",
+    "city": "Etna",
+    "latitude": 40.008131,
+    "location_source": "https://q.com/data-centers/new-albany-1/",
+    "longitude": -82.685267,
+    "reported_address": "1235 Beech Rd SW, Etna, OH 43062"
+  },
+  "US-QTS-NEW-ALBANY-2": {
+    "accuracy": "Campus address estimate",
+    "city": "New Albany",
+    "latitude": 40.072496,
+    "location_source": "https://q.com/data-centers/new-albany-2/",
+    "longitude": -82.75391,
+    "street": "785 Beech Rd SW, New Albany, OH 43054"
+  },
+  "US-QTS-PHOENIX-2": {
+    "accuracy": "Campus address estimate",
+    "city": "Phoenix",
+    "latitude": 33.462328,
+    "location_source": "https://q.com/data-centers/phoenix-2/",
+    "longitude": -111.995134,
+    "street": "1200 N 40th St, Phoenix, AZ 85008"
+  },
+  "US-QTS-PHOENIX-3": {
+    "accuracy": "Campus address estimate",
+    "city": "Litchfield Park",
+    "latitude": 33.50822,
+    "location_source": "https://q.com/data-centers/phoenix-3/",
+    "longitude": -112.433516,
+    "street": "17408 W. Camelback Rd, Litchfield Park, AZ 85340"
+  },
+  "US-QTS-PHOENIX-4": {
+    "accuracy": "Campus address estimate",
+    "city": "Tolleson",
+    "latitude": 33.420592,
+    "location_source": "https://q.com/data-centers/phoenix-4/",
+    "longitude": -112.31177,
+    "street": "11753 W Lower Buckeye Rd, Tolleson, AZ 85353"
+  },
+  "US-QTS-PISCATAWAY": {
+    "accuracy": "Campus address estimate",
+    "city": "Piscataway",
+    "latitude": 40.556869,
+    "location_source": "https://q.com/data-centers/piscataway/",
+    "longitude": -74.488838,
+    "street": "101 Possumtown Road, Piscataway, NJ 08854"
+  },
+  "US-QTS-RICHMOND-1": {
+    "accuracy": "ZIP area reference",
+    "city": "Sandston",
+    "latitude": 37.501141,
+    "location_source": "https://q.com/data-centers/richmond-1/",
+    "longitude": -77.252581,
+    "reported_address": "6000 Technology Blvd, Sandston, VA 23150"
+  },
+  "US-QTS-RICHMOND-2": {
+    "accuracy": "ZIP area reference",
+    "city": "Sandston",
+    "latitude": 37.501141,
+    "location_source": "https://q.com/data-centers/richmond-2/",
+    "longitude": -77.252581,
+    "reported_address": "6030 Technology Boulevard, Sandston, VA 23150"
+  },
+  "US-QTS-RICHMOND-3": {
+    "accuracy": "ZIP area reference",
+    "city": "Sandston",
+    "latitude": 37.501141,
+    "location_source": "https://q.com/data-centers/richmond-3/",
+    "longitude": -77.252581,
+    "reported_address": "3525 Portugee Road, Sandston, VA 23150"
+  },
+  "US-QTS-SACRAMENTO": {
+    "accuracy": "Campus address estimate",
+    "city": "Sacramento",
+    "latitude": 38.647209,
+    "location_source": "https://q.com/data-centers/sacramento/",
+    "longitude": -121.484676,
+    "street": "1100 N Market Blvd, Sacramento, CA 95834"
+  },
+  "US-QTS-SAN-ANTONIO": {
+    "accuracy": "ZIP area reference",
+    "city": "San Antonio",
+    "latitude": 29.461683,
+    "location_source": "https://q.com/data-centers/san-antonio/",
+    "longitude": -98.676727,
+    "reported_address": "8535 Potranco Road, San Antonio, TX 78251"
+  },
+  "US-QTS-SANTA-CLARA": {
+    "accuracy": "Campus address estimate",
+    "city": "Santa Clara",
+    "latitude": 37.392316,
+    "location_source": "https://q.com/data-centers/santa-clara/",
+    "longitude": -121.976866,
+    "street": "2805 Mission College Boulevard, Santa Clara, CA 95054"
+  },
+  "US-QTS-SUWANEE-1": {
+    "accuracy": "Campus address estimate",
+    "city": "Suwanee",
+    "latitude": 34.031504,
+    "location_source": "https://q.com/data-centers/suwanee-1/",
+    "longitude": -84.066525,
+    "street": "300 Satellite Blvd NW, Suwanee, GA 30024"
+  },
+  "US-TP-ALLENTOWN": {
+    "accuracy": "Census address estimate",
+    "city": "Breinigsville",
+    "latitude": 40.543123,
+    "location_source": "https://www.tierpoint.com/data-centers/pennsylvania/allentown-tekpark/",
+    "longitude": -75.659852,
+    "street": "9999 Hamilton Boulevard, Building #4, Breinigsville, PA 18031"
+  },
+  "US-TP-BALTIMORE": {
+    "accuracy": "Census address estimate",
+    "city": "Baltimore",
+    "latitude": 39.275773,
+    "location_source": "https://www.tierpoint.com/data-centers/maryland/baltimore/",
+    "longitude": -76.625637,
+    "street": "1401 Russell Street, Baltimore, MD 21230"
+  },
+  "US-TP-BALTIMORE-BWI": {
+    "accuracy": "ZIP area reference",
+    "city": "Linthicum Heights",
+    "latitude": 39.209567,
+    "location_source": "https://www.tierpoint.com/data-centers/maryland/baltimore-bwi/",
+    "longitude": -76.664741,
+    "reported_address": "813 Pinnacle Drive, Linthicum Heights, MD 21090"
+  },
+  "US-TP-BETHLEHEM": {
+    "accuracy": "Census address estimate",
+    "city": "Bethlehem",
+    "latitude": 40.67167,
+    "location_source": "https://www.tierpoint.com/data-centers/pennsylvania/bethlehem/",
+    "longitude": -75.376014,
+    "street": "3864 Courtney Street, Ste 130, Bethlehem, PA 18017"
+  },
+  "US-TP-BOSTON-ANDOVER": {
+    "accuracy": "ZIP area reference",
+    "city": "Andover",
+    "latitude": 42.64804,
+    "location_source": "https://www.tierpoint.com/data-centers/massachusetts/boston-andover/",
+    "longitude": -71.161748,
+    "reported_address": "15 Shattuck Road, Andover, MA 01810"
+  },
+  "US-TP-BOSTON-MARLBOROUGH": {
+    "accuracy": "Census address estimate",
+    "city": "Marlborough",
+    "latitude": 42.313908,
+    "location_source": "https://www.tierpoint.com/data-centers/massachusetts/boston-marlborough/",
+    "longitude": -71.581392,
+    "street": "34 St. Martin Drive, Marlborough, MA 01752"
+  },
+  "US-TP-CHARLOTTE-CENTER-PARK": {
+    "accuracy": "Census address estimate",
+    "city": "Charlotte",
+    "latitude": 35.174314,
+    "location_source": "https://www.tierpoint.com/data-centers/north-carolina/charlotte-center-park/",
+    "longitude": -80.927472,
+    "street": "1805 Center Park Drive, Charlotte, NC 28217"
+  },
+  "US-TP-CHARLOTTE-NORTH-MYERS": {
+    "accuracy": "Census address estimate",
+    "city": "Charlotte",
+    "latitude": 35.22149,
+    "location_source": "https://www.tierpoint.com/data-centers/north-carolina/charlotte-north-myers/",
+    "longitude": -80.835818,
+    "street": "125 North Myers Street, Charlotte, NC 28202"
+  },
+  "US-TP-CHICAGO-POLK": {
+    "accuracy": "Census address estimate",
+    "city": "Chicago",
+    "latitude": 41.871931,
+    "location_source": "https://www.tierpoint.com/data-centers/illinois/chicago/",
+    "longitude": -87.642423,
+    "street": "601 W Polk St, Chicago, IL 60607"
+  },
+  "US-TP-CHICAGO-WEST": {
+    "accuracy": "Census address estimate",
+    "city": "Franklin Park",
+    "latitude": 41.9291,
+    "location_source": "https://www.tierpoint.com/data-centers/illinois/chicago-west/",
+    "longitude": -87.858094,
+    "street": "9333 W Grand Ave, Franklin Park, IL 60131"
+  },
+  "US-TP-DALLAS": {
+    "accuracy": "ZIP area reference",
+    "city": "Dallas",
+    "latitude": 32.814402,
+    "location_source": "https://www.tierpoint.com/data-centers/texas/dallas/",
+    "longitude": -96.878295,
+    "reported_address": "3004 Irving Boulevard, Dallas, TX 75247"
+  },
+  "US-TP-DALLAS-ALLEN": {
+    "accuracy": "Census address estimate",
+    "city": "Allen",
+    "latitude": 33.137144,
+    "location_source": "https://www.tierpoint.com/data-centers/texas/dallas-allen/",
+    "longitude": -96.661341,
+    "street": "820 Allen Commerce Parkway, Allen, TX 75013"
+  },
+  "US-TP-DALLAS-FORT-WORTH": {
+    "accuracy": "Census address estimate",
+    "city": "Fort Worth",
+    "latitude": 32.979144,
+    "location_source": "https://www.tierpoint.com/data-centers/texas/fort-worth/",
+    "longitude": -97.251014,
+    "street": "13701 Independence Pkwy, Fort Worth, TX 76177"
+  },
+  "US-TP-JACKSONVILLE": {
+    "accuracy": "ZIP area reference",
+    "city": "Jacksonville",
+    "latitude": 30.195934,
+    "location_source": "https://www.tierpoint.com/data-centers/florida/jacksonville/",
+    "longitude": -81.50226,
+    "reported_address": "8324 Baymeadows Way, Jacksonville, FL 32256"
+  },
+  "US-TP-KANSAS-CITY-LENEXA": {
+    "accuracy": "Census address estimate",
+    "city": "Lenexa",
+    "latitude": 38.939997,
+    "location_source": "https://www.tierpoint.com/data-centers/kansas/kansas-city-lenexa/",
+    "longitude": -94.757792,
+    "street": "14500 West 105th Street, Lenexa, KS 66215"
+  },
+  "US-TP-LEHIGH-VALLEY": {
+    "accuracy": "ZIP area reference",
+    "city": "Bethlehem",
+    "latitude": 40.659957,
+    "location_source": "https://www.tierpoint.com/data-centers/pennsylvania/lehigh-valley/",
+    "longitude": -75.387306,
+    "reported_address": "3949 Schelden Circle, Bethlehem, PA 18017"
+  },
+  "US-TP-LITTLE-ROCK": {
+    "accuracy": "Census address estimate",
+    "city": "Little Rock",
+    "latitude": 34.756538,
+    "location_source": "https://www.tierpoint.com/data-centers/arkansas/little-rock/",
+    "longitude": -92.443521,
+    "street": "15707 Chenal Parkway, Little Rock, AR 72211"
+  },
+  "US-TP-MILWAUKEE": {
+    "accuracy": "ZIP area reference",
+    "city": "Milwaukee",
+    "latitude": 42.999273,
+    "location_source": "https://www.tierpoint.com/data-centers/wisconsin/milwaukee/",
+    "longitude": -87.943018,
+    "reported_address": "3701 W. Burnham Street, Ste C, Milwaukee, WI 53215"
+  },
+  "US-TP-NASHVILLE": {
+    "accuracy": "Census address estimate",
+    "city": "Franklin",
+    "latitude": 35.924836,
+    "location_source": "https://www.tierpoint.com/data-centers/tennessee/nashville/",
+    "longitude": -86.856916,
+    "street": "311 Eddy Lane, Franklin, TN 37064"
+  },
+  "US-TP-NEW-YORK-HAWTHORNE": {
+    "accuracy": "Campus address estimate",
+    "city": "Hawthorne",
+    "latitude": 41.090951,
+    "location_source": "https://www.tierpoint.com/data-centers/new-york/new-york-hawthorne/",
+    "longitude": -73.813835,
+    "street": "11 Skyline Drive, Hawthorne, NY 10532"
+  },
+  "US-TP-OKLAHOMA-CITY": {
+    "accuracy": "Campus address estimate",
+    "city": "Oklahoma City",
+    "latitude": 35.514183,
+    "location_source": "https://www.tierpoint.com/data-centers/oklahoma/oklahoma-city/",
+    "longitude": -97.59369,
+    "street": "4121 Perimeter Center Place, Oklahoma City, OK 73112"
+  },
+  "US-TP-OMAHA-BELLEVUE": {
+    "accuracy": "Census address estimate",
+    "city": "Bellevue",
+    "latitude": 41.176829,
+    "location_source": "https://www.tierpoint.com/data-centers/nebraska/omaha-bellevue/",
+    "longitude": -95.926408,
+    "street": "1001 North Fort Crook Road, Bellevue, NE 68005"
+  },
+  "US-TP-OMAHA-MIDLANDS": {
+    "accuracy": "Census address estimate",
+    "city": "Papillion",
+    "latitude": 41.137543,
+    "location_source": "https://www.tierpoint.com/data-centers/nebraska/omaha-midlands/",
+    "longitude": -96.042859,
+    "street": "11425 South 84th Street, Papillion, NE 68046"
+  },
+  "US-TP-PHILADELPHIA": {
+    "accuracy": "Census address estimate",
+    "city": "Philadelphia",
+    "latitude": 39.892327,
+    "location_source": "https://www.tierpoint.com/data-centers/pennsylvania/philadelphia/",
+    "longitude": -75.166546,
+    "street": "4775 League Island Boulevard, Philadelphia, PA 19112"
+  },
+  "US-TP-RALEIGH": {
+    "accuracy": "Census address estimate",
+    "city": "Raleigh",
+    "latitude": 35.854413,
+    "location_source": "https://www.tierpoint.com/data-centers/north-carolina/raleigh/",
+    "longitude": -78.595784,
+    "street": "5301 Departure Drive, Raleigh, NC 27616"
+  },
+  "US-TP-RALEIGH-RTP": {
+    "accuracy": "Census address estimate",
+    "city": "Durham",
+    "latitude": 35.898887,
+    "location_source": "https://www.tierpoint.com/data-centers/north-carolina/raleigh-rtp/",
+    "longitude": -78.880038,
+    "street": "99 TW Alexander Drive, Durham, NC 27713"
+  },
+  "US-TP-SEATTLE": {
+    "accuracy": "Census address estimate",
+    "city": "Seattle",
+    "latitude": 47.618629,
+    "location_source": "https://www.tierpoint.com/data-centers/washington/seattle/",
+    "longitude": -122.348836,
+    "street": "100 4th Avenue N., Seattle, WA 98109"
+  },
+  "US-TP-SIOUX-FALLS-EAST": {
+    "accuracy": "Census address estimate",
+    "city": "Sioux Falls",
+    "latitude": 43.594737,
+    "location_source": "https://www.tierpoint.com/data-centers/south-dakota/sioux-falls-east/",
+    "longitude": -96.719265,
+    "street": "700 East 54th Street North, Sioux Falls, SD 57104"
+  },
+  "US-TP-SIOUX-FALLS-WEST": {
+    "accuracy": "Census address estimate",
+    "city": "Sioux Falls",
+    "latitude": 43.6072,
+    "location_source": "https://www.tierpoint.com/data-centers/south-dakota/sioux-falls-west/",
+    "longitude": -96.810879,
+    "street": "5300 North La Mesa Drive, Sioux Falls, SD 57107"
+  },
+  "US-TP-SPOKANE": {
+    "accuracy": "Campus address estimate",
+    "city": "Liberty Lake",
+    "latitude": 47.671353,
+    "location_source": "https://www.tierpoint.com/data-centers/washington/spokane/",
+    "longitude": -117.091012,
+    "street": "23403 E. Mission Avenue, Liberty Lake, WA 99019"
+  },
+  "US-TP-ST-LOUIS-LOCUST": {
+    "accuracy": "Census address estimate",
+    "city": "St. Louis",
+    "latitude": 38.633742,
+    "location_source": "https://www.tierpoint.com/data-centers/missouri/st-louis-locust/",
+    "longitude": -90.212215,
+    "street": "2300 Locust Street, St. Louis, MO 63103"
+  },
+  "US-TP-ST-LOUIS-MILLPARK": {
+    "accuracy": "Census address estimate",
+    "city": "Maryland Heights",
+    "latitude": 38.69891,
+    "location_source": "https://www.tierpoint.com/data-centers/missouri/st-louis-millpark/",
+    "longitude": -90.409987,
+    "street": "2315 Millpark Drive, STE 104, Maryland Heights, MO 63043"
+  },
+  "US-TP-ST-LOUIS-OLIVE": {
+    "accuracy": "Census address estimate",
+    "city": "St. Louis",
+    "latitude": 38.62944,
+    "location_source": "https://www.tierpoint.com/data-centers/missouri/st-louis-olive/",
+    "longitude": -90.195806,
+    "street": "1111 Olive Street, St. Louis, MO 63101"
+  },
+  "US-TP-TEKPARK-CAMPUS": {
+    "accuracy": "Census address estimate",
+    "city": "Breinigsville",
+    "latitude": 40.543123,
+    "location_source": "https://www.tierpoint.com/data-centers/pennsylvania/tekpark-campus/",
+    "longitude": -75.659852,
+    "street": "9999 Hamilton Blvd, Breinigsville, PA 18031"
+  },
+  "US-TP-TULSA-ARCHER": {
+    "accuracy": "Census address estimate",
+    "city": "Tulsa",
+    "latitude": 36.158758,
+    "location_source": "https://www.tierpoint.com/data-centers/oklahoma/tulsa-archer/",
+    "longitude": -95.988862,
+    "street": "322 E. Archer Street, Tulsa, OK 74120"
+  },
+  "US-TP-TULSA-STATE-FARM": {
+    "accuracy": "Census address estimate",
+    "city": "Tulsa",
+    "latitude": 36.095324,
+    "location_source": "https://www.tierpoint.com/data-centers/oklahoma/tulsa-state-farm/",
+    "longitude": -95.839523,
+    "street": "12151 E State Farm Boulevard, Tulsa, OK 74146"
+  },
+  "US-TP-VALLEY-FORGE": {
+    "accuracy": "Census address estimate",
+    "city": "Norristown",
+    "latitude": 40.121457,
+    "location_source": "https://www.tierpoint.com/data-centers/pennsylvania/valley-forge/",
+    "longitude": -75.419924,
+    "street": "1000 Adams Avenue, Norristown, PA 19403"
+  },
+  "US-TP-WATERBURY": {
+    "accuracy": "Census address estimate",
+    "city": "Waterbury",
+    "latitude": 41.55439,
+    "location_source": "https://www.tierpoint.com/data-centers/connecticut/waterbury/",
+    "longitude": -73.041036,
+    "street": "108 Bank Street, 5th Floor, Waterbury, CT 06702"
+  }
+}

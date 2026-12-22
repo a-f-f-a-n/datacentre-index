@@ -162,3 +162,7 @@ Use Status on the map to distinguish operating, planned, unknown and mixed group
 ## Phase 34 — Rank company portfolios and compare documented construction roles
 
 Companies and Contractors rank distinct projects, show roles and coverage, compare shared developments and export filtered portfolios. Shared project counts describe co-involvement only. Contractor coverage includes 34 firms across 23 developments. The production build, 42 backend tests and 25 browser tests passed.
+
+## Phase 35 — Refine site addresses using operator maps and Census address ranges
+
+324 US site reviews include 273 street or campus estimates and 25 operator map points. Another 24 use ZIP areas and two retain city references. Each address links to an operator source.
