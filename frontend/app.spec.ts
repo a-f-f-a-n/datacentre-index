@@ -459,3 +459,29 @@ test("facility use filters and distinct property roles", async ({page})=>{
   for(const role of ["Owner · RD Michigan Property Owner I LLC","Tenant · Oracle","Customer · OpenAI"])
     await expect(page.locator(".profile")).toContainText(role);
 });
+
+test("Early Signals separates filings, persists bookmarks and opens supporting profiles", async ({page}) => {
+  await page.goto("/?date=2026-12-22");
+  await page.getByRole("button",{name:"Early Signals",exact:true}).click();
+  const list = page.locator(".signals");
+  await expect(list.locator("li")).toHaveCount(13);
+  await list.getByLabel("Signal type").selectOption("Power");
+  await expect(list.locator("li")).toHaveCount(1);
+  await expect(list).toContainText("Indus");
+  await list.getByLabel("Signal type").selectOption("");
+  await page.getByLabel("Global search").fill("DFW10");
+  await expect(list.locator("li")).toHaveCount(1);
+  await list.getByRole("button",{name:/Save Red Oak/}).click();
+  await page.getByLabel("Global search").fill("");
+  await page.reload();
+  await list.getByText("Saved only").click();
+  await expect(list.locator("li")).toHaveCount(1);
+  await list.getByText("View development").click();
+  await expect(page.locator(".profile")).toContainText("Red Oak");
+  await page.goto("/?view=Early+Signals&country=US&date=2026-03-19");
+  await expect(list.locator("li")).toHaveCount(4);
+  await expect(list).not.toContainText("DFW11");
+  await page.setViewportSize({width:390,height:780});
+  await expect(list.getByText("Export CSV")).toBeVisible();
+  expect(await list.evaluate(el=>el.scrollWidth<=el.clientWidth)).toBeTruthy();
+});

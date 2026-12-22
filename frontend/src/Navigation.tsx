@@ -14,6 +14,7 @@ import {
   BriefcaseBusiness,
   BookOpen,
   HardHat,
+  Radar,
   Landmark,
   LayoutGrid,
 } from "lucide-react";
@@ -32,6 +33,7 @@ const GROUPS = [
     label: "Intelligence",
     items: [
       ["Construction", HardHat],
+      ["Early Signals", Radar],
       ["Companies", BriefcaseBusiness],
       ["Contractors", Users],
       ["Relationships", Network],

@@ -1,0 +1,27 @@
+.signals { container-type: inline-size; }
+.signals ol { padding: 0; list-style: none; }
+.signals li {
+  display: grid;
+  grid-template-columns: 110px minmax(0,1fr) auto;
+  gap: 18px;
+  align-items: start;
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+}
+.signals h2 { margin: 0; font-size: 16px; color: var(--fg); text-transform: none; letter-spacing: -.01em; }
+.signals time { font: 12px var(--mono); color: var(--accent-strong); }
+.signals small { display: block; margin-top: 4px; color: var(--muted); }
+.signals p { max-width: 66ch; margin: 9px 0; }
+.signal-next { color: var(--muted); }
+.signal-next strong { margin-right: 6px; color: var(--fg); font-weight: 500; }
+.signal-tools, .signal-links { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+.signal-tools { margin: 22px 0 12px; }
+.signal-tools span { color: var(--muted); font: 12px var(--mono); margin-left: auto; }
+.signals a { display: inline-flex; gap: 5px; align-items: center; margin: 0; font-size: 12px; }
+.signals button[aria-pressed=true] { background: var(--accent-soft); color: var(--accent-strong); }
+@container (max-width: 540px) {
+  .signals li { grid-template-columns: minmax(0,1fr) auto; gap: 4px; }
+  .signals li > div:first-child { display: flex; align-items: baseline; gap: 10px; }
+  .signals li > div:nth-child(2) { grid-column: 1 / -1; }
+  .signals li button { grid-column: 2; grid-row: 1; }
+}

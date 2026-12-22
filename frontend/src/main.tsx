@@ -34,6 +34,7 @@ import "@fontsource-variable/inter";
 import "@fontsource/ibm-plex-mono/500.css";
 import "./style.css";
 import "./workspace.css";
+const EarlySignals = lazy(() => import("./EarlySignals"));
 const Research = lazy(() => import("./Research"));
 const Analytics = lazy(() => import("./Analytics"));
 const Graph = lazy(() => import("./Graph"));
@@ -190,7 +191,7 @@ function App() {
   const [snapshot, setSnapshot] = useState<Snapshot>(),
     [page, turn] = useState(0),
     [zoom, zoomTo] = useState(4);
-  const needsLinks = !["Map","Developments"].includes(view);
+  const needsLinks = !["Map","Developments","Early Signals"].includes(view);
   const financial = view === "Analytics" || view === "Investment";
   const mapZoom = (snapshot?.total ?? 0)>1000 ? zoom : 4;
   const box = viewport && view === "Map" ? bounds : "";
@@ -256,7 +257,12 @@ function App() {
         const hit = await read<Snapshot>(url,signal);
         if (signal.aborted) return;
         mapReady.current = true;
-        setSnapshot(hit);
+        // An overview resize can request a different grid level with identical
+        // bounded results. Preserve the marker array so the map keeps its pins.
+        setSnapshot(previous => previous && previous.markers !== hit.markers &&
+          previous.markers.length === hit.markers.length &&
+          JSON.stringify(previous.markers) === JSON.stringify(hit.markers)
+            ? {...hit, markers: previous.markers} : hit);
         const all = hit.total<=320 ? hit.markers : needsLinks ?
           await batches(hit.total ? Math.ceil(hit.total/1000) : 0, signal,
             i=>read<Project[]>(url+"&research_page="+i,signal)) : hit.items;
@@ -637,6 +643,8 @@ function App() {
                   edges={edges}
                   select={select}
                 />
+              ) : view === "Early Signals" ? (
+                <EarlySignals {...{date, q, country, region}} />
               ) : view === "Management" ? (
                 <Management rows={rows} edges={edges} />
               ) : view === "Watchlist" ? (
