@@ -122,7 +122,8 @@
               "MasTec"
             ]
           },
-          "verification": "Confirmed"
+          "verification": "Confirmed",
+          "id": "US-AWS-RICHMOND-NC-construction39-u0"
         }
       ]
     },
@@ -134,7 +135,8 @@
           "roles": {
             "General contractor": "Ryan Companies"
           },
-          "verification": "Confirmed"
+          "verification": "Confirmed",
+          "id": "US-AWS-WHEATFIELD-construction39-t2"
         }
       ]
     },
@@ -155,6 +157,7 @@
             120517941,
             "Registered building estimate"
           ],
+          "id": "US-ALN-DFW-03-construction39-t3",
           "currency": "USD"
         }
       ]
@@ -176,6 +179,7 @@
             120000000,
             "Tenant fit-out estimate"
           ],
+          "id": "US-ALN-DFW-04-construction39-t4",
           "currency": "USD"
         },
         {
@@ -198,6 +202,7 @@
             700000000,
             "Reported development estimate"
           ],
+          "id": "US-ALN-DFW-04-construction39-s4",
           "event": "Construction review",
           "currency": "USD"
         }
@@ -219,7 +224,8 @@
             72,
             "Unspecified",
             "Initial facility"
-          ]
+          ],
+          "id": "US-ALN-IAD-04-construction39-t5.2"
         }
       ]
     },
@@ -240,7 +246,8 @@
           "estimate": [
             "2027-Q1",
             "quarter"
-          ]
+          ],
+          "id": "US-ALN-LBB-01-construction39-t6"
         }
       ]
     },
@@ -255,7 +262,8 @@
             72,
             "IT load",
             "Design"
-          ]
+          ],
+          "id": "US-ALN-NEO-01-construction39-u1"
         }
       ]
     },
@@ -270,7 +278,8 @@
             36,
             "IT load",
             "Design"
-          ]
+          ],
+          "id": "US-ALN-ORD-02-construction39-s8"
         }
       ]
     },
@@ -284,7 +293,8 @@
           "estimate": [
             "2028",
             "year"
-          ]
+          ],
+          "id": "US-ALN-ORD-03-construction39-s9.2"
         }
       ]
     },
@@ -299,7 +309,8 @@
             72,
             "IT load",
             "Design"
-          ]
+          ],
+          "id": "US-ALN-PDX-01-construction39-t10"
         }
       ]
     },
@@ -315,6 +326,7 @@
             "IT load",
             "Phase 07-2"
           ],
+          "id": "US-ALN-PHX-07-construction39-t12",
           "event": "Construction review"
         }
       ]
@@ -330,7 +342,8 @@
             100,
             "Unspecified",
             "Lower bound (strict)"
-          ]
+          ],
+          "id": "US-ALN-SLC-03-construction39-t13.3"
         }
       ]
     },
@@ -346,6 +359,7 @@
             "Available power",
             "Available at listing"
           ],
+          "id": "US-COLOGIX-ASH2-construction39-s16",
           "event": "Construction review"
         }
       ]
@@ -366,6 +380,7 @@
             1800000000,
             "Redevelopment estimate"
           ],
+          "id": "US-CW-NEST11-construction39-s17",
           "event": "Construction review",
           "currency": "USD"
         }
@@ -388,6 +403,7 @@
             256000000,
             "DFW9 building estimate"
           ],
+          "id": "US-DATABANK-RED-OAK-CAMPUS-construction39-u8",
           "currency": "USD"
         },
         {
@@ -403,6 +419,7 @@
             301000000,
             "DFW10 fit-out estimate"
           ],
+          "id": "US-DATABANK-RED-OAK-CAMPUS-construction39-m21",
           "currency": "USD"
         },
         {
@@ -418,6 +435,7 @@
             315000000,
             "DFW11 fit-out estimate"
           ],
+          "id": "US-DATABANK-RED-OAK-CAMPUS-construction39-m22",
           "currency": "USD"
         }
       ]
@@ -435,6 +453,7 @@
             192000000,
             "Reported construction cost"
           ],
+          "id": "US-FLEXENTIAL-DENVER-PARKER-construction39-s20",
           "currency": "USD"
         }
       ]
@@ -454,7 +473,8 @@
           "estimate": [
             "2027-Q1",
             "quarter"
-          ]
+          ],
+          "id": "US-H5-HERNDON-construction39-s21.1"
         }
       ]
     },
@@ -469,6 +489,7 @@
             "2026",
             "year"
           ],
+          "id": "US-LAMBDA-CHI-construction39-s24",
           "event": "Construction review"
         }
       ]

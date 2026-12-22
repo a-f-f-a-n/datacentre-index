@@ -42,7 +42,7 @@ def add_records(add, catalogue, currency, reviewed=reviewed):
             add(s.projects, code, name=site["name"], location=site["location"])
         for entry in site["entries"]:
             source = entry["source"]
-            key = f"{code}-{source}"
+            key = entry.get("id", f"{code}-{source}")
             add(s.claims, key, project=code, summary=entry["summary"], verification=entry.get("verification", "Confirmed"),
                 event_date=date.fromisoformat(entry["date"]) if "date" in entry else None)
             add(s.links, key, claim=key, source=source)
