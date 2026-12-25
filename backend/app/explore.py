@@ -50,7 +50,9 @@ def build(db, day, actual):
         item["uses"] = classify(row.id, uses[row.id], row.name)
         names = [ALTERNATE_NAMES[cid] for cid in uses[row.id] if cid in ALTERNATE_NAMES]
         terms = [*names, *item["uses"], row.id, row.name, row.region, row.metro, row.city or "",
-                 item["city"] or "", item.get("street", item.get("reported_address", "")), "United States USA" if row.country == "US" else "Canada"]
+                 item["city"] or "", item.get("street", item.get("reported_address", "")), {"US":"United States USA", "CA":"Canada", "MX":"Mexico México MX"}.get(row.country, row.country)]
+        if row.region == "Ciudad de México":
+            terms.append("CDMX")
         result.append((item, fold(" ".join(terms))))
     firms = db.execute(sa.select(c.c.project,partners.c.company)
         .select_from(partners.join(c).join(links).join(sources))
@@ -79,14 +81,14 @@ def bins(rows, zoom):
     if 320 < len(rows) <= 1000 and "name" in rows[0]:
         sites = defaultdict(list)
         for row in rows:
-            point = (row["longitude"], row["latitude"])
-            if None not in point:
-                sites[point].append(row)
+            x, y = row["longitude"], row["latitude"]
+            if x is not None and y is not None:
+                sites[x, y, row.get("country")].append(row)
         width = 0.0001
         while len(sites)>320:
             cells = defaultdict(list)
-            for x,y in sites:
-                cells[floor(x/width),floor(y/width)].extend(sites[x,y])
+            for (x, y, country), members in sites.items():
+                cells[floor(x/width), floor(y/width), country].extend(members)
             if len(cells)<=320:
                 sites=cells
             width*=2
@@ -111,15 +113,15 @@ def bins(rows, zoom):
         x,y = row["longitude"],row["latitude"]
         if x is None or y is None:
             continue
-        cell = (floor(x/width),floor(y/width))
+        cell = (floor(x/width),floor(y/width),row.get('country'))
         if cell not in groups:
             groups[cell] = dict(row,weight=1,extent=[x,y,x,y],status_counts=Counter([row.get("last_reported_status") or "Unknown"]))
         else:
             merge_cell(groups[cell], 1, (x,y,x,y), [row.get("last_reported_status") or "Unknown"])
     while len(groups)>320:
         parents = {}
-        for (x,y),marker in groups.items():
-            key = (x//2,y//2)
+        for (x,y,country),marker in groups.items():
+            key = (x//2,y//2,country)
             if key in parents:
                 merge_cell(parents[key],marker["weight"],marker["extent"],marker["status_counts"])
             else:
@@ -142,7 +144,7 @@ def explore(country:str="", financial:bool=False, as_of:date=date.max, actual:bo
             sort:Literal["name","region","last_reported_status"]="name",
             min_mw:float|None=Query(None,ge=0),max_mw:float|None=Query(None,ge=0),
             min_cost:float|None=Query(None,ge=0),max_cost:float|None=Query(None,ge=0),
-            currency:Literal["CAD","USD"]="USD", since:date|None=None,
+            currency:Literal["CAD","USD","MXN"]="USD", since:date|None=None,
             research_page:int|None=Query(None,ge=0), page:int=Query(0,ge=0), db:Session=Depends(session)):
     limits=None
     if bbox:
@@ -209,6 +211,8 @@ def explore(country:str="", financial:bool=False, as_of:date=date.max, actual:bo
         candidates = index
     for row,text in (() if direct else candidates):
         if use and use not in row.get("uses", ()):
+            continue
+        if term in ("mexico", "mx") and row["country"] != "MX":
             continue
         if country and row["country"] != country:
             continue

@@ -1,0 +1,1711 @@
+{
+  "locations": {
+    "MX-CDMX": {
+      "state": "Ciudad de México",
+      "city": "Mexico City",
+      "metro": "Mexico City",
+      "latitude": 19.42847,
+      "longitude": -99.12766,
+      "accuracy": "City reference"
+    },
+    "MX-QRO": {
+      "state": "Querétaro",
+      "city": "Querétaro",
+      "metro": "Querétaro",
+      "latitude": 20.58806,
+      "longitude": -100.38806,
+      "accuracy": "City reference"
+    },
+    "MX-COL": {
+      "state": "Querétaro",
+      "city": "Colón",
+      "metro": "Querétaro",
+      "latitude": 20.78299,
+      "longitude": -100.05005,
+      "accuracy": "City reference"
+    },
+    "MX-AGUA": {
+      "state": "Querétaro",
+      "city": "Agua Azul",
+      "metro": "Querétaro",
+      "latitude": 20.60295,
+      "longitude": -100.2042,
+      "accuracy": "Locality reference"
+    },
+    "MX-MAR": {
+      "state": "Querétaro",
+      "city": "El Marqués",
+      "metro": "Querétaro",
+      "latitude": 20.60639,
+      "longitude": -100.33114,
+      "accuracy": "Municipality reference"
+    },
+    "MX-MTY": {
+      "state": "Nuevo León",
+      "city": "Monterrey",
+      "metro": "Monterrey",
+      "latitude": 25.68435,
+      "longitude": -100.31721,
+      "accuracy": "City reference"
+    },
+    "MX-APO": {
+      "state": "Nuevo León",
+      "city": "Apodaca",
+      "metro": "Monterrey",
+      "latitude": 25.78143,
+      "longitude": -100.18911,
+      "accuracy": "City reference"
+    },
+    "MX-SMA": {
+      "state": "Guanajuato",
+      "city": "San Miguel de Allende",
+      "metro": "San Miguel de Allende",
+      "latitude": 20.91528,
+      "longitude": -100.74389,
+      "accuracy": "City reference"
+    },
+    "MX-AMX": {
+      "state": "Guanajuato",
+      "city": "Amexhe",
+      "metro": "Apaseo el Grande",
+      "latitude": 20.55166,
+      "longitude": -100.58488,
+      "accuracy": "Locality reference"
+    },
+    "MX-TEP": {
+      "state": "Estado de México",
+      "city": "Tepotzotlán",
+      "metro": "Mexico City",
+      "latitude": 19.7137,
+      "longitude": -99.22333,
+      "accuracy": "City reference"
+    },
+    "MX-CUN": {
+      "state": "Quintana Roo",
+      "city": "Cancún",
+      "metro": "Cancún",
+      "latitude": 21.17429,
+      "longitude": -86.84656,
+      "accuracy": "City reference"
+    },
+    "MX-MID": {
+      "state": "Yucatán",
+      "city": "Mérida",
+      "metro": "Mérida",
+      "latitude": 20.967,
+      "longitude": -89.62318,
+      "accuracy": "City reference"
+    },
+    "MX-GDL": {
+      "state": "Jalisco",
+      "city": "Guadalajara",
+      "metro": "Guadalajara",
+      "latitude": 20.67738,
+      "longitude": -103.34749,
+      "accuracy": "City reference"
+    },
+    "MX-TLA": {
+      "state": "Jalisco",
+      "city": "Tlaquepaque",
+      "metro": "Guadalajara",
+      "latitude": 20.64121,
+      "longitude": -103.29342,
+      "accuracy": "City reference"
+    },
+    "MX-AGU": {
+      "state": "Aguascalientes",
+      "city": "Aguascalientes",
+      "metro": "Aguascalientes",
+      "latitude": 21.88262,
+      "longitude": -102.2843,
+      "accuracy": "City reference"
+    },
+    "MX-CJS": {
+      "state": "Chihuahua",
+      "city": "Ciudad Juárez",
+      "metro": "Ciudad Juárez",
+      "latitude": 31.72024,
+      "longitude": -106.46084,
+      "accuracy": "City reference"
+    },
+    "MX-LAGO": {
+      "state": "Estado de México",
+      "city": "Atizapán de Zaragoza",
+      "metro": "Mexico City",
+      "latitude": 19.54367,
+      "longitude": -99.23449,
+      "accuracy": "Municipality reference"
+    },
+    "MX-KIO-MEX4": {
+      "state": "Estado de México",
+      "city": "Huixquilucan",
+      "metro": "Mexico City",
+      "latitude": 19.400361,
+      "longitude": -99.274194,
+      "accuracy": "Operator map point"
+    },
+    "MX-KIO-MEX5": {
+      "state": "Estado de México",
+      "city": "Tultitlán",
+      "metro": "Mexico City",
+      "latitude": 19.628167,
+      "longitude": -99.148667,
+      "accuracy": "Operator map point"
+    },
+    "MX-KIO-MEX6": {
+      "state": "Estado de México",
+      "city": "Lerma",
+      "metro": "Lerma",
+      "latitude": 19.202028,
+      "longitude": -99.555417,
+      "accuracy": "Operator map point"
+    },
+    "MX-KIO-MTY1": {
+      "state": "Nuevo León",
+      "city": "San Pedro Garza García",
+      "metro": "Monterrey",
+      "latitude": 25.649333,
+      "longitude": -100.358556,
+      "accuracy": "Operator map point"
+    },
+    "MX-KIO-HER1": {
+      "state": "Sonora",
+      "city": "Hermosillo",
+      "metro": "Hermosillo",
+      "latitude": 29.085444,
+      "longitude": -110.961111,
+      "accuracy": "Operator map point"
+    },
+    "MX-SAN": {
+      "state": "Jalisco",
+      "city": "San Agustín",
+      "metro": "Guadalajara",
+      "latitude": 20.54772,
+      "longitude": -103.46714,
+      "accuracy": "City reference"
+    },
+    "MX-DGO": {
+      "state": "Durango",
+      "city": "Durango",
+      "metro": "Durango",
+      "latitude": 24.02772,
+      "longitude": -104.65318,
+      "accuracy": "State capital reference"
+    }
+  },
+  "sources": {
+    "mx-buildmx0.1": {
+      "title": "Misión Crítica en tiempo récord: el compromiso de GAYA con ODATA",
+      "url": "https://blog.gaya.mx/misioncritica-gaya?hs_amp=true",
+      "publisher": "GAYA",
+      "published": "2026-09-03",
+      "kind": "Construction portfolio"
+    },
+    "mx-buildmx5": {
+      "title": "Kio Tultitlán - GAYA",
+      "url": "https://gaya.mx/kio-tultitlan/",
+      "publisher": "GAYA",
+      "kind": "Construction portfolio"
+    },
+    "mx-ki0": {
+      "title": "MEX | 1 Santa Fe | KIO Data Centers",
+      "url": "https://kiodatacenters.com/ubicaciones/mexico-santa-fe-1",
+      "publisher": "KIO Data Centers",
+      "kind": "Facility specifications"
+    },
+    "mx-ki1": {
+      "title": "MEX | 2 Santa Fe | KIO Data Centers",
+      "url": "https://kiodatacenters.com/ubicaciones/mexico-santa-fe-2",
+      "publisher": "KIO Data Centers",
+      "kind": "Facility specifications"
+    },
+    "mx-ki2": {
+      "title": "MEX | 3 Santa Fe | KIO Data Centers",
+      "url": "https://kiodatacenters.com/ubicaciones/mexico-santa-fe-3",
+      "publisher": "KIO Data Centers",
+      "kind": "Facility specifications"
+    },
+    "mx-ki3": {
+      "title": "MEX | 4 Interlomas | KIO Data Centers",
+      "url": "https://kiodatacenters.com/ubicaciones/mex-4-interlomas",
+      "publisher": "KIO Data Centers",
+      "kind": "Facility specifications"
+    },
+    "mx-ki4": {
+      "title": "MEX | 5 Tultitlán | KIO Data Centers",
+      "url": "https://kiodatacenters.com/ubicaciones/mex-5-tultitlan",
+      "publisher": "KIO Data Centers",
+      "kind": "Facility specifications"
+    },
+    "mx-ki5": {
+      "title": "MEX | 6 Toluca | KIO Data Centers",
+      "url": "https://kiodatacenters.com/ubicaciones/mex-6-lerma",
+      "publisher": "KIO Data Centers",
+      "kind": "Facility specifications"
+    },
+    "mx-ki6": {
+      "title": "QRO | 1 Querétaro | KIO Data Centers",
+      "url": "https://kiodatacenters.com/ubicaciones/qro-1",
+      "publisher": "KIO Data Centers",
+      "kind": "Facility specifications"
+    },
+    "mx-ki7": {
+      "title": "QRO | 2 Querétaro | KIO Data Centers",
+      "url": "https://kiodatacenters.com/ubicaciones/qro-2",
+      "publisher": "KIO Data Centers",
+      "kind": "Facility specifications"
+    },
+    "mx-ki8": {
+      "title": "MTY | 1 Monterrey | KIO Data Centers",
+      "url": "https://kiodatacenters.com/ubicaciones/mty-1",
+      "publisher": "KIO Data Centers",
+      "kind": "Facility specifications"
+    },
+    "mx-ki9": {
+      "title": "HER | 1 Hermosillo | KIO Data Centers",
+      "url": "https://kiodatacenters.com/ubicaciones/her-1-hermosillo",
+      "publisher": "KIO Data Centers",
+      "kind": "Facility specifications"
+    },
+    "mx-ki10": {
+      "title": "MER | 1 Merida Yucatan",
+      "url": "https://kiodatacenters.com/ubicaciones/mer-1-merida",
+      "publisher": "KIO Data Centers",
+      "kind": "Facility specifications"
+    },
+    "mx-o16.1": {
+      "title": "Kio opens data center in Queretaro, Mexico",
+      "url": "https://www.datacenterdynamics.com/en/news/kio-reinforces-queretaros-digital-hub-with-opening-new-data-center/",
+      "publisher": "Data Center Dynamics",
+      "published": "2025-12-11",
+      "kind": "Facility report"
+    },
+    "mx-p10.1": {
+      "title": "KIO Data Centers consolida su Mega Campus Querétaro y perfila una nueva etapa de crecimiento",
+      "url": "https://kiodatacenters.com/blog/expansion/mega-campus-data-center-queretaro-crecimiento",
+      "publisher": "KIO Data Centers",
+      "kind": "Expansion"
+    },
+    "mx-z11": {
+      "title": "KIO Data Centers inicia construcción de KIO MEX8 en Ciudad de México",
+      "url": "https://www.datacenterdynamics.com/es/noticias/kio-data-centers-inicia-construcci%C3%B3n-de-kio-mex8-en-ciudad-de-m%C3%A9xico/",
+      "publisher": "Data Center Dynamics",
+      "published": "2026-03-10",
+      "kind": "Construction commencement"
+    },
+    "mx-a2": {
+      "title": "KIO Data Centers anuncia el inicio de construcción de su nuevo centro de datos en la CDMX",
+      "url": "https://kiodatacenters.com/blog/novedades/kio-data-centers-anuncia-el-inicio-de-construccion-de-su-nuevo-centro-de-datos-en-la-cdmx",
+      "publisher": "KIO Data Centers",
+      "kind": "Project announcement"
+    },
+    "mx-p14": {
+      "title": "Equinix Completes US$175 Million Acquisition of Three Data Centers in Mexico",
+      "url": "https://www.prnewswire.com/news-releases/equinix-completes-us175-million-acquisition-of-three-data-centers-in-mexico-300984094.html",
+      "publisher": "Equinix",
+      "published": "2020-01-09",
+      "kind": "Acquisition"
+    },
+    "mx-e": {
+      "title": "MX1",
+      "url": "https://www.equinix.com/data-centers/americas-colocation/mexico-colocation/mexico-city-data-centers/mx1",
+      "publisher": "Equinix",
+      "kind": "Facility specifications"
+    },
+    "mx-m0.1": {
+      "title": "MX2",
+      "url": "https://www.equinix.com/data-centers/americas-colocation/mexico-colocation/mexico-city-data-centers/mx2",
+      "publisher": "Equinix",
+      "kind": "Facility specifications"
+    },
+    "mx-m0": {
+      "title": "MO1",
+      "url": "https://www.equinix.com/data-centers/americas-colocation/mexico-colocation/monterrey-data-centers/mo1",
+      "publisher": "Equinix",
+      "kind": "Facility specifications"
+    },
+    "mx-a4": {
+      "title": "Equinix opens MO2 data center in Monterrey, Mexico",
+      "url": "https://www.datacenterdynamics.com/en/news/equinix-opens-mo2-in-monterrey-with-250-million-dollars-and-more-than-500-jobs/",
+      "publisher": "Data Center Dynamics",
+      "published": "2025-10-29",
+      "kind": "Opening report"
+    },
+    "mx-a0": {
+      "title": "MO2",
+      "url": "https://www.equinix.com/data-centers/americas-colocation/mexico-colocation/monterrey-data-centers/mo2",
+      "publisher": "Equinix",
+      "kind": "Facility specifications"
+    },
+    "mx-n19.1": {
+      "title": "Ascenty abre dos data centers en México, los primeros de la empresa en el país - Ascenty",
+      "url": "https://ascenty.com/es/blog/news-ascenty-es/ascenty-abre-dos-data-centers-en-mexico-los-primeros-de-la-empresa-en-el-pais%EF%BF%BC/",
+      "publisher": "Ascenty",
+      "published": "2022-08-23",
+      "kind": "Opening report"
+    },
+    "mx-o15": {
+      "title": "Folder_Ascenty Data Centers México - ES",
+      "url": "https://ascenty.com/wp-content/uploads/2022/04/Folder_Ascenty-Data-Centers-Me%CC%81xico-ES.pdf#page=2",
+      "publisher": "Ascenty",
+      "kind": "Facility specifications"
+    },
+    "mx-p11": {
+      "title": "ODATA inaugura el primer Data Center Hyperscale de México - ODATA Colocation",
+      "url": "https://odatacolocation.com/es/blog/imprensa/odata-inaugura-el-primer-data-center-hyperscale-de-mexico/",
+      "publisher": "ODATA",
+      "published": "2022-05-23",
+      "kind": "Opening report"
+    },
+    "mx-o4": {
+      "title": "Ubicación de los centros de datos y mapa del campus | Aligned",
+      "url": "https://aligneddc.com/es/locations/",
+      "publisher": "Aligned Data Centers",
+      "kind": "Operator directory"
+    },
+    "mx-o13.1": {
+      "title": "OData's QR02 facility goes live in Guanajuato, Mexico",
+      "url": "https://www.datacenterdynamics.com/en/news/odatas-qr02-facility-goes-live-in-guanajuato-mexico/",
+      "publisher": "Data Center Dynamics",
+      "published": "2024-07-12",
+      "kind": "Opening report"
+    },
+    "mx-o3": {
+      "title": "ODATA anuncia el lanzamiento de su mayor centro de datos en México, con 300 MW de capacidad de TI - ODATA Colocation",
+      "url": "https://odatacolocation.com/es/blog/imprensa/odata-anuncia-el-lanzamiento-de-su-mayor-centro-de-datos-en-mexico-con-300-mw-de-capacidad-de-ti/",
+      "publisher": "ODATA",
+      "published": "2025-05-01",
+      "kind": "Opening report"
+    },
+    "mx-o2": {
+      "title": "Hyperscale Data Center Mexico: Querétaro Expansion",
+      "url": "https://aligneddc.com/press-release/odata-expands-digital-infrastructure-with-fourth-hyperscale-data-center-in-mexico/",
+      "publisher": "ODATA",
+      "published": "2025-08-15",
+      "kind": "Opening report"
+    },
+    "mx-o9": {
+      "title": "Centros de Datos Telmex Triara consolidan su liderazgo - Acerca de Telmex",
+      "url": "https://telmex.com/web/acerca-de-telmex/w/centros-de-datos-telmex-triara-consolidan-su-liderazgo",
+      "publisher": "Telmex",
+      "published": "2025-11-12",
+      "kind": "Operations certification"
+    },
+    "mx-p13": {
+      "title": "Scala Data Centers invierte 80 millones de dólares en construir su primer data center hiperescala en México",
+      "url": "https://www.datacenterdynamics.com/es/noticias/scala-data-centers-invierte-80-millones-de-d%C3%B3lares-en-construir-su-primer-data-center-hiperescala-en-m%C3%A9xico/",
+      "publisher": "Data Center Dynamics",
+      "published": "2023-08-24",
+      "kind": "Construction announcement"
+    },
+    "mx-n6.1": {
+      "title": "Scala Data Centers Invests US$ 80 Million in the First Hyperscale Data Center in Tepotzotlán, Mexico - Scala Data Centers",
+      "url": "https://scaladatacenters.com/en/scala-data-centers-invests-us-80-million-in-the-first-hyperscale-data-center-in-tepotzotlan-mexico/",
+      "publisher": "Scala Data Centers",
+      "kind": "Investment"
+    },
+    "mx-o5": {
+      "title": "About Us - Scala Data Centers",
+      "url": "https://scaladatacenters.com/en/about-us/",
+      "publisher": "Scala Data Centers",
+      "kind": "Opening report"
+    },
+    "mx-m11": {
+      "title": "Plan México avanza: Se anuncia inversión de 4 mil 800 mdd de CloudHQ para la construcción de 6 Centros de Datos en Querétaro | Presidencia de la República | Gobierno | gob.mx",
+      "url": "https://www.gob.mx/presidencia/prensa/plan-mexico-avanza-se-anuncia-inversion-de-4-mil-800-mdd-de-cloudhq-para-la-construccion-de-6-centros-de-datos-en-queretaro?idiom=en",
+      "publisher": "Presidencia de México",
+      "published": "2025-09-25",
+      "kind": "Project announcement"
+    },
+    "mx-o12": {
+      "title": "CloudHQ eleva a 6.000 millones de dólares su campus de datos en México",
+      "url": "https://www.datacenterdynamics.com/es/noticias/cloudhq-eleva-a-6000-millones-de-d%C3%B3lares-su-campus-de-datos-en-m%C3%A9xico/",
+      "publisher": "Data Center Dynamics",
+      "published": "2026-10-13",
+      "kind": "Construction update"
+    },
+    "mx-m10": {
+      "title": "QRO Campus - CloudHQ - Where Data Lives",
+      "url": "https://cloudhq.com/facilities/qro-campus/",
+      "publisher": "CloudHQ",
+      "kind": "Delivery forecast"
+    },
+    "mx-p7.1": {
+      "title": "Terranova launches in Mexico with its first data center campus",
+      "url": "https://www.datacenterdynamics.com/en/news/terranova-launches-in-mexico-with-its-first-data-center-campus/",
+      "publisher": "Data Center Dynamics",
+      "published": "2026-02-18",
+      "kind": "Opening report"
+    },
+    "mx-p21": {
+      "title": "TERRANOVA cuadruplica su data center en Guanajuato con 70M$",
+      "url": "https://www.datacenterdynamics.com/es/noticias/terranova-cuadruplica-su-data-center-en-guanajuato-con-70m/",
+      "publisher": "Data Center Dynamics",
+      "published": "2026-12-11",
+      "kind": "Expansion"
+    },
+    "mx-p20": {
+      "title": "MTP inaugurates data center in Mexico City",
+      "url": "https://www.datacenterdynamics.com/en/news/mtp-inaugurates-data-center-in-mexico-city/",
+      "publisher": "Data Center Dynamics",
+      "published": "2023-06-19",
+      "kind": "Opening report"
+    },
+    "mx-y15": {
+      "title": "MTP comienza segunda fase de su centro de datos en Mérida",
+      "url": "https://www.datacenterdynamics.com/es/noticias/mtp-comienza-segunda-fase-de-su-centro-de-datos-en-m%C3%A9rida/",
+      "publisher": "Data Center Dynamics",
+      "published": "2025-08-21",
+      "kind": "Opening report"
+    },
+    "mx-a11": {
+      "title": "C3ntro invierte 300 millones de pesos en fibra y data center en Aguascalientes, México",
+      "url": "https://www.datacenterdynamics.com/es/noticias/c3ntro-invierte-300-millones-de-pesos-en-fibra-y-data-center-en-aguascalientes-m%C3%A9xico/",
+      "publisher": "Data Center Dynamics",
+      "published": "2026-09-23",
+      "kind": "Opening report"
+    },
+    "mx-o17": {
+      "title": "Megacable inaugura su Data Center de innovación en almacenamiento digital en Tlaquepaque",
+      "url": "https://www.datacenterdynamics.com/es/noticias/megacable-inaugura-su-data-center-de-innovaci%C3%B3n-en-almacenamiento-digital-en-tlaquepaque/",
+      "publisher": "Data Center Dynamics",
+      "published": "2019-11-18",
+      "kind": "Opening report"
+    },
+    "mx-y8": {
+      "title": "Banamex inaugura su data center de Querétaro",
+      "url": "https://www.datacenterdynamics.com/es/noticias/banamex-inaugura-su-data-center-de-quer%C3%A9taro/",
+      "publisher": "Data Center Dynamics",
+      "published": "2014-09-10",
+      "kind": "Opening report"
+    },
+    "mx-h0": {
+      "title": "C3ntro invierte 300 millones de pesos en fibra y data center en Aguascalientes, México | C3ntro Telecom",
+      "url": "https://www.c3ntro.com/noticias/inversion-tikva-aguascalientes-dcd",
+      "publisher": "C3ntro Telecom",
+      "published": "2026-10-01",
+      "kind": "Investment announcement"
+    },
+    "mx-o8": {
+      "title": "Telxius impulsa la conectividad en el Caribe y amplía su presencia en México con un nuevo Landing Gateway & Edge Data Center en Cancún - Telxius",
+      "url": "https://telxius.com/telxius-impulsa-la-conectividad-en-el-caribe-y-amplia-su-presencia-en-mexico-con-un-nuevo-landing-gateway-edge-data-center-en-cancun/",
+      "publisher": "Telxius",
+      "published": "2026-09-03",
+      "kind": "Construction completion"
+    },
+    "mx-p18": {
+      "title": "Global Data Centers | HostDime",
+      "url": "https://www.hostdime.com/global",
+      "publisher": "HostDime",
+      "kind": "Operator directory"
+    },
+    "mx-p19.1": {
+      "title": "HostDime acquires land for new data center in Guadalajara, Mexico",
+      "url": "https://www.datacenterdynamics.com/en/news/hostdime-acquires-land-for-new-data-center-in-guadalajara-mexico/",
+      "publisher": "Data Center Dynamics",
+      "published": "2021-11-17",
+      "kind": "Land purchase"
+    },
+    "mx-m14": {
+      "title": "Mexico Data Center | HostDime",
+      "url": "https://www.hostdime.com/mexico-data-center-tier-iv",
+      "publisher": "HostDime",
+      "kind": "Design specifications"
+    },
+    "mx-x9": {
+      "title": "Mexico - Microsoft Local",
+      "url": "https://local.microsoft.com/communities/americas/mexico/",
+      "publisher": "Microsoft",
+      "kind": "Operator directory"
+    },
+    "mx-y5": {
+      "title": "Gestión ambiental interna",
+      "url": "https://www.santander.com.mx/personas/acerca-del-banco/responsabilidad-social/comprometidos/gestion.html",
+      "publisher": "Santander México",
+      "kind": "Environmental certification"
+    },
+    "mx-last0": {
+      "title": "Descubre las sedes mexicanas de BBVA Bancomer | BBVA",
+      "url": "https://www.bbva.com/es/descubre-las-sedes-mexicanas-de-bbva-bancomer/",
+      "publisher": "BBVA",
+      "published": "2016-08-03",
+      "kind": "Location report"
+    },
+    "mx-y6": {
+      "title": "El Centro de Procesamiento de Datos (CPD) de BBVA Bancomer recibe la máxima certificación Tier IV Gold en sostenibilidad operativa | BBVA",
+      "url": "https://www.bbva.com/es/sostenibilidad/centro-procesamiento-datos-cpd-bbva-bancomer-recibe-la-maxima-certificacion-tier-iv-gold-sostenibilidad-operativa/",
+      "publisher": "BBVA",
+      "published": "2016-11-11",
+      "kind": "Operations certification"
+    },
+    "mx-y9": {
+      "title": "Grupo Funcional Desarrollo Económico",
+      "url": "https://www.asf.gob.mx/Trans/Informes/IR2017b/Documentos/Auditorias/2017_0470_b.pdf#page=23",
+      "publisher": "Auditoría Superior de la Federación",
+      "kind": "Public audit"
+    },
+    "mx-last3": {
+      "title": "¿Qué es INFOTEC? | INFOTEC Centro de Investigación e Innovación en TIC",
+      "url": "https://www.educacionejecutiva.infotec.mx/Infotec",
+      "publisher": "INFOTEC",
+      "kind": "Operator directory"
+    },
+    "mx-h5.1": {
+      "title": "Certifican dos centros de datos universitarios - Gaceta UNAM",
+      "url": "https://www.gaceta.unam.mx/certifican-dos-centros-de-datos-universitarios/",
+      "publisher": "UNAM",
+      "published": "2026-08-10",
+      "kind": "Certification"
+    },
+    "mx-h9.1": {
+      "title": "Cuasar Capital plans 300MW data center campus in Durango, Mexico",
+      "url": "https://www.datacenterdynamics.com/en/news/quasar-launches-a-300-mw-data-center-campus-in-durango-mexico/",
+      "publisher": "Data Center Dynamics",
+      "published": "2026-09-03",
+      "kind": "Campus proposal"
+    },
+    "mx-last2": {
+      "title": "Nuevo Data Center transforma vocación educativa y laboral de Durango; CONALEP iniciará carrera en IA",
+      "url": "https://www.durango.gob.mx/boletines/nuevo-data-center-transforma-vocacion-educativa-y-laboral-de-durango-conalep-iniciara-carrera-en-ia",
+      "publisher": "Gobierno del Estado de Durango",
+      "kind": "Investment announcement"
+    }
+  },
+  "projects": {
+    "MX-KIO-MEX1": {
+      "name": "KIO MEX1 · Santa Fe",
+      "location": "MX-CDMX",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-ki0",
+          "summary": "KIO identifies MEX1 in Mexico City and reports certified operations. The map uses the published facility coordinates.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "KIO Data Centers"
+          }
+        }
+      ],
+      "address": {
+        "street": "Carretera México–Toluca 5287, Lomas de Vista Hermosa, Cuajimalpa, Ciudad de México",
+        "source": "mx-ki0",
+        "latitude": 19.364231,
+        "longitude": -99.277069,
+        "accuracy": "Operator map point"
+      }
+    },
+    "MX-KIO-MEX2": {
+      "name": "KIO MEX2 · Santa Fe",
+      "location": "MX-CDMX",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-ki1",
+          "summary": "KIO identifies MEX2 in Mexico City and reports certified operations. The map uses the published facility coordinates.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "KIO Data Centers"
+          }
+        }
+      ],
+      "address": {
+        "street": "Prolongación Paseo de la Reforma 5396, Cuajimalpa, Ciudad de México, C.P. 05000.",
+        "source": "mx-ki1",
+        "latitude": 19.36375,
+        "longitude": -99.28075,
+        "accuracy": "Operator map point"
+      }
+    },
+    "MX-KIO-MEX3": {
+      "name": "KIO MEX3 · Santa Fe",
+      "location": "MX-CDMX",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-ki2",
+          "summary": "KIO identifies MEX3 in Mexico City and reports certified operations. The map uses the published facility coordinates.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "KIO Data Centers"
+          }
+        }
+      ],
+      "address": {
+        "street": "Alfonso Nápoles Gándara 50 PB, Col. Peña Blanca Santa Fe, Ciudad de México, 01210",
+        "source": "mx-ki2",
+        "latitude": 19.372972,
+        "longitude": -99.2605,
+        "accuracy": "Operator map point"
+      }
+    },
+    "MX-KIO-MEX4": {
+      "name": "KIO MEX4 · Huixquilucan",
+      "location": "MX-KIO-MEX4",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-ki3",
+          "summary": "KIO identifies MEX4 in Huixquilucan and reports certified operations. The map uses the published facility coordinates.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "KIO Data Centers"
+          }
+        }
+      ],
+      "address": {
+        "street": "Blvd. Magnocentro 6, Centro Urbano Interlomas 52760 Huixquilucan, Estado de México",
+        "source": "mx-ki3",
+        "latitude": 19.400361,
+        "longitude": -99.274194,
+        "accuracy": "Operator map point"
+      }
+    },
+    "MX-KIO-MEX5": {
+      "name": "KIO MEX5 · Tultitlán",
+      "location": "MX-KIO-MEX5",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-ki4",
+          "summary": "KIO identifies MEX5 in Tultitlán and reports certified operations. The map uses the published facility coordinates.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "KIO Data Centers"
+          }
+        },
+        {
+          "source": "mx-buildmx5",
+          "summary": "GAYA lists 5,170 square metres of work at KIO Tultitlán with a 2018 finish. Its role on later phases is unspecified.",
+          "roles": {
+            "Construction partner": "GAYA"
+          }
+        }
+      ],
+      "address": {
+        "street": "Blvd. Benito Juárez 20, esquina Av. López Portillo, Col. San Mateo Cuautepec, Tultitlán, Estado de México, 54948",
+        "source": "mx-ki4",
+        "latitude": 19.628167,
+        "longitude": -99.148667,
+        "accuracy": "Operator map point"
+      }
+    },
+    "MX-KIO-MEX6": {
+      "name": "KIO MEX6 · Lerma",
+      "location": "MX-KIO-MEX6",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-ki5",
+          "summary": "KIO identifies MEX6 in Lerma and reports certified operations. The map uses the published facility coordinates.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "KIO Data Centers"
+          }
+        }
+      ],
+      "address": {
+        "street": "Av. Libertad Oriente 415, San Miguel Chapultepec, Lerma, Estado de México, 52240",
+        "source": "mx-ki5",
+        "latitude": 19.202028,
+        "longitude": -99.555417,
+        "accuracy": "Operator map point"
+      }
+    },
+    "MX-KIO-QRO1": {
+      "name": "KIO QRO1 · El Marqués",
+      "location": "MX-MAR",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-ki6",
+          "summary": "KIO identifies QRO1 in El Marqués and reports certified operations. The map uses the published facility coordinates.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "KIO Data Centers"
+          }
+        },
+        {
+          "source": "mx-o16.1",
+          "summary": "The QRO2 opening report identifies 2.5 MW at QRO1. The two El Marqués facilities are distinct.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "KIO Data Centers"
+          },
+          "verification": "Corroborated",
+          "power": [
+            2.5,
+            "Unspecified",
+            "Reported facility"
+          ]
+        }
+      ],
+      "address": {
+        "street": "Cerrada de la Princesa 4, Parque Industrial El Marqués, Querétaro, C.P. 76246.",
+        "source": "mx-ki6",
+        "latitude": 20.566667,
+        "longitude": -100.256667,
+        "accuracy": "Operator map point"
+      }
+    },
+    "MX-KIO-QRO2": {
+      "name": "KIO QRO2 · El Marqués",
+      "location": "MX-MAR",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-ki7",
+          "summary": "KIO identifies QRO2 in El Marqués and reports certified operations. The map uses the published facility coordinates.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "KIO Data Centers"
+          }
+        },
+        {
+          "source": "mx-o16.1",
+          "summary": "The QRO2 opening report identifies 12 MW at QRO2. The two El Marqués facilities are distinct.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "KIO Data Centers"
+          },
+          "verification": "Corroborated",
+          "power": [
+            12,
+            "Unspecified",
+            "Reported facility"
+          ]
+        },
+        {
+          "source": "mx-p10.1",
+          "summary": "KIO reports completion of phases two and three at QRO2 and cumulative investment of USD 170 million in its Querétaro expansion.",
+          "roles": {},
+          "investment": [
+            170000000,
+            "Cumulative campus expansion"
+          ]
+        }
+      ],
+      "address": {
+        "street": "Cerrada de la Princesa No. 4, Parque Industrial El Marqués, Querétaro, 76246",
+        "source": "mx-ki7",
+        "latitude": 20.566444,
+        "longitude": -100.256889,
+        "accuracy": "Operator map point"
+      }
+    },
+    "MX-KIO-MTY1": {
+      "name": "KIO MTY1 · San Pedro Garza García",
+      "location": "MX-KIO-MTY1",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-ki8",
+          "summary": "KIO identifies MTY1 in San Pedro Garza García and reports certified operations. The map uses the published facility coordinates.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "KIO Data Centers"
+          }
+        }
+      ],
+      "address": {
+        "street": "Av. Gómez Morín 350 Sur, Piso 2, Colonia Valle Campestre, San Pedro Garza García, NL, 66265",
+        "source": "mx-ki8",
+        "latitude": 25.649333,
+        "longitude": -100.358556,
+        "accuracy": "Operator map point"
+      }
+    },
+    "MX-KIO-HER1": {
+      "name": "KIO HER1 · Hermosillo",
+      "location": "MX-KIO-HER1",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-ki9",
+          "summary": "KIO identifies HER1 in Hermosillo and reports certified operations. The map uses the published facility coordinates.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "KIO Data Centers"
+          }
+        }
+      ],
+      "address": {
+        "street": "Calle General Bernardo Reyes No. 98, Hermosillo, Sonora, 83190",
+        "source": "mx-ki9",
+        "latitude": 29.085444,
+        "longitude": -110.961111,
+        "accuracy": "Operator map point"
+      }
+    },
+    "MX-KIO-MER1": {
+      "name": "KIO MER1 · Mérida",
+      "location": "MX-MID",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-ki10",
+          "summary": "KIO identifies MER1 in Mérida and reports certified operations. The map uses the published facility coordinates.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "KIO Data Centers"
+          }
+        }
+      ],
+      "address": {
+        "street": "Calle 19 #444, Ciudad Industrial, Mérida, Yucatán, 97288",
+        "source": "mx-ki10",
+        "latitude": 20.931728,
+        "longitude": -89.681728,
+        "accuracy": "Operator map point"
+      }
+    },
+    "MX-KIO-MEX8": {
+      "name": "KIO MEX8",
+      "location": "MX-CDMX",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-z11",
+          "summary": "KIO began construction in Mexico City. No service date was disclosed.",
+          "status": "Under construction",
+          "roles": {
+            "Developer": "KIO Data Centers"
+          },
+          "verification": "Corroborated"
+        },
+        {
+          "source": "mx-a2",
+          "summary": "The operator identifies a USD 70 million, 4 MW project in the capital.",
+          "roles": {},
+          "power": [
+            4,
+            "Installed capacity",
+            "Planned"
+          ],
+          "investment": [
+            70000000,
+            "Project"
+          ]
+        }
+      ]
+    },
+    "MX-EQ-MX1": {
+      "name": "Equinix MX1",
+      "location": "MX-MAR",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-p14",
+          "summary": "Equinix took over MX1 from Axtel. The USD 175 million transaction covered three facilities together.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "Equinix",
+            "Former owner": "Axtel"
+          }
+        },
+        {
+          "source": "mx-e",
+          "summary": "Equinix markets this site under Mexico City but publishes a Querétaro address.",
+          "roles": {
+            "Operator": "Equinix"
+          }
+        }
+      ],
+      "address": {
+        "street": "Parque Tecnológico Innovación, lot 79, Carretera Estatal 431 km 2.2, Querétaro 76246",
+        "source": "mx-e"
+      }
+    },
+    "MX-EQ-MX2": {
+      "name": "Equinix MX2",
+      "location": "MX-MAR",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-p14",
+          "summary": "Equinix took over MX2 from Axtel. The USD 175 million transaction covered three facilities together.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "Equinix",
+            "Former owner": "Axtel"
+          }
+        },
+        {
+          "source": "mx-m0.1",
+          "summary": "Equinix markets this site under Mexico City but publishes a Querétaro address.",
+          "roles": {
+            "Operator": "Equinix"
+          }
+        }
+      ],
+      "address": {
+        "street": "Parque Tecnológico Innovación, lot 80, Querétaro 76246",
+        "source": "mx-m0.1"
+      }
+    },
+    "MX-EQ-MO1": {
+      "name": "Equinix MO1",
+      "location": "MX-APO",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-p14",
+          "summary": "Equinix took over MO1 from Axtel. The USD 175 million transaction covered three facilities together.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "Equinix",
+            "Former owner": "Axtel"
+          }
+        },
+        {
+          "source": "mx-m0",
+          "summary": "Equinix lists this facility in Apodaca in the Monterrey market.",
+          "roles": {
+            "Operator": "Equinix"
+          }
+        }
+      ],
+      "address": {
+        "street": "Calle Aristóteles 119, Nave 6, Parque Industrial Kalos de Alta Tecnología, Apodaca 66603",
+        "source": "mx-m0"
+      }
+    },
+    "MX-EQ-MO2": {
+      "name": "Equinix MO2",
+      "location": "MX-APO",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-a4",
+          "summary": "The first phase began operating in September 2025. Later phases are planned through 2030.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "verification": "Corroborated",
+          "investment": [
+            250000000,
+            "Project"
+          ]
+        },
+        {
+          "source": "mx-a0",
+          "summary": "Equinix lists this facility in Apodaca in the Monterrey market.",
+          "roles": {
+            "Operator": "Equinix"
+          }
+        }
+      ],
+      "address": {
+        "street": "Av. México 260, Parque Industrial Nexxus Aeropuerto, Apodaca 66643",
+        "source": "mx-a0"
+      }
+    },
+    "MX-ASC-1": {
+      "name": "Ascenty México 1",
+      "location": "MX-COL",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-n19.1",
+          "summary": "Both Colón facilities entered operation on July 1, 2022. Capacity here is the total power for this building.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "Ascenty"
+          },
+          "date": "2022-07-01",
+          "power": [
+            21,
+            "Total power",
+            "Facility"
+          ]
+        },
+        {
+          "source": "mx-o15",
+          "summary": "Ascenty lists separate premises for its two Querétaro facilities.",
+          "roles": {}
+        }
+      ],
+      "address": {
+        "street": "Camino a Nativitas 800, Colón 76295",
+        "source": "mx-o15"
+      }
+    },
+    "MX-ASC-2": {
+      "name": "Ascenty México 2",
+      "location": "MX-COL",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-n19.1",
+          "summary": "Both Colón facilities entered operation on July 1, 2022. Capacity here is the total power for this building.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "Ascenty"
+          },
+          "date": "2022-07-01",
+          "power": [
+            31,
+            "Total power",
+            "Facility"
+          ]
+        },
+        {
+          "source": "mx-o15",
+          "summary": "Ascenty lists separate premises for its two Querétaro facilities.",
+          "roles": {}
+        }
+      ],
+      "address": {
+        "street": "Carretera Estatal 100 km 17.5, Colón 76270",
+        "source": "mx-o15"
+      }
+    },
+    "MX-ODATA-QR01": {
+      "name": "ODATA QR01",
+      "location": "MX-AGUA",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-p11",
+          "summary": "ODATA opened the first phase with 8.4 MW of IT load. The 32 MW figure describes full build-out.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "ODATA"
+          },
+          "power": [
+            8.4,
+            "IT load",
+            "Opening phase"
+          ]
+        },
+        {
+          "source": "mx-o4",
+          "summary": "Aligned lists the ODATA facility at this address in its Mexican portfolio.",
+          "roles": {}
+        },
+        {
+          "source": "mx-buildmx0.1",
+          "summary": "GAYA identifies QR01 among its completed ODATA construction projects. Specific trades were not disclosed.",
+          "roles": {
+            "Construction partner": "GAYA"
+          }
+        }
+      ],
+      "address": {
+        "street": "Carretera Estatal 500 km 0+600, Agua Azul, El Marqués",
+        "source": "mx-o4"
+      }
+    },
+    "MX-ODATA-QR02": {
+      "name": "ODATA QR02",
+      "location": "MX-AMX",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-o13.1",
+          "summary": "QR02 began service at Amexhe in Guanajuato. The 30 MW target covers the full build-out.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "ODATA"
+          },
+          "verification": "Corroborated",
+          "power": [
+            30,
+            "Unspecified",
+            "Planned campus"
+          ]
+        },
+        {
+          "source": "mx-o4",
+          "summary": "Aligned lists the ODATA facility at this address in its Mexican portfolio.",
+          "roles": {}
+        },
+        {
+          "source": "mx-buildmx0.1",
+          "summary": "GAYA identifies QR02 among its completed ODATA construction projects. Specific trades were not disclosed.",
+          "roles": {
+            "Construction partner": "GAYA"
+          }
+        }
+      ],
+      "address": {
+        "street": "Parque Industrial Amexhe, Guanajuato 38188",
+        "source": "mx-o4"
+      }
+    },
+    "MX-ODATA-QR03": {
+      "name": "ODATA QR03",
+      "location": "MX-MAR",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-o3",
+          "summary": "ODATA launched a 72 MW first building. The five-building plan targets 300 MW in total with investment exceeding USD 3 billion.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "ODATA"
+          },
+          "power": [
+            72,
+            "IT load",
+            "First building"
+          ],
+          "investment": [
+            3000000000,
+            "Campus lower bound (strict)"
+          ]
+        },
+        {
+          "source": "mx-o4",
+          "summary": "Aligned lists the ODATA facility at this address in its Mexican portfolio.",
+          "roles": {}
+        },
+        {
+          "source": "mx-buildmx0.1",
+          "summary": "GAYA describes first-phase construction and a further 90-day mechanical, electrical and plumbing fit-out at the operating facility.",
+          "roles": {
+            "Construction partner": "GAYA"
+          }
+        }
+      ],
+      "address": {
+        "street": "Carretera Estatal 431, Los Cues km 5.8, San Antonio de la Galera, Querétaro",
+        "source": "mx-o4"
+      }
+    },
+    "MX-ODATA-QR04": {
+      "name": "ODATA QR04",
+      "location": "MX-SMA",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-o2",
+          "summary": "The first 12 MW phase entered service. The 24 MW figure covers both phases.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "ODATA"
+          },
+          "power": [
+            12,
+            "IT load",
+            "Opening phase"
+          ]
+        },
+        {
+          "source": "mx-o4",
+          "summary": "Aligned lists the ODATA facility at this address in its Mexican portfolio.",
+          "roles": {}
+        }
+      ],
+      "address": {
+        "street": "Carretera Federal 111 km 21, Parque Industrial PESMA II, San Miguel de Allende",
+        "source": "mx-o4"
+      }
+    },
+    "MX-TRI-QRO": {
+      "name": "Telmex Triara · Querétaro",
+      "location": "MX-QRO",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-o9",
+          "summary": "Telmex identifies Querétaro among its certified Triara data centre locations. The pin represents the city.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "Telmex Triara"
+          }
+        }
+      ]
+    },
+    "MX-TRI-MTY": {
+      "name": "Telmex Triara · Monterrey",
+      "location": "MX-MTY",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-o9",
+          "summary": "Telmex identifies Monterrey among its certified Triara data centre locations. The pin represents the city.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "Telmex Triara"
+          }
+        }
+      ]
+    },
+    "MX-TRI-GDL": {
+      "name": "Telmex Triara · Guadalajara",
+      "location": "MX-GDL",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-o9",
+          "summary": "Telmex identifies Guadalajara among its certified Triara data centre locations. The pin represents the city.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "Telmex Triara"
+          }
+        }
+      ]
+    },
+    "MX-TRI-CUN": {
+      "name": "Telmex Triara · Cancún",
+      "location": "MX-CUN",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-o9",
+          "summary": "Telmex identifies Cancún among its certified Triara data centre locations. The pin represents the city.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "Telmex Triara"
+          }
+        }
+      ]
+    },
+    "MX-TRI-CDMX": {
+      "name": "Telmex Triara · Mexico City",
+      "location": "MX-CDMX",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-o9",
+          "summary": "Telmex identifies Mexico City among its certified Triara data centre locations. The pin represents the city.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "Telmex Triara"
+          }
+        }
+      ]
+    },
+    "MX-SCALA-TP01": {
+      "name": "Scala SMEXTP01",
+      "location": "MX-TEP",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-p13",
+          "summary": "Scala announced 5 MW for the initial phase at Tepotzotlán and 7.9 MW at full build-out.",
+          "status": "Announced",
+          "roles": {
+            "Developer": "Scala Data Centers"
+          },
+          "verification": "Corroborated"
+        },
+        {
+          "source": "mx-n6.1",
+          "summary": "The initial investment was estimated at approximately USD 80 million.",
+          "roles": {},
+          "investment": [
+            80000000,
+            "Initial investment estimate"
+          ]
+        },
+        {
+          "source": "mx-o5",
+          "summary": "Scala records delivery in November 2023 and a December 2023 inauguration.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "Scala Data Centers"
+          },
+          "power": [
+            7.9,
+            "IT load",
+            "Facility"
+          ]
+        }
+      ]
+    },
+    "MX-CLOUDHQ-QRO": {
+      "name": "CloudHQ Querétaro campus",
+      "location": "MX-COL",
+      "use": "Hyperscale cloud",
+      "entries": [
+        {
+          "source": "mx-m11",
+          "summary": "Mexico announced a USD 4.8 billion plan covering six data centres at one campus.",
+          "status": "Announced",
+          "roles": {
+            "Developer": "CloudHQ"
+          },
+          "investment": [
+            4800000000,
+            "Original campus plan"
+          ]
+        },
+        {
+          "source": "mx-o12",
+          "summary": "A progress review reported financing near USD 6 billion. It overlaps the earlier plan. Electrical infrastructure targets are separate from IT load.",
+          "status": "Under construction",
+          "roles": {
+            "Developer": "CloudHQ"
+          },
+          "verification": "Corroborated"
+        },
+        {
+          "source": "mx-m10",
+          "summary": "CloudHQ lists Q1 2028 for service in Colón. The headline capacity and building description differ, so total MW remains unresolved.",
+          "roles": {},
+          "estimate": [
+            "2028-Q1",
+            "quarter"
+          ]
+        }
+      ]
+    },
+    "MX-TERRA-SMA": {
+      "name": "Terranova · San Miguel de Allende",
+      "location": "MX-SMA",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-p7.1",
+          "summary": "Actis-backed Terranova launched its first Mexican campus in the wider Querétaro market.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "Terranova",
+            "Investor": "Actis"
+          },
+          "verification": "Corroborated"
+        },
+        {
+          "source": "mx-p21",
+          "summary": "The San Miguel de Allende development targets an additional 6 MW by Q4 2027. The resulting campus total would be 8.12 MW.",
+          "roles": {},
+          "verification": "Corroborated",
+          "estimate": [
+            "2027-Q4",
+            "quarter"
+          ],
+          "power": [
+            6,
+            "IT load",
+            "Planned expansion"
+          ],
+          "investment": [
+            70000000,
+            "Expansion lower bound (strict)"
+          ]
+        }
+      ]
+    },
+    "MX-MTP-SFE": {
+      "name": "MTP Santa Fe",
+      "location": "MX-CDMX",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-p20",
+          "summary": "MTP opened its Santa Fe facility with a reported investment of 300 million pesos.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "Mexico Telecom Partners"
+          },
+          "verification": "Corroborated",
+          "investment": [
+            300000000,
+            "Project"
+          ],
+          "currency": "MXN"
+        }
+      ]
+    },
+    "MX-MTP-MID": {
+      "name": "MTP Mérida",
+      "location": "MX-MID",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-y15",
+          "summary": "The operator inaugurated a second phase in Mérida. Portfolio power is excluded.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "Mexico Telecom Partners"
+          },
+          "verification": "Corroborated"
+        }
+      ]
+    },
+    "MX-C3NTRO-AGU": {
+      "name": "C3ntro Telecom · Aguascalientes",
+      "location": "MX-AGU",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-a11",
+          "summary": "The first Tikva data centre opened in southern Aguascalientes.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "C3ntro Telecom"
+          },
+          "verification": "Corroborated"
+        },
+        {
+          "source": "mx-h0",
+          "summary": "The 300 million pesos cover fibre deployment as well as the data centre.",
+          "roles": {},
+          "investment": [
+            300000000,
+            "Fibre and data centre"
+          ],
+          "currency": "MXN"
+        }
+      ]
+    },
+    "MX-MEGA-TLA": {
+      "name": "Megacable Data Center · Tlaquepaque",
+      "location": "MX-TLA",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-o17",
+          "summary": "Megacable inaugurated its Jalisco facility with 2,200 square metres of white space.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "Megacable"
+          },
+          "verification": "Corroborated"
+        }
+      ]
+    },
+    "MX-BANAMEX-QRO": {
+      "name": "Banamex · Querétaro",
+      "location": "MX-QRO",
+      "use": "Enterprise",
+      "entries": [
+        {
+          "source": "mx-y8",
+          "summary": "The opening report identifies Banamex at launch. Current ownership and service have not been reconfirmed.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "Banamex"
+          },
+          "verification": "Corroborated"
+        }
+      ]
+    },
+    "MX-TELXIUS-CUN": {
+      "name": "Telxius Cancún Landing Gateway & Edge Data Center",
+      "location": "MX-CUN",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-o8",
+          "summary": "Telxius reports the gateway built. The Tikal cable service schedule is a separate milestone.",
+          "status": "Completed",
+          "roles": {
+            "Operator": "Telxius"
+          }
+        }
+      ]
+    },
+    "MX-HD-GDL": {
+      "name": "HostDime HDMX Guadalajara",
+      "location": "MX-GDL",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-p18",
+          "summary": "The operator lists its existing Guadalajara facility separately from the Tier IV design.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "HostDime"
+          }
+        }
+      ]
+    },
+    "MX-HD-SAN": {
+      "name": "HostDime Guadalajara Tier IV",
+      "location": "MX-SAN",
+      "use": "Colocation",
+      "entries": [
+        {
+          "source": "mx-p19.1",
+          "summary": "HostDime acquired land for a new facility. Its original 2023 target does not confirm delivery.",
+          "status": "Announced",
+          "roles": {
+            "Developer": "HostDime"
+          },
+          "verification": "Corroborated"
+        },
+        {
+          "source": "mx-m14",
+          "summary": "The proposed facility lists 3 MW of UPS IT load and 6 MW of power infrastructure.",
+          "roles": {},
+          "power": [
+            3,
+            "UPS IT load",
+            "Planned"
+          ]
+        }
+      ],
+      "address": {
+        "street": "Av. Adolfo López Mateos Sur 125, San Agustín, Jalisco 45640",
+        "source": "mx-m14"
+      }
+    },
+    "MX-MS-QRO": {
+      "name": "Microsoft · Querétaro",
+      "location": "MX-QRO",
+      "use": "Hyperscale cloud",
+      "entries": [
+        {
+          "source": "mx-x9",
+          "summary": "Microsoft confirms operating data centres in this market. One record represents the locality because the building count is undisclosed.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "Microsoft"
+          }
+        }
+      ]
+    },
+    "MX-MS-CJS": {
+      "name": "Microsoft · Ciudad Juárez",
+      "location": "MX-CJS",
+      "use": "Hyperscale cloud",
+      "entries": [
+        {
+          "source": "mx-x9",
+          "summary": "Microsoft confirms operating data centres in this market. One record represents the locality because the building count is undisclosed.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "Microsoft"
+          }
+        }
+      ]
+    },
+    "MX-SANTANDER-QRO": {
+      "name": "Santander Data Center II",
+      "location": "MX-QRO",
+      "use": "Enterprise",
+      "entries": [
+        {
+          "source": "mx-y5",
+          "summary": "Santander lists Data Center II among its ISO 14001 certified facilities in Querétaro.",
+          "status": "Likely operational",
+          "roles": {
+            "Operator": "Santander México"
+          }
+        }
+      ]
+    },
+    "MX-BBVA-LAGO": {
+      "name": "BBVA Bancomer · Lago Esmeralda",
+      "location": "MX-LAGO",
+      "use": "Enterprise",
+      "entries": [
+        {
+          "source": "mx-last0",
+          "summary": "BBVA identifies the data centre in Atizapán de Zaragoza.",
+          "roles": {
+            "Operator": "BBVA"
+          }
+        },
+        {
+          "source": "mx-y6",
+          "summary": "BBVA announced Tier IV Gold operational sustainability certification for Lago Esmeralda.",
+          "status": "Operational",
+          "roles": {}
+        }
+      ]
+    },
+    "MX-INFOTEC-AGU": {
+      "name": "INFOTEC · Aguascalientes",
+      "location": "MX-AGU",
+      "use": "Public sector",
+      "entries": [
+        {
+          "source": "mx-y9",
+          "summary": "The 2017 audit identifies two INFOTEC sites. It does not establish present service availability.",
+          "status": "Likely operational",
+          "roles": {
+            "Operator": "INFOTEC"
+          }
+        },
+        {
+          "source": "mx-last3",
+          "summary": "INFOTEC lists a certified public sector data centre in Aguascalientes.",
+          "status": "Operational",
+          "roles": {
+            "Operator": "INFOTEC"
+          }
+        }
+      ]
+    },
+    "MX-INFOTEC-CDMX": {
+      "name": "INFOTEC · Mexico City",
+      "location": "MX-CDMX",
+      "use": "Public sector",
+      "entries": [
+        {
+          "source": "mx-y9",
+          "summary": "The 2017 audit identifies two INFOTEC sites. It does not establish present service availability.",
+          "status": "Likely operational",
+          "roles": {
+            "Operator": "INFOTEC"
+          }
+        }
+      ]
+    },
+    "MX-UNAM-I": {
+      "name": "UNAM · Centro de Datos I SSMC DGTIC",
+      "location": "MX-CDMX",
+      "use": "Education",
+      "entries": [
+        {
+          "source": "mx-h5.1",
+          "summary": "UNAM identifies two separately certified university facilities. The map uses Mexico City as a reference.",
+          "status": "Likely operational",
+          "roles": {
+            "Operator": "UNAM"
+          }
+        }
+      ]
+    },
+    "MX-UNAM-II": {
+      "name": "UNAM · Centro de Datos II SSMC DGTIC-IIMAS",
+      "location": "MX-CDMX",
+      "use": "Education",
+      "entries": [
+        {
+          "source": "mx-h5.1",
+          "summary": "UNAM identifies two separately certified university facilities. The map uses Mexico City as a reference.",
+          "status": "Likely operational",
+          "roles": {
+            "Operator": "UNAM"
+          }
+        }
+      ]
+    },
+    "MX-CUASAR-DGO": {
+      "name": "Cuasar · DC Norte Uno",
+      "location": "MX-DGO",
+      "use": "AI",
+      "entries": [
+        {
+          "source": "mx-h9.1",
+          "summary": "The proposal identifies up to 300 MW for Norte Uno including 250 MW of IT load. The pin represents the state capital, not a verified site.",
+          "status": "Announced",
+          "roles": {
+            "Developer": "Cuasar Capital",
+            "Marketing partner": "KA URBE IT"
+          },
+          "verification": "Corroborated",
+          "power": [
+            250,
+            "IT load",
+            "Planned"
+          ]
+        },
+        {
+          "source": "mx-last2",
+          "summary": "Durango announced a USD 3.3 billion plan for Norte Uno. Broader multi-site announcements may overlap.",
+          "roles": {},
+          "investment": [
+            3300000000,
+            "Announced plan"
+          ]
+        }
+      ]
+    }
+  }
+}

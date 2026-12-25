@@ -24,7 +24,7 @@ def api(tmp_path_factory):
 
 
 def test_search_and_reseed(api):
-    assert api.get("/projects").json()["total"] == 673
+    assert api.get("/projects").json()["total"] == 720
     result = api.get("/projects?region=Ontario&q=Equinix&limit=2").json()
     assert result["total"] == 6 and len(result["items"]) == 2
     assert api.get("/projects?limit=101").status_code == 422
@@ -88,7 +88,7 @@ def test_viewport(api):
 
 def test_reports(api):
     reports = api.get("/reports?as_of=2025-02-27").json()
-    assert {r["project"] for r in reports if r["scope"] == "Project"} == {"QC24", "OVH-CAM", "US-INFOMART"}
+    assert {r["project"] for r in reports if r["scope"] == "Project"} == {"QC24", "OVH-CAM", "US-INFOMART", "MX-MTP-SFE"}
     assert not any(r["id"] == "CAL-3-caltenant" for r in reports)
     assert api.get("/projects/QC24").json()["history"][0]["basis"] == "IT load"
 
@@ -153,7 +153,7 @@ def test_reviewed_merge(api, monkeypatch):
     profile=api.get("/projects/mirror").json()
     assert profile["id"]=="TR2"
     assert next(h for h in profile["history"] if h["id"]=="mirror-fact")["companies"][0]["name"]=="Symtech"
-    assert api.get("/projects").json()["total"]==673
+    assert api.get("/projects").json()["total"]==720
 
 
 def test_explorer_scope(api):
@@ -238,11 +238,11 @@ def test_us_country_scope(api):
         assert api.get(endpoint, params={"country":"US","region":"Ontario"}).json()["total"] == 0
         assert api.get(endpoint, params={"q":"USA"}).json()["total"] == 581
     both = api.get("/explore?financial=true").json()
-    assert both["total"] == 673
+    assert both["total"] == 720
     assert len(both["markers"]) <= 320
     assert sum(m.get("weight", 1) for m in both["markers"]) == both["total"]
-    assert set(both["finance"]) == {"CAD","USD"}
-    assert float(both["finance"]["USD"]["latest"]) == 27057000000
+    assert set(both["finance"]) == {"CAD","USD","MXN"}
+    assert float(both["finance"]["USD"]["latest"]) == 27377000000
     us = api.get("/explore?country=US&financial=true").json()
     assert len(us["regions"]) == 42 and "Ontario" not in us["regions"]
     for st in ("Connecticut", "Kansas", "Maryland", "North Dakota", "South Dakota"):
@@ -281,7 +281,7 @@ def test_search_fallback_and_combined_filters(api):
     assert explore(min_mw=0.49,max_mw=0.49)["total"]>=1
     assert explore(min_cost=1e9,max_cost=1e9,currency="USD")["total"]>=1
     assert explore(since="2026-12-21",as_of="2026-12-20")["total"]==0
-    assert len(explore(research_page=0))==673
+    assert len(explore(research_page=0))==720
 
 
 def test_grid_transition_and_geographic_index():
@@ -558,3 +558,18 @@ def test_qscale_building_budget_stays_in_cad(api):
     budget = next(i for i in profile["investments"] if i["scope"] == "Building B construction")
     assert budget["currency"] == "CAD"
     assert float(budget["amount"]) == 700_000_000
+
+
+def test_mexico(api):
+    for endpoint in ("/projects", "/explore"):
+        for params in ({"q": "México"}, {"q": "Mexico"}, {"country": "MX"}):
+            assert api.get(endpoint, params=params).json()["total"] == 47
+        assert api.get(endpoint, params={"q":"queretaro"}).json()["total"] > 10
+        assert api.get(endpoint, params={"q":"cdmx","country":"MX"}).json()["total"] >= 8
+    assert api.get("/explore?country=MX&company=GAYA").json()["total"] == 4
+    result = api.get("/explore?financial=true&country=MX").json()
+    assert float(result["finance"]["MXN"]["latest"]) == 300000000
+    assert float(result["finance"]["USD"]["latest"]) == 320000000
+    assert all(-119 < m["longitude"] < -86 and 14 < m["latitude"] < 33 for m in result["markers"])
+    assert api.get("/explore?country=MX&as_of=2026-12-20").json()["total"] == 32
+    assert api.get("/explore?country=MX&currency=MXN&min_cost=1").json()["total"] == 1

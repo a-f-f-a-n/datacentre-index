@@ -150,6 +150,9 @@ def seed(db):
     add_records(add, json.loads(kamloops.read_text(encoding="utf8")), "CAD", date(2026, 12, 22))
     construction = Path(__file__).with_name("construction39.json")
     add_records(add, json.loads(construction.read_text(encoding="utf8")), "USD", date(2026, 12, 22))
+    from app.mexico import extend as add_mexican_projects
+    add_mexican_projects(add)
+
     # GeoNames representative city points via cities.json 1.1.67, CC BY 4.0.
     for name, (lon, lat) in json.loads(Path(__file__).with_name("points.json").read_text(encoding="utf8")).items():
         db.execute(s.locations.update().where(s.locations.c.id == name).values(longitude=lon, latitude=lat))

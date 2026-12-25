@@ -5,10 +5,14 @@ from pathlib import Path
 
 import sqlalchemy as sa
 
+from app import mexico
 from app.current import claims, links, sources
 
 USES = json.loads(Path(__file__).with_name("ai_sites.json").read_text(encoding="utf8"))["uses"]
 
+
+USES.update({f"{key}-{entry['source']}": [site['use']]
+             for key, site in mexico.projects.items() for entry in site['entries']})
 
 ALTERNATE_NAMES = {
     "US-META-LA-RICHLAND-PARISH-us-metla0": "Hyperion",
