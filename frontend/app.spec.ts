@@ -260,7 +260,7 @@ test("regional drill-down labels every visible site and cluster across markets",
 test("country selection, state scope and US profile", async ({page}) => {
   await page.goto("/?date=2026-12-20");
   const count = page.locator(".directory h2 span");
-  await expect(count).toHaveText("706");
+  await expect(count).toHaveText("707");
   await page.getByRole("group", {name:"Country"}).getByText("United States").click();
   await expect(count).toHaveText("581");
   await expect(page).toHaveURL(/country=US/);
@@ -286,7 +286,7 @@ test("analytics separates US dollars from Canadian dollars", async ({page}) => {
 
 test("analytics and company portfolios include later pages",async({page})=>{
   await page.goto("/?date=2026-12-20&view=Analytics");
-  await expect(page.locator("article")).toContainText("706 distinct");
+  await expect(page.locator("article")).toContainText("707 distinct");
   await page.getByRole("button",{name:"Companies",exact:true}).click();
   await expect(page.locator("article")).toContainText("Flexential · 42 projects");
 });
@@ -589,6 +589,7 @@ test("Mexico facility evidence separates building pins, campus references and ca
   await expect(profile).toContainText("Arkansas State University");
   await expect(profile).toContainText("Campus reference");
   await expect(profile.locator(".location").getByRole("link",{name:/Mapcarta/})).toHaveAttribute("href",/^https:\/\/mapcarta.com/);
+  await expect(profile.getByRole("link",{name:/31 MW · Total power/})).toHaveCount(1);
   await page.screenshot({path:"test-results/mx-campus.png"});
   await open("ASC-1");
   await expect(profile).toContainText("Directory map point");

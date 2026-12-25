@@ -1,0 +1,240 @@
+{
+  "sources": {
+    "mx44-typsa": {
+      "title": "TYPSA Bulletin 56 · Microsoft data centres in Colón, p. 44",
+      "url": "https://www.typsa.com/wp-content/uploads/Boletin-56.pdf#page=44",
+      "publisher": "TYPSA",
+      "kind": "Construction management portfolio"
+    },
+    "mx44-permit": {
+      "title": "Microsoft 6394 México · CACU-LC-017-2024",
+      "url": "https://colon.gob.mx/include/pdf/informacion%20publica/articulo%2067/VI/2024/2DO-TRIM/CACU_LC_017_2024.pdf#page=1",
+      "publisher": "Municipio de Colón",
+      "kind": "Construction permit renewal"
+    },
+    "mx44-other": {
+      "title": "Microsoft 6394 México · CACU-LC-016-2024",
+      "url": "https://www.colon.gob.mx/include/pdf/informacion%20publica/articulo%2067/VI/2024/2DO-TRIM/CACU_LC_016_2024.pdf#page=1",
+      "publisher": "Municipio de Colón",
+      "kind": "Construction permit renewal"
+    },
+    "mx44-point": {
+      "title": "Santa María Nativitas · Colón",
+      "url": "https://mapcarta.com/es/30119732",
+      "publisher": "Mapcarta · © OpenStreetMap contributors",
+      "kind": "Geographic reference"
+    },
+    "mx44-bank": {
+      "title": "Santander México · Querétaro infrastructure history",
+      "url": "https://www.santander.com.mx/ceb/sala_prensa_2021_0107.html",
+      "publisher": "Santander México",
+      "kind": "Bank retrospective",
+      "published": "2021-07-01"
+    },
+    "mx44-sustainability": {
+      "title": "Santander México · 2019 responsible banking report, p. 38",
+      "url": "https://ddmerc.com/disenoweb/santanderBR21/pdf/informeAnualSantander2019.pdf#page=38",
+      "publisher": "Santander México",
+      "kind": "Responsible banking report"
+    },
+    "mx44-ground": {
+      "title": "Primera piedra del nuevo data center de Banco Santander en Querétaro",
+      "url": "https://www.datacenterdynamics.com/es/noticias/primera-piedra-del-nuevo-data-center-de-banco-santander-en-quer%C3%A9taro/",
+      "publisher": "Data Center Dynamics",
+      "kind": "Groundbreaking",
+      "published": "2012-02-14"
+    },
+    "mx44-award": {
+      "title": "Premia IMEI edificios sustentables - - Centro Urbano",
+      "url": "https://centrourbano.com/revista/inmobiliario/premia-imei-edificios-sustentables/",
+      "publisher": "Centro Urbano",
+      "kind": "IMEI award report",
+      "published": "2013-11-26"
+    },
+    "mx44-kmd": {
+      "title": "Banco Santander Data Center — kmd architects",
+      "url": "https://www.kmdarchitects.com/banco-santander-data-center",
+      "publisher": "KMD Architects",
+      "kind": "Design portfolio"
+    },
+    "mx44-roxtec": {
+      "title": "Centro de datos Proyecto Q | Roxtec México",
+      "url": "https://www.roxtec.com/mx/sobre-nosotros/historias-de-exito/project-q-data-center/",
+      "publisher": "Roxtec",
+      "kind": "Project case study"
+    },
+    "mx44-operations": {
+      "title": "Santander: Querétaro Data Center",
+      "url": "https://baxtel.com/data-center/santander-queretaro",
+      "publisher": "Baxtel",
+      "kind": "Operating directory"
+    },
+    "mx44-gateway": {
+      "title": "Telxius Boosts Caribbean Connectivity and expands Mexican footprint with New Cancun Landing Gateway & Edge Data Center - Telxius",
+      "url": "https://telxius.com/en/telxius-boosts-caribbean-connectivity-and-expands-mexican-footprint-with-new-cancun-landing-gateway-edge-data-center/",
+      "publisher": "Telxius",
+      "kind": "Backbone integration",
+      "published": "2026-09-03"
+    },
+    "mx44-network": {
+      "title": "Telxius Cancún · Network presence AS12956",
+      "url": "https://www.peeringdb.com/api/netfac?fac_id=17763",
+      "publisher": "PeeringDB",
+      "kind": "Network presence"
+    },
+    "mx44-court": {
+      "title": "SCJN · 2018 hosting migration, p. 74",
+      "url": "https://www.scjn.gob.mx/sites/default/files/procedimientos_contratacion/documento/2019-12/SCJN-DGRMA-DABI-047-10-2018.pdf#page=74",
+      "publisher": "Suprema Corte de Justicia de la Nación",
+      "kind": "Hosting agreement"
+    },
+    "mx44-repository": {
+      "title": "INFOTEC · Data centre locations and services, p. 7",
+      "url": "https://infotec.repositorioinstitucional.mx/jspui/bitstream/1027/772/1/TESTADO_INFOTEC_TSU_DATOS_JHRS_25042025.pdf#page=7",
+      "publisher": "INFOTEC institutional repository",
+      "kind": "Technical report"
+    }
+  },
+  "projects": {
+    "MX-MS-QRO": {
+      "entries": [
+        {
+          "source": "mx44-typsa",
+          "roles": {
+            "Construction manager": "TYPSA"
+          },
+          "summary": "TYPSA identifies two Microsoft construction management assignments in Colón. Vesta Park has eight halls in 23,790 m². The Arkansas State University campus project covers 21,100 m². The contracts do not establish separate service dates."
+        },
+        {
+          "source": "mx44-permit",
+          "roles": {
+            "Permit holder": "Microsoft 6394 México"
+          },
+          "summary": "Colón renewed the industrial permit for Microsoft 6394 México at Avenida Vesta 20, lots 9 and 10. Its term began 25 April 2024. TYPSA identifies the data centre use separately."
+        },
+        {
+          "source": "mx44-other",
+          "roles": {},
+          "summary": "A separate Microsoft industrial renewal at Calle Nube 1 in La Esperanza does not specify a data centre. No additional facility or capacity is counted."
+        },
+        {
+          "source": "mx44-point",
+          "roles": {},
+          "summary": "The marker represents Santa María Nativitas near Vesta Park. The record still covers the wider Querétaro market.",
+          "verification": "Corroborated"
+        }
+      ]
+    },
+    "MX-SANTANDER-QRO": {
+      "entries": [
+        {
+          "source": "mx44-bank",
+          "roles": {},
+          "summary": "The bank says it established a second data centre in Querétaro in 2013. Its statewide investment also covers offices and other buildings.",
+          "status": "Completed"
+        },
+        {
+          "source": "mx44-sustainability",
+          "roles": {},
+          "summary": "The bank's 2019 report names Proyecto Q alongside CTOS and the contact centre under the 2018 certification. Its later list substitutes Data Center II. This and the shared 2013 completion year support the project match.",
+          "verification": "Corroborated"
+        },
+        {
+          "source": "mx44-ground",
+          "roles": {},
+          "summary": "The proposed two-phase build called for four 500 m² halls and a MXN 560 million budget. The early report calls this the third facility, while the bank later calls it the second.",
+          "verification": "Corroborated",
+          "investment": [
+            560000000,
+            "Original estimate"
+          ],
+          "currency": "MXN",
+          "status": "Under construction"
+        },
+        {
+          "source": "mx44-award",
+          "roles": {},
+          "summary": "IMEI award coverage reports more than USD 58.4 million invested in Proyecto Q and 10,519 m² built. This overlaps the 2012 budget.",
+          "verification": "Corroborated",
+          "investment": [
+            58400000,
+            "Project lower bound (strict)"
+          ]
+        },
+        {
+          "source": "mx44-kmd",
+          "roles": {
+            "Architect": "KMD Architects"
+          },
+          "summary": "KMD identifies its 2013 work on Santander's Querétaro facility as construction documentation and construction administration."
+        },
+        {
+          "source": "mx44-roxtec",
+          "roles": {
+            "Engineering consultant": "DIINESA",
+            "Construction contractor": [
+              "Lebanc",
+              "DCI Constructions"
+            ],
+            "Installation contractor": "Dasby",
+            "Equipment supplier": "Roxtec"
+          },
+          "summary": "Roxtec identifies the Proyecto Q team and cable and pipe sealing scope. These are project roles. The Data Center II name match is corroborated by the bank's reports.",
+          "verification": "Corroborated"
+        },
+        {
+          "source": "mx44-operations",
+          "roles": {
+            "Technology operator": "Santander Digital Services"
+          },
+          "summary": "Baxtel identifies Proyecto Q as operating since 2013, consistent with the bank's account of its second facility. The mapping to Data Center II is corroborated. No separate CTOS 2 site is assumed.",
+          "verification": "Corroborated",
+          "status": "Operational"
+        }
+      ]
+    },
+    "MX-TELXIUS-CUN": {
+      "entries": [
+        {
+          "source": "mx44-gateway",
+          "roles": {},
+          "summary": "Telxius reports the gateway integrated with its backbone. Its Tikal cable opening is scheduled separately and does not date the start of colocation service."
+        },
+        {
+          "source": "mx44-network",
+          "roles": {},
+          "summary": "Telxius reports existing backbone integration and offers edge services. PeeringDB lists AS12956 at the gateway in December 2026. The combined evidence supports network operation. Customer occupancy and the Tikal launch remain separate.",
+          "verification": "Corroborated",
+          "status": "Operational"
+        }
+      ]
+    },
+    "MX-INFOTEC-CDMX": {
+      "entries": [
+        {
+          "source": "mx44-court",
+          "roles": {},
+          "summary": "The court's 2018 hosting agreement identifies the San Fernando data centre as the origin for a workload move to Aguascalientes. Moving a customer does not establish a closure."
+        },
+        {
+          "source": "mx44-repository",
+          "roles": {},
+          "summary": "A technical report citing 2025 information identifies both sites. It describes active services at Aguascalientes only. Current service at San Fernando remains unconfirmed.",
+          "verification": "Corroborated",
+          "status": "Likely operational"
+        }
+      ]
+    }
+  },
+  "areas": {
+    "MX-MS-QRO": {
+      "location_source": "https://colon.gob.mx/include/pdf/informacion%20publica/articulo%2067/VI/2024/2DO-TRIM/CACU_LC_017_2024.pdf#page=1",
+      "reported_address": "Av. Vesta 20, Vesta Park, Nativitas, Colón · one of two documented projects",
+      "city": "Colón",
+      "latitude": 20.58444,
+      "longitude": -100.15556,
+      "point_source": "https://mapcarta.com/es/30119732",
+      "accuracy": "Locality reference"
+    }
+  }
+}

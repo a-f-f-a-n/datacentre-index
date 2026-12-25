@@ -8,7 +8,9 @@ from app.canada import add_records
 from app.search import fold
 
 catalogue = json.loads(Path(__file__).with_suffix(".json").read_text(encoding="utf8"))
-review = json.loads(Path(__file__).with_name("mexico_review.json").read_text(encoding="utf8"))
+reviews = [json.loads(Path(__file__).with_name(name).read_text(encoding="utf8"))
+           for name in ("mexico_review.json", "mexico_followup.json")]
+reviewed_areas = {code: area for review in reviews for code, area in review["areas"].items()}
 locations = catalogue["locations"]
 projects = catalogue["projects"]
 names = {}
@@ -25,7 +27,7 @@ def extend(add):
     for key, place in locations.items():
         fields = dict(place)
         add(s.locations, key, region=fields.pop("state"), **fields)
-    for data in (catalogue, review):
+    for data in (catalogue, *reviews):
         add_records(add, data, "USD", date(2026, 12, 25))
 
 
@@ -33,8 +35,8 @@ def addresses():
     for key, site in projects.items():
         place = locations[site["location"]]
         base = {k: place[k] for k in ("city", "latitude", "longitude", "accuracy")}
-        if key in review["areas"]:
-            yield key, {**base, **review["areas"][key]}
+        if key in reviewed_areas:
+            yield key, {**base, **reviewed_areas[key]}
         elif "address" in site:
             address = dict(site["address"])
             address["location_source"] = catalogue["sources"][address.pop("source")]["url"]

@@ -130,3 +130,7 @@ The [Mexican catalogue](../backend/app/mexico.json) links every claim to its pub
 - [Microsoft](https://local.microsoft.com/communities/americas/mexico/) identifies two operating markets. Count each once. The [regional service announcements](../frontend/src/mexicoCloud.json) are tracked separately in Overview. Availability zones do not establish individual buildings.
 - [GAYA](https://blog.gaya.mx/misioncritica-gaya?hs_amp=true) identifies work on QR01, QR02 and QR03. Its [Tultitlán portfolio](https://gaya.mx/kio-tultitlan/) gives a 2018 project finish. These links establish participation. They do not assign a general contract or every subsequent phase.
 - The [CloudHQ campus](https://cloudhq.com/facilities/qro-campus/) has several buildings and overlapping financial estimates. Keep the campus together. Exclude lower bounds, expansions, mixed fibre budgets and multi-site transactions from exact project commitments. Keep MXN, USD and CAD separate.
+
+### Site-level follow-up
+
+The [Mexico review](MEXICO.md) records the status, geographic reference, disclosed capacity, expenditure and project team for each development. The original source records are preserved. The [first review](../backend/app/mexico_review.json) and [follow-up](../backend/app/mexico_followup.json) add evidence and refine map positions. Geography is a current reference layer independent of the selected historical date.

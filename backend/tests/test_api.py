@@ -571,7 +571,7 @@ def test_mexico(api):
     assert float(result["finance"]["MXN"]["latest"]) == 300000000
     assert float(result["finance"]["USD"]["latest"]) == 320000000
     assert all(-119 < m["longitude"] < -86 and 14 < m["latitude"] < 33 for m in result["markers"])
-    assert api.get("/explore?country=MX&as_of=2026-12-20").json()["total"] == 33
+    assert api.get("/explore?country=MX&as_of=2026-12-20").json()["total"] == 34
     assert api.get("/explore?country=MX&currency=MXN&min_cost=1").json()["total"] == 1
 
 
@@ -587,7 +587,12 @@ def test_mexico_review(api):
     assert by_id["MX-TRI-MTY"]["city"] == "Apodaca"
     assert "street" not in by_id["MX-INFOTEC-AGU"]
     assert by_id["MX-UNAM-II"]["last_reported_status"] == "Operational"
-    assert by_id["MX-TELXIUS-CUN"]["last_reported_status"] == "Likely operational"
+    assert by_id["MX-TELXIUS-CUN"]["last_reported_status"] == "Operational"
+    assert by_id["MX-SANTANDER-QRO"]["last_reported_status"] == "Operational"
+    assert by_id["MX-MS-QRO"]["accuracy"] == "Locality reference"
+    assert api.get("/explore?company=TYPSA&country=MX").json()["total"] == 1
+    assert api.get("/explore?company=Lebanc&country=MX").json()["total"] == 1
+    assert api.get("/projects/MX-SANTANDER-QRO?as_of=2012-03-01").json()["last_reported_status"] == "Under construction"
     assert by_id["MX-HD-SAN"]["last_reported_status"] == "Announced"
     assert api.get("/explore?country=MX&company=KD%20Technologies").json()["total"] == 2
     assert api.get("/explore?country=MX&q=Nextengo").json()["total"] == 1

@@ -209,3 +209,11 @@ The map uses a shared blue palette, stronger boundaries and closer city labels. 
 Added 47 development records across 12 federal entities, bringing the reviewed index to 720. The map includes a Mexico extent and the directory supports state selection and accent-insensitive search. Analytics keeps MXN separate. The Mexico overview lists six cloud region launches by publication date. Early Signals tracks a conditional Querétaro proposal outside the development totals.
 
 The country selector and all three primary filters now fit the directory at compact widths. Regression tests cover country switching, historical snapshots, region announcements, map markers, contractor links and peso commitments.
+
+## Phase 43 — Mexico evidence review
+
+Reviewed all 47 Mexican development records. Added source-linked map references to 31 of the 36 previously broad locations, including eight operator map points. Profiles distinguish the public address from the map reference. Capacity disclosures show their publication or observation dates.
+
+## Phase 44 — Mexican permits and service evidence
+
+Linked Microsoft's Querétaro market record to construction management and municipal permits in Colón. This raised the number of refined references to 32. Matched Santander's Proyecto Q to Data Center II through the bank's certification history and 2013 project record. Reviewed Telxius network presence and INFOTEC's Mexico City service uncertainty. See the [site-level review](MEXICO.md) for evidence and limitations.
