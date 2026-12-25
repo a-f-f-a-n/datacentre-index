@@ -723,6 +723,14 @@ function App() {
                     )}
                     {place(detail)} · {detail.region} · {detail.country}
                     <small>{detail.accuracy}</small>
+                    {detail.point_source && (
+                      <a href={detail.point_source} target="_blank" rel="noreferrer">
+                        {detail.point_source.startsWith("https://mapcarta.com/")
+                          ? "Mapcarta · © OpenStreetMap contributors"
+                          : detail.id === "MX-KIO-MEX8" ? "Shared campus pin · MEX1" : "Map reference"}
+                        <ExternalLink />
+                      </a>
+                    )}
                   </div>
                 </div>
                 <h2>

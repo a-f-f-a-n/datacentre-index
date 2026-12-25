@@ -516,7 +516,10 @@ export function Atlas({
       };
       m.easeTo({
         center: position(selected),
-        zoom: Math.max(m.getZoom(), selected.street ? 15 : selected.accuracy==="County"?8:10),
+        zoom: Math.max(m.getZoom(), selected.street ? 15 :
+          selected.accuracy === "Directory map point" ? 13 :
+          /^(Campus|Industrial park)/.test(selected.accuracy) ? 12 :
+          selected.accuracy === "County" ? 8 : 10),
         duration: 500,
       });
     } else if (previous.current) {

@@ -1,0 +1,1166 @@
+{
+  "sources": {
+    "mx43-pdb9272": {
+      "url": "https://www.peeringdb.com/fac/9272",
+      "title": "Megacable Data Center - Guadalajara",
+      "publisher": "PeeringDB",
+      "kind": "Facility directory"
+    },
+    "mx43-pdb11684": {
+      "url": "https://www.peeringdb.com/fac/11684",
+      "title": "Ascenty QRO01 - Querétaro",
+      "publisher": "PeeringDB",
+      "kind": "Facility directory"
+    },
+    "mx43-pdb11756": {
+      "url": "https://www.peeringdb.com/fac/11756",
+      "title": "Triara Queretaro",
+      "publisher": "PeeringDB",
+      "kind": "Facility directory"
+    },
+    "mx43-pdb11772": {
+      "url": "https://www.peeringdb.com/fac/11772",
+      "title": "Triara Monterey",
+      "publisher": "PeeringDB",
+      "kind": "Facility directory"
+    },
+    "mx43-pdb11773": {
+      "url": "https://www.peeringdb.com/fac/11773",
+      "title": "Triara Mexico City",
+      "publisher": "PeeringDB",
+      "kind": "Facility directory"
+    },
+    "mx43-pdb11775": {
+      "url": "https://www.peeringdb.com/fac/11775",
+      "title": "Triara Cancun",
+      "publisher": "PeeringDB",
+      "kind": "Facility directory"
+    },
+    "mx43-pdb14339": {
+      "url": "https://www.peeringdb.com/fac/14339",
+      "title": "Scala Data Centers SMEXTP01",
+      "publisher": "PeeringDB",
+      "kind": "Facility directory"
+    },
+    "mx43-pdb14617": {
+      "url": "https://www.peeringdb.com/fac/14617",
+      "title": "MTP Sites Mexico City Santa Fe DC",
+      "publisher": "PeeringDB",
+      "kind": "Facility directory"
+    },
+    "mx43-pdb14773": {
+      "url": "https://www.peeringdb.com/fac/14773",
+      "title": "MTP Sites Merida Edge",
+      "publisher": "PeeringDB",
+      "kind": "Facility directory"
+    },
+    "mx43-pdb5212": {
+      "url": "https://www.peeringdb.com/fac/5212",
+      "title": "HostDime GDL Mexico Data Center",
+      "publisher": "PeeringDB",
+      "kind": "Facility directory"
+    },
+    "mx43-pdb17763": {
+      "url": "https://www.peeringdb.com/fac/17763",
+      "title": "Telxius Cancun Landing GW & Edge DC",
+      "publisher": "PeeringDB",
+      "kind": "Facility directory"
+    },
+    "mx43-megapower": {
+      "title": "Megacable Data Center - Specs",
+      "url": "https://www.datacentermap.com/mexico/guadalajara/mega-data-center/specs/",
+      "publisher": "Data Center Map",
+      "kind": "Facility specifications"
+    },
+    "mx43-telxius": {
+      "title": "Our New PoPs - Telxius",
+      "url": "https://telxius.com/en/our-new-pops/",
+      "publisher": "Telxius",
+      "kind": "Service listing"
+    },
+    "mx43-mo2": {
+      "title": "Equinix México invierte US$ 81 millones en nuevo centro de datos en Monterrey",
+      "url": "https://newsroom.equinix.com/2025-10-30-Equinix-Mexico-invierte-US-81-millones-en-nuevo-centro-de-datos-en-Monterrey",
+      "publisher": "Equinix",
+      "kind": "Opening announcement",
+      "published": "2025-10-30"
+    },
+    "mx43-ascplan": {
+      "title": "Ascenty inicia la construcción de dos Data Centers en México - Ascenty",
+      "url": "https://ascenty.com/es/blog/news-ascenty-es/ascenty-inicia-la-construccion-de-dos-data-centers-en-mexico/",
+      "publisher": "Ascenty",
+      "kind": "Construction announcement",
+      "published": "2020-06-03"
+    },
+    "mx43-terra": {
+      "title": "TERRANOVA, TQROSA01 – TIA",
+      "url": "https://tiaonline.org/data-center/terranova-tqrosa01-2/",
+      "publisher": "Telecommunications Industry Association",
+      "kind": "Constructed facility certification",
+      "published": "2026-08-18"
+    },
+    "mx43-chufani": {
+      "title": "Grupo Chufani, constructora de centros de datos en Querétaro | NotiPortada",
+      "url": "https://notiportada.com/notas/grupo-chufani-centros-de-datos-queretaro",
+      "publisher": "NotiPortada",
+      "kind": "Construction retrospective",
+      "published": "2026-11-04"
+    },
+    "mx43-gdl": {
+      "title": "Triara · Guadalajara information security certification",
+      "url": "https://www.bsigroup.com/es-MX/products-and-services/assessment-and-certification/validation-and-verification/client-directory-profile/TRIARA-0047298905-004/",
+      "publisher": "BSI",
+      "kind": "Certification directory"
+    },
+    "mx43-bbvapin": {
+      "title": "Centro CPD BBVA Bancomer · Lago Esmeralda",
+      "url": "https://mx.near-place.com/centro-cpd-bbva-bancomer-avenida-3-mz-6-lt-2-lago-esmeralda-ciudad-de-mexico",
+      "publisher": "Near Place",
+      "kind": "Location directory"
+    },
+    "mx43-bbvaplan": {
+      "title": "BBVA Bancomer invertirá 750 millones en su CPD de México",
+      "url": "https://www.datacenterdynamics.com/es/noticias/bbva-bancomer-invertir%C3%A1-750-millones-en-su-cpd-de-m%C3%A9xico/",
+      "publisher": "Data Center Dynamics",
+      "kind": "Investment announcement",
+      "published": "2014-12-11"
+    },
+    "mx43-banplan": {
+      "title": "Primera piedra del data center de Banamex en Querétaro",
+      "url": "https://www.datacenterdynamics.com/es/noticias/primera-piedra-del-data-center-de-banamex-en-quer%C3%A9taro/",
+      "publisher": "Data Center Dynamics",
+      "kind": "Groundbreaking",
+      "published": "2012-03-29"
+    },
+    "mx43-mspower": {
+      "title": "MTP, mayor proveedor de infraestructura edge data center en México",
+      "url": "https://www.datacenterdynamics.com/es/noticias/mtp-mayor-proveedor-de-infraestructura-edge-data-center-en-m%C3%A9xico/",
+      "publisher": "Data Center Dynamics",
+      "kind": "Opening report",
+      "published": "2023-06-21"
+    },
+    "mx43-parcel": {
+      "title": "Acta 079 · CloudHQ land use, Colón",
+      "url": "https://colon.gob.mx/include/pdf/informacion%20publica/articulo%2067/IX/2024/ACTA%20NO.%20079%20DE%20SESION%20ORDINARIA%2023%20DE%20ENERO%20DE%202024.pdf#page=11",
+      "publisher": "Municipio de Colón",
+      "kind": "Municipal minutes",
+      "published": "2024-01-23"
+    },
+    "mx43-campuses": {
+      "title": "INFOTEC :: Posgrados :: Contacto",
+      "url": "https://posgrados.infotec.mx/portal/contacto?l=es-MX",
+      "publisher": "INFOTEC",
+      "kind": "Campus directory"
+    },
+    "mx43-zinfotec": {
+      "title": "Certificaciones | INFOTEC Centro de Investigación e Innovación en TIC",
+      "url": "https://www.educacionejecutiva.infotec.mx/en_mx/Infotec/Certificaciones",
+      "publisher": "INFOTEC",
+      "kind": "Operator certification"
+    },
+    "mx43-dgtic": {
+      "title": "UNAM · DGPR-DA-DCA-ITPN-010/2024, p. 46",
+      "url": "https://www.proveeduria.unam.mx/app.dgpr/wp-content/uploads/licitaciones/BASES_DGPR-DA-DCA-ITPN-010-2024%5B43%5D.pdf#page=46",
+      "publisher": "UNAM",
+      "kind": "Procurement record"
+    },
+    "mx43-iimas": {
+      "title": "Contacto – MMSS-IIMAS",
+      "url": "https://mmss.iimas.unam.mx/contacto/",
+      "publisher": "UNAM",
+      "kind": "University directory"
+    },
+    "mx43-sites": {
+      "title": "Refuerza la DGTIC el monitoreo de salas de misión crítica - Portal TIC UNAM",
+      "url": "https://www.tic.unam.mx/enterate-cat/refuerza-la-dgtic-el-monitoreo-de-salas-de-mision-critica/",
+      "publisher": "UNAM",
+      "kind": "Operations report",
+      "published": "2025-01-31"
+    },
+    "mx43-qro2": {
+      "title": "KIO QRO2 · Facility specifications",
+      "url": "https://kiodatacenters.com/hubfs/spec-sheeets-2025/spec-sheet-qro2-en.pdf#page=1",
+      "publisher": "KIO Data Centers",
+      "kind": "Technical specifications"
+    },
+    "mx43-kd": {
+      "title": "Structured cabling · Ascenty MEX1 and MEX2",
+      "url": "https://www.kdtechnologies.mx/copia-de-proyectos",
+      "publisher": "KD Technologies",
+      "kind": "Construction portfolio"
+    },
+    "mx43-ascenty1": {
+      "title": "Data Center México 1 - Ascenty",
+      "url": "https://ascenty.com/es/data-centers-es/ubicacion/mexico-antiga/mexico-1/",
+      "publisher": "Ascenty",
+      "kind": "Operator specifications"
+    },
+    "mx43-ascenty2": {
+      "title": "Data Center México 2 - Ascenty",
+      "url": "https://ascenty.com/es/data-centers-es/ubicacion/mexico-antiga/mexico-2/",
+      "publisher": "Ascenty",
+      "kind": "Operator specifications"
+    },
+    "mx43-diin": {
+      "title": "DIIN · Banamex Querétaro, p. 31",
+      "url": "https://www.diin.com.mx/CV-Digital-DIIN.pdf#page=31",
+      "publisher": "Desarrollo Integral de Inmuebles",
+      "kind": "Construction portfolio"
+    },
+    "mx43-vertiv": {
+      "title": "Mexico Telecom Partners · Santa Fe infrastructure",
+      "url": "https://www.vertiv.com/es-latam/about/news-and-events/articles/case-studies/mtp-desarrolla-data-center-de-2.7-mw-en-un-espacio-exclusivo-en-mexico-con-soluciones-vertiv/",
+      "publisher": "Vertiv",
+      "kind": "Supplier case study"
+    },
+    "mx43-scala": {
+      "title": "Scala Data Centers S.A., Data Center SMEXTP01 – TIA",
+      "url": "https://tiaonline.org/data-center/scala-data-centers-s-a-data-center-smextp01-2/",
+      "publisher": "Telecommunications Industry Association",
+      "kind": "Design certification",
+      "published": "2026-06-04"
+    },
+    "mx43-apodaca": {
+      "title": "Triara Apodaca · Phase IV Bunker 2E",
+      "url": "https://tiaonline.org/data-center/triara-com-s-a-de-c-v-subsidiaria-de-telefonos-de-mexico-s-a-b-de-c-v-telmex-3/",
+      "publisher": "Telecommunications Industry Association",
+      "kind": "Constructed facility certification",
+      "published": "2026-08-29"
+    },
+    "mx43-bsicert2": {
+      "title": "Triara · Quality management sites",
+      "url": "https://www.bsigroup.com/es-MX/products-and-services/assessment-and-certification/validation-and-verification/client-directory-profile/TRIARA-0047298905-003/",
+      "publisher": "BSI",
+      "kind": "Certification directory"
+    },
+    "mx43-bsicert3": {
+      "title": "Triara · Information security management sites",
+      "url": "https://www.bsigroup.com/es-MX/products-and-services/assessment-and-certification/validation-and-verification/client-directory-profile/TRIARA-0047298905-001/",
+      "publisher": "BSI",
+      "kind": "Certification directory"
+    },
+    "mx43-agua": {
+      "title": "INFOTEC Aguascalientes · Constructed facility",
+      "url": "https://tiaonline.org/data-center/infotec-centro-de-investigacion-e-innovacion-en-tecnologias-de-la-informacion-y-comunicacion-centro-de-datos-aguascalientes/",
+      "publisher": "Telecommunications Industry Association",
+      "kind": "Constructed facility certification",
+      "published": "2024-08-08"
+    },
+    "mx43-unam1": {
+      "title": "UNAM DGTIC · Centro de Datos I",
+      "url": "https://tiaonline.org/wp-content/uploads/2024/02/Mexico_Centro-de-Datos-I-SSMC-DGTIC_TIA942MX240228001-EPI.pdf#page=1",
+      "publisher": "Telecommunications Industry Association",
+      "kind": "Constructed facility certification",
+      "published": "2024-02-28"
+    },
+    "mx43-qr02": {
+      "title": "La instalación QR02 de ODATA entra en funcionamiento en Querétaro, México",
+      "url": "https://www.datacenterdynamics.com/es/noticias/la-instalacion-qr02-de-odata-entra-en-funcionamiento-en-guanajuato-mexico/",
+      "publisher": "Data Center Dynamics",
+      "kind": "Service capacity report",
+      "published": "2024-07-15"
+    },
+    "mx43-hd": {
+      "title": "El Data Center Tier IV de HostDime, en México, tendrá un helipuerto en la azotea",
+      "url": "https://www.datacenterdynamics.com/es/noticias/el-data-center-tier-iv-de-hostdime-en-m%C3%A9xico-tendr%C3%A1-un-helipuerto-en-la-azotea/",
+      "publisher": "Data Center Dynamics",
+      "kind": "Construction forecast",
+      "published": "2022-11-10"
+    },
+    "mx43-unamI": {
+      "title": "UNAM · Data centre I constructed facility certificate",
+      "url": "https://tiaonline.org/data-center/direccion-general-de-computo-y-de-tecnologias-de-informacion-y-comunicacion-de-la-universidad-nacional-autonoma-de-mexico-centro-de-datos-i-ssmc-dgtic-2/",
+      "publisher": "Telecommunications Industry Association",
+      "kind": "Constructed facility certification",
+      "published": "2026-12-18"
+    },
+    "mx43-unamII": {
+      "title": "UNAM · Data centre II constructed facility certificate",
+      "url": "https://tiaonline.org/data-center/direccion-general-de-computo-y-de-tecnologias-de-informacion-y-comunicacion-de-la-universidad-nacional-autonoma-de-mexico-centro-de-datos-ii-ssmc-dgtic-iimas/",
+      "publisher": "Telecommunications Industry Association",
+      "kind": "Constructed facility certification",
+      "published": "2025-03-21"
+    },
+    "mx43-ctos": {
+      "title": "ICREA · Certified facilities and the 2027 standard",
+      "url": "https://www.mexicopress.com.mx/137246/icrea-presenta-su-norma-2027_1",
+      "publisher": "MexicoPress",
+      "kind": "Industry certification report"
+    },
+    "mx43-infportfolio": {
+      "title": "INFOTEC · 2019 service portfolio",
+      "url": "https://www.infotec.mx/work/models/Infotec/portafolio-soluciones/Portafolio-Soluciones-INFOTEC-2019.pdf#page=10",
+      "publisher": "INFOTEC",
+      "kind": "Service portfolio"
+    },
+    "mx43-pin0": {
+      "title": "DGTIC · OpenStreetMap reference",
+      "url": "https://mapcarta.com/es/W271700502",
+      "publisher": "Mapcarta · © OpenStreetMap contributors",
+      "kind": "Geographic reference"
+    },
+    "mx43-pin1": {
+      "title": "IIMAS · OpenStreetMap reference",
+      "url": "https://mapcarta.com/es/W161099471",
+      "publisher": "Mapcarta · © OpenStreetMap contributors",
+      "kind": "Geographic reference"
+    },
+    "mx43-pin2.1": {
+      "title": "Parque Industrial El Marqués · OpenStreetMap reference",
+      "url": "https://mapcarta.com/es/W656577677",
+      "publisher": "Mapcarta · © OpenStreetMap contributors",
+      "kind": "Geographic reference"
+    },
+    "mx43-pin4": {
+      "title": "Polígono Empresarial San Miguel de Allende · OpenStreetMap reference",
+      "url": "https://mapcarta.com/W1125239057",
+      "publisher": "Mapcarta · © OpenStreetMap contributors",
+      "kind": "Geographic reference"
+    },
+    "mx43-noxtel": {
+      "title": "Mexico facility directory · Address-level map",
+      "url": "https://noxtel.mx/data-center-directory/mexico/",
+      "publisher": "Noxtel",
+      "kind": "Facility directory"
+    },
+    "mx43-qrt02": {
+      "title": "Ascenty QMS-01318 · Querétaro facilities, p. 112",
+      "url": "https://licitacoes.coelhoneto.ma.gov.br/wp-content/uploads/2024/09/30-Habilitacao-Fix-Parte-4.pdf#page=112",
+      "publisher": "QMS Certification",
+      "kind": "Certification record"
+    },
+    "mx43-ark": {
+      "title": "Arkansas State University · Colón campus",
+      "url": "https://mapcarta.com/es/N13066868486",
+      "publisher": "Mapcarta · © OpenStreetMap contributors",
+      "kind": "Geographic reference"
+    },
+    "mx43-santafe": {
+      "title": "Eficiencia hídrica y potencia crítica: el nuevo estándar del centro de datos KIO MEX8",
+      "url": "https://iworld.com.mx/eficiencia-hidrica-y-potencia-critica-el-nuevo-estandar-del-centro-de-datos-kio-mex8/",
+      "publisher": "iWorld México",
+      "kind": "Construction report",
+      "published": "2026-03-10"
+    }
+  },
+  "projects": {
+    "MX-MEGA-TLA": {
+      "entries": [
+        {
+          "source": "mx43-pdb9272",
+          "roles": {},
+          "summary": "PeeringDB lists Calle José Mariano Abasolo 1571, San Pedro Tlaquepaque 45419 in Tlaquepaque. The directory pin is approximate. ",
+          "verification": "Corroborated"
+        },
+        {
+          "source": "mx43-megapower",
+          "roles": {},
+          "summary": "The directory reports 6 MW live and 9 MW at full build-out. The latter includes future capacity.",
+          "power": [
+            6,
+            "Live power",
+            "Reported facility"
+          ],
+          "verification": "Corroborated",
+          "status": "Operational"
+        }
+      ]
+    },
+    "MX-ASC-1": {
+      "entries": [
+        {
+          "source": "mx43-pdb11684",
+          "roles": {},
+          "summary": "PeeringDB lists Camino a Nativitas 800, Vesta Park Querétaro I, Colón 76295 in Colón. The directory pin is approximate. ",
+          "verification": "Corroborated"
+        },
+        {
+          "source": "mx43-ascplan",
+          "roles": {},
+          "summary": "Ascenty estimated USD 300 million for the two Mexican sites combined. Recorded once for the pair. The operator later reported spending in Brazilian reais.",
+          "investment": [
+            300000000,
+            "Two-site plan"
+          ]
+        },
+        {
+          "source": "mx43-ascenty1",
+          "roles": {},
+          "summary": "Ascenty now specifies 25 MW total power and 2,700 racks. Its 2022 opening announcement listed 21 MW. The figures describe the same site.",
+          "status": "Operational",
+          "power": [
+            25,
+            "Total power",
+            "Facility"
+          ]
+        },
+        {
+          "source": "mx43-kd",
+          "roles": {
+            "Cabling contractor": "KD Technologies",
+            "Cabling client": "PG. COM"
+          },
+          "summary": "KD Technologies reports supplying and installing fibre and Cat 6 cabling at MEX1. Its named client for this work was PG. COM."
+        },
+        {
+          "source": "mx43-qrt02",
+          "roles": {},
+          "summary": "The QRT01 certification listing identifies lot 11 in Vesta Industrial Park, Camino de Nativitas 800."
+        }
+      ]
+    },
+    "MX-TRI-QRO": {
+      "entries": [
+        {
+          "source": "mx43-pdb11756",
+          "roles": {},
+          "summary": "PeeringDB lists Epigmenio González 2, Industria del Hierro in Santiago de Querétaro. The directory pin is approximate. ",
+          "verification": "Corroborated"
+        },
+        {
+          "source": "mx43-bsicert3",
+          "roles": {},
+          "summary": "BSI's management system directory corroborates the Triara location at Epigmenio González 2, Querétaro."
+        }
+      ]
+    },
+    "MX-TRI-MTY": {
+      "entries": [
+        {
+          "source": "mx43-pdb11772",
+          "roles": {},
+          "summary": "PeeringDB lists Libramiento Norte 111, Apodaca in Apodaca. The directory pin is approximate. ",
+          "verification": "Corroborated"
+        },
+        {
+          "source": "mx43-apodaca",
+          "roles": {
+            "Certification body": "EPI"
+          },
+          "summary": "EPI's Level 4 constructed facility certificate covers Phase IV Bunker 2E at Libramiento Norte 111. Its validity extends to August 2029."
+        }
+      ]
+    },
+    "MX-TRI-CDMX": {
+      "entries": [
+        {
+          "source": "mx43-pdb11773",
+          "roles": {},
+          "summary": "PeeringDB lists Camino a Nextengo 78, Azcapotzalco in Mexico City. The directory pin is approximate. ",
+          "verification": "Corroborated"
+        },
+        {
+          "source": "mx43-bsicert3",
+          "roles": {},
+          "summary": "BSI's management system directory corroborates the Triara location at Camino a Nextengo 78, Mexico City."
+        }
+      ]
+    },
+    "MX-TRI-CUN": {
+      "entries": [
+        {
+          "source": "mx43-pdb11775",
+          "roles": {},
+          "summary": "PeeringDB lists Yaxchilán 69, Cancún in Cancún. The directory pin is approximate. ",
+          "verification": "Corroborated"
+        },
+        {
+          "source": "mx43-bsicert2",
+          "roles": {},
+          "summary": "BSI's management system directory corroborates the Triara location at Yaxchilán 69, Cancún."
+        }
+      ]
+    },
+    "MX-SCALA-TP01": {
+      "entries": [
+        {
+          "source": "mx43-pdb14339",
+          "roles": {},
+          "summary": "PeeringDB lists Av. Industrial 6, Tepozpark V, Bodega 17, Tepotzotlán 54616 in Tepotzotlán. The directory pin is approximate. ",
+          "verification": "Corroborated"
+        },
+        {
+          "source": "mx43-scala",
+          "roles": {
+            "Certification body": "EPI"
+          },
+          "summary": "EPI certified the design at Tepozpark V. TIA lists Av. Industrial 34 and PeeringDB lists 6, so the map identifies the industrial park only."
+        }
+      ]
+    },
+    "MX-MTP-SFE": {
+      "entries": [
+        {
+          "source": "mx43-pdb14617",
+          "roles": {},
+          "summary": "PeeringDB lists Carretera México–Toluca 2977, Santa Fe in Mexico City. The directory pin is approximate. ",
+          "verification": "Corroborated"
+        },
+        {
+          "source": "mx43-mspower",
+          "roles": {},
+          "summary": "The 15 June opening report describes a planned 1.1 MW and spending above MXN 300 million. The exact final cost remains undisclosed.",
+          "date": "2023-06-15",
+          "power": [
+            1.1,
+            "Unspecified",
+            "Planned"
+          ],
+          "verification": "Corroborated",
+          "status": "Operational"
+        },
+        {
+          "source": "mx43-vertiv",
+          "roles": {
+            "Equipment supplier": "Vertiv"
+          },
+          "summary": "Vertiv's 2024 case study reports 2.7 MW installed at Santa Fe. This is a facility rating. The earlier launch target did not specify a power basis.",
+          "power": [
+            2.7,
+            "Installed capacity",
+            "Facility"
+          ],
+          "status": "Operational"
+        }
+      ]
+    },
+    "MX-MTP-MID": {
+      "entries": [
+        {
+          "source": "mx43-pdb14773",
+          "roles": {},
+          "summary": "PeeringDB lists Calle 87 número 601, Mérida in Mérida. The directory pin is approximate. ",
+          "verification": "Corroborated"
+        }
+      ]
+    },
+    "MX-HD-GDL": {
+      "entries": [
+        {
+          "source": "mx43-pdb5212",
+          "roles": {},
+          "summary": "PeeringDB lists Av. López Mateos Sur 2077, Guadalajara in Guadalajara. The directory pin is approximate. ",
+          "verification": "Corroborated"
+        }
+      ]
+    },
+    "MX-TELXIUS-CUN": {
+      "entries": [
+        {
+          "source": "mx43-pdb17763",
+          "roles": {},
+          "summary": "PeeringDB lists Alfredo V. Bonfil, Benito Juárez, Quintana Roo in Alfredo V. Bonfil. The directory pin is approximate. The directory provides no street number.",
+          "verification": "Corroborated"
+        },
+        {
+          "source": "mx43-telxius",
+          "roles": {
+            "Operator": "Telxius"
+          },
+          "summary": "Telxius markets colocation and interconnection with 292 racks and power starting at 200 kW. No explicit in-service date was found for the gateway.",
+          "power": [
+            0.2,
+            "Starting capacity",
+            "Offered"
+          ],
+          "status": "Likely operational"
+        }
+      ]
+    },
+    "MX-EQ-MO2": {
+      "entries": [
+        {
+          "source": "mx43-mo2",
+          "roles": {
+            "Operator": "Equinix"
+          },
+          "summary": "Equinix announced its opening with more than 720 cabinets and USD 81 million for the first phase. This is part of the wider USD 250 million plan.",
+          "investment": [
+            81000000,
+            "Opening phase"
+          ],
+          "status": "Operational"
+        }
+      ]
+    },
+    "MX-TERRA-SMA": {
+      "entries": [
+        {
+          "source": "mx43-terra",
+          "roles": {
+            "Certification body": "EPI"
+          },
+          "summary": "TIA records EPI awarding Level 3 constructed facility certification to TQROSA01. The certificate identifies the street intersection."
+        },
+        {
+          "source": "mx43-pin4",
+          "roles": {},
+          "summary": "Map reference for Polígono Empresarial San Miguel de Allende. The marker represents the industrial park, not a surveyed data hall.",
+          "verification": "Corroborated"
+        }
+      ]
+    },
+    "MX-BANAMEX-QRO": {
+      "entries": [
+        {
+          "source": "mx43-chufani",
+          "roles": {
+            "Construction contractor": "Grupo Chufani"
+          },
+          "summary": "A profile of Grupo Chufani identifies the firm as builder of the Banamex data centre in El Marqués in 2012. The inauguration followed in 2014.",
+          "verification": "Corroborated"
+        },
+        {
+          "source": "mx43-banplan",
+          "roles": {},
+          "summary": "The groundbreaking report identifies Parque Industrial El Marqués and an initial USD 117 million. Later potential spending was conditional.",
+          "verification": "Corroborated",
+          "investment": [
+            117000000,
+            "Initial investment estimate"
+          ]
+        },
+        {
+          "source": "mx43-diin",
+          "roles": {
+            "Facade contractor": "Desarrollo Integral de Inmuebles",
+            "Architect": "Serrano Arquitectos",
+            "Client": "Inmuebles Banamex"
+          },
+          "summary": "DIIN lists prefabricated facades and paving in 2014 and credits Serrano Arquitectos. The package amount has no explicit currency and is excluded."
+        },
+        {
+          "source": "mx43-pin2.1",
+          "roles": {},
+          "summary": "Map reference for Parque Industrial El Marqués. The marker represents the industrial park, not a surveyed data hall.",
+          "verification": "Corroborated"
+        }
+      ]
+    },
+    "MX-TRI-GDL": {
+      "entries": [
+        {
+          "source": "mx43-gdl",
+          "roles": {},
+          "summary": "BSI lists the Guadalajara address under Triara's information security certification for colocation services."
+        },
+        {
+          "source": "mx43-noxtel",
+          "roles": {},
+          "summary": "The Abedul 269 address matches the certification directory.",
+          "verification": "Corroborated"
+        }
+      ]
+    },
+    "MX-BBVA-LAGO": {
+      "entries": [
+        {
+          "source": "mx43-bbvapin",
+          "roles": {},
+          "summary": "The directory marks block 6, lot 2 in Lago Esmeralda. The location is approximate.",
+          "verification": "Corroborated"
+        },
+        {
+          "source": "mx43-bbvaplan",
+          "roles": {},
+          "summary": "BBVA announced USD 750 million in Atizapán, principally for data centre construction. No individual building allocation was specified.",
+          "verification": "Corroborated",
+          "investment": [
+            750000000,
+            "Municipal investment plan"
+          ]
+        }
+      ]
+    },
+    "MX-CLOUDHQ-QRO": {
+      "entries": [
+        {
+          "source": "mx43-parcel",
+          "roles": {},
+          "summary": "The Colón council identifies a 518,470.54 m² parcel for the complex. The municipal reference is not the boundary of that parcel."
+        },
+        {
+          "source": "mx43-noxtel",
+          "roles": {},
+          "summary": "The directory marks CloudHQ on State Highway 100. The point is approximate and is not a cadastral survey or a specific building.",
+          "verification": "Corroborated"
+        }
+      ]
+    },
+    "MX-INFOTEC-AGU": {
+      "entries": [
+        {
+          "source": "mx43-campuses",
+          "roles": {},
+          "summary": "INFOTEC's campus map identifies this institutional address. The specific data hall is not identified."
+        },
+        {
+          "source": "mx43-zinfotec",
+          "roles": {},
+          "summary": "INFOTEC lists the Aguascalientes data centre among its services and describes its Tier III design. This operating assessment also relies on the operator directory.",
+          "status": "Operational"
+        },
+        {
+          "source": "mx43-agua",
+          "roles": {
+            "Certification body": "EPI"
+          },
+          "summary": "EPI certified a constructed Level 3 data centre at Circuito Tecnopolo Sur 112. The certificate runs through August 2027."
+        }
+      ]
+    },
+    "MX-INFOTEC-CDMX": {
+      "entries": [
+        {
+          "source": "mx43-campuses",
+          "roles": {},
+          "summary": "INFOTEC's campus map identifies this institutional address. The specific data hall is not identified."
+        },
+        {
+          "source": "mx43-infportfolio",
+          "roles": {},
+          "summary": "The service portfolio discusses data centres collectively. Recent material confirms Aguascalientes but leaves service at the Mexico City campus unresolved."
+        }
+      ]
+    },
+    "MX-UNAM-I": {
+      "entries": [
+        {
+          "source": "mx43-dgtic",
+          "roles": {},
+          "summary": "The university specifies its DGTIC building as the data centre service location for backup infrastructure."
+        },
+        {
+          "source": "mx43-sites",
+          "roles": {},
+          "summary": "UNAM describes active monitoring of its mission-critical rooms at DGTIC headquarters and the IIMAS building."
+        },
+        {
+          "source": "mx43-unam1",
+          "roles": {
+            "Certification body": "EPI"
+          },
+          "summary": "The constructed facility certificate identifies DGTIC on Circuito Exterior."
+        },
+        {
+          "source": "mx43-unamI",
+          "roles": {
+            "Certification body": "EPI"
+          },
+          "summary": "EPI awarded Level 3 for this facility at Ciudad Universitaria. The certificate lists Circuito Exterior."
+        },
+        {
+          "source": "mx-h5.1",
+          "roles": {},
+          "summary": "UNAM reports that its two certified data centres support Nube UNAM services including virtual infrastructure, backups and storage.",
+          "status": "Operational",
+          "id": "MX-UNAM-I-mx-zservices43",
+          "event": "University service report"
+        },
+        {
+          "source": "mx43-pin0",
+          "roles": {},
+          "summary": "Map reference for DGTIC. The marker represents the university building, not a surveyed data hall.",
+          "verification": "Corroborated"
+        }
+      ]
+    },
+    "MX-UNAM-II": {
+      "entries": [
+        {
+          "source": "mx43-iimas",
+          "roles": {},
+          "summary": "The institute lists a general address on Circuito Escolar. The data centre certificate specifically identifies Circuito Exterior."
+        },
+        {
+          "source": "mx43-sites",
+          "roles": {},
+          "summary": "UNAM describes active monitoring of its mission-critical rooms at DGTIC headquarters and the IIMAS building."
+        },
+        {
+          "source": "mx43-unamII",
+          "roles": {
+            "Certification body": "EPI"
+          },
+          "summary": "EPI awarded Level 2 for this facility at Ciudad Universitaria. The certificate lists Circuito Exterior."
+        },
+        {
+          "source": "mx-h5.1",
+          "roles": {},
+          "summary": "UNAM reports that its two certified data centres support Nube UNAM services including virtual infrastructure, backups and storage.",
+          "status": "Operational",
+          "id": "MX-UNAM-II-mx-zservices43",
+          "event": "University service report"
+        },
+        {
+          "source": "mx43-pin1",
+          "roles": {},
+          "summary": "Map reference for IIMAS. The marker represents the university building, not a surveyed data hall.",
+          "verification": "Corroborated"
+        }
+      ]
+    },
+    "MX-KIO-QRO2": {
+      "entries": [
+        {
+          "source": "mx43-qro2",
+          "roles": {},
+          "summary": "KIO reports 12 MW of IT load and room to expand to 18 MW. Only the current specification is counted.",
+          "power": [
+            12,
+            "IT load",
+            "Facility"
+          ],
+          "status": "Operational"
+        }
+      ]
+    },
+    "MX-ASC-2": {
+      "entries": [
+        {
+          "source": "mx43-ascenty2",
+          "roles": {},
+          "summary": "Ascenty lists 31 MW, 3,400 racks and an address on State Highway 100 in Colón. A directory pin in central Querétaro was excluded.",
+          "status": "Operational",
+          "power": [
+            31,
+            "Total power",
+            "Facility"
+          ]
+        },
+        {
+          "source": "mx43-kd",
+          "roles": {
+            "Cabling contractor": "KD Technologies",
+            "Cabling client": "PG. COM"
+          },
+          "summary": "KD Technologies reports supplying and installing fibre and Cat 6 cabling at MEX2. Its named client for this work was PG. COM."
+        },
+        {
+          "source": "mx43-qrt02",
+          "roles": {},
+          "summary": "QMS-01318 identifies QRT02 at Arkansas State University, consistent with Ascenty's highway address."
+        },
+        {
+          "source": "mx43-ark",
+          "roles": {},
+          "summary": "The pin marks the university campus, not the individual data centre.",
+          "verification": "Corroborated"
+        }
+      ]
+    },
+    "MX-ODATA-QR01": {
+      "entries": [
+        {
+          "source": "mx-p11",
+          "roles": {},
+          "summary": "ODATA reported USD 79 million as initial investment at the first facility. This is not a final campus cost.",
+          "investment": [
+            79000000,
+            "Initial investment"
+          ],
+          "id": "MX-ODATA-QR01-review43-mx-p11",
+          "event": "Initial investment"
+        }
+      ]
+    },
+    "MX-ODATA-QR02": {
+      "entries": [
+        {
+          "source": "mx43-qr02",
+          "roles": {},
+          "summary": "About half of the planned 30 MW was reported available in July 2024. The approximate operating figure is not a second campus.",
+          "verification": "Corroborated",
+          "status": "Operational",
+          "power": [
+            15,
+            "Unspecified",
+            "Approximate opening capacity"
+          ]
+        }
+      ]
+    },
+    "MX-HD-SAN": {
+      "entries": [
+        {
+          "source": "mx43-hd",
+          "roles": {},
+          "summary": "The company forecast a 2023 start. Its design page still calls this facility upcoming and its embedded map points near the existing Guadalajara site. No opening could be verified.",
+          "verification": "Corroborated"
+        },
+        {
+          "source": "mx43-noxtel",
+          "roles": {},
+          "summary": "The address matches HostDime's design sheet. This is a proposed site, not confirmation of construction or service.",
+          "verification": "Corroborated"
+        }
+      ]
+    },
+    "MX-SANTANDER-QRO": {
+      "entries": [
+        {
+          "source": "mx43-ctos",
+          "roles": {},
+          "summary": "The ICREA coverage lists Santander CTOS 2 in Querétaro. The names CTOS 2 and Data Center II have not been conclusively matched. No capacity or cost is attributed.",
+          "verification": "Corroborated"
+        }
+      ]
+    },
+    "MX-EQ-MX1": {
+      "entries": [
+        {
+          "source": "mx43-ctos",
+          "roles": {},
+          "summary": "The ICREA coverage identifies MX1 halls 1, 2 and 6 in Querétaro. They are part of one facility.",
+          "verification": "Corroborated"
+        }
+      ]
+    },
+    "MX-KIO-MEX8": {
+      "entries": [
+        {
+          "source": "mx43-santafe",
+          "roles": {},
+          "summary": "Reporting places MEX8 in the Santa Fe campus alongside MEX1 and MEX2. It shares the MEX1 campus marker pending a separate published point. Campus power is not assigned to MEX8.",
+          "status": "Under construction",
+          "verification": "Corroborated"
+        }
+      ]
+    }
+  },
+  "areas": {
+    "MX-MEGA-TLA": {
+      "location_source": "https://www.peeringdb.com/fac/9272",
+      "city": "Tlaquepaque",
+      "latitude": 20.61208,
+      "longitude": -103.281818,
+      "accuracy": "Directory map point",
+      "reported_address": "Calle José Mariano Abasolo 1571, San Pedro Tlaquepaque 45419"
+    },
+    "MX-ASC-1": {
+      "location_source": "https://www.peeringdb.com/fac/11684",
+      "city": "Colón",
+      "latitude": 20.593235,
+      "longitude": -100.164375,
+      "accuracy": "Directory map point",
+      "reported_address": "Camino a Nativitas 800, Vesta Park Querétaro I, Colón 76295"
+    },
+    "MX-TRI-QRO": {
+      "location_source": "https://www.peeringdb.com/fac/11756",
+      "latitude": 20.611308,
+      "longitude": -100.393176,
+      "accuracy": "Directory map point",
+      "reported_address": "Epigmenio González 2, Industria del Hierro"
+    },
+    "MX-TRI-MTY": {
+      "location_source": "https://www.peeringdb.com/fac/11772",
+      "city": "Apodaca",
+      "latitude": 25.78403,
+      "longitude": -100.180309,
+      "accuracy": "Directory map point",
+      "reported_address": "Libramiento Norte 111, Apodaca"
+    },
+    "MX-TRI-CDMX": {
+      "location_source": "https://www.peeringdb.com/fac/11773",
+      "city": "Mexico City",
+      "latitude": 19.471652,
+      "longitude": -99.19103,
+      "accuracy": "Directory map point",
+      "reported_address": "Camino a Nextengo 78, Azcapotzalco"
+    },
+    "MX-TRI-CUN": {
+      "location_source": "https://www.peeringdb.com/fac/11775",
+      "city": "Cancún",
+      "latitude": 21.161462,
+      "longitude": -86.829525,
+      "accuracy": "Directory map point",
+      "reported_address": "Yaxchilán 69, Cancún"
+    },
+    "MX-SCALA-TP01": {
+      "location_source": "https://www.peeringdb.com/fac/14339",
+      "latitude": 19.726354,
+      "longitude": -99.206124,
+      "accuracy": "Industrial park reference",
+      "reported_address": "Tepozpark V, Av. Industrial, Las Ánimas, Tepotzotlán"
+    },
+    "MX-MTP-SFE": {
+      "location_source": "https://www.peeringdb.com/fac/14617",
+      "latitude": 19.363474,
+      "longitude": -99.280876,
+      "accuracy": "Directory map point",
+      "reported_address": "Carretera México–Toluca 2977, Santa Fe"
+    },
+    "MX-MTP-MID": {
+      "location_source": "https://www.peeringdb.com/fac/14773",
+      "latitude": 20.953323,
+      "longitude": -89.640447,
+      "accuracy": "Directory map point",
+      "reported_address": "Calle 87 número 601, Mérida"
+    },
+    "MX-HD-GDL": {
+      "location_source": "https://www.peeringdb.com/fac/5212",
+      "latitude": 20.657444,
+      "longitude": -103.397993,
+      "accuracy": "Directory map point",
+      "reported_address": "Av. López Mateos Sur 2077, Guadalajara"
+    },
+    "MX-TELXIUS-CUN": {
+      "location_source": "https://www.peeringdb.com/fac/17763",
+      "city": "Alfredo V. Bonfil",
+      "latitude": 21.066473,
+      "longitude": -86.846649,
+      "accuracy": "Directory map point",
+      "reported_address": "Alfredo V. Bonfil, Benito Juárez, Quintana Roo"
+    },
+    "MX-TERRA-SMA": {
+      "location_source": "https://tiaonline.org/data-center/terranova-tqrosa01-2/",
+      "reported_address": "Av. La Aurora esquina La Cañada, Carretera Federal 111 km 21, Polígono Empresarial San Miguel de Allende",
+      "latitude": 20.89538,
+      "longitude": -100.62053,
+      "accuracy": "Industrial park reference",
+      "point_source": "https://mapcarta.com/W1125239057"
+    },
+    "MX-EQ-MX1": {
+      "location_source": "https://www.equinix.com/data-centers/americas-colocation/mexico-colocation/mexico-city-data-centers/mx1",
+      "latitude": 20.557792,
+      "longitude": -100.278968,
+      "accuracy": "Operator map point",
+      "street": "Parque Tecnológico Innovación, lot 79, Carretera Estatal 431 km 2.2, Querétaro 76246"
+    },
+    "MX-EQ-MX2": {
+      "location_source": "https://www.equinix.com/data-centers/americas-colocation/mexico-colocation/mexico-city-data-centers/mx2",
+      "latitude": 20.557829,
+      "longitude": -100.277789,
+      "accuracy": "Operator map point",
+      "street": "Parque Tecnológico Innovación, lot 80, Querétaro 76246"
+    },
+    "MX-EQ-MO1": {
+      "location_source": "https://www.equinix.com/data-centers/americas-colocation/mexico-colocation/monterrey-data-centers/mo1",
+      "latitude": 25.765286,
+      "longitude": -100.19596,
+      "accuracy": "Operator map point",
+      "street": "Calle Aristóteles 119, Nave 6, Parque Industrial Kalos de Alta Tecnología, Apodaca 66603"
+    },
+    "MX-EQ-MO2": {
+      "location_source": "https://www.equinix.com/data-centers/americas-colocation/mexico-colocation/monterrey-data-centers/mo2",
+      "latitude": 25.725216,
+      "longitude": -100.132713,
+      "accuracy": "Operator map point",
+      "street": "Av. México 260, Parque Industrial Nexxus Aeropuerto, Apodaca 66643"
+    },
+    "MX-ODATA-QR01": {
+      "location_source": "https://aligneddc.com/es/locations/",
+      "latitude": 20.588171,
+      "longitude": -100.200411,
+      "accuracy": "Operator map point",
+      "street": "Carretera Estatal 500 km 0+600, Agua Azul, El Marqués"
+    },
+    "MX-ODATA-QR02": {
+      "location_source": "https://aligneddc.com/es/locations/",
+      "latitude": 20.541647,
+      "longitude": -100.577187,
+      "accuracy": "Operator map point",
+      "street": "Parque Industrial Amexhe, Guanajuato 38188"
+    },
+    "MX-ODATA-QR03": {
+      "location_source": "https://aligneddc.com/es/locations/",
+      "latitude": 20.536623,
+      "longitude": -100.237118,
+      "accuracy": "Operator map point",
+      "street": "Carretera Estatal 431, Los Cues km 5.8, San Antonio de la Galera, Querétaro"
+    },
+    "MX-ODATA-QR04": {
+      "location_source": "https://aligneddc.com/es/locations/",
+      "latitude": 20.911166,
+      "longitude": -100.619765,
+      "accuracy": "Operator map point",
+      "street": "Carretera Federal 111 km 21, Parque Industrial PESMA II, San Miguel de Allende"
+    },
+    "MX-TRI-GDL": {
+      "location_source": "https://www.bsigroup.com/es-MX/products-and-services/assessment-and-certification/validation-and-verification/client-directory-profile/TRIARA-0047298905-004/",
+      "reported_address": "Abedul 269, Col. Del Fresno, Guadalajara 44900",
+      "latitude": 20.65466,
+      "longitude": -103.3646,
+      "accuracy": "Directory map point",
+      "point_source": "https://noxtel.mx/data-center-directory/mexico/"
+    },
+    "MX-BBVA-LAGO": {
+      "location_source": "https://mx.near-place.com/centro-cpd-bbva-bancomer-avenida-3-mz-6-lt-2-lago-esmeralda-ciudad-de-mexico",
+      "latitude": 19.544203,
+      "longitude": -99.274703,
+      "accuracy": "Directory map point",
+      "reported_address": "Av. Lago Esmeralda 3, Manzana 6, Lote 2, Atizapán de Zaragoza"
+    },
+    "MX-BANAMEX-QRO": {
+      "location_source": "https://www.datacenterdynamics.com/es/noticias/primera-piedra-del-data-center-de-banamex-en-quer%C3%A9taro/",
+      "city": "El Marqués",
+      "reported_address": "Parque Industrial El Marqués, Querétaro",
+      "latitude": 20.5615,
+      "longitude": -100.2594,
+      "accuracy": "Industrial park reference",
+      "point_source": "https://mapcarta.com/es/W656577677"
+    },
+    "MX-CLOUDHQ-QRO": {
+      "location_source": "https://colon.gob.mx/include/pdf/informacion%20publica/articulo%2067/IX/2024/ACTA%20NO.%20079%20DE%20SESION%20ORDINARIA%2023%20DE%20ENERO%20DE%202024.pdf#page=11",
+      "reported_address": "Fracción C, Granjas Tolimán, Ex Hacienda San José de la Peñuela, Colón",
+      "latitude": 20.62261,
+      "longitude": -100.14799,
+      "accuracy": "Directory map point",
+      "point_source": "https://noxtel.mx/data-center-directory/mexico/"
+    },
+    "MX-INFOTEC-AGU": {
+      "location_source": "https://posgrados.infotec.mx/portal/contacto?l=es-MX",
+      "latitude": 21.8951,
+      "longitude": -102.3518,
+      "accuracy": "Campus reference",
+      "reported_address": "Circuito Tecnopolo Sur 112, Tecnopolo Pocitos, Aguascalientes 20313"
+    },
+    "MX-INFOTEC-CDMX": {
+      "location_source": "https://posgrados.infotec.mx/portal/contacto?l=es-MX",
+      "latitude": 19.291,
+      "longitude": -99.1633,
+      "accuracy": "Campus reference",
+      "reported_address": "Av. San Fernando 37, Toriello Guerra, Tlalpan, Ciudad de México 14050"
+    },
+    "MX-UNAM-I": {
+      "location_source": "https://www.proveeduria.unam.mx/app.dgpr/wp-content/uploads/licitaciones/BASES_DGPR-DA-DCA-ITPN-010-2024%5B43%5D.pdf#page=46",
+      "reported_address": "Edificio DGTIC, Circuito Exterior s/n, Ciudad Universitaria, Coyoacán 04510",
+      "latitude": 19.32215,
+      "longitude": -99.18463,
+      "accuracy": "Campus building reference",
+      "point_source": "https://mapcarta.com/es/W271700502"
+    },
+    "MX-UNAM-II": {
+      "location_source": "https://tiaonline.org/data-center/direccion-general-de-computo-y-de-tecnologias-de-informacion-y-comunicacion-de-la-universidad-nacional-autonoma-de-mexico-centro-de-datos-ii-ssmc-dgtic-iimas/",
+      "reported_address": "SSMC DGTIC-IIMAS, Circuito Exterior s/n, Ciudad Universitaria, Coyoacán 04510",
+      "latitude": 19.32998,
+      "longitude": -99.18045,
+      "accuracy": "Campus building reference",
+      "point_source": "https://mapcarta.com/es/W161099471"
+    },
+    "MX-HD-SAN": {
+      "location_source": "https://www.hostdime.com/mexico-data-center-tier-iv",
+      "reported_address": "Av. Adolfo López Mateos Sur 125, San Agustín, Jalisco 45640",
+      "latitude": 20.52475,
+      "longitude": -103.48023,
+      "accuracy": "Directory map point",
+      "point_source": "https://noxtel.mx/data-center-directory/mexico/"
+    },
+    "MX-ASC-2": {
+      "location_source": "https://licitacoes.coelhoneto.ma.gov.br/wp-content/uploads/2024/09/30-Habilitacao-Fix-Parte-4.pdf#page=112",
+      "reported_address": "Arkansas State University, Carretera Estatal 100 km 17.5, Colón 76270",
+      "latitude": 20.66339,
+      "longitude": -100.10873,
+      "accuracy": "Campus reference",
+      "point_source": "https://mapcarta.com/es/N13066868486"
+    },
+    "MX-KIO-MEX8": {
+      "location_source": "https://iworld.com.mx/eficiencia-hidrica-y-potencia-critica-el-nuevo-estandar-del-centro-de-datos-kio-mex8/",
+      "reported_address": "Santa Fe, Ciudad de México · MEX1/MEX2 campus",
+      "latitude": 19.364231,
+      "longitude": -99.277069,
+      "accuracy": "Campus reference",
+      "point_source": "https://kiodatacenters.com/ubicaciones/mexico-santa-fe-1"
+    }
+  }
+}

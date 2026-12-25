@@ -260,7 +260,7 @@ test("regional drill-down labels every visible site and cluster across markets",
 test("country selection, state scope and US profile", async ({page}) => {
   await page.goto("/?date=2026-12-20");
   const count = page.locator(".directory h2 span");
-  await expect(count).toHaveText("705");
+  await expect(count).toHaveText("706");
   await page.getByRole("group", {name:"Country"}).getByText("United States").click();
   await expect(count).toHaveText("581");
   await expect(page).toHaveURL(/country=US/);
@@ -286,7 +286,7 @@ test("analytics separates US dollars from Canadian dollars", async ({page}) => {
 
 test("analytics and company portfolios include later pages",async({page})=>{
   await page.goto("/?date=2026-12-20&view=Analytics");
-  await expect(page.locator("article")).toContainText("705 distinct");
+  await expect(page.locator("article")).toContainText("706 distinct");
   await page.getByRole("button",{name:"Companies",exact:true}).click();
   await expect(page.locator("article")).toContainText("Flexential · 42 projects");
 });
@@ -577,4 +577,26 @@ test("country filters fit compact and mobile directories", async ({page})=>{
     await expect(page.locator(".directory h2 span")).toHaveText("47");
     await page.screenshot({path:"test-results/mx-list-"+width+".png"});
   }
+});
+
+test("Mexico facility evidence separates building pins, campus references and capacity history", async ({page})=>{
+  const profile = page.locator(".profile");
+  const open = async (id:string) => {
+    await page.goto("/?country=MX&date=2026-12-25#MX-"+id);
+    await expect(profile).toBeVisible();
+  };
+  await open("ASC-2");
+  await expect(profile).toContainText("Arkansas State University");
+  await expect(profile).toContainText("Campus reference");
+  await expect(profile.locator(".location").getByRole("link",{name:/Mapcarta/})).toHaveAttribute("href",/^https:\/\/mapcarta.com/);
+  await page.screenshot({path:"test-results/mx-campus.png"});
+  await open("ASC-1");
+  await expect(profile).toContainText("Directory map point");
+  await expect(profile).toContainText("21 MW · Total power · Facility · Published 2022-08-23");
+  await expect(profile).toContainText("25 MW · Total power · Facility · Observed 2026-12-25");
+  await expect(profile).toContainText("KD Technologies");
+  await open("EQ-MX2");
+  await expect(profile).toContainText("Operator map point");
+  await open("KIO-MEX8");
+  await expect(profile).toContainText("Shared campus pin · MEX1");
 });

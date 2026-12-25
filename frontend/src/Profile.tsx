@@ -25,7 +25,7 @@ export function Profile({p,date}:{p:Detail,date:string}){
  <small>{p.country==="US"?"United States":p.country==="MX"?"Mexico":"Canada"} · {new Set(p.history.map(e=>e.url)).size} supporting sources</small>
  {!!p.uses?.length && <p><strong>Reported or planned use</strong><br/>{p.uses.join(" · ")}</p>}
  {Array.from(affiliations,([role,names])=><small key={role}>{role} · {[...names].join(", ")}</small>)}
- {p.history.filter(e=>e.mw!=null).map(e=><a href={e.url} key={e.id+e.url} target="_blank" rel="noreferrer">{Number(e.mw)} MW · {e.basis} · {e.scope} ↗</a>)}
+ {p.history.filter(e=>e.mw!=null).map(e=><a href={e.url} key={e.id+e.url} target="_blank" rel="noreferrer">{Number(e.mw)} MW · {e.basis} · {e.scope}{p.country==="MX" && <> · {e.published?"Published":"Observed"} {e.known_by}</>} ↗</a>)}
  {!p.history.some(e=>e.mw!=null)&&<small>Capacity unknown</small>}
  {statusSource && <small>{statusSource.verification} evidence{statusSource.status==="Likely operational"?" (inferred from facility records, opening unconfirmed)":""}</small>}
  {statusSource?<a href={statusSource.url} target="_blank" rel="noreferrer">Status evidence · {statusSource.publisher} · {statusSource.published?"Published":"Observed"} {statusSource.known_by} ↗</a>:<p>Operating status unverified. A facility listing alone does not confirm operation.</p>}

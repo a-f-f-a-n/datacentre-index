@@ -12,6 +12,7 @@ export type Project = {
   status_counts?: Record<string,number>;
   reported_address?: string;
   location_source?: string;
+  point_source?: string;
   weight?: number;
   members?: {id:string;name:string;address:string}[];
   extent?: [number, number, number, number];
