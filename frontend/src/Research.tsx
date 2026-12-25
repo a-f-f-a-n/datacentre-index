@@ -3,7 +3,9 @@ import {useEffect,useMemo,useState} from 'react'
 import {evidence} from './batches'
 import type {Project,Edge} from './data'
 export type Report={project:string,summary:string,known_by:string,published:string|null,url:string,title:string,publisher:string,kind:string|null,event_date:string|null,capacity_scope:string|null,mw:number|null,basis:string|null,amount:number|null,currency:string|null,scope:string|null,status:string|null,id:string}
-export default function Research({view,rows,edges,date,select}:{view:string,rows:Project[],edges:Edge[],date:string,select:(p:Project)=>void}){
+import cloudRegions from "./mexicoCloud.json"
+
+export default function Research({country,view,rows,edges,date,select}:{country:string,view:string,rows:Project[],edges:Edge[],date:string,select:(p:Project)=>void}){
  const [reports,load]=useState<Report[]>([]),[term,search]=useState(''),[error,fail]=useState(false)
  const portfolioView=view==='Companies'||view==='Contractors'
  useEffect(()=>{
@@ -29,6 +31,11 @@ export default function Research({view,rows,edges,date,select}:{view:string,rows
  {portfolioView?<Portfolios key={view} projects={projects} edges={edges} contractors={view==='Contractors'} select={select} date={date}/>:view==='Overview'?<>
  <p>Matching development records with evidence available by {date}.</p>
  <div className="metrics">{Object.entries({'Developments':rows.length,'Reported operational':rows.filter(p=>p.last_reported_status==='Operational').length,'Likely operational':rows.filter(p=>p.last_reported_status==='Likely operational').length,'Unknown status':rows.filter(p=>p.last_reported_status==='Unknown').length,'Companies':firms.size,'Sources':groups.size,'Capacity disclosures':new Set(selected.filter(r=>r.mw!=null).map(r=>r.project)).size}).map(([k,v])=><div key={k}><small>{k}</small><b>{v}</b></div>)}</div>
+ {country==="MX" && cloudRegions.some(r=>r.date<=date) && <details>
+   <summary>Cloud regions in Mexico · {cloudRegions.filter(r=>r.date<=date).length}</summary>
+   <p>National launch announcements through {date}. Regions can span several sites and are excluded from development totals.</p>
+   {cloudRegions.filter(r=>r.date<=date).map(r=><p key={r.url}><a href={r.url} target="_blank" rel="noreferrer">{r.date} · {r.name} ↗</a></p>)}
+ </details>}
  <h2>Latest dated publications</h2>{[...groups.values()].filter(g=>g[0].published).slice(0,5).map(([r])=><a key={r.url} href={r.url} target="_blank" rel="noreferrer">{r.published} · {r.title} ↗</a>)}
  </>:<>
  <label><input type="search" aria-label="Search sources and milestones" placeholder="Search sources and milestones" value={term} onChange={e=>search(e.target.value)}/></label>

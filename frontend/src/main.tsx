@@ -485,7 +485,7 @@ function App() {
                 Reset
               </button>
               <div className="countries" role="group" aria-label="Country">
-                {[["","All"],["CA","Canada"],["US","United States"]].map(([value,label])=>(
+                {[["","All"],["CA","Canada"],["US","United States"],["MX","Mexico"]].map(([value,label])=>(
                   <button key={value} aria-pressed={country===value} onClick={()=>{
                     if(value===country)return;
                     camera.current="";setCountry(value);filter("");pick("");omit(false);restrict(false);turn(0);
@@ -498,7 +498,7 @@ function App() {
                 value={region.includes("|")?"":region}
                 onChange={(e) => filter(e.target.value)}
               >
-                <option value="">{country==="US"?"All states":country==="CA"?"All provinces":"State / province"}</option>
+                <option value="">{country==="US"||country==="MX"?"All states":country==="CA"?"All provinces":"State / province"}</option>
                 {(snapshot?.regions || []).map((r) => (
                   <option key={r}>{r}</option>
                 ))}
@@ -516,7 +516,7 @@ function App() {
               <select aria-label="Facility use" value={ranges.use || ""}
                 onChange={e=>changeRange("use",e.target.value)}>
                 <option value="">All facility uses</option>
-                {["AI training","AI inference","Hyperscale cloud","Colocation","Enterprise","HPC"].map(use=>
+                {["AI training","AI inference","Hyperscale cloud","Colocation","Enterprise","Public sector","Education","AI","HPC"].map(use=>
                   <option key={use} value={use}>{use === "HPC" ? "High-performance computing" : use}</option>)}
               </select>
               {view === "Map" && (
@@ -568,7 +568,7 @@ function App() {
                   <small>Any reported capacity · MW</small>
                   {["min_mw","max_mw"].map(k=><input key={k} type="number" min="0" step="any" placeholder={k.startsWith("min")?"Minimum":"Maximum"} aria-label={k.replace("_"," ")} value={ranges[k]||""} onChange={e=>changeRange(k,e.target.value)}/>)}
                   <small>Reported project investment</small>
-                  <select aria-label="Investment currency" value={ranges.currency||"USD"} onChange={e=>changeRange("currency",e.target.value)}><option>USD</option><option>CAD</option></select>
+                  <select aria-label="Investment currency" value={ranges.currency||"USD"} onChange={e=>changeRange("currency",e.target.value)}><option>USD</option><option>CAD</option><option>MXN</option></select>
                   {["min_cost","max_cost"].map(k=><input key={k} type="number" min="0" step="any" placeholder={k.startsWith("min")?"Minimum":"Maximum"} aria-label={k.replace("_"," ")} value={ranges[k]||""} onChange={e=>changeRange(k,e.target.value)}/>)}
                   <small>Evidence available since</small>
                   <input type="date" aria-label="Evidence since" max={date} value={ranges.since||""} onChange={e=>changeRange("since",e.target.value)}/>
@@ -637,6 +637,7 @@ function App() {
                 "Overview",
               ].includes(view) ? (
                 <Research
+                  country={country}
                   key={view}
                   view={view}
                   date={date}

@@ -17,7 +17,8 @@ import { readString, writeString } from "./storage";
 
 const canada = new LngLatBounds([-128, 40], [-61, 56]);
 const unitedStates = new LngLatBounds([-125, 26], [-72, 49]);
-const northAmerica = new LngLatBounds([-128, 26], [-61, 57]);
+const mexico = new LngLatBounds([-118, 14], [-86, 33]);
+const northAmerica = new LngLatBounds([-128, 16], [-61, 57]);
 const overviewPadding = (bounds: LngLatBounds) => bounds === canada ? 32 : {top:32,left:32,right:32,bottom:58};
 const BASEMAPS = ["liberty", "positron", "dark"];
 function offlineStyle(light: boolean): StyleSpecification {
@@ -332,6 +333,7 @@ function groups(m: Map, rows: Project[]) {
     let first=clusters.length;
     for(let i=x-1;i<=x+1;i++)for(let j=y-1;j<=y+1;j++){
       for(const a of cells.get(i+","+j) || []){
+        if((p.country==="MX") !== (clusters[a.index].items[0].country==="MX"))continue;
         if(a.index<first && (screen.x-a.x)**2+(screen.y-a.y)**2 < gap**2)first=a.index;
       }
     }
@@ -371,7 +373,7 @@ export function Atlas({
   select: (p: Pick<Project,"id">) => void;
   light?: boolean;
 }) {
-  const extent=country==="US"?unitedStates:country==="CA"?canada:northAmerica;
+  const extent=country==="US"?unitedStates:country==="CA"?canada:country==="MX"?mexico:northAmerica;
   const activeExtent=useRef(extent);
   const container = useRef<HTMLDivElement>(null),
     map = useRef<Map | null>(null);
@@ -396,7 +398,7 @@ export function Atlas({
       attributionControl: { compact: true },
       maxZoom: 18,
       maxBounds: [
-        [-170, 23],
+        [-170, 9],
         [-51, 84],
       ],
       bounds: extent,
@@ -405,7 +407,7 @@ export function Atlas({
     });
     map.current = m;
     const [lng,lat,zoom,bearing,pitch]=camera.current.split(",").map(Number);
-    if([lng,lat,zoom,bearing,pitch].every(Number.isFinite) && lng>=-170 && lng<=-51 && lat>=23 && lat<=84 && zoom>=0 && zoom<=18 && pitch>=0 && pitch<=60){
+    if([lng,lat,zoom,bearing,pitch].every(Number.isFinite) && lng>=-170 && lng<=-51 && lat>=9 && lat<=84 && zoom>=0 && zoom<=18 && pitch>=0 && pitch<=60){
       m.jumpTo({center:[lng,lat],zoom,bearing,pitch});
     }
     function report(event?: unknown) {
@@ -662,7 +664,7 @@ export function Atlas({
       />
       <div className="maptools">
         <button
-          title={country==="US"?"Fit United States":country==="CA"?"Fit Canada":"Fit North America"}
+          title={country==="US"?"Fit United States":country==="CA"?"Fit Canada":country==="MX"?"Fit Mexico":"Fit North America"}
           onClick={() => map.current?.fitBounds(extent, { padding: overviewPadding(extent) })}
         >
           <LocateFixed />

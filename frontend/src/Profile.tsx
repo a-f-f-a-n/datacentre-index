@@ -22,7 +22,7 @@ export function Profile({p,date}:{p:Detail,date:string}){
  return <>
  <div className="tabs">{['Overview','Timeline','Construction','Companies','Investment','Documents','News','Change history','Related'].map(v=><button key={v} className={tab===v?'active':''} onClick={()=>{set(v);filter('')}}>{v}</button>)}</div>
  {tab==='Overview'&&<>
- <small>{p.country==="US"?"United States":"Canada"} · {new Set(p.history.map(e=>e.url)).size} supporting sources</small>
+ <small>{p.country==="US"?"United States":p.country==="MX"?"Mexico":"Canada"} · {new Set(p.history.map(e=>e.url)).size} supporting sources</small>
  {!!p.uses?.length && <p><strong>Reported or planned use</strong><br/>{p.uses.join(" · ")}</p>}
  {Array.from(affiliations,([role,names])=><small key={role}>{role} · {[...names].join(", ")}</small>)}
  {p.history.filter(e=>e.mw!=null).map(e=><a href={e.url} key={e.id+e.url} target="_blank" rel="noreferrer">{Number(e.mw)} MW · {e.basis} · {e.scope} ↗</a>)}

@@ -7,7 +7,7 @@ import {readStringList,writeStringList} from './storage'
 export default function Watch({rows,edges,date,watch,toggle}:{rows:Project[],edges:Edge[],date:string,watch:string[],toggle:(key:string)=>void}){
  const [reports,set]=useState<Report[]>([]),[read,mark]=useState<string[]>(()=>readStringList('read'))
  const [error,fail]=useState(false)
- const choices=[...new Set([...rows.flatMap(p=>['Market · '+p.metro,(p.country==='US'?'State · ':'Province · ')+p.region]),...edges.map(e=>'Company · '+e.company)])].sort()
+ const choices=[...new Set([...rows.flatMap(p=>['Market · '+p.metro,(p.country!=='CA'?'State · ':'Province · ')+p.region]),...edges.map(e=>'Company · '+e.company)])].sort()
  useEffect(()=>{
   const ctrl=new AbortController()
   set([]);fail(false)
@@ -15,7 +15,7 @@ export default function Watch({rows,edges,date,watch,toggle}:{rows:Project[],edg
   evidence<Report>('/api/reports?as_of='+date,rows,ctrl.signal).then(set).catch(()=>{if(!ctrl.signal.aborted)fail(true)})
   return ()=>ctrl.abort()
  },[date,rows])
- const ids=new Set(rows.filter(p=>watch.includes(p.id)||watch.includes('Market · '+p.metro)||watch.includes((p.country==='US'?'State · ':'Province · ')+p.region)).map(p=>p.id))
+ const ids=new Set(rows.filter(p=>watch.includes(p.id)||watch.includes('Market · '+p.metro)||watch.includes((p.country!=='CA'?'State · ':'Province · ')+p.region)).map(p=>p.id))
  const relevant=edges.filter(e=>watch.includes('Company · '+e.company))
  const feed=reports.filter(r=>ids.has(r.project)||relevant.some(e=>e.project===r.project&&e.url===r.url))
  const unread=feed.filter(r=>!read.includes(r.id))

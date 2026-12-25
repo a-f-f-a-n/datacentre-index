@@ -121,3 +121,12 @@ The review covers 117 unknown and 328 likely operational records. It preserves e
 
 - [BCE's first-quarter 2026 call](https://www.bce.ca/cs-assets/BCE_Q1_2026_Transcript.pdf-blta4de3e63a78ef8fd#page=17) confirms the first Kamloops location opened in June 2025 and used Groq technology in production. [Groq's licence announcement](https://groq.com/newsroom/groq-and-nvidia-enter-non-exclusive-inference-technology-licensing-agreement-to-accelerate-ai-inference-at-global-scale) and [NVIDIA's annual report](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000038/a2026-annualxreportxwebxfi.pdf) distinguish technology rights and hiring from equity ownership. The TRU Hillside build has a separate record.
 - [Mansfield DFW03](https://www.tdlr.texas.gov/TABS/Search/Project/TABS2024018570) lists January 27, 2026 for the registered work. Review completion is administrative. [Mansfield's April permits](https://www.mansfieldtexas.gov/ArchiveCenter/ViewFile/Item/555#page=33) document retaining wall work. Neither establishes service availability.
+
+## Mexico · 25 December 2026
+
+The [Mexican catalogue](../backend/app/mexico.json) links every claim to its publisher. Undated directories become visible on the review date. Current status means last reported, including historic opening reports. The records cover facilities, campuses and operator locations with an undisclosed building count. Coverage is partial.
+
+- [KIO](https://kiodatacenters.com/ubicaciones) gives coordinates for 11 facilities. Other pins use GeoNames locality references, municipal centres or the Durango state capital. A street address alone does not establish a coordinate.
+- [Microsoft](https://local.microsoft.com/communities/americas/mexico/) identifies two operating markets. Count each once. The [regional service announcements](../frontend/src/mexicoCloud.json) are tracked separately in Overview. Availability zones do not establish individual buildings.
+- [GAYA](https://blog.gaya.mx/misioncritica-gaya?hs_amp=true) identifies work on QR01, QR02 and QR03. Its [Tultitlán portfolio](https://gaya.mx/kio-tultitlan/) gives a 2018 project finish. These links establish participation. They do not assign a general contract or every subsequent phase.
+- The [CloudHQ campus](https://cloudhq.com/facilities/qro-campus/) has several buildings and overlapping financial estimates. Keep the campus together. Exclude lower bounds, expansions, mixed fibre budgets and multi-site transactions from exact project commitments. Keep MXN, USD and CAD separate.

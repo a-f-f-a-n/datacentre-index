@@ -15,13 +15,14 @@ export default function EarlySignals({date, q, country, region}: Props) {
   const [kind, setKind] = useState("");
   const [saved, setSaved] = useState(() => readStringList(key));
   const [onlySaved, setOnlySaved] = useState(false);
-  const terms = q.trim().toLowerCase().split(/\s+/);
+  const fold = (value:string) => value.normalize("NFD").replace(/\p{M}/gu,"").toLowerCase();
+  const terms = fold(q.trim()).split(/\s+/);
   const regions = region.split("|");
   const visible = records.filter(s => {
     if (s.date > date || (country && country !== s.country) ||
         (region && !regions.includes(s.region)) || (kind && kind !== s.kind) ||
         (onlySaved && !saved.includes(s.url))) return false;
-    const text = [s.name,s.region,s.issuer,s.kind,s.detail,s.url,s.project].join(" ").toLowerCase();
+    const text = fold([s.name,s.country,s.country==="MX"?"Mexico":"",s.region,s.issuer,s.kind,s.detail,s.url,s.project].join(" "));
     return terms.every(t => text.includes(t));
   });
   const csv = csvHref([
@@ -36,7 +37,7 @@ export default function EarlySignals({date, q, country, region}: Props) {
   return <div className="sheet signals">
     <h1>Early Signals</h1>
     <p>Public filings and decisions worth tracking. These records do not confirm construction or add to development totals.</p>
-    <small>Manually reviewed through 2026-12-22 · Filter by record date, global search, country and region.</small>
+    <small>Manually reviewed through 2026-12-25 · Filter by record date, global search, country and region.</small>
     <div className="signal-tools">
       <select aria-label="Signal type" value={kind} onChange={e=>setKind(e.target.value)}>
         <option value="">All records</option>

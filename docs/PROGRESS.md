@@ -203,3 +203,9 @@ Project profiles scroll within the workspace at tablet widths. Early Signals eva
 The relationship graph groups connected companies and developments, allows dragging over nodes and empty space, and uses the fitted network as its zoom floor. Arrow keys pan the focused graph. Home returns to fit.
 
 The map uses a shared blue palette, stronger boundaries and closer city labels. At overview scale label placement considers the distance from each pin to its caption and checks connector paths against occupied areas. Dense views retain a fallback placement.
+
+## Phase 42 — Mexico
+
+Added 47 development records across 12 federal entities, bringing the reviewed index to 720. The map includes a Mexico extent and the directory supports state selection and accent-insensitive search. Analytics keeps MXN separate. The Mexico overview lists six cloud region launches by publication date. Early Signals tracks a conditional Querétaro proposal outside the development totals.
+
+The country selector and all three primary filters now fit the directory at compact widths. Regression tests cover country switching, historical snapshots, region announcements, map markers, contractor links and peso commitments.

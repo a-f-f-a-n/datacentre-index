@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Alibaba Cloud · Mexico",
+    "date": "2025-02-18",
+    "url": "https://www.alibabacloud.com/en/press-room/alibaba-cloud-launches-mexico-region-to-drive?_p_lc=1"
+  },
+  {
+    "name": "AWS · Mexico Central",
+    "date": "2025-01-14",
+    "url": "https://aws.amazon.com/blogs/aws/now-open-aws-mexico-central-region/"
+  },
+  {
+    "name": "Google Cloud · Querétaro",
+    "date": "2024-12-04",
+    "url": "https://cloud.google.com/blog/products/infrastructure/google-cloud-announces-41st-cloud-region-in-mexico?linkId=11965613"
+  },
+  {
+    "name": "Microsoft Azure · Mexico Central",
+    "date": "2024-05-07",
+    "url": "https://news.microsoft.com/source/latam/company-news-es/microsoft-launches-its-first-hyper-scale-cloud-datacenter-region-in-mexico/"
+  },
+  {
+    "name": "Oracle · Monterrey",
+    "date": "2023-07-13",
+    "url": "https://docs.oracle.com/en-us/iaas/releasenotes/changes/b2b79dfd-1a85-4a96-841a-6686b8e0f78f/"
+  },
+  {
+    "name": "Oracle · Querétaro",
+    "date": "2022-07-15",
+    "url": "https://docs.oracle.com/en-us/iaas/releasenotes/changes/75aca8c4-b80f-4892-bc5c-b6748ec4b5d7/index.htm"
+  }
+]

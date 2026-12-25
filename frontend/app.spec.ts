@@ -137,7 +137,7 @@ test("tray persistence, Toronto drill-down and shared addresses", async ({
   await expect(page.locator(".profile")).toContainText("151 Front Street West");
 });
 
-test("zooming out stays in the Canada and US region", async ({ page }) => {
+test("zooming out stays in the North American region", async ({ page }) => {
   await page.route("https://tiles.openfreemap.org/**", (route) =>
     route.abort(),
   );
@@ -158,7 +158,7 @@ test("zooming out stays in the Canada and US region", async ({ page }) => {
     .split(",")
     .map(Number);
   expect(box[0]).toBeGreaterThanOrEqual(-170.01);
-  expect(box[1]).toBeGreaterThanOrEqual(22.99);
+  expect(box[1]).toBeGreaterThanOrEqual(8.99);
   expect(box[2]).toBeLessThanOrEqual(-50.99);
   expect(box[3]).toBeLessThanOrEqual(84.01);
 });
@@ -260,7 +260,7 @@ test("regional drill-down labels every visible site and cluster across markets",
 test("country selection, state scope and US profile", async ({page}) => {
   await page.goto("/?date=2026-12-20");
   const count = page.locator(".directory h2 span");
-  await expect(count).toHaveText("673");
+  await expect(count).toHaveText("705");
   await page.getByRole("group", {name:"Country"}).getByText("United States").click();
   await expect(count).toHaveText("581");
   await expect(page).toHaveURL(/country=US/);
@@ -280,13 +280,13 @@ test("analytics separates US dollars from Canadian dollars", async ({page}) => {
   const panel = page.locator(".finance");
   await expect(panel).toContainText("645,000,000", {timeout:15000});
   await page.getByLabel("Commitment currency").selectOption("USD");
-  await expect(panel).toContainText("27,057,000,000");
+  await expect(panel).toContainText("27,307,000,000");
   await expect(panel).not.toContainText("645,000,000");
 });
 
 test("analytics and company portfolios include later pages",async({page})=>{
   await page.goto("/?date=2026-12-20&view=Analytics");
-  await expect(page.locator("article")).toContainText("673 distinct");
+  await expect(page.locator("article")).toContainText("705 distinct");
   await page.getByRole("button",{name:"Companies",exact:true}).click();
   await expect(page.locator("article")).toContainText("Flexential · 42 projects");
 });
@@ -464,7 +464,7 @@ test("Early Signals separates filings, persists bookmarks and opens supporting p
   await page.goto("/?date=2026-12-22");
   await page.getByRole("button",{name:"Early Signals",exact:true}).click();
   const list = page.locator(".signals");
-  await expect(list.locator("li")).toHaveCount(13);
+  await expect(list.locator("li")).toHaveCount(14);
   await list.getByLabel("Signal type").selectOption("Power");
   await expect(list.locator("li")).toHaveCount(1);
   await expect(list).toContainText("Indus");
@@ -532,4 +532,49 @@ test("relationship canvas pans by dragging and stops zooming out at fit",async({
   await expect(out).toBeDisabled();
   await page.mouse.wheel(0,400);
   await expect(page.locator(".network output")).toHaveText("100%");
+});
+
+
+test("Mexico groups, market labels, regional releases and pesos", async ({page}) => {
+  test.setTimeout(60000);
+  await page.goto("/?date=2026-12-25");
+  await page.getByRole("group",{name:"Country"}).getByText("Mexico").click();
+  await expect(page.locator(".directory h2 span")).toHaveText("47");
+  await expect(page.getByTitle("Fit Mexico")).toBeVisible();
+  await expect(page.getByLabel("State or province")).toContainText("Yucatán");
+  const pins = page.locator(".pin");
+  await expect.poll(()=>pins.evaluateAll(nodes=>new Set(nodes.flatMap(n=>(n.getAttribute("data-projects")||"").split(" "))).size)).toBe(47);
+  await expect(page.locator('.pin[data-projects~="MX-MS-CJS"]')).toBeInViewport();
+  await expect(page.locator('.pin[data-projects~="MX-TELXIUS-CUN"]')).toBeInViewport();
+  await expect(page.locator('.pin[data-projects~="MX-MS-CJS"]')).toHaveAttribute("data-city","Ciudad Juárez");
+  await page.screenshot({path:"test-results/mexico.png"});
+  await page.getByLabel("Global search").fill("KIO MER1");
+  await expect(pins).toHaveCount(1);
+  await pins.first().click();
+  await expect(page.locator(".profile")).toContainText("Mexico");
+  await page.goto("/?country=MX&date=2026-12-25&view=Overview");
+  await page.getByText(/Cloud regions in Mexico/).click();
+  await expect(page.locator("article details a")).toHaveCount(6);
+  await page.goto("/?country=MX&date=2026-12-25&view=Analytics");
+  await page.getByLabel("Commitment currency").selectOption("MXN");
+  await expect(page.locator(".finance")).toContainText("300,000,000");
+  await page.goto("/?country=MX&date=2026-12-25&view=Early+Signals");
+  await expect(page.locator(".signals")).toContainText("KIO");
+});
+
+test("country filters fit compact and mobile directories", async ({page})=>{
+  for (const [width,height] of [[885,589],[390,844]]) {
+    await page.setViewportSize({width,height});
+    await page.goto("/?view=Developments&date=2026-12-25");
+    if(width===390) await page.getByTitle("Show results").click();
+    const group=page.getByRole("group",{name:"Country"});
+    await expect(group).toBeVisible();
+    expect(await group.locator("button").evaluateAll(buttons=>
+      buttons.every(b=>b.scrollWidth<=b.clientWidth+1 && b.getBoundingClientRect().width>=32))).toBeTruthy();
+    await group.getByText("United States").click();
+    await expect(page.locator(".directory h2 span")).toHaveText("581");
+    await group.getByText("Mexico").click();
+    await expect(page.locator(".directory h2 span")).toHaveText("47");
+    await page.screenshot({path:"test-results/mx-list-"+width+".png"});
+  }
 });

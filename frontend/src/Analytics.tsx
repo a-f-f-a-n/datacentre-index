@@ -22,11 +22,11 @@ export default function Analytics({rows,date,edges,totals,light=false}:{totals:i
   evidence<Report>('/api/reports?as_of='+date,rows,ctrl.signal).then(load).catch(()=>{if(!ctrl.signal.aborted)fail(true)})
   return ()=>ctrl.abort()
  },[date,rows])
- const unit=by==='usd'?'USD':'CAD'
+ const unit=by==='usd'?'USD':by==='mxn'?'MXN':'CAD'
  const financial=totals[unit]
  const ids=new Set(rows.map(p=>p.id))
  const used=new Set<string>()
- const currency=by==='cad'||by==='usd'
+ const currency=by==='cad'||by==='usd'||by==='mxn'
  const label=currency?unit:by==='power'?'MW':'Developments'
  const counts=new Map<string,number>()
  function add(id:string,group:string,value=1){
@@ -69,7 +69,7 @@ export default function Analytics({rows,date,edges,totals,light=false}:{totals:i
  const csv=[['Group',label],...counts]
  return <div className="sheet"><h1>Development activity</h1>
  <h2>{currency&&financial?financial.matched:rows.length} distinct developments</h2>
- <select aria-label="Activity breakdown" value={by} onChange={e=>set(e.target.value as typeof by)}><option value="region">State / province</option><option value="last_reported_status">Last reported status</option><option value="cad">Latest project commitments · CAD by publication year</option><option value="usd">Latest project commitments · USD by publication year</option><option value="power">Latest capacity · MW by scope and basis</option><option value="announced">Project announcements by year</option><option value="open">Opening reports by year</option><option value="starts">Confirmed construction starts</option><option value="contractors">Project count by contractor</option></select>
+ <select aria-label="Activity breakdown" value={by} onChange={e=>set(e.target.value as typeof by)}><option value="region">State / province</option><option value="last_reported_status">Last reported status</option><option value="cad">Latest project commitments · CAD by publication year</option><option value="usd">Latest project commitments · USD by publication year</option><option value="mxn">Latest project commitments · MXN by publication year</option><option value="power">Latest capacity · MW by scope and basis</option><option value="announced">Project announcements by year</option><option value="open">Opening reports by year</option><option value="starts">Confirmed construction starts</option><option value="contractors">Project count by contractor</option></select>
  <small>{error?'Report service unavailable':currency&&financial?financial.count+' contributing records · '+unit+' · all pages':used.size?used.size+' contributing records · '+label:'No matching disclosures'}</small>
  <div ref={ref} className="chart-frame" style={{height:400}}/>
  <a download="activity.csv" href={csvHref(csv)}>Download CSV</a>
