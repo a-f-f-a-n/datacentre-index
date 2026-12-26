@@ -1,0 +1,874 @@
+{
+  "sources": {
+    "review45-inf453": {
+      "title": "INFOTEC · San Fernando operations placement report (2025), p. 9",
+      "url": "https://infotec.repositorioinstitucional.mx/jspui/bitstream/1027/754/1/TESTADO_INFOTEC_TSU_OPDAT_AERC_11042025.pdf#page=9",
+      "publisher": "INFOTEC institutional repository",
+      "kind": "Operational evidence"
+    },
+    "review45-team454.1": {
+      "title": "Centro de datos MEX/5 - IDOM",
+      "url": "https://www.idom.com/proyecto/centro-de-datos-mex-5/",
+      "publisher": "IDOM",
+      "kind": "Facility review"
+    },
+    "review45-team454": {
+      "title": "CEBSA · Tultitlán data centre electrical works",
+      "url": "https://www.cebsainc.com/projects/gp-construction/",
+      "publisher": "CEBSA",
+      "kind": "Facility review",
+      "published": "2026-07-14"
+    },
+    "review45-team454.2": {
+      "title": "Vertiv · KIO MEX5 expansion",
+      "url": "https://www.vertiv.com/es-latam/about/news-and-events/articles/case-studies/alianca-vertiv-e-kio-networks-entrega-expansao-de-data-center-em-tempo-record-no-mexico/",
+      "publisher": "Vertiv",
+      "kind": "Facility review"
+    },
+    "review45-team4512": {
+      "title": "Centro de Datos Equinix",
+      "url": "https://bovis.mx/blog/centro-de-datos-equinix",
+      "publisher": "Bovis",
+      "kind": "Facility review"
+    },
+    "review45-team4513.2": {
+      "title": "Equinix MX2 expansion · Bovis client reference, p. 172",
+      "url": "https://consulting.construction/wp-content/uploads/2025/05/Brochure-CC-Espanol.pdf#page=172",
+      "publisher": "consulting.construction",
+      "kind": "Facility review"
+    },
+    "review45-team4521": {
+      "title": "Centro de Datos Odata QR04",
+      "url": "https://bovis.mx/blog/centro-de-datos-odata-qr04",
+      "publisher": "Bovis",
+      "kind": "Facility review"
+    },
+    "review45-team4538": {
+      "title": "CEMATIZ | Construcción e instalaciones eléctricas",
+      "url": "https://cematiz.com.mx/index.html",
+      "publisher": "CEMATIZ",
+      "kind": "Facility review"
+    },
+    "review45-team4538.1": {
+      "title": "DH Constructora · Microsoft Querétaro earthworks",
+      "url": "https://www.dhconstructora.com.mx/portafolio",
+      "publisher": "DH Constructora",
+      "kind": "Facility review"
+    },
+    "review45-team4523.1": {
+      "title": "Romanter · Triara III project portfolio, p. 30",
+      "url": "https://www.romanter.com/_files/ugd/21363e_38f988e93ef64c20a5ca0be2d3dd4452.pdf#page=30",
+      "publisher": "Romanter",
+      "kind": "Facility review"
+    },
+    "review45-team4526": {
+      "title": "Telmex CTBR | Corporativo Data Center Nextengo – CADSA",
+      "url": "https://www.cadsa.mx/site/portfolio/telmex-nextengo/",
+      "publisher": "CADSA",
+      "kind": "Facility review"
+    },
+    "review45-team4527": {
+      "title": "Scala - Scala México | MSE - Empresa de Obras Industriais",
+      "url": "https://www.mse.com.br/obras/scala-mexico-paineis-eletricos",
+      "publisher": "MSE Engenharia",
+      "kind": "Facility review"
+    },
+    "review45-team4544.3": {
+      "title": "Data Centers – Rokal",
+      "url": "https://rokal.com.mx/servicios-especialidades/data-centers/",
+      "publisher": "Rokal",
+      "kind": "Facility review"
+    },
+    "review45-team4533.1": {
+      "title": "Schneider Electric · MetroCarrier data centre commissioning",
+      "url": "https://www.se.com/mx/es/about-us/newsroom/news/press-releases/schneider-electric-implementa-tecnolog%C3%ADa-en-el-data-center-de-megacable-holdings-633309d8326846669003a998/",
+      "publisher": "Schneider Electric",
+      "kind": "Facility review",
+      "published": "2022-09-27"
+    },
+    "review45-team4533": {
+      "title": "ACSI Ingeniería y Proyectos SA de CV",
+      "url": "https://acsi.com.mx/Carta%20Presentacion%20ACSI.pdf#page=9",
+      "publisher": "ACSI Ingeniería y Proyectos",
+      "kind": "Facility review"
+    },
+    "review45-team4541": {
+      "title": "Construcción industrial y data centers | Grupo Tollan",
+      "url": "https://tollan.mx/sector-industrial",
+      "publisher": "Grupo Tollan",
+      "kind": "Facility review"
+    },
+    "review45-team4541.2": {
+      "title": "Proyectos · Plantas, data centers y edificios desde 1983",
+      "url": "https://www.gis-power.com/proyectos",
+      "publisher": "GIS Power",
+      "kind": "Facility review"
+    },
+    "review45-capacity4522": {
+      "title": "Telmex amplía su centro de datos de Querétaro",
+      "url": "https://www.datacenterdynamics.com/es/noticias/telmex-ampl%C3%ADa-su-centro-de-datos-de-quer%C3%A9taro/",
+      "publisher": "Data Center Dynamics",
+      "kind": "Facility review",
+      "published": "2012-06-11"
+    },
+    "review45-capacity4522.1": {
+      "title": "Telmex expands giant Mexican data center",
+      "url": "https://www.datacenterdynamics.com/en/news/telmex-expands-giant-mexican-data-center/",
+      "publisher": "Data Center Dynamics",
+      "kind": "Facility review",
+      "published": "2012-06-28"
+    },
+    "review45-capacity4523": {
+      "title": "Colocan la 1ª piedra de la ampliación de Telmex en Monterrey",
+      "url": "https://www.datacenterdynamics.com/es/noticias/colocan-la-1a-piedra-de-la-ampliaci%C3%B3n-de-telmex-en-monterrey/",
+      "publisher": "Data Center Dynamics",
+      "kind": "Facility review",
+      "published": "2011-06-24"
+    },
+    "review45-capacity4542": {
+      "title": "Infotec abre su centro de datos de Aguascalientes",
+      "url": "https://www.datacenterdynamics.com/es/noticias/infotec-abre-su-centro-de-datos-de-aguascalientes/",
+      "publisher": "Data Center Dynamics",
+      "kind": "Facility review",
+      "published": "2013-11-28"
+    },
+    "review45-capacity4520": {
+      "title": "El DC QR03 de ODATA tiene previsto ser “el mayor campus de centros de datos de México”, según Aligned Data Centers",
+      "url": "https://www.datacenterdynamics.com/es/noticias/odata-se-acerca-a-la-finalizaci%C3%B3n-del-mayor-campus-de-centros-de-datos-de-m%C3%A9xico/",
+      "publisher": "Data Center Dynamics",
+      "kind": "Facility review",
+      "published": "2025-08-29"
+    },
+    "review45-capacity4528": {
+      "title": "CloudHQ invierte en Querétaro con un proyecto de seis data centers en Colón",
+      "url": "https://www.datacenterdynamics.com/es/noticias/cloudhq-invierte-en-queretaro-con-un-proyecto-de-seis-data-centers-en-colon/",
+      "publisher": "Data Center Dynamics",
+      "kind": "Facility review",
+      "published": "2023-09-13"
+    },
+    "review45-spec4523": {
+      "title": "KIO Santa Fe 1 - Specs",
+      "url": "https://www.datacentermap.com/mexico/mexico-city/kio-networks/specs/",
+      "publisher": "Data Center Map",
+      "kind": "Facility review"
+    },
+    "review45-spec4522": {
+      "title": "KIO Santa Fe 2 - Specs",
+      "url": "https://www.datacentermap.com/mexico/mexico-city/kio-mexico-2/specs/",
+      "publisher": "Data Center Map",
+      "kind": "Facility review"
+    },
+    "review45-spec4521": {
+      "title": "KIO Santa Fe 3 - Specs",
+      "url": "https://www.datacentermap.com/mexico/mexico-city/xertix/specs/",
+      "publisher": "Data Center Map",
+      "kind": "Facility review"
+    },
+    "review45-spec4524": {
+      "title": "KIO Interlomas - Specs",
+      "url": "https://www.datacentermap.com/mexico/mexico-city/xertix-interlomas/specs/",
+      "publisher": "Data Center Map",
+      "kind": "Facility review"
+    },
+    "review45-spec452": {
+      "title": "KIO Monterrey 1 - Specs",
+      "url": "https://www.datacentermap.com/mexico/monterrey/xertix-monterrey/specs/",
+      "publisher": "Data Center Map",
+      "kind": "Facility review"
+    },
+    "review45-spec453": {
+      "title": "KIO Merida 1 - Specs",
+      "url": "https://www.datacentermap.com/mexico/merida/kio-merida-1/specs/",
+      "publisher": "Data Center Map",
+      "kind": "Facility review"
+    },
+    "review45-find452": {
+      "title": "DC Norte Uno · Durango location disclosure",
+      "url": "https://www.datacentermap.com/mexico/durango/dc-norte-uno/",
+      "publisher": "Data Center Map",
+      "kind": "Facility review"
+    },
+    "review45-find450": {
+      "title": "Durango · Third government report, p. 184",
+      "url": "https://planeacion.durango.gob.mx/s/pdf/3er%20INFORME%20.pdf#page=184",
+      "publisher": "Gobierno del Estado de Durango",
+      "kind": "Facility review"
+    },
+    "review45-final453": {
+      "title": "Bell AI Fabric · Q3 2026 construction update, p. 5",
+      "url": "https://www.bce.ca/cs-assets/2026-q3-presentation.pdf-blt727119f2ea65b678#page=5",
+      "publisher": "BCE",
+      "kind": "Facility review",
+      "published": "2026-11-05"
+    },
+    "review45-final452.1": {
+      "title": "INT Design | Campus Q01 de QScale",
+      "url": "https://int.design/fr/projet/campus-q01-de-qscale",
+      "publisher": "INT Design",
+      "kind": "Facility review"
+    },
+    "review45-final452": {
+      "title": "Qscale, Qc01, Levis - Galerie de Projet - Norbec",
+      "url": "https://norbec.com/fr/projet/qscale/",
+      "publisher": "Norbec",
+      "kind": "Facility review"
+    },
+    "review45-trades3": {
+      "title": "First Rolls-Royce mtu gensets en route to site | AHI Newsroom",
+      "url": "https://www.ahicampus.com/news/2026-05-gensets-en-route.html",
+      "publisher": "AHI",
+      "kind": "Facility review",
+      "published": "2026-05-20"
+    },
+    "review45-lead450": {
+      "title": "AHI · Blindman project milestones and hall design",
+      "url": "https://www.ahicampus.com/",
+      "publisher": "AHI",
+      "kind": "Facility review"
+    },
+    "review45-final459": {
+      "title": "Aligned acquires office building in Chicago's Elk Grove",
+      "url": "https://www.datacenterdynamics.com/en/news/aligned-acquires-office-building-in-chicagos-elk-grove/",
+      "publisher": "Data Center Dynamics",
+      "kind": "Facility review",
+      "published": "2023-04-14"
+    },
+    "review45-lead454": {
+      "title": "Canton · Amazon selects CDM Smith for water treatment",
+      "url": "https://www.cdmsmith.com/en/news/amazon-selects-cdm-smith-to-complete-water-treatment-design-build",
+      "publisher": "CDM Smith",
+      "kind": "Facility review",
+      "published": "2026-12-16"
+    },
+    "review45-trades12": {
+      "title": "Amazon to deploy reclaimed wastewater cooling system at up to 1GW Mississippi data center campus",
+      "url": "https://www.datacenterdynamics.com/en/news/amazon-to-deploy-reclaimed-wastewater-cooling-system-at-up-to-1gw-mississippi-data-center-campus/",
+      "publisher": "Data Center Dynamics",
+      "kind": "Facility review",
+      "published": "2026-12-18"
+    }
+  },
+  "projects": {
+    "MX-INFOTEC-CDMX": {
+      "entries": [
+        {
+          "id": "MX-INFOTEC-CDMX-review45-inf453",
+          "source": "review45-inf453",
+          "event": "Operational evidence",
+          "summary": "A 2025 professional placement report documents work with the San Fernando data centre manager and operations staff, including a walkthrough of the running infrastructure and review of supplier deliverables. This confirms historical operation, without a 2026 service guarantee.",
+          "roles": {
+            "Operator": "INFOTEC"
+          },
+          "verification": "Corroborated",
+          "status": "Operational"
+        }
+      ]
+    },
+    "MX-KIO-MEX5": {
+      "entries": [
+        {
+          "id": "MX-KIO-MEX5-review45-team454.1",
+          "source": "review45-team454.1",
+          "event": "Facility review",
+          "summary": "IDOM describes the design for halls 6–8 at 1.2 MW IT each, bringing total design IT capacity across all eight halls to 9.6 MW.",
+          "roles": {
+            "Engineering consultant": "IDOM"
+          },
+          "power": [
+            9.6,
+            "IT load",
+            "Eight-hall design"
+          ]
+        },
+        {
+          "id": "MX-KIO-MEX5-review45-team454",
+          "source": "review45-team454",
+          "event": "Facility review",
+          "summary": "CEBSA reports electrical work at the Tultitlán facility, including redundant feeders, transformers and lighting.",
+          "roles": {
+            "Electrical contractor": "CEBSA"
+          }
+        },
+        {
+          "id": "MX-KIO-MEX5-review45-team454.2",
+          "source": "review45-team454.2",
+          "event": "Facility review",
+          "summary": "Vertiv documents a 1.2 MW expansion package at Tultitlán, including UPS and cooling equipment. Its capacity overlaps the campus design.",
+          "roles": {
+            "Equipment supplier": "Vertiv"
+          },
+          "power": [
+            1.2,
+            "Unspecified",
+            "Expansion package"
+          ]
+        }
+      ]
+    },
+    "MX-EQ-MX2": {
+      "entries": [
+        {
+          "id": "MX-EQ-MX2-review45-team4512",
+          "source": "review45-team4512",
+          "event": "Facility review",
+          "summary": "Bovis reports general contracting on two Equinix projects in Querétaro. The MX2 link is corroborated by its as-built modelling provider. No individual hall assignment is inferred.",
+          "roles": {
+            "General contractor": "Bovis"
+          },
+          "verification": "Corroborated"
+        },
+        {
+          "id": "MX-EQ-MX2-review45-team4513.2",
+          "source": "review45-team4513.2",
+          "event": "Facility review",
+          "summary": "A 2022–23 portfolio entry identifies Bovis as the client for as-built BIM documentation of the MX2 expansion.",
+          "roles": {},
+          "verification": "Corroborated"
+        }
+      ]
+    },
+    "MX-ODATA-QR04": {
+      "entries": [
+        {
+          "id": "MX-ODATA-QR04-review45-team4521",
+          "source": "review45-team4521",
+          "event": "Facility review",
+          "summary": "Bovis reports preconstruction and construction of QR04 under a guaranteed maximum price arrangement. The 24 MW project covers both phases.",
+          "roles": {
+            "Construction contractor": "Bovis"
+          },
+          "power": [
+            24,
+            "IT load",
+            "Full build-out"
+          ]
+        },
+        {
+          "id": "MX-ODATA-QR04-review45-team4538",
+          "source": "review45-team4538",
+          "event": "Facility review",
+          "summary": "CEMATIZ records 2025 lighting and electrical work for DEMEK and industrial cabling for Magnum Networks at the San Miguel facility.",
+          "roles": {
+            "Electrical contractor": "CEMATIZ",
+            "Construction partner": [
+              "DEMEK",
+              "Magnum Networks"
+            ]
+          }
+        }
+      ]
+    },
+    "MX-MS-QRO": {
+      "entries": [
+        {
+          "id": "MX-MS-QRO-review45-team4538",
+          "source": "review45-team4538",
+          "event": "Facility review",
+          "summary": "CEMATIZ lists electrical and commissioning work for Grupo Chufani on Microsoft ASU in 2024, and work for Grupo Abitat on COLO1 in 2023. These packages are part of the wider market record.",
+          "roles": {
+            "Electrical contractor": "CEMATIZ",
+            "Construction partner": [
+              "Grupo Chufani",
+              "Grupo Abitat Construction Solutions"
+            ]
+          }
+        },
+        {
+          "id": "MX-MS-QRO-review45-team4538.1",
+          "source": "review45-team4538.1",
+          "event": "Facility review",
+          "summary": "DH Constructora describes excavation, fill and compaction work on a Microsoft data centre at VYNMSA in Querétaro. This does not establish an additional operating site.",
+          "roles": {
+            "Civil contractor": "DH Constructora"
+          }
+        }
+      ]
+    },
+    "MX-TRI-MTY": {
+      "entries": [
+        {
+          "id": "MX-TRI-MTY-review45-team4523.1",
+          "source": "review45-team4523.1",
+          "event": "Facility review",
+          "summary": "The electrical contractor's portfolio identifies lighting work for Triara III at Libramiento Norte 111 in Apodaca in 2008.",
+          "roles": {
+            "Electrical contractor": "Romanter"
+          }
+        },
+        {
+          "id": "MX-TRI-MTY-review45-capacity4523",
+          "source": "review45-capacity4523",
+          "event": "Facility review",
+          "summary": "Telmex announced USD 150 million for phase four. The 30 MW figure describes planned on-site generation and is excluded from IT capacity.",
+          "roles": {},
+          "verification": "Corroborated",
+          "investment": [
+            150000000,
+            "Phase IV plan"
+          ]
+        }
+      ]
+    },
+    "MX-TRI-CDMX": {
+      "entries": [
+        {
+          "id": "MX-TRI-CDMX-review45-team4526",
+          "source": "review45-team4526",
+          "event": "Facility review",
+          "summary": "CADSA lists renovation work at Nextengo, including transformer rooms and data centre space alterations.",
+          "roles": {
+            "Renovation contractor": "CADSA"
+          }
+        }
+      ]
+    },
+    "MX-SCALA-TP01": {
+      "entries": [
+        {
+          "id": "MX-SCALA-TP01-review45-team4527",
+          "source": "review45-team4527",
+          "event": "Facility review",
+          "summary": "MSE reports supplying medium- and low-voltage panels through STI Electric for Tepozpark.",
+          "roles": {
+            "Equipment supplier": [
+              "MSE Engenharia",
+              "STI Electric"
+            ]
+          }
+        },
+        {
+          "id": "MX-SCALA-TP01-review45-team4544.3",
+          "source": "review45-team4544.3",
+          "event": "Facility review",
+          "summary": "Rokal reports electrical, HVAC and controls integration for IGSA–Scala phases 1 and 2 in Estado de México during 2022–24.",
+          "roles": {
+            "Integration contractor": "Rokal",
+            "Construction partner": "IGSA"
+          },
+          "verification": "Corroborated"
+        }
+      ]
+    },
+    "MX-MEGA-TLA": {
+      "entries": [
+        {
+          "id": "MX-MEGA-TLA-review45-team4533.1",
+          "source": "review45-team4533.1",
+          "event": "Facility review",
+          "summary": "Schneider Electric reports design and commissioning work with Megacable in the Guadalajara market, including EcoStruxure systems.",
+          "roles": {
+            "Technology partner": "Schneider Electric"
+          }
+        },
+        {
+          "id": "MX-MEGA-TLA-review45-team4533",
+          "source": "review45-team4533",
+          "event": "Facility review",
+          "summary": "ACSI's portfolio describes control systems for Megacable's chilled water operations. The portfolio does not identify a specific room.",
+          "roles": {
+            "Controls contractor": "ACSI Ingeniería y Proyectos"
+          },
+          "verification": "Corroborated"
+        },
+        {
+          "id": "MX-MEGA-TLA-review45-capacity4533.1",
+          "source": "mx-o17",
+          "event": "Facility review",
+          "summary": "The inauguration report identifies USD 25 million invested and 5 MW of power for computer rooms. The directory's later live-power and full-build figures have different scopes.",
+          "roles": {},
+          "verification": "Corroborated",
+          "power": [
+            5,
+            "Computer rooms",
+            "Opening phase"
+          ],
+          "investment": [
+            25000000,
+            "Reported opening investment"
+          ]
+        }
+      ]
+    },
+    "MX-BBVA-LAGO": {
+      "entries": [
+        {
+          "id": "MX-BBVA-LAGO-review45-team4541",
+          "source": "review45-team4541",
+          "event": "Facility review",
+          "summary": "Grupo Tollan identifies construction of BBVA's Centro Tecnológico CCR at Lago Esmeralda in Atizapán.",
+          "roles": {
+            "Construction contractor": "Grupo Tollan"
+          }
+        },
+        {
+          "id": "MX-BBVA-LAGO-review45-team4541.2",
+          "source": "review45-team4541.2",
+          "event": "Facility review",
+          "summary": "GIS Power reports a USD 25,000 feasibility study for 4 MW cogeneration. The study covers multiple BBVA properties. This is not confirmed IT capacity.",
+          "roles": {
+            "Engineering consultant": "GIS Power"
+          },
+          "investment": [
+            25000,
+            "Cogeneration feasibility study"
+          ]
+        }
+      ]
+    },
+    "MX-TRI-QRO": {
+      "entries": [
+        {
+          "id": "MX-TRI-QRO-review45-capacity4522",
+          "source": "review45-capacity4522",
+          "event": "Facility review",
+          "summary": "The Spanish expansion report puts cumulative investment above USD 160 million. Its 37.5 MW refers to self-generation, not IT load. Reports differ on expansion cost.",
+          "roles": {},
+          "verification": "Corroborated",
+          "investment": [
+            160000000,
+            "Cumulative lower bound"
+          ],
+          "status": "Operational"
+        },
+        {
+          "id": "MX-TRI-QRO-review45-capacity4522.1",
+          "source": "review45-capacity4522.1",
+          "event": "Facility review",
+          "summary": "The English report agrees on approximately USD 160 million cumulatively but describes a USD 150 million extension versus USD 70 million in the Spanish account. Neither package is added separately.",
+          "roles": {},
+          "verification": "Corroborated"
+        }
+      ]
+    },
+    "MX-INFOTEC-AGU": {
+      "entries": [
+        {
+          "id": "MX-INFOTEC-AGU-review45-capacity4542",
+          "source": "review45-capacity4542",
+          "event": "Facility review",
+          "summary": "The opening report puts the Aguascalientes investment at nearly MXN 300 million. The dollar equivalent describes the same spending.",
+          "roles": {},
+          "verification": "Corroborated",
+          "currency": "MXN",
+          "investment": [
+            300000000,
+            "Approximate opening investment"
+          ],
+          "status": "Operational"
+        }
+      ]
+    },
+    "MX-ODATA-QR03": {
+      "entries": [
+        {
+          "id": "MX-ODATA-QR03-review45-capacity4520",
+          "source": "review45-capacity4520",
+          "event": "Facility review",
+          "summary": "The reported USD 3.3 billion campus plan includes the initial building. Earlier reports put the investment above USD 3 billion. Both describe the same development.",
+          "roles": {},
+          "verification": "Corroborated",
+          "investment": [
+            3300000000,
+            "Planned campus total"
+          ]
+        }
+      ]
+    },
+    "MX-CLOUDHQ-QRO": {
+      "entries": [
+        {
+          "id": "MX-CLOUDHQ-QRO-review45-capacity4528",
+          "source": "review45-capacity4528",
+          "event": "Facility review",
+          "summary": "The original six-building concept was priced at USD 3.6 billion with up to 48 MW of IT load per building. Later disclosures changed the scope. No capacity is extrapolated.",
+          "roles": {},
+          "verification": "Corroborated",
+          "investment": [
+            3600000000,
+            "Early campus concept"
+          ],
+          "status": "Announced"
+        }
+      ]
+    },
+    "MX-KIO-MEX1": {
+      "entries": [
+        {
+          "id": "MX-KIO-MEX1-review45-spec4523",
+          "source": "review45-spec4523",
+          "event": "Facility review",
+          "summary": "Data Center Map lists 3.2 MW at full build-out for KIO Santa Fe 1. This directory estimate does not establish live IT load.",
+          "roles": {},
+          "verification": "Corroborated",
+          "power": [
+            3.2,
+            "Unspecified",
+            "Directory full build-out"
+          ]
+        }
+      ]
+    },
+    "MX-KIO-MEX2": {
+      "entries": [
+        {
+          "id": "MX-KIO-MEX2-review45-spec4522",
+          "source": "review45-spec4522",
+          "event": "Facility review",
+          "summary": "Data Center Map lists 3.6 MW at full build-out for KIO Santa Fe 2. This directory estimate does not establish live IT load.",
+          "roles": {},
+          "verification": "Corroborated",
+          "power": [
+            3.6,
+            "Unspecified",
+            "Directory full build-out"
+          ]
+        }
+      ]
+    },
+    "MX-KIO-MEX3": {
+      "entries": [
+        {
+          "id": "MX-KIO-MEX3-review45-spec4521",
+          "source": "review45-spec4521",
+          "event": "Facility review",
+          "summary": "Data Center Map lists 1.16 MW at full build-out for KIO Santa Fe 3. This directory estimate does not establish live IT load.",
+          "roles": {},
+          "verification": "Corroborated",
+          "power": [
+            1.16,
+            "Unspecified",
+            "Directory full build-out"
+          ]
+        }
+      ]
+    },
+    "MX-KIO-MEX4": {
+      "entries": [
+        {
+          "id": "MX-KIO-MEX4-review45-spec4524",
+          "source": "review45-spec4524",
+          "event": "Facility review",
+          "summary": "Data Center Map lists 4 MW at full build-out for KIO Interlomas. This directory estimate does not establish live IT load.",
+          "roles": {},
+          "verification": "Corroborated",
+          "power": [
+            4,
+            "Unspecified",
+            "Directory full build-out"
+          ]
+        }
+      ]
+    },
+    "MX-KIO-MTY1": {
+      "entries": [
+        {
+          "id": "MX-KIO-MTY1-review45-spec452",
+          "source": "review45-spec452",
+          "event": "Facility review",
+          "summary": "Data Center Map lists 0.45 MW at full build-out for KIO Monterrey 1. This directory estimate does not establish live IT load.",
+          "roles": {},
+          "verification": "Corroborated",
+          "power": [
+            0.45,
+            "Unspecified",
+            "Directory full build-out"
+          ]
+        }
+      ]
+    },
+    "MX-KIO-MER1": {
+      "entries": [
+        {
+          "id": "MX-KIO-MER1-review45-spec453",
+          "source": "review45-spec453",
+          "event": "Facility review",
+          "summary": "Data Center Map lists 0.06 MW at full build-out for KIO Merida 1. This directory estimate does not establish live IT load.",
+          "roles": {},
+          "verification": "Corroborated",
+          "power": [
+            0.06,
+            "Unspecified",
+            "Directory full build-out"
+          ]
+        }
+      ]
+    },
+    "MX-CUASAR-DGO": {
+      "entries": [
+        {
+          "id": "MX-CUASAR-DGO-review45-find452",
+          "source": "review45-find452",
+          "event": "Facility review",
+          "summary": "The directory identifies Durango city and explicitly withholds the exact site. The marker remains a city reference.",
+          "roles": {},
+          "verification": "Corroborated"
+        },
+        {
+          "id": "MX-CUASAR-DGO-review45-find450",
+          "source": "review45-find450",
+          "event": "Facility review",
+          "summary": "The state lists USD 3.3 billion for Cuasar I and USD 109.7 million for Cuasar II. Only the first aligns with the announced Norte Uno amount. No second investment is attributed here.",
+          "roles": {},
+          "verification": "Corroborated"
+        }
+      ]
+    },
+    "SHERWOOD": {
+      "entries": [
+        {
+          "id": "SHERWOOD-review45-final453",
+          "source": "review45-final453",
+          "event": "Facility review",
+          "summary": "Bell expects its first Saskatchewan data hall online in H1 2027. This milestone applies to the first hall of the contracted 300 MW phase.",
+          "roles": {}
+        }
+      ]
+    },
+    "QS-Q01": {
+      "entries": [
+        {
+          "id": "QS-Q01-review45-final452.1",
+          "source": "review45-final452.1",
+          "event": "Facility review",
+          "summary": "The design team's Q01 portfolio credits Construction Dinamo as general contractor and lists three engineering firms. These credits do not establish the team for Building B.",
+          "roles": {
+            "General contractor": "Construction Dinamo",
+            "Architect": "Menkès Shooner Dagenais LeTourneux Architectes",
+            "Engineering consultant": [
+              "WSP",
+              "L2C",
+              "APEX"
+            ]
+          },
+          "verification": "Corroborated"
+        },
+        {
+          "id": "QS-Q01-review45-final452",
+          "source": "review45-final452",
+          "event": "Facility review",
+          "summary": "Norbec names Revêtement de la capitale as installer of insulated metal panels at Q01 in Lévis. The reference does not identify a Building B contract.",
+          "roles": {
+            "Materials supplier": "Norbec",
+            "Specialty contractor": "Revêtement de la capitale"
+          }
+        }
+      ]
+    },
+    "BLINDMAN": {
+      "entries": [
+        {
+          "id": "BLINDMAN-review45-trades3",
+          "source": "review45-trades3",
+          "event": "Facility review",
+          "summary": "AHI identified the development team and reported the first Rolls-Royce mtu generator sets in transit to Blindman.",
+          "roles": {
+            "Developer": "Havenz Smart Communities",
+            "Development partner": "Turning Stone Developments",
+            "Equipment supplier": "Rolls-Royce"
+          }
+        },
+        {
+          "id": "BLINDMAN-review45-lead450",
+          "source": "review45-lead450",
+          "event": "Facility review",
+          "summary": "AHI targets initial halls in 2027 at Blindman Industrial Park. Each planned hall represents a 10 MW increment. The schedule refers to halls rather than initial generation.",
+          "roles": {},
+          "power": [
+            10,
+            "Unspecified",
+            "Per planned hall"
+          ],
+          "estimate": [
+            "2027",
+            "year"
+          ]
+        }
+      ]
+    },
+    "US-CW-NEST11": {
+      "entries": [
+        {
+          "id": "US-CW-NEST11-review45-us454",
+          "source": "ai-a12",
+          "event": "Facility review",
+          "summary": "CoreWeave expects to fund about USD 150 million of electrical and substation infrastructure. The package may overlap the redevelopment budget.",
+          "roles": {},
+          "investment": [
+            150000000,
+            "Substation and electrical package"
+          ]
+        },
+        {
+          "id": "US-CW-NEST11-review45-tx4513",
+          "source": "ai-g1",
+          "event": "Facility review",
+          "summary": "CoreWeave acquired part of the former pharmaceutical campus in a USD 322 million transaction. Cushman & Wakefield represented the buyer and Newmark the seller.",
+          "roles": {
+            "Buyer broker": "Cushman & Wakefield",
+            "Seller broker": "Newmark"
+          },
+          "verification": "Corroborated",
+          "investment": [
+            322000000,
+            "Campus property acquisition"
+          ]
+        }
+      ]
+    },
+    "US-ALN-ORD-03": {
+      "entries": [
+        {
+          "id": "US-ALN-ORD-03-review45-final459",
+          "source": "review45-final459",
+          "event": "Facility review",
+          "summary": "The existing office and ten-acre site at 50 Northwest Point Boulevard sold for USD 29.1 million. The acquisition covers the shared property and is recorded once.",
+          "roles": {},
+          "verification": "Corroborated",
+          "investment": [
+            29100000,
+            "Campus property acquisition"
+          ]
+        }
+      ]
+    },
+    "US-AWS-MADISON": {
+      "entries": [
+        {
+          "id": "US-AWS-MADISON-review45-lead454",
+          "source": "review45-lead454",
+          "event": "Facility review",
+          "summary": "CDM Smith was selected to design and build the reclaimed-water facility serving Canton. More than USD 154 million covers wider water and sewer improvements, including work outside the data centre.",
+          "roles": {
+            "Design-build contractor": "CDM Smith"
+          }
+        },
+        {
+          "id": "US-AWS-MADISON-review45-trades12",
+          "source": "review45-trades12",
+          "event": "Facility review",
+          "summary": "Five of 17 buildings were reported operational by June 2026. The up-to-1 GW figure describes the eventual development, not energized IT load.",
+          "roles": {},
+          "verification": "Corroborated",
+          "status": "Partially operational",
+          "power": [
+            1000,
+            "Unspecified",
+            "Planned upper bound"
+          ]
+        }
+      ]
+    }
+  },
+  "areas": {
+    "MX-CUASAR-DGO": {
+      "accuracy": "City reference",
+      "reported_address": "Durango city · exact site undisclosed",
+      "location_source": "https://www.datacentermap.com/mexico/durango/dc-norte-uno/"
+    },
+    "MX-C3NTRO-AGU": {
+      "accuracy": "City reference",
+      "reported_address": "Southern Aguascalientes · street unverified",
+      "location_source": "https://www.c3ntro.com/noticias/inversion-tikva-aguascalientes-dcd"
+    }
+  }
+}

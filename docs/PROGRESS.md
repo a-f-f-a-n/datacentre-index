@@ -217,3 +217,11 @@ Reviewed all 47 Mexican development records. Added source-linked map references 
 ## Phase 44 — Mexican permits and service evidence
 
 Linked Microsoft's Querétaro market record to construction management and municipal permits in Colón. This raised the number of refined references to 32. Matched Santander's Proyecto Q to Data Center II through the bank's certification history and 2013 project record. Reviewed Telxius network presence and INFOTEC's Mexico City service uncertainty. See the [site-level review](MEXICO.md) for evidence and limitations.
+
+## Phase 45 — Mexico and cross-border follow-up
+
+Rechecked all 47 [Mexican developments](MEXICO.md). The [evidence file](../backend/app/north_america45.json) adds 43 claims across 21 Mexican, three US and three Canadian records. The four unresolved street locations remain at city precision. Public discussion boards and Reddit supplied search leads only.
+
+- [CDM Smith](https://www.cdmsmith.com/en/news/amazon-selects-cdm-smith-to-complete-water-treatment-design-build) describes the Canton water project. [Construction reporting](https://www.datacenterdynamics.com/en/news/amazon-to-deploy-reclaimed-wastewater-cooling-system-at-up-to-1gw-mississippi-data-center-campus/) identifies five operating buildings in Madison County. The full development remains incomplete. The water infrastructure budget covers regional work.
+- [CoreWeave](https://www.coreweave.com/ai-data-center-development/kenilworth-new-jersey) identifies electrical infrastructure in Kenilworth. The [campus transaction](https://www.datacenterdynamics.com/en/news/coreweave-acquires-nest-data-center-for-322m-at-life-sciences-campus-in-new-jersey/) and [Aligned's Elk Grove property purchase](https://www.datacenterdynamics.com/en/news/aligned-acquires-office-building-in-chicagos-elk-grove/) are recorded separately from project budgets.
+- [Q01 design credits](https://int.design/fr/projet/campus-q01-de-qscale) and [panel installation](https://norbec.com/fr/projet/qscale/) do not establish the team for Building B. [AHI](https://www.ahicampus.com/) describes planned 10 MW halls at Blindman. [Bell](https://www.bce.ca/cs-assets/2026-q3-presentation.pdf-blt727119f2ea65b678#page=5) targets the first Saskatchewan hall for the first half of 2027. This is a milestone for one hall and does not revise the whole campus forecast.

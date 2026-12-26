@@ -9,7 +9,7 @@ from app.search import fold
 
 catalogue = json.loads(Path(__file__).with_suffix(".json").read_text(encoding="utf8"))
 reviews = [json.loads(Path(__file__).with_name(name).read_text(encoding="utf8"))
-           for name in ("mexico_review.json", "mexico_followup.json")]
+           for name in ("mexico_review.json", "mexico_followup.json", "north_america45.json")]
 reviewed_areas = {code: area for review in reviews for code, area in review["areas"].items()}
 locations = catalogue["locations"]
 projects = catalogue["projects"]

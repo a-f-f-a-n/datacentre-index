@@ -571,7 +571,7 @@ def test_mexico(api):
     assert float(result["finance"]["MXN"]["latest"]) == 300000000
     assert float(result["finance"]["USD"]["latest"]) == 320000000
     assert all(-119 < m["longitude"] < -86 and 14 < m["latitude"] < 33 for m in result["markers"])
-    assert api.get("/explore?country=MX&as_of=2026-12-20").json()["total"] == 34
+    assert api.get("/explore?country=MX&as_of=2026-12-20").json()["total"] == 35
     assert api.get("/explore?country=MX&currency=MXN&min_cost=1").json()["total"] == 1
 
 
@@ -589,6 +589,10 @@ def test_mexico_review(api):
     assert by_id["MX-UNAM-II"]["last_reported_status"] == "Operational"
     assert by_id["MX-TELXIUS-CUN"]["last_reported_status"] == "Operational"
     assert by_id["MX-SANTANDER-QRO"]["last_reported_status"] == "Operational"
+    assert by_id["MX-INFOTEC-CDMX"]["last_reported_status"] == "Operational"
+    for code in ("CUASAR-DGO", "SANTANDER-QRO", "MS-CJS", "C3NTRO-AGU"):
+        assert by_id["MX-" + code]["accuracy"] == "City reference"
+        assert "street" not in by_id["MX-" + code]
     assert by_id["MX-MS-QRO"]["accuracy"] == "Locality reference"
     assert api.get("/explore?company=TYPSA&country=MX").json()["total"] == 1
     assert api.get("/explore?company=Lebanc&country=MX").json()["total"] == 1
@@ -601,3 +605,19 @@ def test_mexico_review(api):
     for day, expected in [("2026-12-24", {21}), ("2026-12-25", {21, 25})]:
         reports = api.get("/reports?ids=MX-ASC-1&as_of=" + day).json()
         assert {float(r["mw"]) for r in reports if r["mw"]} == expected
+
+
+def test_cross_border_followup(api):
+    def project(code):
+        return api.get(f"/projects/{code}?as_of=2026-12-25").json()
+
+    assert project("US-AWS-MADISON")["last_reported_status"] == "Partially operational"
+    for company, code in [("Construction Dinamo", "QS-Q01"), ("CDM Smith", "US-AWS-MADISON"),
+                          ("Havenz Smart Communities", "BLINDMAN"), ("CEBSA", "MX-KIO-MEX5")]:
+        result = api.get("/explore", params={"company": company, "as_of": "2026-12-25"}).json()
+        assert code in {r["id"] for r in result["items"]}
+    reports = api.get("/reports?ids=MX-KIO-MEX1&as_of=2026-12-25").json()
+    assert {float(r["mw"]) for r in reports if r["mw"]} == {3.2}
+    for code in ("MX-TRI-QRO", "MX-TRI-MTY", "MX-BBVA-LAGO"):
+        reports = api.get("/reports", params={"ids": code, "as_of": "2026-12-25"}).json()
+        assert not any(r["mw"] for r in reports)
